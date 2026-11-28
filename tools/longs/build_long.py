@@ -85,8 +85,14 @@ def main(spec_path):
     # 4) outro over a freeze frame
     outro_len = tts(S["outro"]["text"], f"{W}/n_outro.wav", v) + 2.5
     o = f"{W}/p_outro.mp4"
-    run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.2", "-i", f"{W}/p_film.mp4", "-vf", "tpad=stop_mode=clone:stop_duration=60,eq=brightness=-0.15",
-         "-t", f"{outro_len:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "30", "-pix_fmt", "yuv420p", o]); parts.append(o)
+    if "outro_frame" in S:  # freeze a chosen film frame (films often end on black)
+        run(["ffmpeg", "-v", "error", "-y", "-ss", str(S["outro_frame"]), "-i", S["src"], "-frames:v", "1",
+             "-filter_complex", VF_FRAME.format(extra="eq=brightness=-0.12,"), "-map", "[v]", f"{W}/outro_still.png"])
+        run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", f"{W}/outro_still.png", "-t", f"{outro_len:.3f}", "-an",
+             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "30", "-pix_fmt", "yuv420p", o]); parts.append(o)
+    else:
+        run(["ffmpeg", "-v", "error", "-y", "-sseof", "-0.2", "-i", f"{W}/p_film.mp4", "-vf", "tpad=stop_mode=clone:stop_duration=60,eq=brightness=-0.15",
+             "-t", f"{outro_len:.3f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-r", "30", "-pix_fmt", "yuv420p", o]); parts.append(o)
     total = film_start + film_len + outro_len
 
     open(f"{W}/list.txt", "w").write("".join(f"file '{p}'\n" for p in parts))

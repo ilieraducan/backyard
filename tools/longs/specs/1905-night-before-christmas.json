@@ -1,6 +1,9 @@
 {
  "src": "/home/claude/long/xmas/src.mp4",
- "trim": [0.5, 515],
+ "trim": [
+  0.5,
+  515
+ ],
  "speed": 1.0,
  "out": "/home/claude/long/xmas/night_before_christmas_1905.mp4",
  "workdir": "/home/claude/long/xmas/work",
@@ -9,28 +12,120 @@
  "intro_chapter": "The first movie of the poem",
  "film_chapter": "The original 1905 title",
  "outro_chapter": "What happened next",
- "intro": {"clips": [[10,4],[325,5],[383,4],[232,4],[445,5],[506,5]],
-  "text": "This is the very first movie of The Night Before Christmas. It was filmed in 1905, by the man who had just made one of the first big action movies. It has real reindeer, a flying sleigh with no computers at all, and a Santa who checks a giant book before he leaves. Here is the full film, with the strange stories behind every scene."},
+ "intro": {
+  "clips": [
+   [
+    10,
+    4
+   ],
+   [
+    325,
+    5
+   ],
+   [
+    383,
+    4
+   ],
+   [
+    232,
+    4
+   ],
+   [
+    445,
+    5
+   ],
+   [
+    506,
+    5
+   ]
+  ],
+  "text": "This is the very first movie of The Night Before Christmas. It was filmed in 1905, by the man who had just made one of the first big action movies. It has real reindeer, a flying sleigh with no computers at all, and a Santa who checks a giant book before he leaves. Here is the full film, with the strange stories behind every scene."
+ },
  "cues": [
-  {"t": 5, "chapter": "Santa feeds his reindeer", "text": "December 1905. The Edison Manufacturing Company releases a nine minute Christmas film. The reindeer you see here are real animals, and Santa feeds them by hand before the big night."},
-  {"t": 44, "chapter": "Santa's workshop", "text": "Santa's workshop. In the poem, written in 1823, there is no workshop at all. The film added one, because audiences wanted to see where the toys came from."},
-  {"t": 88, "chapter": "Hanging the stockings", "text": "Meanwhile, a family hangs their stockings by the fireplace. The director was Edwin S. Porter. Two years earlier he made The Great Train Robbery, a twelve minute western that helped turn movies into big business in America. Now he brought the same skills to a Christmas poem."},
-  {"t": 175, "chapter": "All snug in their beds", "text": ""},
-  {"t": 190, "chapter": "", "text": "The words on these title cards come straight from the poem. It first appeared in a newspaper in Troy, New York, on December 23rd, 1823, with no author's name at all. Clement Clarke Moore only claimed it publicly in 1844."},
-  {"t": 222, "chapter": "", "text": "These children are supposed to be nestled all snug in their beds. They are not."},
-  {"t": 251, "chapter": "Santa checks his book", "text": "Santa checks his big book before he leaves. A list of good children? The poem never mentions one. That part of the legend grew up later."},
-  {"t": 295, "chapter": "The sleigh takes off", "text": ""},
-  {"t": 318, "chapter": "Flying over the hills", "text": "And now the hardest shot of 1905: a flying sleigh. There was no computer and no green screen. The film used a small model sleigh moving past a painted backdrop of hills and a moon."},
-  {"t": 346, "chapter": "", "text": "Look at the names on that last card: Dunder and Blitzen. In the first printing in 1823 they were Dunder and Blixem, old Dutch words for thunder and lightning. The names kept changing for decades."},
-  {"t": 371, "chapter": "Up to the house-top", "text": ""},
-  {"t": 393, "chapter": "Down the chimney", "text": "The poem made the chimney Santa's front door, and set his visit on Christmas Eve. Two hundred years later, we still follow both rules. Santa here is played by Harry Eytinge, the only actor whose name is listed for this film."},
-  {"t": 437, "chapter": "Christmas morning", "text": "Christmas morning. Look at the toys: a rocking horse, dolls, a doll carriage. These were the dream presents of 1905."},
-  {"t": 505, "chapter": "Merry Christmas from Santa", "text": "And the final close-up. The crew shot one thousand six hundred and seventy feet of film, and only seven hundred and ninety eight feet made it into the movie."}
+  {
+   "t": 5,
+   "chapter": "Santa feeds his reindeer",
+   "text": "December 1905. The Edison Manufacturing Company releases a nine minute Christmas film. The reindeer you see here are real animals, and Santa feeds them by hand before the big night."
+  },
+  {
+   "t": 44,
+   "chapter": "Santa's workshop",
+   "text": "Santa's workshop. In the poem, written in 1823, there is no workshop at all. The film added one, because audiences wanted to see where the toys came from."
+  },
+  {
+   "t": 88,
+   "chapter": "Hanging the stockings",
+   "text": "Meanwhile, a family hangs their stockings by the fireplace. The director was Edwin S. Porter. Two years earlier he made The Great Train Robbery, a twelve minute western that helped turn movies into big business in America. Now he brought the same skills to a Christmas poem."
+  },
+  {
+   "t": 175,
+   "chapter": "All snug in their beds",
+   "text": ""
+  },
+  {
+   "t": 190,
+   "chapter": "",
+   "text": "The words on these title cards come straight from the poem. It first appeared in a newspaper in Troy, New York, on December 23rd, 1823, with no author's name at all. Clement Clarke Moore only claimed it publicly in 1844."
+  },
+  {
+   "t": 222,
+   "chapter": "",
+   "text": "These children are supposed to be nestled all snug in their beds. They are not."
+  },
+  {
+   "t": 251,
+   "chapter": "Santa checks his book",
+   "text": "Santa checks his big book before he leaves. A list of good children? The poem never mentions one. That part of the legend grew up later."
+  },
+  {
+   "t": 295,
+   "chapter": "The sleigh takes off",
+   "text": ""
+  },
+  {
+   "t": 318,
+   "chapter": "Flying over the hills",
+   "text": "And now the hardest shot of 1905: a flying sleigh. There was no computer and no green screen. The film used a small model sleigh moving past a painted backdrop of hills and a moon."
+  },
+  {
+   "t": 346,
+   "chapter": "",
+   "text": "Look at the names on that last card: Dunder and Blitzen. In the first printing in 1823 they were Dunder and Blixem, old Dutch words for thunder and lightning. The names kept changing for decades."
+  },
+  {
+   "t": 371,
+   "chapter": "Up to the house-top",
+   "text": ""
+  },
+  {
+   "t": 393,
+   "chapter": "Down the chimney",
+   "text": "The poem made the chimney Santa's front door, and set his visit on Christmas Eve. Two hundred years later, we still follow both rules. Santa here is played by Harry Eytinge, the only actor whose name is listed for this film."
+  },
+  {
+   "t": 437,
+   "chapter": "Christmas morning",
+   "text": "Christmas morning. Look at the toys: a rocking horse, dolls, a doll carriage. These were the dream presents of 1905."
+  },
+  {
+   "t": 505,
+   "chapter": "Merry Christmas from Santa",
+   "text": "And the final close-up. The crew shot one thousand six hundred and seventy feet of film, and only seven hundred and ninety eight feet made it into the movie."
+  }
  ],
- "outro": {"text": "Edwin S. Porter later became chief director of Famous Players, a company that grew into Paramount. And the anonymous poem from a small newspaper became the most famous Christmas poem in America. Subscribe for more lost films and the strange stories behind them. Which old Christmas film should we bring back next?"},
- "music": ["/home/claude/long/music/loc-jukebox-719212-merry-sleigh-bells.mp3",
-           "/home/claude/long/music/loc-jukebox-11978-silent-night-holy-night.mp3",
-           "/home/claude/long/music/loc-jukebox-647668-a-jolly-sleigh-ride-party.mp3",
-           "/home/claude/long/music/loc-jukebox-422532-silver-sleigh-bells-march.mp3"],
- "voice": {"model": "/home/claude/odd/voice/en_US-libritts-high.onnx", "speaker": 6, "length_scale": 1.0}
+ "outro": {
+  "text": "Edwin S. Porter later became chief director of Famous Players, a company that grew into Paramount. And the anonymous poem from a small newspaper became the most famous Christmas poem in America. Subscribe for more lost films and the strange stories behind them. Which old Christmas film should we bring back next?"
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-719212-merry-sleigh-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-11978-silent-night-holy-night.mp3",
+  "/home/claude/long/music/loc-jukebox-647668-a-jolly-sleigh-ride-party.mp3",
+  "/home/claude/long/music/loc-jukebox-422532-silver-sleigh-bells-march.mp3"
+ ],
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ },
+ "outro_frame": 507
 }

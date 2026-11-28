@@ -145,5 +145,6 @@
   "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
   "speaker": 6,
   "length_scale": 1.0
- }
+ },
+ "outro_frame": 750
 }
