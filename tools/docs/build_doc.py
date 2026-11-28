@@ -143,6 +143,8 @@ def build(segments, W, H, S, W_dir, tag, title=None, hook=None):
         tag2 = {"Title": "{\\fad(400,400)" + pos_t + "}", "Sub": "{\\fad(400,400)" + pos_s + "}", "Chap": "{\\fad(300,300)}",
                 "Quote": "{\\fad(300,300)}", "Cap": "", "Hook": "{\\fad(150,300)}"}[st]
         ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},{st},,0,0,0,,{tag2}{txt}")
+    if S.get("endcard"):
+        ass.append(f"Dialogue: 1,{ts(max(0,total-6))},{ts(total)},Hook,,0,0,0,,{{\\fad(300,0)}}{S['endcard']}")
     if hook:
         ass.append(f"Dialogue: 1,{ts(0)},{ts(3.2)},Hook,,0,0,0,,{{\\fad(100,300)}}{hook}")
     open(f"{W_dir}/{tag}.ass", "w").write("\n".join(ass) + "\n")
