@@ -22,6 +22,10 @@ def run(c):
     subprocess.run(c, check=True)
 
 def tts(text, out, v):
+    if v.get("gtts"):
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import gtts
+        return gtts.synth(text, v["gtts"], out, float(v.get("rate", 1.0)))
     p = subprocess.run(["python3", "-m", "piper", "-m", v["model"], "--length-scale", str(v.get("length_scale", 1.05)),
                         "--sentence-silence", "0.4", "-f", out], input=text, text=True, capture_output=True)
     if p.returncode: raise RuntimeError(p.stderr[-400:])
