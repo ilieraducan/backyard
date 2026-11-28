@@ -1,0 +1,35 @@
+{
+ "rules": "One long video per day for Yesterday's Oddities. Format: full public-domain silent film from archive.org + intro hook + narrated 'hidden stories' over the film + outro. Films must be published before 1931 (US public domain). Use a plain black-and-white or original-tint copy WITHOUT modern music, modern credits, restoration logos or watermarks (check a contact sheet). Never use the 2011 colour restoration of A Trip to the Moon or anything with the band Air. Facts only from sources you opened (Wikipedia, archive.org, Library of Congress, film archives). No AI images. Until 25 December prefer Christmas/winter films.",
+ "done": [
+  {"title": "A Christmas Carol (1910)", "published": "2026-11-25"},
+  {"title": "Frankenstein (1910)", "published": "2026-11-25"},
+  {"title": "The Night Before Christmas (1905)", "published": "2026-11-28"},
+  {"title": "A Trip to the Moon (1902)", "published": "2026-11-29"}
+ ],
+ "next": [
+  {"title": "A Trap for Santa Claus (1909)", "who": "D. W. Griffith, Biograph", "season": "christmas"},
+  {"title": "The Christmas Burglars (1908)", "who": "D. W. Griffith, Biograph", "season": "christmas"},
+  {"title": "Santa Claus (1898) + early Christmas shorts compilation", "who": "G. A. Smith and others", "season": "christmas"},
+  {"title": "The Little Match Seller (1902)", "who": "James Williamson", "season": "christmas"},
+  {"title": "A Christmas Accident (1912)", "who": "Edison", "season": "christmas"},
+  {"title": "Gertie the Dinosaur (1914)", "who": "Winsor McCay"},
+  {"title": "The Great Train Robbery (1903)", "who": "Edwin S. Porter, Edison"},
+  {"title": "The Impossible Voyage (1904)", "who": "Georges Méliès"},
+  {"title": "Alice in Wonderland (1903)", "who": "Cecil Hepworth and Percy Stow"},
+  {"title": "Dream of a Rarebit Fiend (1906)", "who": "Edwin S. Porter"},
+  {"title": "One Week (1920)", "who": "Buster Keaton"},
+  {"title": "The Immigrant (1917)", "who": "Charlie Chaplin, Mutual"},
+  {"title": "Easy Street (1917)", "who": "Charlie Chaplin, Mutual"},
+  {"title": "The Rink (1916)", "who": "Charlie Chaplin, Mutual"},
+  {"title": "The Sinking of the Lusitania (1918)", "who": "Winsor McCay"},
+  {"title": "Jack and the Beanstalk (1902)", "who": "Edwin S. Porter"},
+  {"title": "The Electric Hotel (1908)", "who": "Segundo de Chomón"},
+  {"title": "The Haunted Hotel (1907)", "who": "J. Stuart Blackton, Vitagraph"},
+  {"title": "Princess Nicotine (1909)", "who": "J. Stuart Blackton, Vitagraph"},
+  {"title": "Little Nemo (1911)", "who": "Winsor McCay"},
+  {"title": "The Golem / Neighbors (1920)", "who": "Buster Keaton (Neighbors)"},
+  {"title": "Cops (1922)", "who": "Buster Keaton"},
+  {"title": "The Lost World (1925) — dinosaur scenes", "who": "Willis O'Brien effects"},
+  {"title": "Felix the Cat early cartoons (1919-1925)", "who": "Pat Sullivan / Otto Messmer"}
+ ]
+}

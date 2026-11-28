@@ -1,0 +1,149 @@
+{
+ "src": "/home/claude/long/moon/b.mp4",
+ "trim": [
+  0,
+  760
+ ],
+ "speed": 0.9,
+ "out": "/home/claude/long/moon/trip_to_the_moon_1902.mp4",
+ "workdir": "/home/claude/long/moon/work",
+ "title": "A TRIP TO THE MOON",
+ "subtitle": "GEORGES MÉLIÈS · 1902 · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "The movie that went to the Moon first",
+ "film_chapter": "The astronomers' club",
+ "outro_chapter": "What happened to Méliès",
+ "intro": {
+  "clips": [
+   [
+    362,
+    6
+   ],
+   [
+    336,
+    3
+   ],
+   [
+    452,
+    4
+   ],
+   [
+    530,
+    4
+   ],
+   [
+    624,
+    4
+   ],
+   [
+    690,
+    5
+   ]
+  ],
+  "text": "In 1902, a stage magician in Paris built a rocket, shot it out of a giant cannon, and landed it right in the eye of the Moon. Sixty seven years before Apollo. The film became a worldwide hit, and its maker was robbed blind by American pirates. Here is the full film, with the strange stories behind every scene."
+ },
+ "cues": [
+  {
+   "t": 4,
+   "chapter": "",
+   "text": "Paris, 1902. The man who made this film, Georges Méliès, was a stage magician who owned his own magic theater. When he saw the first motion pictures, he decided film was the greatest magic trick of all."
+  },
+  {
+   "t": 60,
+   "chapter": "",
+   "text": "The bearded professor explaining the plan is Méliès himself. He plays Professor Barbenfouillis, the leader of the expedition. He wrote, directed, designed and starred in the film."
+  },
+  {
+   "t": 176,
+   "chapter": "Building the space shell",
+   "text": "The workshop. Making this film took three months and cost about ten thousand francs, a huge budget for a film in 1902."
+  },
+  {
+   "t": 224,
+   "chapter": "Casting the giant cannon",
+   "text": ""
+  },
+  {
+   "t": 240,
+   "chapter": "Loading the shell",
+   "text": "The young women in sailor suits loading the shell were dancers from the Paris theaters. Actors on this film were paid one gold coin a day, plus a free lunch."
+  },
+  {
+   "t": 336,
+   "chapter": "Fire!",
+   "text": ""
+  },
+  {
+   "t": 352,
+   "chapter": "The Man in the Moon",
+   "text": "And here it is: one of the most famous shots in movie history. The face of the Moon is a real actor in white makeup."
+  },
+  {
+   "t": 368,
+   "chapter": "Landing on the Moon",
+   "text": "The astronomers step out onto the Moon and watch the Earth rise over the horizon, long before any real astronaut saw it."
+  },
+  {
+   "t": 416,
+   "chapter": "The dream of the stars",
+   "text": "Tired explorers fall asleep, and the stars come out with faces. The woman sitting on the crescent moon is Bleuette Bernon, a music hall singer."
+  },
+  {
+   "t": 480,
+   "chapter": "Snow on the Moon",
+   "text": ""
+  },
+  {
+   "t": 512,
+   "chapter": "The mushroom cave",
+   "text": "To escape the snow, they climb down into a cave of giant mushrooms."
+  },
+  {
+   "t": 528,
+   "chapter": "The Selenites attack",
+   "text": "The Moon people, called Selenites, were played by acrobats from the Folies Bergère. And watch the umbrella: one tap, and a Selenite vanishes in a puff of smoke. That is a classic stage magician's trick, done with a simple stop of the camera."
+  },
+  {
+   "t": 576,
+   "chapter": "The Moon King's palace",
+   "text": ""
+  },
+  {
+   "t": 608,
+   "chapter": "The escape",
+   "text": "The explorers run for the shell. Méliès built everything on a glass-walled studio stage in his garden outside Paris, to catch as much daylight as possible."
+  },
+  {
+   "t": 624,
+   "chapter": "Falling back to Earth",
+   "text": "No rocket engine is needed to get home: the shell simply falls off the edge of the Moon."
+  },
+  {
+   "t": 656,
+   "chapter": "Splashdown",
+   "text": "Splashdown in the sea, about sixty six years before the first Apollo crews splashed down for real."
+  },
+  {
+   "t": 688,
+   "chapter": "The heroes' parade",
+   "text": "A parade and a statue for the heroes. This ending was missing from many copies for decades. The complete version was only put back together in 1997."
+  },
+  {
+   "t": 735,
+   "chapter": "",
+   "text": "The film was a hit all over the world, but in America copies were made and sold by Edison, Lubin and others, and Méliès saw almost none of that money. In 1903 his brother Gaston opened a New York office to fight back."
+  }
+ ],
+ "outro": {
+  "text": "Méliès made hundreds of films, but by 1923 he was bankrupt, and he burned his own film negatives in his garden. From 1925 he sold toys and candy at the Montparnasse railway station in Paris. Years later, film fans found him again, and in 1993 a hand-coloured copy of this film turned up and was restored in 2011. Subscribe for more lost films and the strange stories behind them. Which old film should we show next?"
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-121020-les-patineurs-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-119906-waltz-from-faust.mp3",
+  "/home/claude/long/music/loc-jukebox-121957-breeze-of-the-night-waltz.mp3"
+ ],
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ }
+}
