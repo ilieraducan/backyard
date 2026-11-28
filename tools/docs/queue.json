@@ -1,0 +1,21 @@
+{
+ "done": [{"case": "Операция «Азориан» (К-129, 1974)", "published": "2026-11-28"}],
+ "next": [
+  {"case": "Проект «Звёздные врата»: как ЦРУ платило экстрасенсам", "lead": "CIA Reading Room: STAR GATE / GRILL FLAME / SUN STREAK documents"},
+  {"case": "Беленко угнал МиГ-25 в Японию (1976)", "lead": "CIA/DoD documents on MiG-25 exploitation; US gov photos"},
+  {"case": "Сбитый U-2 и лётчик Пауэрс (1960)", "lead": "CIA history 'The CIA and the U-2 Program'; NARA photos"},
+  {"case": "Берлинский тоннель ЦРУ под советской связью (операция «Золото»)", "lead": "CIA Clandestine Service History 'The Berlin Tunnel Operation 1952-1956'"},
+  {"case": "Что ЦРУ знало о Чернобыле (1986)", "lead": "CIA Reading Room Chernobyl assessments; NARA/DOE photos"},
+  {"case": "Полковник Пеньковский — шпион, который предупредил о Кубе", "lead": "CIA Reading Room Penkovsky documents"},
+  {"case": "Карибский кризис глазами ЦРУ: снимки ракет на Кубе", "lead": "CIA/NARA reconnaissance photos (public domain)"},
+  {"case": "Гагарин и «Восток» в донесениях ЦРУ", "lead": "CIA Reading Room reports April 1961"},
+  {"case": "Смерть Сталина: что докладывало ЦРУ (1953)", "lead": "CIA Reading Room 1953 estimates"},
+  {"case": "Освальд в Минске: советская жизнь убийцы Кеннеди", "lead": "NARA JFK Assassination Records (public domain)"},
+  {"case": "Олдрич Эймс — крот КГБ в ЦРУ", "lead": "FBI/CIA public documents, Senate report 1994"},
+  {"case": "Роберт Ханссен — агент КГБ в ФБР", "lead": "FBI records, DOJ OIG report 2003"},
+  {"case": "НЛО в рассекреченных документах ЦРУ", "lead": "CIA Reading Room UFO collection"},
+  {"case": "Ракета «Спутник» и паника в США (1957)", "lead": "CIA estimates, NASA/US gov photos"},
+  {"case": "Перебежчик Юрий Носенко: правда или подстава?", "lead": "NARA JFK records, HSCA documents"},
+  {"case": "Чему учили будущих чекистов (Труды Высшей школы КГБ)", "lead": "archive.org trudy-vyschey-shkoly-kgb-* (official Soviet documents)"}
+ ]
+}
