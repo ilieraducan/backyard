@@ -1,0 +1,51 @@
+{
+ "src": "/home/claude/long/gtr/c.mp4",
+ "src_note": "archive.org/details/0053_Great_Train_Robbery_The (Prelinger Archives, Blackhawk Films print); Blackhawk intro text (0-169 s) and end card (806+) trimmed",
+ "trim": [169.6, 805.5],
+ "speed": 0.85,
+ "out": "/home/claude/long/gtr/great_train_robbery_1903.mp4",
+ "workdir": "/home/claude/long/gtr/work",
+ "title": "THE GREAT TRAIN ROBBERY",
+ "subtitle": "EDWIN S. PORTER · EDISON · 1903 · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "The bandit who shoots the audience",
+ "film_chapter": "The telegraph office",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [[801, 4], [322, 4], [346, 4], [459, 4], [541, 3], [762, 4], [578, 3]],
+  "text": "In 1903, a bandit pointed his gun straight at the audience and fired. Projectionists could show that shot at the start of the film or at the end, whichever they liked. The film was The Great Train Robbery, maybe the biggest hit of any movie made before 1905. And its Wild West was really New Jersey. Here is the full film, with the hidden stories behind every scene."
+ },
+ "cues": [
+  {"t": 176, "chapter": "", "text": "New York, November 1903. This film was made by Edwin S. Porter, the cameraman who ran Thomas Edison's New York studio. Two bandits force the telegraph operator to stop the train, with a fake order to take on water."},
+  {"t": 205, "chapter": "", "text": "Look at the window behind the operator. The moving train outside was added with a matte, combining a studio set with outdoor footage."},
+  {"t": 222, "chapter": "", "text": "Porter had studied the trick films of Georges Méliès, and decided that a picture telling a story might draw customers back to the theaters."},
+  {"t": 238, "chapter": "The water tank", "text": "The railroad was the Delaware, Lackawanna and Western. According to the New York Times, it refused to lend its tracks for free, and agreed only if Edison also made an advertising film for the line."},
+  {"t": 276, "chapter": "The express car", "text": "Inside the express car: a pistol duel, a dead messenger, and then dynamite to blow open the box of valuables."},
+  {"t": 324, "chapter": "", "text": ""},
+  {"t": 332, "chapter": "Fight on the tender", "text": "This fight was filmed on the moving train. The fireman thrown off is a dummy, and the Times reported that passersby mistook it for a real accident victim."},
+  {"t": 358, "chapter": "", "text": "The same article said a real fireman and a real engineer played those parts."},
+  {"t": 383, "chapter": "The locomotive uncoupled", "text": "Notice the camera moving to follow the bandits. Only three shots in the film move, and they make it feel almost like a news report."},
+  {"t": 408, "chapter": "Hands up!", "text": "The passengers line up along the tracks with their hands in the air. Many of these extras were Edison company workers."},
+  {"t": 455, "chapter": "The escape attempt", "text": "One passenger runs, and is shot down. That actor is G. M. Anderson, real name Max Aronson. He plays three parts in this film: this passenger, one of the robbers, and a dancer you will meet later."},
+  {"t": 511, "chapter": "Escape by locomotive", "text": "The bandits steal the locomotive itself and disappear down the line."},
+  {"t": 541, "chapter": "", "text": "Watch the camera try a tricky diagonal pan as they run with the loot. It gives the shot a rough, jagged feel."},
+  {"t": 555, "chapter": "Into the mountains", "text": "This stream is Thistle Mill Ford, in the South Mountain Reservation of Essex County Park, New Jersey. The Wild West, filmed a short trip from New York City."},
+  {"t": 575, "chapter": "To the horses", "text": ""},
+  {"t": 595, "chapter": "The operator's daughter", "text": "Back at the office, the operator is bound and gagged. His little daughter finds him and brings him round with a glass of water. Cutting back and forth like this suggests action happening at the same time in different places."},
+  {"t": 646, "chapter": "The dance hall", "text": "Comic relief: a stranger from the East is made to dance while the locals shoot at his feet. That's Anderson again. Five years later, as Broncho Billy Anderson, he helped start the real boom in Western movies."},
+  {"t": 680, "chapter": "", "text": "Then the operator bursts in, and the men grab their guns."},
+  {"t": 695, "chapter": "The posse", "text": "The chase. This is the only shot in the whole film where the chase is shown directly. One bandit is hit and falls from his horse."},
+  {"t": 745, "chapter": "The last stand", "text": "The posse creeps up on the bandits as they go through the mail bags. After a brave stand, all of the robbers go down."},
+  {"t": 800.6, "chapter": "Realism", "text": ""}
+ ],
+ "outro": {
+  "text": "That last shot was called Realism. Justus D. Barnes, the outlaw leader, fires point blank at the audience, and it was the only close-up in the film. The Great Train Robbery became one of the first attractions of the new nickelodeon theaters. Lubin copied it shot for shot in 1904, and Porter made a parody with children robbing a toy train. Eighty seven years later, Martin Scorsese recreated that final shot at the end of Goodfellas. Subscribe for more lost films and the strange stories behind them. Would you have flinched at that last shot?"
+ },
+ "outro_frame": 803.5,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-245966-call-of-the-wild-march.mp3",
+  "/home/claude/long/music/loc-jukebox-721765-chariot-race-march.mp3",
+  "/home/claude/long/music/loc-jukebox-238724-circus-galop.mp3",
+  "/home/claude/long/music/loc-jukebox-122422-the-buffalo-rag.mp3"
+ ],
+ "voice": {"model": "/home/claude/odd/voice/en_US-libritts-high.onnx", "speaker": 6, "length_scale": 1.0}
+}

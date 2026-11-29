@@ -16,14 +16,15 @@
   {
    "title": "A Trip to the Moon (1902)",
    "published": "2026-11-29"
+  },
+  {
+   "title": "The Great Train Robbery (1903)",
+   "published": "2026-11-30",
+   "youtube": "https://youtu.be/9Gj2Ytb6f3g",
+   "source": "archive.org/details/0053_Great_Train_Robbery_The"
   }
  ],
  "next": [
-  {
-   "title": "The Great Train Robbery (1903)",
-   "who": "Edwin S. Porter, Edison",
-   "note": "requested by viewers in comments (Nov 2026)"
-  },
   {
    "title": "A Trap for Santa Claus (1909)",
    "who": "D. W. Griffith, Biograph",
