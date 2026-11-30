@@ -1,0 +1,59 @@
+{
+ "src": "/home/claude/long/trap-santa/src.mp4",
+ "src_note": "archive.org/details/a-trap-for-santa-claus-1909 (Public Domain Mark), original Biograph intertitles, no soundtrack",
+ "trim": [0.3, 912],
+ "speed": 1.0,
+ "out": "/home/claude/long/trap-santa/trap_for_santa_1909.mp4",
+ "workdir": "/home/claude/long/trap-santa/work",
+ "title": "A TRAP FOR SANTA CLAUS",
+ "subtitle": "D. W. GRIFFITH · BIOGRAPH · 1909 · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "The burglar who came for Christmas",
+ "film_chapter": "The original 1909 title",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [[716, 4], [790, 4], [637, 4], [865, 4], [785, 3], [888, 5]],
+  "text": "Christmas Eve, 1909. A desperate man climbs through the window of a rich house to rob it. Inside, a trap is waiting, set by two children who think he is Santa Claus. And those children are his own. This is A Trap for Santa Claus, a lost Christmas film by D. W. Griffith. Here it is in full, with the hidden stories behind every scene."
+ },
+ "cues": [
+  {"t": 1, "chapter": "The Biograph eagle", "text": "That eagle is the trademark of the Biograph Company of New York. The film was released on December twentieth, 1909, just five days before Christmas."},
+  {"t": 16, "chapter": "No work, no money", "text": "Meet the Rogers family. The father, Arthur, has no job and no money for Christmas. He is played by Henry B. Walthall. Six years later he would star in the epic The Birth of a Nation, as Colonel Ben Cameron."},
+  {"t": 72, "chapter": "Solace in drink", "text": "In 1909, no actor's name appeared on screen. Audiences did not know who these people were. Look closely at this saloon: the actors around the bar are Charles Craig, Anthony O'Sullivan and a young Mack Sennett, who learned to make comedies at Biograph."},
+  {"t": 96, "chapter": "Coming home drunk", "text": "Arthur comes home drunk. The whole film is one reel, nine hundred and eighty nine feet of film, about fifteen minutes. That was the standard length for a movie in 1909."},
+  {"t": 168, "chapter": "", "text": "The father leaves the house of sorrow. Notice how simple the cuts are. Each scene is one long shot from one fixed camera, like a stage play."},
+  {"t": 225, "chapter": "The farewell letter", "text": "The camera was run by G. W. Bitzer, known as Billy Bitzer. He met Griffith at Biograph in 1908, and the two worked together for years."},
+  {"t": 232, "chapter": "", "text": "Dear Helen, you will be better off without me. I leave for good. May God help you. Arthur."},
+  {"t": 248, "chapter": "Helen alone", "text": "Helen Rogers is played by Marion Leonard. She was one of the first actresses that Biograph promoted as the Biograph Girl, at a time when studios still hid their stars' names."},
+  {"t": 280, "chapter": "", "text": "Back in the saloon. The bartender in the white apron is Mack Sennett."},
+  {"t": 340, "chapter": "The lawyer at the door", "text": "A stranger in a top hat arrives. He is the family attorney, played by William J. Butler. He brings news that will change everything."},
+  {"t": 400, "chapter": "", "text": "The little girl is Gladys Egan, one of Biograph's child actors. Her brother is played by John Tansey."},
+  {"t": 410, "chapter": "The aunt's fortune", "text": "A rich aunt has died, and her estate finally goes to Helen. Suddenly, the family is rich."},
+  {"t": 438, "chapter": "A house with no chimney", "text": "They move into a mansion. In 1909, Biograph's studio was a converted brownstone mansion at eleven East Fourteenth Street in New York. It was the first movie studio in the world to rely only on artificial light."},
+  {"t": 488, "chapter": "The night before Christmas", "text": ""},
+  {"t": 504, "chapter": "", "text": "There is a problem: the new house has no chimney. So Mother tells the children that Santa will come through the window."},
+  {"t": 540, "chapter": "", "text": "Griffith directed this film in a year of nonstop work. At Biograph he often made a new film every week, and between 1908 and 1913 he made more than four hundred and sixty films for the company."},
+  {"t": 600, "chapter": "The children set a trap", "text": "The children do not want to miss Santa. So they set a trap by the window."},
+  {"t": 630, "chapter": "Mother becomes Santa", "text": "And Mother tries on the Santa costume. She plans to play Santa herself."},
+  {"t": 655, "chapter": "", "text": "The kids sneak out to check their trap. Then back to bed. Now everyone in the house is waiting for Santa Claus."},
+  {"t": 704, "chapter": "Desperate deeds", "text": ""},
+  {"t": 712, "chapter": "The burglar at the window", "text": "Meanwhile, the father has turned to burglary. He picks a rich house and climbs through the window. He does not know who lives inside."},
+  {"t": 744, "chapter": "Caught in the trap", "text": "Snap. The trap meant for Santa Claus catches a burglar instead."},
+  {"t": 784, "chapter": "Face to face", "text": "Husband and wife, face to face. He came to rob the house, and it is his own family's home. He begs to be taken back."},
+  {"t": 840, "chapter": "", "text": "And she says yes."},
+  {"t": 862, "chapter": "Father becomes Santa", "text": "So the burglar puts on the Santa suit. The children wake up and find Santa Claus waiting for them. They will never know the whole story."}
+ ],
+ "outro": {
+  "text": "D. W. Griffith left Biograph in 1913, and Billy Bitzer went with him. Henry B. Walthall acted for almost thirty more years, and died in 1936 after collapsing on the set of his last film. The Biograph studio on Fourteenth Street was torn down in the 1960s. But this little Christmas film survived, and it is free for anyone to watch. Subscribe for more lost films and the strange stories behind them. Would you have forgiven Arthur? Tell us in the comments."
+ },
+ "outro_frame": 905,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-121332-hearts-and-flowers.mp3",
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-251861-adeste-fidelis.mp3",
+  "/home/claude/long/music/loc-jukebox-733638-medley-of-christmas-carols.mp3"
+ ],
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ }
+}
