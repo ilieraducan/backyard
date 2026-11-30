@@ -22,6 +22,12 @@ def run(c):
     subprocess.run(c, check=True)
 
 def tts(text, out, v):
+    key = out + ".txt"  # reuse narration on rebuilds (saves TTS quota)
+    if os.path.exists(out) and os.path.exists(key) and open(key).read() == text:
+        w = wave.open(out); return w.getnframes() / w.getframerate()
+    d = _tts(text, out, v); open(key, "w").write(text); return d
+
+def _tts(text, out, v):
     if v.get("gtts"):
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         import gtts
@@ -117,8 +123,11 @@ def build(segments, W, H, S, W_dir, tag, title=None, hook=None):
     for i, (st, f) in enumerate(events):
         ins += ["-i", f]; ms = int(st * 1000)
         flt.append(f"[{i}:a]aresample=44100,adelay={ms}|{ms},apad=whole_dur={total:.2f}[n{i}]")
-    flt.append("".join(f"[n{i}]" for i in range(len(events))) + f"amix=inputs={len(events)}:normalize=0,atrim=0:{total:.2f},loudnorm=I=-16:TP=-1.5,asplit=2[voice][key]")
-    m0 = len(events)
+    flt.append("".join(f"[n{i}]" for i in range(len(events))) + f"amix=inputs={len(events)}:normalize=0,atrim=0:{total:.2f},loudnorm=I=-16:TP=-1.5,aresample=44100[vo]")
+    # render narration separately: loudnorm's look-ahead inside the music/sidechain graph cut the last ~3 s
+    run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(flt), "-map", "[vo]", "-ar", "44100", f"{W_dir}/{tag}_voice.wav"])
+    ins, flt = ["-i", f"{W_dir}/{tag}_voice.wav"], ["[0:a]asplit=2[voice][key]"]
+    m0 = 1
     for m in S["music"]: ins += ["-i", m]
     nm = len(S["music"])
     flt.append(";".join(f"[{m0+j}:a]aresample=44100,aformat=channel_layouts=stereo,highpass=f=70,lowpass=f=7000[m{j}]" for j in range(nm)))
