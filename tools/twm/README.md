@@ -50,11 +50,11 @@ Last line "Follow for more." Title ends with `#shorts`.
 
 ## 5. Upload (Claude in Chrome)
 Switch channel first: `https://www.youtube.com/channel_switcher` → click "The World Meanwhile". Then `studio.youtube.com/channel/UCdYOm7H27roYk6r3KolSilw/videos/upload?d=ud`.
-Same file transfer method as `tools/longs/README.md` (2-pass x264 2 Mbit/s for the long, split < 95 MB, push to orphan branch `uploads`, JS fetch → Blob → DataTransfer → `ytcp-uploads-file-picker input[type=file]`).
+Same file transfer method as `tools/longs/README.md` (raw URLs from branch uploads-twm) (2-pass x264 2 Mbit/s for the long, split < 95 MB, push to the orphan branch **`uploads-twm`** (own branch — `uploads` belongs to Yesterday's Oddities, never touch it), JS fetch → Blob → DataTransfer → `ytcp-uploads-file-picker input[type=file]`).
 Title/description via `execCommand('insertText')` into `ytcp-uploads-dialog #textbox` [0]/[1]; thumbnail via the image file input; "No, it's not made for kids".
 Description: hook paragraph, "In this video" bullets, CHAPTERS, SOURCES, IMAGES (public domain) list, MUSIC credits, "Narration voice is AI-generated.", question, 5 hashtags.
 **Schedule (Europe/Berlin), same day:** Short 1 at 14:00, Short 2 at 15:30, Short 3 at 17:00, long video at 19:00 (user's wish: Shorts first, long in the evening).
-If the dialog says "Загрузка недоступна… через 24 часа" (daily limit) — stop, keep files on the `uploads` branch, report to the user; retry next run.
+If the dialog says "Загрузка недоступна… через 24 часа" (daily limit) — stop, keep files on the `uploads-twm` branch, report to the user; retry next run.
 After upload: wait for Studio's copyright check; a claim that BLOCKS the video → keep it private and report; monetization-only claim → may publish, mention it.
 
 ## 6. Bookkeeping

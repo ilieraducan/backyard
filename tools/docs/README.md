@@ -1,6 +1,6 @@
 # «Архивные досье» — daily Russian documentary (YouTube channel UC_rG3G6Jhh6HGsUBj7TRSSA, @RassekrechenoeDelo)
 
-Format: one declassified case per day — 1 long video (6–10 min) + 2 Shorts. Russian narration, Google Chirp 3 HD voice **ru-RU-Chirp3-HD-Zephyr** (user's choice).
+Format: one declassified case per day — 1 long video (6–10 min) + 3 Shorts (since 2026-12-02; Shorts get the most views on this channel). Russian narration, Google Chirp 3 HD voice **ru-RU-Chirp3-HD-Zephyr** (user's choice).
 Free only: public-domain documents/photos/film + LOC National Jukebox music (pre-1925) + Google TTS free tier (1M chars/month).
 
 ## Sources (public domain / official documents only)
@@ -22,4 +22,4 @@ Google API key: env `GTTS_KEY` or file `~/.secrets/gtts_key` (chmod 600). In a f
 - Fonts: Russo One + Oswald in ~/.fonts (download from github.com/google/fonts if missing, then `fc-cache -f`).
 
 ## Upload (Claude in Chrome, YouTube Studio of this channel)
-Same method as tools/longs/README.md (split < 95 MB parts → `uploads` branch → JS fetch → DataTransfer). Title in Russian, description: hook paragraph, ГЛАВЫ, ИСТОЧНИКИ with links, music credits, «Озвучка: синтезированный голос», subscribe + question, 5 hashtags. «Нет, это видео не для детей». Schedule: long 19:00, Short A 21:00 same day, Short B next day 16:00 (Europe/Berlin).
+Same method as tools/longs/README.md (split < 95 MB parts → OWN branch **`uploads-docs`** — never `uploads` (Oddities) or `uploads-twm` → JS fetch → DataTransfer). Title in Russian, description: hook paragraph, ГЛАВЫ, ИСТОЧНИКИ with links, music credits, «Озвучка: синтезированный голос», subscribe + question, 5 hashtags. «Нет, это видео не для детей». Schedule: long 19:00, Short A 21:00 same day, Short B next day 13:00, Short C next day 16:00 (Europe/Berlin). Spec has 3 entries in `shorts` (build with --short 0/1/2), each a different hook/fact of the case.
