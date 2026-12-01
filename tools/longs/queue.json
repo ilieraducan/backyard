@@ -1,187 +1,190 @@
 {
-  "rules": "One long video per day for Yesterday's Oddities. Format: full public-domain silent film from archive.org + intro hook + narrated 'hidden stories' over the film + outro. Films must be published before 1931 (US public domain). Use a plain black-and-white or original-tint copy WITHOUT modern music, modern credits, restoration logos or watermarks (check a contact sheet). Never use the 2011 colour restoration of A Trip to the Moon or anything with the band Air. Facts only from sources you opened (Wikipedia, archive.org, Library of Congress, film archives). No AI images. Until 25 December prefer Christmas/winter films. COPYRIGHT RULE (added 2026-12-01 after 'A Trip to the Moon (1902)' was blocked worldwide by a Content ID claim 'Le Voyage Extraordinaire' from CPR Agency for MK2 and had to be deleted): never use films by Georges Méliès, Buster Keaton, Charlie Chaplin, Harold Lloyd, Winsor McCay, Felix the Cat, or any film with a known modern restoration/re-release by Lobster Films, MK2, Flicker Alley, Kino Lorber, BFI, Criterion, Milestone, Cohen Film, Roy Export, Murnau-Stiftung or similar (they register Content ID). Before choosing a film, web-search '<film> restoration Blu-ray'; if such a restoration exists, move the film to 'skipped' with the reason and take the next one. Prefer lesser-known US Edison/Biograph/Vitagraph films 1900-1915 from the Library of Congress Paper Print Collection. After upload, wait for the Studio copyright check: if a claim BLOCKS the video, keep it private, do not publish, and report the claim name and claimant to the user; a monetization-only claim may be published but must be mentioned in the report.",
-  "done": [
-    {
-      "title": "A Christmas Carol (1910)",
-      "published": "2026-11-25"
-    },
-    {
-      "title": "Frankenstein (1910)",
-      "published": "2026-11-25"
-    },
-    {
-      "title": "The Night Before Christmas (1905)",
-      "published": "2026-11-28"
-    },
-    {
-      "title": "A Trip to the Moon (1902)",
-      "published": "2026-11-29"
-    },
-    {
-      "title": "The Great Train Robbery (1903)",
-      "published": "2026-11-30",
-      "youtube": "https://youtu.be/9Gj2Ytb6f3g",
-      "source": "archive.org/details/0053_Great_Train_Robbery_The"
-    },
-    {
-      "title": "A Trap for Santa Claus (1909)",
-      "published": "2026-12-01",
-      "youtube": "https://youtu.be/VtUowbHecJs",
-      "short": "https://youtube.com/shorts/7cpXmvYBzhs",
-      "source": "archive.org/details/a-trap-for-santa-claus-1909"
-    }
-  ],
-  "next": [
-    {
-      "title": "The Christmas Burglars (1908)",
-      "who": "D. W. Griffith, Biograph",
-      "season": "christmas"
-    },
-    {
-      "title": "A Christmas Accident (1912)",
-      "who": "Edison",
-      "season": "christmas"
-    },
-    {
-      "title": "Dream of a Rarebit Fiend (1906)",
-      "who": "Edwin S. Porter"
-    },
-    {
-      "title": "Jack and the Beanstalk (1902)",
-      "who": "Edwin S. Porter"
-    },
-    {
-      "title": "The Electric Hotel (1908)",
-      "who": "Segundo de Chomón"
-    },
-    {
-      "title": "The Haunted Hotel (1907)",
-      "who": "J. Stuart Blackton, Vitagraph"
-    },
-    {
-      "title": "Princess Nicotine (1909)",
-      "who": "J. Stuart Blackton, Vitagraph"
-    },
-    {
-      "title": "Rescued from an Eagle's Nest (1908)",
-      "who": "J. Searle Dawley, Edison (D. W. Griffith acting)"
-    },
-    {
-      "title": "The Kleptomaniac (1905)",
-      "who": "Edwin S. Porter, Edison"
-    },
-    {
-      "title": "Life of an American Fireman (1903)",
-      "who": "Edwin S. Porter, Edison"
-    },
-    {
-      "title": "Uncle Tom's Cabin (1903)",
-      "who": "Edwin S. Porter, Edison"
-    },
-    {
-      "title": "The 'Teddy' Bears (1907)",
-      "who": "Edwin S. Porter, Edison",
-      "season": "christmas"
-    },
-    {
-      "title": "Laughing Gas (1907)",
-      "who": "Edwin S. Porter, Edison"
-    },
-    {
-      "title": "College Chums (1907)",
-      "who": "Edwin S. Porter, Edison"
-    },
-    {
-      "title": "How a French Nobleman Got a Wife Through the New York Herald Personal Columns (1904)",
-      "who": "Edwin S. Porter, Edison"
-    },
-    {
-      "title": "The Whole Dam Family and the Dam Dog (1905)",
-      "who": "Edwin S. Porter, Edison"
-    },
-    {
-      "title": "A Corner in Wheat (1909)",
-      "who": "D. W. Griffith, Biograph"
-    }
-  ],
-  "shorts_rules": "Shorts topics: dramatic, absurd or slightly creepy true stories (emu war, radium water, duck and cover) beat everyday curiosities (swimsuit measuring). Hook in the first 2 seconds. Also cut 1 Short per long video (best effect/gag + 'full film on the channel').",
-  "skipped": [
-    {
-      "title": "Santa Claus (1898) + early Christmas shorts compilation",
-      "who": "G. A. Smith and others",
-      "season": "christmas",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "The Little Match Seller (1902)",
-      "who": "James Williamson",
-      "season": "christmas",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "Gertie the Dinosaur (1914)",
-      "who": "Winsor McCay",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "The Impossible Voyage (1904)",
-      "who": "Georges Méliès",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "Alice in Wonderland (1903)",
-      "who": "Cecil Hepworth and Percy Stow",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "One Week (1920)",
-      "who": "Buster Keaton",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "The Immigrant (1917)",
-      "who": "Charlie Chaplin, Mutual",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "Easy Street (1917)",
-      "who": "Charlie Chaplin, Mutual",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "The Rink (1916)",
-      "who": "Charlie Chaplin, Mutual",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "The Sinking of the Lusitania (1918)",
-      "who": "Winsor McCay",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "Little Nemo (1911)",
-      "who": "Winsor McCay",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "The Golem / Neighbors (1920)",
-      "who": "Buster Keaton (Neighbors)",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "Cops (1922)",
-      "who": "Buster Keaton",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "The Lost World (1925) — dinosaur scenes",
-      "who": "Willis O'Brien effects",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    },
-    {
-      "title": "Felix the Cat early cartoons (1919-1925)",
-      "who": "Pat Sullivan / Otto Messmer",
-      "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
-    }
-  ]
+ "rules": "One long video per day for Yesterday's Oddities. Format: full public-domain silent film from archive.org + intro hook + narrated 'hidden stories' over the film + outro. Films must be published before 1931 (US public domain). Use a plain black-and-white or original-tint copy WITHOUT modern music, modern credits, restoration logos or watermarks (check a contact sheet). Never use the 2011 colour restoration of A Trip to the Moon or anything with the band Air. Facts only from sources you opened (Wikipedia, archive.org, Library of Congress, film archives). No AI images. Until 25 December prefer Christmas/winter films. COPYRIGHT RULE (added 2026-12-01 after 'A Trip to the Moon (1902)' was blocked worldwide by a Content ID claim 'Le Voyage Extraordinaire' from CPR Agency for MK2 and had to be deleted): never use films by Georges Méliès, Buster Keaton, Charlie Chaplin, Harold Lloyd, Winsor McCay, Felix the Cat, or any film with a known modern restoration/re-release by Lobster Films, MK2, Flicker Alley, Kino Lorber, BFI, Criterion, Milestone, Cohen Film, Roy Export, Murnau-Stiftung or similar (they register Content ID). Before choosing a film, web-search '<film> restoration Blu-ray'; if such a restoration exists, move the film to 'skipped' with the reason and take the next one. Prefer lesser-known US Edison/Biograph/Vitagraph films 1900-1915 from the Library of Congress Paper Print Collection. After upload, wait for the Studio copyright check: if a claim BLOCKS the video, keep it private, do not publish, and report the claim name and claimant to the user; a monetization-only claim may be published but must be mentioned in the report.",
+ "done": [
+  {
+   "title": "A Christmas Carol (1910)",
+   "published": "2026-11-25"
+  },
+  {
+   "title": "Frankenstein (1910)",
+   "published": "2026-11-25"
+  },
+  {
+   "title": "The Night Before Christmas (1905)",
+   "published": "2026-11-28"
+  },
+  {
+   "title": "A Trip to the Moon (1902)",
+   "published": "2026-11-29"
+  },
+  {
+   "title": "The Great Train Robbery (1903)",
+   "published": "2026-11-30",
+   "youtube": "https://youtu.be/9Gj2Ytb6f3g",
+   "source": "archive.org/details/0053_Great_Train_Robbery_The"
+  },
+  {
+   "title": "A Trap for Santa Claus (1909)",
+   "published": "2026-12-01",
+   "youtube": "https://youtu.be/VtUowbHecJs",
+   "short": "https://youtube.com/shorts/7cpXmvYBzhs",
+   "source": "archive.org/details/a-trap-for-santa-claus-1909"
+  }
+ ],
+ "next": [
+  {
+   "title": "A Christmas Accident (1912)",
+   "who": "Edison",
+   "season": "christmas",
+   "status": "BUILT 2026-12-01 but NOT uploaded: YouTube daily upload limit reached ('upload available in 24 h'). Ready files on branch 'uploads' of ilieraducan/backyard: acc_aa+acc_ab+acc_ac (concat = upload.mp4, 228531316 bytes, 15:43), acc_thumb.jpg, acc_short.mp4 (Short: 'This Film Was Buried Under a Hockey Rink'), desc.txt; spec specs/1912-christmas-accident.json, description specs/1912-christmas-accident.desc.txt. Next run: upload these instead of rebuilding (if the branch was overwritten, rebuild from the spec). Suggested title: 'A Christmas Accident (1912) | Frozen Under a Hockey Rink for 49 Years | Full Film + Hidden Stories'. Short title: 'This Christmas Film Was Buried Under a Hockey Rink #shorts'. Note: a Kino Video DVD (2001, 'A Christmas Past') exists; Studio check decides."
+  },
+  {
+   "title": "The Christmas Burglars (1908)",
+   "who": "D. W. Griffith, Biograph",
+   "season": "christmas",
+   "note": "2026-12-01: no copy found on archive.org; skipped for now"
+  },
+  {
+   "title": "Dream of a Rarebit Fiend (1906)",
+   "who": "Edwin S. Porter"
+  },
+  {
+   "title": "Jack and the Beanstalk (1902)",
+   "who": "Edwin S. Porter"
+  },
+  {
+   "title": "The Electric Hotel (1908)",
+   "who": "Segundo de Chomón"
+  },
+  {
+   "title": "The Haunted Hotel (1907)",
+   "who": "J. Stuart Blackton, Vitagraph"
+  },
+  {
+   "title": "Princess Nicotine (1909)",
+   "who": "J. Stuart Blackton, Vitagraph"
+  },
+  {
+   "title": "Rescued from an Eagle's Nest (1908)",
+   "who": "J. Searle Dawley, Edison (D. W. Griffith acting)"
+  },
+  {
+   "title": "The Kleptomaniac (1905)",
+   "who": "Edwin S. Porter, Edison"
+  },
+  {
+   "title": "Life of an American Fireman (1903)",
+   "who": "Edwin S. Porter, Edison"
+  },
+  {
+   "title": "Uncle Tom's Cabin (1903)",
+   "who": "Edwin S. Porter, Edison"
+  },
+  {
+   "title": "The 'Teddy' Bears (1907)",
+   "who": "Edwin S. Porter, Edison",
+   "season": "christmas"
+  },
+  {
+   "title": "Laughing Gas (1907)",
+   "who": "Edwin S. Porter, Edison"
+  },
+  {
+   "title": "College Chums (1907)",
+   "who": "Edwin S. Porter, Edison"
+  },
+  {
+   "title": "How a French Nobleman Got a Wife Through the New York Herald Personal Columns (1904)",
+   "who": "Edwin S. Porter, Edison"
+  },
+  {
+   "title": "The Whole Dam Family and the Dam Dog (1905)",
+   "who": "Edwin S. Porter, Edison"
+  },
+  {
+   "title": "A Corner in Wheat (1909)",
+   "who": "D. W. Griffith, Biograph"
+  }
+ ],
+ "shorts_rules": "Shorts topics: dramatic, absurd or slightly creepy true stories (emu war, radium water, duck and cover) beat everyday curiosities (swimsuit measuring). Hook in the first 2 seconds. Also cut 1 Short per long video (best effect/gag + 'full film on the channel').",
+ "skipped": [
+  {
+   "title": "Santa Claus (1898) + early Christmas shorts compilation",
+   "who": "G. A. Smith and others",
+   "season": "christmas",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)",
+   "note": "2026-12-01: a compilation (Santa Claus 1898 + Little Match Seller 1902 + A Little Girl Who Did Not Believe in Santa Claus 1907) was built and uploaded before this rule landed; Studio check showed no claims, but it was set to PRIVATE: long https://youtu.be/R5Yg9jV4n34, Short https://youtube.com/shorts/bV4G32ub4oY. Spec specs/1898-santa-claus-christmas-shorts.json"
+  },
+  {
+   "title": "The Little Match Seller (1902)",
+   "who": "James Williamson",
+   "season": "christmas",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "Gertie the Dinosaur (1914)",
+   "who": "Winsor McCay",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "The Impossible Voyage (1904)",
+   "who": "Georges Méliès",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "Alice in Wonderland (1903)",
+   "who": "Cecil Hepworth and Percy Stow",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "One Week (1920)",
+   "who": "Buster Keaton",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "The Immigrant (1917)",
+   "who": "Charlie Chaplin, Mutual",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "Easy Street (1917)",
+   "who": "Charlie Chaplin, Mutual",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "The Rink (1916)",
+   "who": "Charlie Chaplin, Mutual",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "The Sinking of the Lusitania (1918)",
+   "who": "Winsor McCay",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "Little Nemo (1911)",
+   "who": "Winsor McCay",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "The Golem / Neighbors (1920)",
+   "who": "Buster Keaton (Neighbors)",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "Cops (1922)",
+   "who": "Buster Keaton",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "The Lost World (1925) — dinosaur scenes",
+   "who": "Willis O'Brien effects",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  },
+  {
+   "title": "Felix the Cat early cartoons (1919-1925)",
+   "who": "Pat Sullivan / Otto Messmer",
+   "reason": "copyright risk: known modern restoration / Content ID claimant (rule 2026-12-01)"
+  }
+ ]
 }

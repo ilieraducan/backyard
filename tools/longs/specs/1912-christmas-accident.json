@@ -1,0 +1,53 @@
+{
+ "src": "/home/claude/long/xmas-acc/src0.mp4",
+ "src_note": "archive.org/details/silent-a-christmas-accident, original Edison titles; modern 'THE END' card trimmed off, no soundtrack",
+ "trim": [0.3, 881.5],
+ "speed": 1.0,
+ "out": "/home/claude/long/xmas-acc/christmas_accident_1912.mp4",
+ "workdir": "/home/claude/long/xmas-acc/work",
+ "title": "A CHRISTMAS ACCIDENT",
+ "subtitle": "EDISON · 1912 · FOUND FROZEN IN THE YUKON · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "The film buried under a hockey rink",
+ "film_chapter": "The original 1912 title",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [[700, 4], [745, 4], [300, 4], [530, 4], [800, 4], [850, 5]],
+  "text": "In 1929, a small town in the Yukon buried hundreds of reels of old movies under its hockey rink. For forty nine years they lay frozen in the permafrost. One of them was this Edison Christmas film from 1912. This is A Christmas Accident, a grumpy old man, a poisoned dog and a snowstorm. Here it is in full, with the hidden stories behind every scene."
+ },
+ "cues": [
+  {"t": 2, "chapter": "", "text": "Thomas A. Edison, Incorporated. A Christmas Accident, from a story by Annie Eliot Trumbull, first published in 1897. Edison copyrighted the film on November twenty ninth, 1912, and released it on December fourteenth."},
+  {"t": 22, "chapter": "Two families, one house", "text": "Two families share one house. The Biltons have many children and very little money. Next door live the Giltons, who are well off."},
+  {"t": 58, "chapter": "The grumpy neighbour", "text": "Mister Gilton is played by William Wadsworth. He is a grumpy old man, and the children next door get on his nerves."},
+  {"t": 80, "chapter": "", "text": "The home of little means, but contentment."},
+  {"t": 95, "chapter": "", "text": "Mister Bilton is played by Augustus Phillips, and his wife by Ida Williams. The little girl to watch is Cora Cordelia Bilton, played by Edna Hammel."},
+  {"t": 134, "chapter": "The wrong delivery", "text": "At the grocer's, an order is placed for the old man's house. But it is delivered to the wrong door, to the family next door."},
+  {"t": 212, "chapter": "Pride on the porch", "text": "When the mistake is discovered, the Biltons try to return the food. The old man refuses it, on principle."},
+  {"t": 285, "chapter": "The poisoned dog", "text": "Then the old man's dog is found poisoned, and he blames the family next door."},
+  {"t": 340, "chapter": "", "text": "Edison's director was Harold M. Shaw, and the scenario was written by Bannister Merwin. In 1912 Edison still made only one reel films. Thomas Edison reportedly told one of his directors: the public won't sit through two reels."},
+  {"t": 376, "chapter": "The day before Christmas", "text": "The day before Christmas. Mrs. Gilton wants to do something for the family next door. Her husband is not interested."},
+  {"t": 460, "chapter": "", "text": "Next door, Mister Bilton brings home what little he can afford."},
+  {"t": 514, "chapter": "At the butcher's", "text": "Look at the meat hanging behind the counter. On Christmas Eve the old man goes out to buy a turkey."},
+  {"t": 540, "chapter": "A poor family's Christmas", "text": "This print survived because of a strange chain of events. In the Klondike gold rush town of Dawson City, films were shown from 1903. Old reels were never sent back, and piled up in the library basement."},
+  {"t": 616, "chapter": "", "text": "In 1929 a bank clerk named Clifford Thomson, treasurer of the hockey association, stacked the reels in an old swimming pool under the town's ice rink, and covered them with earth."},
+  {"t": 661, "chapter": "", "text": "Santa Claus forgot to bring us a turkey."},
+  {"t": 699, "chapter": "Blinded by the storm", "text": "Look at the snow. Some of it is real snow, and some is damage to the old nitrate film, from decades underground."},
+  {"t": 735, "chapter": "The wrong door", "text": "The storm makes the old man stumble into the wrong home. And the family he blamed welcomes him in."},
+  {"t": 775, "chapter": "The little gift", "text": "Because his dog has died, the little girl gives him her own present, a small teddy bear."},
+  {"t": 840, "chapter": "A changed heart", "text": "And the old man's heart is changed by Christmas."}
+ ],
+ "outro": {
+  "text": "In 1978, builders digging a new recreation centre in Dawson City uncovered the reels. Five hundred and thirty three reels, three hundred and seventy two titles, preserved by the permafrost. Because nitrate film can catch fire, military transport carried them to Library and Archives Canada and the Library of Congress. In 2016 their story became the documentary Dawson City: Frozen Time. Subscribe for more lost films and the strange stories behind them. What would you have done with the grumpy neighbour? Tell us in the comments."
+ },
+ "outro_frame": 860,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-762750-berceuse-lullaby.mp3",
+  "/home/claude/long/music/loc-jukebox-733638-medley-of-christmas-carols.mp3"
+ ],
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "src": "/home/claude/long/xmas-shorts/src.mp4",
+ "src_note": "Compilation of three archive.org copies: santa-claus-1898-animation-mp-4 (Santa Claus, G. A. Smith, 1898), TheLittleMatchSeller1902 (James Williamson, 1902), silent-a-little-girl-who-did-not-believe-in-santa-claus (Edison, 1907; modern Kino/MoMA cards trimmed off, soundtrack removed)",
+ "trim": [0, 1102.6],
+ "speed": 1.0,
+ "out": "/home/claude/long/xmas-shorts/first_santa_films.mp4",
+ "workdir": "/home/claude/long/xmas-shorts/work",
+ "title": "SANTA'S FIRST MOVIES",
+ "subtitle": "1898 · 1902 · 1907 · THREE FULL FILMS + HIDDEN STORIES",
+ "intro_chapter": "The hypnotist who filmed Santa",
+ "film_chapter": "Santa Claus (1898) begins",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [[40, 4], [58, 4], [230, 4], [262, 4], [790, 4], [960, 4], [1016, 5]],
+  "text": "The first movie Santa Claus was filmed in 1898 by a stage hypnotist, a man accused of faking psychic experiments. Four years later, his neighbour filmed a little girl freezing to death on Christmas Eve. Here are three of the oldest Christmas films ever made, shown in full, with the hidden stories behind them."
+ },
+ "cues": [
+  {"t": 1, "chapter": "", "text": "Santa Claus. Made in Hove, England, in 1898 by George Albert Smith. It runs one minute and sixteen seconds."},
+  {"t": 9, "chapter": "The hypnotist's family", "text": "The maid is Laura Bayley, Smith's wife, who had acted in pantomime. The two children are Harold and Dorothy Smith. The actor who played Father Christmas is unknown."},
+  {"t": 26, "chapter": "", "text": "Before films, Smith was a stage hypnotist in Brighton. A researcher later concluded that he faked the hypnotic experiments of the Society for Psychical Research. Smith always denied it."},
+  {"t": 36, "chapter": "Santa on the roof", "text": "Watch the circle. Santa is on the roof while the children sleep below. Film historians call this the earliest known example of parallel action, two places on screen at once."},
+  {"t": 56, "chapter": "The vanishing Santa", "text": "He fills the stockings and vanishes into thin air. Smith patented his own double exposure process for tricks like this."},
+  {"t": 79, "chapter": "The Little Match Seller (1902)", "text": "Our second film. The Little Match Seller, 1902, by James Williamson, a chemist from Scotland who ran a photography shop in Hove, close to Smith."},
+  {"t": 100, "chapter": "", "text": "It follows Hans Christian Andersen's tale from 1845. A barefoot girl cannot sell her matches, and she is afraid to go home."},
+  {"t": 128, "chapter": "Visions in the flame", "text": "She strikes a match to warm her hands, and sees a warm stove in the flame. Williamson made these visions with the same kind of in camera tricks Smith used."},
+  {"t": 150, "chapter": "", "text": "Another match, and a table appears, set for a feast. Then it fades away."},
+  {"t": 190, "chapter": "", "text": "In Andersen's story she sees a shooting star. Her grandmother had told her it meant someone was on their way to heaven."},
+  {"t": 222, "chapter": "The grandmother", "text": "And here is the grandmother, the only person who had ever been kind to her."},
+  {"t": 252, "chapter": "", "text": "Williamson built a glasshouse studio in Hove that same year, 1902. His films Fire and Stop Thief are said to have influenced Edwin Porter in America."},
+  {"t": 275, "chapter": "A Little Girl Who Did Not Believe (1907)", "text": "And Edwin Porter made our third film. A Little Girl Who Did Not Believe in Santa Claus, released by Edison in December 1907. It introduces its cast like a stage play."},
+  {"t": 298, "chapter": "The coat in the snow", "text": "The day before Christmas, a boy from a wealthy family is out with his sled. He meets a girl shivering in the snow, too poor to own a coat. He gives her his."},
+  {"t": 340, "chapter": "", "text": "Porter co directed this film with J. Searle Dawley, a stage actor Porter hired at Edison in May 1907 for sixty dollars a week."},
+  {"t": 402, "chapter": "A story about Santa", "text": "The boy takes her home to play, and reads her a book about Santa Claus."},
+  {"t": 424, "chapter": "", "text": "Notice the close shot of the two faces. George Albert Smith, the maker of our first film, pioneered the close up back in 1900."},
+  {"t": 440, "chapter": "", "text": "But she does not believe. Santa Claus has never come to her house."},
+  {"t": 498, "chapter": "The house Santa forgot", "text": "Here is the girl's home. Bare walls, a cold fireplace, no tree."},
+  {"t": 570, "chapter": "", "text": "Three years later, in 1910, Dawley directed Edison's Frankenstein and Edison's A Christmas Carol. You can find both films on this channel."},
+  {"t": 650, "chapter": "The boy's plan", "text": "Bedtime. Lying in bed, the boy makes a plan. He will make Santa Claus visit the girl's house."},
+  {"t": 740, "chapter": "Waiting for Santa", "text": "So he slips out of bed, and waits for Santa downstairs."},
+  {"t": 786, "chapter": "Santa down the chimney", "text": "And Santa arrives, right down the chimney, with a sack full of toys."},
+  {"t": 840, "chapter": "", "text": "Like Smith's Santa nine years earlier, this one has a few tricks up his sleeve."},
+  {"t": 898, "chapter": "The sleigh ride", "text": "Off they go to the little cottage."},
+  {"t": 944, "chapter": "", "text": "Edison's main film studio was in the Bronx, New York, at Decatur Avenue and Oliver Place."},
+  {"t": 980, "chapter": "Christmas comes to the cottage", "text": "Inside, Santa brings a tree and presents, and the girl wakes up to a Christmas she said could never happen."},
+  {"t": 1082, "chapter": "Back home", "text": "And the boy is back in his own bed before morning."}
+ ],
+ "outro": {
+  "text": "George Albert Smith went on to invent Kinemacolor, the first successful colour film process. He lived to ninety five and was rediscovered by the British film world in the 1950s. James Williamson's company later built cameras for aerial photography in the First World War. J. Searle Dawley directed more than three hundred films. Three Christmas films, nine years apart, all still free to watch. Subscribe for more lost films and the strange stories behind them. Which of the three would you show your kids? Tell us in the comments."
+ },
+ "outro_frame": 1016,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-762750-berceuse-lullaby.mp3",
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-733638-medley-of-christmas-carols.mp3"
+ ],
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ }
+}
