@@ -21,13 +21,18 @@
     "https://youtube.com/shorts/4ThVbm5wWAA",
     "https://youtube.com/shorts/NZBLF0muOvA"
    ]
+  },
+  {
+   "case": "Сбитый U-2 и лётчик Пауэрс (1960)",
+   "published": "2026-12-02",
+   "youtube": "https://youtu.be/1LTS9KYxZQU",
+   "shorts": [
+    "https://youtube.com/shorts/u1kLgbcBPR0",
+    "https://youtube.com/shorts/S-504dDdGC0"
+   ]
   }
  ],
  "next": [
-  {
-   "case": "Сбитый U-2 и лётчик Пауэрс (1960)",
-   "lead": "CIA history 'The CIA and the U-2 Program'; NARA photos"
-  },
   {
    "case": "Берлинский тоннель ЦРУ под советской связью (операция «Золото»)",
    "lead": "CIA Clandestine Service History 'The Berlin Tunnel Operation 1952-1956'"
