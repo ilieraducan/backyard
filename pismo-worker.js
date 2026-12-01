@@ -1786,7 +1786,7 @@ var index_default = {
   },
   async scheduled(_ev, env, ctx) {
     ctx.waitUntil(sendReminders(env));
-    if ([1, 3, 5].includes((/* @__PURE__ */ new Date()).getUTCDay())) ctx.waitUntil(postNext(env));
+    ctx.waitUntil(postNext(env));
   }
 };
 async function tg(env, method, body) {
@@ -2461,7 +2461,7 @@ var CHANNELS = [
 ];
 var LNAME = { ro: "Romanian", uk: "Ukrainian" };
 async function channelText(env, idx, lang) {
-  const src = CHANNEL_POSTS[idx];
+  const src = (await allPosts(env))[idx];
   if (lang === "ru") return src;
   const key = `ch:tr:${lang}:${idx}`;
   const cached = await env.KV.get(key);
@@ -2471,14 +2471,14 @@ async function channelText(env, idx, lang) {
   await env.KV.put(key, out);
   return out;
 }
-__name(channelText, "channelText");
+__name(channelText, "channelText"); async function allPosts(env) { let extra = []; try { const r = await fetch("https://raw.githubusercontent.com/ilieraducan/backyard/main/tools/pismo/posts.json?d=" + new Date().toISOString().slice(0, 10)); if (r.ok) { const j = await r.json(); extra = (j.posts || []).map((p) => p.text + CTA); } } catch (e) { console.error("posts", e?.message); } return CHANNEL_POSTS.concat(extra); }
 async function postNext(env) {
   if (!env.OWNER_ID) {
     const o = await env.KV.get("owner");
     if (o) env.OWNER_ID = o;
   }
   const idx = parseInt(await env.KV.get("ch:idx") || "0");
-  if (idx >= CHANNEL_POSTS.length) {
+  const POSTS = await allPosts(env); if (idx >= POSTS.length) {
     if (env.OWNER_ID && !await env.KV.get("ch:emptyalert")) {
       await env.KV.put("ch:emptyalert", "1", { expirationTtl: 7 * DAY });
       await tg(env, "sendMessage", { chat_id: env.OWNER_ID, text: "\u{1F4ED} \u041F\u043E\u0441\u0442\u044B \u0434\u043B\u044F \u043A\u0430\u043D\u0430\u043B\u043E\u0432 Pismo+ \u0437\u0430\u043A\u043E\u043D\u0447\u0438\u043B\u0438\u0441\u044C \u2014 \u043F\u043E\u043F\u0440\u043E\u0441\u0438\u0442\u0435 Claude \u043D\u0430\u043F\u0438\u0441\u0430\u0442\u044C \u043D\u043E\u0432\u044B\u0435." });
@@ -2498,7 +2498,7 @@ async function postNext(env) {
   }
   await env.KV.put("ch:idx", String(idx + 1));
   await stat(env, "channel_posts");
-  return `posted #${idx + 1}/${CHANNEL_POSTS.length} ` + res.join(" ");
+  return `posted #${idx + 1}/${POSTS.length} ` + res.join(" ");
 }
 __name(postNext, "postNext");
 async function chSetup(url, env) {
