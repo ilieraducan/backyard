@@ -25,11 +25,11 @@ Bună, prieteni! Locuiesc în Stade, lângă Hamburg, și nici eu nu știu bine 
 
 Mă bucur de orice părere: ce să îmbunătățesc și ce scrisori vă dau cele mai multe bătăi de cap. Nu este consultanță juridică — în cazurile complicate, botul vă spune unde puteți primi ajutor gratuit.
 
-## План недели 1
-- 01.12 Русскоговорящий Гамбург (facebook.com/groups/gamburg) — RU — опубликовано, ждёт модерации
-- 02.12 Русскоязычные В Германии (facebook.com/groups/781361873270111) — RU
-- 03.12 Українці в Німеччині (facebook.com/groups/deutscheukraine) — UA
-- 04.12 Moldovenii din toata Germania (facebook.com/groups/1335187576644906) — RO
-- 05.12 Вся Германия по-русски (facebook.com/groups/germaniarunet) — RU
-- 06.12 Românii în Germania (facebook.com/groups/1245053933096217) — RO
-- 07.12 Русские семьи в Германии (поиск по названию в Facebook) — RU
+## План недели 1 (обновлён 01.12: по запросу пользователя — каждый день 3 поста, по одному на RU, UA, RO)
+- 01.12 RU Русскоговорящий Гамбург (groups/gamburg) — опубликовано, ждёт модерации
+- 02.12 RU Русскоязычные В Германии (groups/781361873270111) · UA Українці в Німеччині (groups/deutscheukraine) · RO Moldovenii din toata Germania (groups/1335187576644906)
+- 03.12 RU Вся Германия по-русски (groups/germaniarunet) · UA Українці в Німеччині 125 тыс. (groups/deutschlandukraine) · RO Românii în Germania (groups/1245053933096217)
+- 04.12 RU Русские семьи в Германии (поиск) · UA Українці Німеччини (groups/ukinim) · RO Români pentru românii din Germania (groups/174009369888877)
+- 05.12 RU Русские в Германии (groups/Russians.in.Germany) · UA Українці в Німеччині (Робота / Оголошення) (groups/2019638218218549) · RO Românii din Germania (groups/542906582579616)
+- 06.12 НЕ публиковать по старому напоминанию (оно устарело: Românii în Germania уже в 03.12). Вместо этого предложить пользователю 3 новые группы (RU/UA/RO) на одобрение; публиковать только после его «ок».
+- 07.12 Новые группы — только те, что пользователь одобрил 06.12. Итог недели + вопрос, продолжать ли.
