@@ -1,0 +1,180 @@
+{
+ "out": "/home/claude/gs/out/night_before_christmas.mp4",
+ "workdir": "/home/claude/gs/work/nbc",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Algenib",
+  "rate": 0.9
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-659763-memories-of-christmas.mp3",
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3"
+ ],
+ "title": "'Twas the Night Before Christmas",
+ "subtitle": "Grandpa's Sketchbook · a Christmas bedtime story",
+ "title_page": {
+  "img": "/home/claude/gs/src/p32.jpg"
+ },
+ "endcard": "Merry Christmas from Grandpa!",
+ "pages": [
+  {
+   "img": "/home/claude/gs/src/p2_kids.jpg",
+   "text": "Well, hello there, little ones. Come on in and sit by the fire with Grandpa. It's nearly Christmas, and tonight I'm going to open my old sketchbook and read you the most famous Christmas poem of all. It was written about two hundred years ago, and these pictures were painted more than a hundred years ago. Now watch closely. As I read, the pictures will draw themselves. Ready? Here we go.",
+   "cap": "Well, hello there, little ones. Come on in and sit by the fire with Grandpa. It's nearly Christmas, and tonight I'm going to open my old sketchbook and read you the most famous Christmas poem of all. It was written about two hundred years ago, and these pictures were painted more than a hundred years ago. Now watch closely. As I read, the pictures will draw themselves. Ready? Here we go."
+  },
+  {
+   "img": "/home/claude/gs/src/p8.jpg",
+   "text": "'Twas the night before Christmas, when all through the house Not a creature was stirring, not even a mouse; The stockings were hung by the chimney with care, In hopes that St. Nicholas soon would be there;",
+   "cap": "'Twas the night before Christmas, when all through the house\nNot a creature was stirring, not even a mouse;\nThe stockings were hung by the chimney with care,\nIn hopes that St. Nicholas soon would be there;",
+   "snow": false
+  },
+  {
+   "img": "/home/claude/gs/src/p10.jpg",
+   "text": "The children were nestled all snug in their beds, While visions of sugar-plums danced in their heads; And mamma in her 'kerchief, and I in my cap, Had just settled our brains for a long winter's nap,",
+   "cap": "The children were nestled all snug in their beds,\nWhile visions of sugar-plums danced in their heads;\nAnd mamma in her 'kerchief, and I in my cap,\nHad just settled our brains for a long winter's nap,",
+   "snow": false
+  },
+  {
+   "img": "/home/claude/gs/src/p12.jpg",
+   "text": "When out on the lawn there arose such a clatter, I sprang from my bed to see what was the matter. Away to the window I flew like a flash, Tore open the shutters and threw up the sash.",
+   "cap": "When out on the lawn there arose such a clatter,\nI sprang from my bed to see what was the matter.\nAway to the window I flew like a flash,\nTore open the shutters and threw up the sash.",
+   "snow": false
+  },
+  {
+   "img": "/home/claude/gs/src/p14.jpg",
+   "text": "The moon on the breast of the new-fallen snow Gave a lustre of mid-day to objects below, When, what to my wondering eyes should appear, But a miniature sleigh, and eight tiny reindeer,",
+   "cap": "The moon on the breast of the new-fallen snow\nGave a lustre of mid-day to objects below,\nWhen, what to my wondering eyes should appear,\nBut a miniature sleigh, and eight tiny reindeer,",
+   "snow": true
+  },
+  {
+   "img": "/home/claude/gs/src/p17_18.jpg",
+   "text": "With a little old driver, so lively and quick, I knew in a moment it must be St. Nick. More rapid than eagles his coursers they came, And he whistled, and shouted, and called them by name:",
+   "cap": "With a little old driver, so lively and quick,\nI knew in a moment it must be St. Nick.\nMore rapid than eagles his coursers they came,\nAnd he whistled, and shouted, and called them by name:",
+   "snow": true
+  },
+  {
+   "img": "/home/claude/gs/src/p18.jpg",
+   "text": "\"Now, Dasher! now, Dancer! now, Prancer and Vixen! On, Comet! on, Cupid! on, Donder and Blitzen! To the top of the porch! to the top of the wall! Now dash away! dash away! dash away all!\"",
+   "cap": "\"Now, Dasher! now, Dancer! now, Prancer and Vixen!\nOn, Comet! on, Cupid! on, Donder and Blitzen!\nTo the top of the porch! to the top of the wall!\nNow dash away! dash away! dash away all!\"",
+   "snow": true
+  },
+  {
+   "img": "/home/claude/gs/src/p17.jpg",
+   "text": "As dry leaves that before the wild hurricane fly, When they meet with an obstacle, mount to the sky; So up to the house-top the coursers they flew, With the sleigh full of toys, and St. Nicholas too.",
+   "cap": "As dry leaves that before the wild hurricane fly,\nWhen they meet with an obstacle, mount to the sky;\nSo up to the house-top the coursers they flew,\nWith the sleigh full of toys, and St. Nicholas too.",
+   "snow": true
+  },
+  {
+   "img": "/home/claude/gs/src/p28.jpg",
+   "text": "And then, in a twinkling, I heard on the roof The prancing and pawing of each little hoof. As I drew in my head, and was turning around, Down the chimney St. Nicholas came with a bound.",
+   "cap": "And then, in a twinkling, I heard on the roof\nThe prancing and pawing of each little hoof.\nAs I drew in my head, and was turning around,\nDown the chimney St. Nicholas came with a bound.",
+   "snow": false
+  },
+  {
+   "img": "/home/claude/gs/src/p22.jpg",
+   "text": "He was dressed all in fur, from his head to his foot, And his clothes were all tarnished with ashes and soot; A bundle of toys he had flung on his back, And he looked like a peddler just opening his pack.",
+   "cap": "He was dressed all in fur, from his head to his foot,\nAnd his clothes were all tarnished with ashes and soot;\nA bundle of toys he had flung on his back,\nAnd he looked like a peddler just opening his pack.",
+   "snow": false
+  },
+  {
+   "img": "/home/claude/gs/src/p22_santa.jpg",
+   "text": "His eyes, how they twinkled! his dimples, how merry! His cheeks were like roses, his nose like a cherry! His droll little mouth was drawn up like a bow, And the beard of his chin was as white as the snow;",
+   "cap": "His eyes, how they twinkled! his dimples, how merry!\nHis cheeks were like roses, his nose like a cherry!\nHis droll little mouth was drawn up like a bow,\nAnd the beard of his chin was as white as the snow;",
+   "snow": false
+  },
+  {
+   "img": "/home/claude/gs/src/p30.jpg",
+   "text": "He was chubby and plump, a right jolly old elf, And I laughed when I saw him, in spite of myself; A wink of his eye and a twist of his head, Soon gave me to know I had nothing to dread;",
+   "cap": "He was chubby and plump, a right jolly old elf,\nAnd I laughed when I saw him, in spite of myself;\nA wink of his eye and a twist of his head,\nSoon gave me to know I had nothing to dread;",
+   "snow": false
+  },
+  {
+   "img": "/home/claude/gs/src/p8.jpg",
+   "text": "He spoke not a word, but went straight to his work, And filled all the stockings; then turned with a jerk, And laying his finger aside of his nose, And giving a nod, up the chimney he rose;",
+   "cap": "He spoke not a word, but went straight to his work,\nAnd filled all the stockings; then turned with a jerk,\nAnd laying his finger aside of his nose,\nAnd giving a nod, up the chimney he rose;",
+   "snow": false
+  },
+  {
+   "img": "/home/claude/gs/src/p32.jpg",
+   "text": "He sprang to his sleigh, to his team gave a whistle, And away they all flew like the down of a thistle. But I heard him exclaim, ere he drove out of sight, \"Happy Christmas to all, and to all a good night!\"",
+   "cap": "He sprang to his sleigh, to his team gave a whistle,\nAnd away they all flew like the down of a thistle.\nBut I heard him exclaim, ere he drove out of sight,\n\"Happy Christmas to all, and to all a good night!\"",
+   "snow": true
+  },
+  {
+   "img": "/home/claude/gs/src/p17_18.jpg",
+   "text": "And that's the end of our story. Now, can you remember all eight reindeer? Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donder and Blitzen! Sleep tight, little ones. Grandpa will have another Christmas story for you very soon. Merry Christmas!",
+   "cap": "And that's the end of our story. Now, can you remember all eight reindeer? Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donder and Blitzen! Sleep tight, little ones. Grandpa will have another Christmas story for you very soon. Merry Christmas!",
+   "snow": true
+  }
+ ],
+ "shorts": [
+  {
+   "out": "/home/claude/gs/out/short_reindeer.mp4",
+   "hook": "CAN YOU NAME\\NALL 8 REINDEER?",
+   "pages": [
+    {
+     "img": "/home/claude/gs/src/p17_18.jpg",
+     "text": "With a little old driver, so lively and quick, I knew in a moment it must be St. Nick. More rapid than eagles his coursers they came, And he whistled, and shouted, and called them by name:",
+     "cap": "With a little old driver, so lively and quick,\nI knew in a moment it must be St. Nick.\nMore rapid than eagles his coursers they came,\nAnd he whistled, and shouted, and called them by name:",
+     "snow": true
+    },
+    {
+     "img": "/home/claude/gs/src/p18.jpg",
+     "text": "\"Now, Dasher! now, Dancer! now, Prancer and Vixen! On, Comet! on, Cupid! on, Donder and Blitzen! To the top of the porch! to the top of the wall! Now dash away! dash away! dash away all!\"",
+     "cap": "\"Now, Dasher! now, Dancer! now, Prancer and Vixen!\nOn, Comet! on, Cupid! on, Donder and Blitzen!\nTo the top of the porch! to the top of the wall!\nNow dash away! dash away! dash away all!\"",
+     "snow": true
+    },
+    {
+     "img": "/home/claude/gs/src/p18.jpg",
+     "text": "Dasher, Dancer, Prancer, Vixen, Comet, Cupid, Donder and Blitzen! Watch the whole story with Grandpa on our channel!",
+     "snow": true
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/gs/out/short_chimney.mp4",
+   "hook": "HOW SANTA GETS\\NDOWN THE CHIMNEY",
+   "pages": [
+    {
+     "img": "/home/claude/gs/src/p28.jpg",
+     "text": "And then, in a twinkling, I heard on the roof The prancing and pawing of each little hoof. As I drew in my head, and was turning around, Down the chimney St. Nicholas came with a bound.",
+     "cap": "And then, in a twinkling, I heard on the roof\nThe prancing and pawing of each little hoof.\nAs I drew in my head, and was turning around,\nDown the chimney St. Nicholas came with a bound.",
+     "snow": false
+    },
+    {
+     "img": "/home/claude/gs/src/p22.jpg",
+     "text": "He was dressed all in fur, from his head to his foot, And his clothes were all tarnished with ashes and soot; A bundle of toys he had flung on his back, And he looked like a peddler just opening his pack.",
+     "cap": "He was dressed all in fur, from his head to his foot,\nAnd his clothes were all tarnished with ashes and soot;\nA bundle of toys he had flung on his back,\nAnd he looked like a peddler just opening his pack.",
+     "snow": false
+    },
+    {
+     "img": "/home/claude/gs/src/p8.jpg",
+     "text": "And giving a nod, up the chimney he rose! Watch the whole story with Grandpa on our channel!"
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/gs/out/short_night.mp4",
+   "hook": "A 200-YEAR-OLD\\NCHRISTMAS POEM",
+   "pages": [
+    {
+     "img": "/home/claude/gs/src/p8.jpg",
+     "text": "'Twas the night before Christmas, when all through the house Not a creature was stirring, not even a mouse; The stockings were hung by the chimney with care, In hopes that St. Nicholas soon would be there;",
+     "cap": "'Twas the night before Christmas, when all through the house\nNot a creature was stirring, not even a mouse;\nThe stockings were hung by the chimney with care,\nIn hopes that St. Nicholas soon would be there;",
+     "snow": false
+    },
+    {
+     "img": "/home/claude/gs/src/p10.jpg",
+     "text": "The children were nestled all snug in their beds, While visions of sugar-plums danced in their heads; And mamma in her 'kerchief, and I in my cap, Had just settled our brains for a long winter's nap,",
+     "cap": "The children were nestled all snug in their beds,\nWhile visions of sugar-plums danced in their heads;\nAnd mamma in her 'kerchief, and I in my cap,\nHad just settled our brains for a long winter's nap,",
+     "snow": false
+    },
+    {
+     "img": "/home/claude/gs/src/p32.jpg",
+     "text": "Happy Christmas to all, and to all a good night! Watch the whole story with Grandpa on our channel!",
+     "snow": true
+    }
+   ]
+  }
+ ]
+}

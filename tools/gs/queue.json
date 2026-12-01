@@ -1,0 +1,71 @@
+{
+ "rules": "Christmas season (until 2026-12-26): 1 long bedtime story (4–8 min) + 2 Shorts per day. Public-domain text AND public-domain illustrations only (illustrator died before 1956 so it is PD in the EU too, and published before 1931 so PD in the US). Gentle, happy stories for small kids: no sad endings (skip The Little Match Girl), no smoking/pipes on screen, no scary scenes. Made for kids = YES.",
+ "next": [
+  {
+   "slug": "elves-and-shoemaker",
+   "title": "The Elves and the Shoemaker (Brothers Grimm)",
+   "art": "Walter Crane / Arthur Rackham / any pre-1925 PD edition on archive.org"
+  },
+  {
+   "slug": "fir-tree",
+   "title": "The Fir Tree (Hans Christian Andersen) — told with a happy ending focus",
+   "art": "Helen Stratton 1899, W. Heath Robinson 1913"
+  },
+  {
+   "slug": "life-of-santa-1",
+   "title": "The Life and Adventures of Santa Claus, part 1 (L. Frank Baum, 1902)",
+   "art": "Mary Cowles Clark 1902 (archive.org)",
+   "note": "series: split the book into 4–6 bedtime episodes"
+  },
+  {
+   "slug": "nutcracker-1",
+   "title": "The Nutcracker and the Mouse King, part 1 (E.T.A. Hoffmann)",
+   "art": "PD 19th-century/1920s editions, illustrator d. before 1956",
+   "note": "retell gently; 2–3 episodes"
+  },
+  {
+   "slug": "snow-queen-1",
+   "title": "The Snow Queen, part 1 (Andersen)",
+   "art": "Vilhelm Pedersen, W. Heath Robinson 1913, Edmund Dulac 1911",
+   "note": "2–3 episodes, keep it gentle"
+  },
+  {
+   "slug": "why-the-chimes-rang",
+   "title": "Why the Chimes Rang (Raymond MacDonald Alden, 1908)",
+   "art": "PD edition illustrations (check illustrator dates)"
+  },
+  {
+   "slug": "christmas-every-day",
+   "title": "Christmas Every Day (William Dean Howells, 1892)",
+   "art": "1892 edition illustrations"
+  },
+  {
+   "slug": "santa-and-his-works",
+   "title": "Santa Claus and His Works (Thomas Nast, 1866)",
+   "art": "Thomas Nast (d. 1902)"
+  },
+  {
+   "slug": "twelve-days",
+   "title": "The Twelve Days of Christmas (old rhyme, read-along)",
+   "art": "pre-1925 illustrated editions"
+  },
+  {
+   "slug": "kidnapped-santa",
+   "title": "A Kidnapped Santa Claus (L. Frank Baum, 1904)",
+   "art": "PD illustrations; retell gently"
+  },
+  {
+   "slug": "gingerbread-boy",
+   "title": "The Gingerbread Boy (St. Nicholas Magazine 1875)",
+   "art": "pre-1925 editions"
+  }
+ ],
+ "done": [
+  {
+   "slug": "night-before-christmas",
+   "title": "'Twas the Night Before Christmas (Clement C. Moore; pictures by Jessie Willcox Smith, 1912)",
+   "date": "2026-12-02",
+   "note": "pilot"
+  }
+ ]
+}
