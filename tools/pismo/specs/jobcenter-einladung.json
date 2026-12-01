@@ -1,0 +1,24 @@
+{
+  "id": "jobcenter-einladung",
+  "hook": "Пришло «Einladung»\nиз Jobcenter?",
+  "hook_say": "Пришло письмо «Айнладунг» из Джобцентра? Разбираем коротко и по делу.",
+  "letter": {
+    "sender": "Jobcenter Musterstadt",
+    "subject": "Einladung",
+    "date": "01.12.2026",
+    "body": [
+      "Sehr geehrte Frau Muster,",
+      "bitte kommen Sie zu einem persönlichen Termin am 15.12.2026 um 09:30 Uhr in Zimmer 214.",
+      "Bitte bringen Sie folgende Unterlagen mit: Personalausweis, Lebenslauf, aktuelle Kontoauszüge.",
+      "Rechtsfolgenbelehrung: Wenn Sie ohne wichtigen Grund nicht erscheinen, wird Ihr Bürgergeld gemindert."
+    ],
+    "highlight": ["Termin", "15.12.2026", "Zimmer", "Unterlagen", "Rechtsfolgenbelehrung", "gemindert"]
+  },
+  "letter_say": "Так оно выглядит. Смотрите на четыре вещи: дату, время, кабинет и список документов.",
+  "scenes": [
+    {"title": "Что это", "text": "Приглашение на встречу (Termin) с консультантом", "say": "Это приглашение на личную встречу с вашим консультантом."},
+    {"title": "Не придёте?", "text": "Без уважительной причины пособие могут уменьшить", "say": "Если не прийти без уважительной причины, пособие могут уменьшить. Об этом написано в разделе «Рехтсфольгенбелерунг»."},
+    {"title": "Заболели?", "text": "Сообщите заранее и принесите больничный (AU)", "say": "Заболели — сообщите заранее и принесите больничный лист."},
+    {"title": "Не можете?", "text": "Напишите в Jobcenter ДО встречи и попросите новый Termin", "say": "Другая важная причина — напишите в Джобцентр до встречи и попросите новый термин. Сохраните доказательство."}
+  ]
+}
