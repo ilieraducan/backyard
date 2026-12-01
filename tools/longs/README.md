@@ -2,6 +2,8 @@
 
 Free tools only: archive.org film + LOC National Jukebox music (public domain), Piper TTS voice, ffmpeg. No AI images.
 
+> ⚠️ **Copyright rule (2026-12-01).** "A Trip to the Moon (1902)" was blocked worldwide by a Content ID claim ("Le Voyage Extraordinaire", CPR Agency for MK2) and was deleted. Public-domain films can still be claimed when a company owns a modern restoration. Never use Méliès, Keaton, Chaplin, Lloyd, Winsor McCay or Felix the Cat films, or any film with a known restoration by Lobster Films, MK2, Flicker Alley, Kino Lorber, BFI, Criterion, Milestone, Cohen Film, Roy Export or Murnau-Stiftung. Web-search "<film> restoration Blu-ray" before choosing; if such a restoration exists, move the film to `skipped` in queue.json and take the next one. Prefer lesser-known Edison/Biograph/Vitagraph films (1900–1915, Library of Congress Paper Print Collection). After upload, wait for the Studio copyright check: a claim that BLOCKS the video → keep it private, do not publish, report claim + claimant to the user; a monetization-only claim → may publish, mention it in the report.
+
 ## 1. Pick the film
 - `queue.json` → first item of `next` (respect `rules`). Until 25 Dec prefer Christmas/winter films.
 - Find a copy on archive.org (advancedsearch API). Use a plain B&W/original-tint copy with NO modern music, credits, restoration logos or watermarks.
