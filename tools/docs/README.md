@@ -1,4 +1,8 @@
 # «Архивные досье» — daily Russian documentary (YouTube channel UC_rG3G6Jhh6HGsUBj7TRSSA, @RassekrechenoeDelo)
+> ⚠️ **User decision 2026-12-01 (overrides the older task prompt where they differ — the prompt is device-locked and could not be edited):**
+> 1 long video + **3 Shorts** per case (build `--short 0`, `--short 1`, `--short 2`); schedule long 19:00, Short A 21:00 same day, Short B next day 13:00, Short C next day 16:00.
+> Upload files go to the branch **`uploads-docs`** only (never `uploads` = Oddities, never `uploads-twm`). Keep the long video 6–8 min (TTS quota is shared with The World Meanwhile).
+
 
 Format: one declassified case per day — 1 long video (6–10 min) + 3 Shorts (since 2026-12-02; Shorts get the most views on this channel). Russian narration, Google Chirp 3 HD voice **ru-RU-Chirp3-HD-Zephyr** (user's choice).
 Free only: public-domain documents/photos/film + LOC National Jukebox music (pre-1925) + Google TTS free tier (1M chars/month).
