@@ -1,5 +1,5 @@
 {
- "rules": "One long video per day for Yesterday's Oddities. Format: full public-domain silent film from archive.org + intro hook + narrated 'hidden stories' over the film + outro. Films must be published before 1931 (US public domain). Use a plain black-and-white or original-tint copy WITHOUT modern music, modern credits, restoration logos or watermarks (check a contact sheet). Never use the 2011 colour restoration of A Trip to the Moon or anything with the band Air. Facts only from sources you opened (Wikipedia, archive.org, Library of Congress, film archives). No AI images. Until 25 December prefer Christmas/winter films. COPYRIGHT RULE (added 2026-12-01 after 'A Trip to the Moon (1902)' was blocked worldwide by a Content ID claim 'Le Voyage Extraordinaire' from CPR Agency for MK2 and had to be deleted): never use films by Georges Méliès, Buster Keaton, Charlie Chaplin, Harold Lloyd, Winsor McCay, Felix the Cat, or any film with a known modern restoration/re-release by Lobster Films, MK2, Flicker Alley, Kino Lorber, BFI, Criterion, Milestone, Cohen Film, Roy Export, Murnau-Stiftung or similar (they register Content ID). Before choosing a film, web-search '<film> restoration Blu-ray'; if such a restoration exists, move the film to 'skipped' with the reason and take the next one. Prefer lesser-known US Edison/Biograph/Vitagraph films 1900-1915 from the Library of Congress Paper Print Collection. After upload, wait for the Studio copyright check: if a claim BLOCKS the video, keep it private, do not publish, and report the claim name and claimant to the user; a monetization-only claim may be published but must be mentioned in the report. Until 2026-12-25: Christmas/winter films first (Dec 1 analysis: 'A Christmas Carol (1910)' = 3,200 views, the best video of all channels).",
+ "rules": "One long video per day for Yesterday's Oddities. Format: full public-domain silent film from archive.org + intro hook + narrated 'hidden stories' over the film + outro. Films must be published before 1931 (US public domain). Use a plain black-and-white or original-tint copy WITHOUT modern music, modern credits, restoration logos or watermarks (check a contact sheet). Never use the 2011 colour restoration of A Trip to the Moon or anything with the band Air. Facts only from sources you opened (Wikipedia, archive.org, Library of Congress, film archives). No AI images. Until 25 December prefer Christmas/winter films. COPYRIGHT RULE (added 2026-12-01 after 'A Trip to the Moon (1902)' was blocked worldwide by a Content ID claim 'Le Voyage Extraordinaire' from CPR Agency for MK2 and had to be deleted): never use films by Georges Méliès, Buster Keaton, Charlie Chaplin, Harold Lloyd, Winsor McCay, Felix the Cat, or any film with a known modern restoration/re-release by Lobster Films, MK2, Flicker Alley, Kino Lorber, BFI, Criterion, Milestone, Cohen Film, Roy Export, Murnau-Stiftung or similar (they register Content ID). Before choosing a film, web-search '<film> restoration Blu-ray'; if such a restoration exists, move the film to 'skipped' with the reason and take the next one. Prefer lesser-known US Edison/Biograph/Vitagraph films 1900-1915 from the Library of Congress Paper Print Collection. After upload, wait for the Studio copyright check: if a claim BLOCKS the video, keep it private, do not publish, and report the claim name and claimant to the user; a monetization-only claim may be published but must be mentioned in the report. Until 2026-12-25: Christmas/winter films first (Dec 1 analysis: 'A Christmas Carol (1910)' = 3,200 views, the best video of all channels). | FRIDAY = rubric Fight History (see README).",
  "done": [
   {
    "title": "A Christmas Carol (1910)",
@@ -188,6 +188,46 @@
    "who": "Walt Disney — PD since 2024; use only the 1928 film, no modern Mickey/Disney logos",
    "season": "cartoons",
    "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
+  },
+  {
+   "title": "The Corbett–Fitzsimmons Fight (1897) — first feature-length film ever (surviving fragments, LOC)",
+   "rubric": "Fight History",
+   "note": "Friday rubric; check copyright claims/restorations first"
+  },
+  {
+   "title": "Jeffries vs. Johnson (1910) — 'Fight of the Century'",
+   "rubric": "Fight History",
+   "note": "Friday rubric; check copyright claims/restorations first"
+  },
+  {
+   "title": "Johnson vs. Burns (1908) — first Black heavyweight champion",
+   "rubric": "Fight History",
+   "note": "Friday rubric; check copyright claims/restorations first"
+  },
+  {
+   "title": "Gans vs. Nelson (1906) — 42 rounds in the desert",
+   "rubric": "Fight History",
+   "note": "Friday rubric; check copyright claims/restorations first"
+  },
+  {
+   "title": "Dempsey vs. Willard (1919) — Toledo massacre",
+   "rubric": "Fight History",
+   "note": "Friday rubric; check copyright claims/restorations first"
+  },
+  {
+   "title": "Dempsey vs. Carpentier (1921) — first million-dollar gate",
+   "rubric": "Fight History",
+   "note": "Friday rubric; check copyright claims/restorations first"
+  },
+  {
+   "title": "Dempsey vs. Firpo (1923) — knocked out of the ring",
+   "rubric": "Fight History",
+   "note": "Friday rubric; check copyright claims/restorations first"
+  },
+  {
+   "title": "Dempsey vs. Tunney (1927) — the Long Count",
+   "rubric": "Fight History",
+   "note": "Friday rubric; check copyright claims/restorations first"
   }
  ],
  "shorts_rules": "Shorts topics: dramatic, absurd or slightly creepy true stories (emu war, radium water, duck and cover) beat everyday curiosities (swimsuit measuring). Hook in the first 2 seconds. Also cut 1 Short per long video (best effect/gag + 'full film on the channel'). | 2026-12-02: every Short links to a full long video (Studio \"Related video\") + end card \"Full film on our channel\".",
