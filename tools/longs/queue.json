@@ -29,26 +29,22 @@
    "youtube": "https://youtu.be/VtUowbHecJs",
    "short": "https://youtube.com/shorts/7cpXmvYBzhs",
    "source": "archive.org/details/a-trap-for-santa-claus-1909"
+  },
+  {
+   "title": "A Christmas Accident (1912)",
+   "published": "2026-12-03",
+   "youtube": "https://youtu.be/1OuZ5i98AsM",
+   "short": "https://youtube.com/shorts/TknCbROI-IQ",
+   "source": "archive.org/details/silent-a-christmas-accident",
+   "note": "Uploaded 2026-12-02 from prebuilt files; Studio copyright check: no issues. Scheduled 2026-12-03 19:00 Berlin, Short 21:00."
   }
  ],
  "next": [
-  {
-   "title": "A Christmas Accident (1912)",
-   "who": "Edison",
-   "season": "christmas",
-   "status": "BUILT 2026-12-01 but NOT uploaded: YouTube daily upload limit reached ('upload available in 24 h'). Ready files on branch 'uploads' of ilieraducan/backyard: acc_aa+acc_ab+acc_ac (concat = upload.mp4, 228531316 bytes, 15:43), acc_thumb.jpg, acc_short.mp4 (Short: 'This Film Was Buried Under a Hockey Rink'), desc.txt; spec specs/1912-christmas-accident.json, description specs/1912-christmas-accident.desc.txt. Next run: upload these instead of rebuilding (if the branch was overwritten, rebuild from the spec). Suggested title: 'A Christmas Accident (1912) | Frozen Under a Hockey Rink for 49 Years | Full Film + Hidden Stories'. Short title: 'This Christmas Film Was Buried Under a Hockey Rink #shorts'. Note: a Kino Video DVD (2001, 'A Christmas Past') exists; Studio check decides."
-  },
   {
    "title": "The Christmas Burglars (1908)",
    "who": "D. W. Griffith, Biograph",
    "season": "christmas",
    "note": "2026-12-01: no copy found on archive.org; skipped for now"
-  },
-  {
-   "title": "A Trap for Santa Claus (1909)",
-   "who": "Biograph / D. W. Griffith",
-   "season": "christmas",
-   "status": "added 2026-12-01 (Christmas push until 25.12); check archive.org copy + restoration rule"
   },
   {
    "title": "The Adventure of the Wrong Santa Claus (1914)",
