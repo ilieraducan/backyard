@@ -44,12 +44,32 @@
  ],
  "next": [
   {
+   "case": "Новочеркасский расстрел 1962: что скрывали документы КГБ",
+   "type": "long"
+  },
+  {
    "case": "Что ЦРУ знало о Чернобыле (1986)",
    "lead": "CIA Reading Room Chernobyl assessments; NARA/DOE photos"
   },
   {
+   "case": "Кыштымская авария 1957: ядерная катастрофа, о которой молчали 30 лет",
+   "type": "long"
+  },
+  {
    "case": "Полковник Пеньковский — шпион, который предупредил о Кубе",
    "lead": "CIA Reading Room Penkovsky documents"
+  },
+  {
+   "case": "Перевал Дятлова: что на самом деле в уголовном деле 1959 года",
+   "type": "long"
+  },
+  {
+   "case": "Дело Пеньковского: шпион ГРУ, который предупредил Запад о ракетах на Кубе",
+   "type": "long"
+  },
+  {
+   "case": "Архивы КГБ Литвы: как следили за обычными людьми",
+   "type": "long"
   },
   {
    "case": "Карибский кризис глазами ЦРУ: снимки ракет на Кубе",
@@ -91,5 +111,6 @@
    "case": "Чему учили будущих чекистов (Труды Высшей школы КГБ)",
    "lead": "archive.org trudy-vyschey-shkoly-kgb-* (official Soviet documents)"
   }
- ]
+ ],
+ "format_2026_12_02": "long 40-60 min Tue/Thu/Sat 19:00, 3 Shorts daily linked to long, Sunday 2-3h compilation; see README"
 }
