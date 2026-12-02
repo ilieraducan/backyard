@@ -1,0 +1,53 @@
+# The Declassified Desk — long-form format (from 2026-12-02)
+
+Channel: The Declassified Desk, @DeclassifiedDeskFiles, id UCmGm6vaielSHGwr3A8wueig. English, US audience.
+User decision 2026-12-02 (after competitor research): stop 2–8 min episodes; **a new long video every 2–3 days**
+(Tue, Thu, Sat), Shorts only as teasers. Free tools only.
+
+## Why (competitor research 02.12.2026)
+Niche views go to LONG videos: Infographics Show "4 Hours Straight of Insane Declassified Documents" 3M,
+Real Stories "2+ Hours Of Secrets The CIA Doesn't Want You To Know" 2.2M, FINAiUS "Black Budget – The ENTIRE
+History of CIA" (46 min) 2.1M, Forgotten History 94 min 433k. Closest model: **Sleepy Mystery Channel**
+(faceless, 56 videos, 30.5k subs): "Top Secret Files | Hidden Mysteries to Fall Asleep To" 2h44 — 247k.
+Our 2–8 min videos get 8–37 views. Tags matter little; title, thumbnail and length decide.
+
+## Rotation (by the queue, `queue.json`)
+- **Type A — documentary, 40–60 min**, one big declassified topic told completely ("The ENTIRE story of …").
+  Tue and Thu.
+- **Type B — sleep compilation, 2–3 h**, Saturday: calm re-cut of the last 2–4 Type A videos (reuse their
+  rendered narration/visuals from the uploads branch or rebuild from specs — no new TTS needed), slower pacing,
+  darker grade, soft LOC music bed, no loud stingers, 10-s fade between parts, intro line "Settle in…".
+  Title pattern: "<N> Hours of Declassified <Theme> Files to Fall Asleep To | Cold War Secrets".
+  Until 2 Type A exist, a B may be built from 3–4 shorter new chapters on one theme (e.g. Cold War spy tech).
+- **Teaser Short** (30–50 s, vertical) from every A: the single most surprising fact, hook in the first 2 s,
+  end card "Full documentary on our channel". Same day 21:00.
+
+## Sources & rules
+Same as tools/docs/README.md (CIA Reading Room on archive.org, NARA, FBI Vault, NRO, Wikimedia Commons PD only,
+US gov film on archive.org). Facts only from sources actually opened; never invent quotes; show the real
+document page when quoting; no human remains on screen. Avoid modern copyrighted clips/music.
+Music: LOC National Jukebox (pre-1925) via tools/longs/setup.sh <ids>.
+
+## Voice
+Piper TTS, English (free, unlimited): use the same LibriTTS voice as earlier DD/Oddities videos
+(tools/longs/setup.sh installs it; spec voice {"model": <path>, "length_scale": 1.08}; for Type B 1.15).
+Do NOT use Google Chirp here (its free quota is reserved for Архивные досье / The World Meanwhile).
+
+## Build
+Use tools/docs/build_doc.py (supports Piper voice; English text works the same). Spec copied from
+tools/docs/specs/azorian.json, English texts, 18–30 chapters for 40–60 min. Workdir under /home/claude/dd/<slug>/.
+Check frames + loudness (≈ −16 LUFS). Thumbnail: tools/docs/thumb_ru.py works with English text
+(big white/red lines + subline) — or tools/longs/thumb.py.
+
+## Upload
+YouTube Studio via Claude in Chrome, method as tools/longs/README.md §4, but parts go to the orphan branch
+**`uploads-dd`** only (never uploads / uploads-twm / uploads-docs / uploads-pismo).
+Title (A): "<Topic>: The Entire Declassified Story | Full Documentary" (≤100 chars).
+Description: hook paragraph, CHAPTERS, SOURCES with links, music credits, "Narration voice: Piper TTS,
+LibriTTS voice (CC BY 4.0).", question for comments, 5 hashtags (#declassified #cia #coldwar #documentary #history).
+Not made for kids. Playlists: "Full Declassified Documentaries" (A) / "Declassified Files to Fall Asleep To" (B)
+— create if missing. Schedule 19:00 Europe/Berlin on the target date. Wait for the copyright check:
+blocking claim → keep private and report.
+
+## Bookkeeping
+queue.json: move the item from next to done with date + youtu.be links. Commit spec + queue, push main.
