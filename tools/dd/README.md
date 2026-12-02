@@ -51,3 +51,6 @@ blocking claim → keep private and report.
 
 ## Bookkeeping
 queue.json: move the item from next to done with date + youtu.be links. Commit spec + queue, push main.
+If `next[0]` has `"status": "built …, NOT uploaded"` (a run without Claude in Chrome), do NOT rebuild it: take the parts,
+thumbnail and Short from branch `uploads-dd`, the title/description from the fields of the item, and only upload + schedule.
+Specs, chapters and descriptions live in tools/dd/specs/.

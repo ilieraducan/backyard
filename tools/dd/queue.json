@@ -1,20 +1,68 @@
 {
-  "rotation": "A (Tue), A (Thu), B (Sat)",
-  "next": [
-    {"type": "A", "topic": "Project MKUltra: the CIA's mind-control program (1953-1973) and the Church Committee"},
-    {"type": "A", "topic": "Project Azorian: the CIA, Howard Hughes and the stolen Soviet submarine K-129"},
-    {"type": "B", "topic": "Cold War Secrets to Fall Asleep To (MKUltra + Azorian + earlier chapters)"},
-    {"type": "A", "topic": "Stargate: 20 years of CIA and Army psychic spies (Grill Flame, Remote Viewing)"},
-    {"type": "A", "topic": "Project Blue Book and the CIA's UFO files (1947-1997)"},
-    {"type": "B", "topic": "UFO & Psychic Files to Fall Asleep To"},
-    {"type": "A", "topic": "Operation Northwoods and the Cuban Missile Crisis files"},
-    {"type": "A", "topic": "The U-2, CORONA and OXCART: the CIA's eyes in the sky"},
-    {"type": "B", "topic": "Spy Planes & Satellites Files to Fall Asleep To"},
-    {"type": "A", "topic": "The Berlin Tunnel and George Blake: spy war under Berlin"},
-    {"type": "A", "topic": "Operation Paperclip: Nazi scientists in America"},
-    {"type": "B", "topic": "Cold War Spy Stories to Fall Asleep To"},
-    {"type": "A", "topic": "Venona: the decrypted Soviet cables"},
-    {"type": "A", "topic": "Acoustic Kitty, spy gadgets and the CIA's strangest experiments"}
-  ],
-  "done": []
+ "rotation": "A (Tue), A (Thu), B (Sat)",
+ "next": [
+  {
+   "type": "A",
+   "topic": "Project MKUltra: the CIA's mind-control program (1953-1973) and the Church Committee",
+   "status": "built 2026-12-02, NOT uploaded",
+   "note": "Cloud run had no Claude in Chrome. Video parts + thumb + short are on branch uploads-dd (mkultra.mp4.part_*, mkultra_thumb.jpg, mkultra_short.mp4). Upload these instead of rebuilding.",
+   "title": "Project MKUltra: The Entire Declassified Story | Full Documentary",
+   "short_title": "The CIA Spiked Their Own Drinks With LSD #shorts",
+   "description_file": "tools/dd/specs/mkultra.desc.txt",
+   "duration": "41:20"
+  },
+  {
+   "type": "A",
+   "topic": "Project Azorian: the CIA, Howard Hughes and the stolen Soviet submarine K-129"
+  },
+  {
+   "type": "B",
+   "topic": "Cold War Secrets to Fall Asleep To (MKUltra + Azorian + earlier chapters)"
+  },
+  {
+   "type": "A",
+   "topic": "Stargate: 20 years of CIA and Army psychic spies (Grill Flame, Remote Viewing)"
+  },
+  {
+   "type": "A",
+   "topic": "Project Blue Book and the CIA's UFO files (1947-1997)"
+  },
+  {
+   "type": "B",
+   "topic": "UFO & Psychic Files to Fall Asleep To"
+  },
+  {
+   "type": "A",
+   "topic": "Operation Northwoods and the Cuban Missile Crisis files"
+  },
+  {
+   "type": "A",
+   "topic": "The U-2, CORONA and OXCART: the CIA's eyes in the sky"
+  },
+  {
+   "type": "B",
+   "topic": "Spy Planes & Satellites Files to Fall Asleep To"
+  },
+  {
+   "type": "A",
+   "topic": "The Berlin Tunnel and George Blake: spy war under Berlin"
+  },
+  {
+   "type": "A",
+   "topic": "Operation Paperclip: Nazi scientists in America"
+  },
+  {
+   "type": "B",
+   "topic": "Cold War Spy Stories to Fall Asleep To"
+  },
+  {
+   "type": "A",
+   "topic": "Venona: the decrypted Soviet cables"
+  },
+  {
+   "type": "A",
+   "topic": "Acoustic Kitty, spy gadgets and the CIA's strangest experiments"
+  }
+ ],
+ "done": []
 }
