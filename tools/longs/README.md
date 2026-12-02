@@ -1,4 +1,11 @@
 # Yesterday's Oddities — daily long video ("Full Film + Hidden Stories")
+> 🆕 **User decision 2026-12-02 (competitor research — OVERRIDES the task prompt and older rules where they differ):**
+> - **Pick films by RECOGNIZABLE TITLE (search demand), not by age.** Data: A Christmas Carol (1910) 6,500 views, Frankenstein (1910) 442 — obscure films (A Trap for Santa Claus, The Night Before Christmas 1905) 12–68. Full-film channels (PizzaFlix 755k subs, Cult Cinema Classics "Alice in Wonderland 1915" 776k) win with famous titles.
+>   Priority = famous story/character/author (Dickens, Shelley, Stevenson, Baum, Carroll, Irving, Andersen, Grimm, Twain, Verne, Poe, Stowe, Robin Hood, Cinderella, Snow White, Peter Pan, Sherlock Holmes…) — US public domain, AND still passing the COPYRIGHT RULE (no Méliès/Keaton/Chaplin/Lloyd/McCay/Felix, no known Blu-ray restoration by the listed companies → web-search first). Title format: "<Famous title> (<year>) | <hook> | Full Film + Hidden Stories".
+>   Candidates to check first: The Wonderful Wizard of Oz (1910), Dr. Jekyll and Mr. Hyde (1912, Thanhouser), Alice in Wonderland (1915), Rip Van Winkle (1903), Jack and the Beanstalk (1902), Uncle Tom's Cabin (1903), Snow White (1916 — check restoration), Cinderella (1914 — check), Robin Hood (1912), The Legend of Sleepy Hollow / Headless Horseman (1922 — check), Treasure Island (1920 — check), Sherlock Holmes Baffled (1900), The Fall of the House of Usher (1928 — check), 20,000 Leagues Under the Sea (1916 — check). Until 25 Dec: famous Christmas titles first (Scrooge/Christmas Carol versions, 'Twas the Night Before Christmas, The Night Before Christmas).
+> - **Every Short must link to a full video**: Studio field «Связанное видео / Related video» → the latest long video (or the long video it came from), and end-card text "Full film on our channel".
+> - **Extra formats (separate scheduled task "Oddities: weekly extras")**: Sunday 2-hour compilation "2 Hours of the Strangest Stories From Old Newspapers" (re-built from tools/yt/yq.json Shorts stories, calm pacing, Piper voice) and Wednesday 15-min list video ("10 Bizarre Things Newspapers Reported in the 1920s" style), both scheduled 19:00 but on those days the daily film moves to 17:00.
+
 
 Free tools only: archive.org film + LOC National Jukebox music (public domain), Piper TTS voice, ffmpeg. No AI images.
 
