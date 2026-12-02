@@ -1,142 +1,149 @@
 {
- "rules": [
-  "One episode per day: 1 long + 3 Shorts. Follow tools/twm/README.md.",
-  "Facts only from opened sources; MEANWHILE events must be verified for the same year.",
-  "Images: public domain only. Never modern films/games."
- ],
- "next": [
-  {
-   "slug": "hannibal-cannae",
-   "title": "Hannibal at Cannae, 216 BC",
-   "angle": "the double envelopment that destroyed a Roman army"
-  },
-  {
-   "slug": "caesar-alesia",
-   "title": "Julius Caesar at Alesia, 52 BC",
-   "angle": "a siege inside a siege"
-  },
-  {
-   "slug": "thermopylae",
-   "title": "Leonidas and Xerxes at Thermopylae, 480 BC",
-   "angle": "300 Spartans and the real numbers"
-  },
-  {
-   "slug": "hastings",
-   "title": "William the Conqueror at Hastings, 1066",
-   "angle": "the day England changed hands"
-  },
-  {
-   "slug": "constantinople-1453",
-   "title": "Mehmed II and the Fall of Constantinople, 1453",
-   "angle": "the end of the Roman Empire"
-  },
-  {
-   "slug": "austerlitz",
-   "title": "Napoleon at Austerlitz, 1805",
-   "angle": "the Battle of the Three Emperors"
-  },
-  {
-   "slug": "genghis-khwarazm",
-   "title": "Genghis Khan destroys the Khwarazmian Empire, 1219–1221",
-   "angle": "an insult that cost an empire"
-  },
-  {
-   "slug": "hattin",
-   "title": "Saladin at Hattin, 1187",
-   "angle": "the battle that won Jerusalem"
-  },
-  {
-   "slug": "zama",
-   "title": "Scipio Africanus vs Hannibal at Zama, 202 BC",
-   "angle": "student beats master"
-  },
-  {
-   "slug": "cyrus-babylon",
-   "title": "Cyrus the Great takes Babylon, 539 BC",
-   "angle": "the empire before Darius"
-  },
-  {
-   "slug": "kadesh",
-   "title": "Ramesses II at Kadesh, c. 1274 BC",
-   "angle": "the first battle we can reconstruct"
-  },
-  {
-   "slug": "catalaunian-plains",
-   "title": "Attila at the Catalaunian Plains, 451",
-   "angle": "the Scourge of God stopped"
-  },
-  {
-   "slug": "orleans",
-   "title": "Joan of Arc at Orléans, 1429",
-   "angle": "a teenager lifts a siege"
-  },
-  {
-   "slug": "tenochtitlan",
-   "title": "Cortés and the fall of Tenochtitlan, 1521",
-   "angle": "an empire falls to a few hundred men and their allies"
-  },
-  {
-   "slug": "ankara-1402",
-   "title": "Tamerlane vs Bayezid at Ankara, 1402",
-   "angle": "two conquerors collide"
-  },
-  {
-   "slug": "arsuf",
-   "title": "Richard the Lionheart at Arsuf, 1191",
-   "angle": "the crusader king vs Saladin"
-  },
-  {
-   "slug": "waterloo",
-   "title": "Wellington and Napoleon at Waterloo, 1815",
-   "angle": "the last hundred days"
-  },
-  {
-   "slug": "hydaspes",
-   "title": "Alexander at the Hydaspes, 326 BC",
-   "angle": "elephants and the edge of the world"
-  },
-  {
-   "slug": "breitenfeld",
-   "title": "Gustavus Adolphus at Breitenfeld, 1631",
-   "angle": "the Lion of the North"
-  },
-  {
-   "slug": "leuthen",
-   "title": "Frederick the Great at Leuthen, 1757",
-   "angle": "the oblique order"
-  },
-  {
-   "slug": "suvorov-alps",
-   "title": "Suvorov crosses the Alps, 1799",
-   "angle": "an army over the Gotthard"
-  },
-  {
-   "slug": "agincourt",
-   "title": "Henry V at Agincourt, 1415",
-   "angle": "the longbow's greatest day"
-  },
-  {
-   "slug": "trajan-dacia",
-   "title": "Trajan conquers Dacia, 101–106",
-   "angle": "the war carved on a column"
-  },
-  {
-   "slug": "belisarius",
-   "title": "Belisarius retakes Rome, 536",
-   "angle": "the last Roman general"
-  },
-  {
-   "slug": "isandlwana",
-   "title": "Isandlwana, 1879",
-   "angle": "the Zulu victory that shocked an empire"
-  }
- ],
- "done": [
-  {
-   "slug": "gaugamela",
-   "title": "Alexander the Great at Gaugamela, 331 BC",
-   "date": "2026-12-02",
-   "note": "pilot; meanwhile: Rome poison trial (Livy 8.18), Agis III revolt"
-  }
- ]
+  "rules": [
+    "One episode per day: 1 long + 3 Shorts. Follow tools/twm/README.md.",
+    "Facts only from opened sources; MEANWHILE events must be verified for the same year.",
+    "Images: public domain only. Never modern films/games."
+  ],
+  "next": [
+    {
+      "slug": "hannibal-cannae",
+      "title": "Hannibal at Cannae, 216 BC",
+      "angle": "the double envelopment that destroyed a Roman army"
+    },
+    {
+      "slug": "caesar-alesia",
+      "title": "Julius Caesar at Alesia, 52 BC",
+      "angle": "a siege inside a siege"
+    },
+    {
+      "slug": "thermopylae",
+      "title": "Leonidas and Xerxes at Thermopylae, 480 BC",
+      "angle": "300 Spartans and the real numbers"
+    },
+    {
+      "slug": "hastings",
+      "title": "William the Conqueror at Hastings, 1066",
+      "angle": "the day England changed hands"
+    },
+    {
+      "slug": "constantinople-1453",
+      "title": "Mehmed II and the Fall of Constantinople, 1453",
+      "angle": "the end of the Roman Empire"
+    },
+    {
+      "slug": "austerlitz",
+      "title": "Napoleon at Austerlitz, 1805",
+      "angle": "the Battle of the Three Emperors"
+    },
+    {
+      "slug": "genghis-khwarazm",
+      "title": "Genghis Khan destroys the Khwarazmian Empire, 1219–1221",
+      "angle": "an insult that cost an empire"
+    },
+    {
+      "slug": "hattin",
+      "title": "Saladin at Hattin, 1187",
+      "angle": "the battle that won Jerusalem"
+    },
+    {
+      "slug": "zama",
+      "title": "Scipio Africanus vs Hannibal at Zama, 202 BC",
+      "angle": "student beats master"
+    },
+    {
+      "slug": "cyrus-babylon",
+      "title": "Cyrus the Great takes Babylon, 539 BC",
+      "angle": "the empire before Darius"
+    },
+    {
+      "slug": "kadesh",
+      "title": "Ramesses II at Kadesh, c. 1274 BC",
+      "angle": "the first battle we can reconstruct"
+    },
+    {
+      "slug": "catalaunian-plains",
+      "title": "Attila at the Catalaunian Plains, 451",
+      "angle": "the Scourge of God stopped"
+    },
+    {
+      "slug": "orleans",
+      "title": "Joan of Arc at Orléans, 1429",
+      "angle": "a teenager lifts a siege"
+    },
+    {
+      "slug": "tenochtitlan",
+      "title": "Cortés and the fall of Tenochtitlan, 1521",
+      "angle": "an empire falls to a few hundred men and their allies"
+    },
+    {
+      "slug": "ankara-1402",
+      "title": "Tamerlane vs Bayezid at Ankara, 1402",
+      "angle": "two conquerors collide"
+    },
+    {
+      "slug": "arsuf",
+      "title": "Richard the Lionheart at Arsuf, 1191",
+      "angle": "the crusader king vs Saladin"
+    },
+    {
+      "slug": "waterloo",
+      "title": "Wellington and Napoleon at Waterloo, 1815",
+      "angle": "the last hundred days"
+    },
+    {
+      "slug": "hydaspes",
+      "title": "Alexander at the Hydaspes, 326 BC",
+      "angle": "elephants and the edge of the world"
+    },
+    {
+      "slug": "breitenfeld",
+      "title": "Gustavus Adolphus at Breitenfeld, 1631",
+      "angle": "the Lion of the North"
+    },
+    {
+      "slug": "leuthen",
+      "title": "Frederick the Great at Leuthen, 1757",
+      "angle": "the oblique order"
+    },
+    {
+      "slug": "suvorov-alps",
+      "title": "Suvorov crosses the Alps, 1799",
+      "angle": "an army over the Gotthard"
+    },
+    {
+      "slug": "agincourt",
+      "title": "Henry V at Agincourt, 1415",
+      "angle": "the longbow's greatest day"
+    },
+    {
+      "slug": "trajan-dacia",
+      "title": "Trajan conquers Dacia, 101–106",
+      "angle": "the war carved on a column"
+    },
+    {
+      "slug": "belisarius",
+      "title": "Belisarius retakes Rome, 536",
+      "angle": "the last Roman general"
+    },
+    {
+      "slug": "isandlwana",
+      "title": "Isandlwana, 1879",
+      "angle": "the Zulu victory that shocked an empire"
+    }
+  ],
+  "done": [
+    {
+      "slug": "gaugamela",
+      "title": "Alexander the Great at Gaugamela, 331 BC",
+      "date": "2026-12-02",
+      "note": "pilot; meanwhile: Rome poison trial (Livy 8.18), Agis III revolt",
+      "videos": {
+        "long": "xDt9arlQhNA",
+        "short_rome": "XSb6YhNeWr4",
+        "short_eclipse": "esx_0qClas8",
+        "short_chariots": "MEjHSgHmLlI"
+      },
+      "scheduled": "2026-12-02 14:00/15:30/17:00 shorts, 19:00 long (Berlin)"
+    }
+  ]
 }
