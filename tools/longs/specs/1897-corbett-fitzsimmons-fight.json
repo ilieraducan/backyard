@@ -1,0 +1,47 @@
+{
+ "src": "/home/claude/long/corbett/src.mp4",
+ "src_note": "archive.org/details/TheCorbettFitzsimmonsFight ('My Movie.mp4', ~19 min of surviving Veriscope fragments, silent, no modern credits); unrelated closer footage after 1014 s trimmed",
+ "trim": [0, 1014],
+ "speed": 1.0,
+ "out": "/home/claude/long/corbett/corbett_fitzsimmons_1897.mp4",
+ "workdir": "/home/claude/long/corbett/work",
+ "title": "CORBETT vs FITZSIMMONS",
+ "subtitle": "CARSON CITY, NEVADA · MARCH 17, 1897 · FULL FIGHT FILM + HIDDEN STORIES",
+ "intro_chapter": "The fight that out-earned itself",
+ "film_chapter": "Carson City, March 17, 1897",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [[40, 4], [135, 4], [495, 4], [745, 4], [1000, 4]],
+  "text": "In 1897, a boxing match was filmed with three cameras running side by side. The film ran for more than an hour and a half, the longest motion picture anyone had released, and it may have made more money than the fight itself. Women were mostly kept out of boxing matches, but not out of the cinema. Here is what survives of the Corbett Fitzsimmons fight, with the hidden stories behind it."
+ },
+ "cues": [
+  {"t": 2, "chapter": "", "text": "Carson City, Nevada, the seventeenth of March, 1897. James J. Corbett, the heavyweight champion of the world, against Bob Fitzsimmons."},
+  {"t": 40, "chapter": "A fight that was illegal", "text": "Prizefighting was illegal in twenty one states. Nevada legalized it in January 1897 to revive its economy, and promoter Dan Stuart moved the fight there after plans in Texas, Arkansas and San Francisco fell through."},
+  {"t": 100, "chapter": "Three cameras", "text": "Enoch J. Rector filmed it with three cameras standing side by side. Each one ran for about six minutes before it had to be reloaded, so between them they could keep filming through all fourteen rounds."},
+  {"t": 140, "chapter": "Between rounds", "text": "When the men in dark suits climb into the ring, the round is over. The camera kept rolling through the rests, and audiences watched those too."},
+  {"t": 200, "chapter": "The shrinking ring", "text": "The night before the fight, Stuart had carpenters shrink the ring by two feet, to keep the boxers inside the camera's view. The referee, George Siler, noticed, and had it put back to full size."},
+  {"t": 262, "chapter": "The champion", "text": "Corbett had held the title since 1892, but rarely defended it. In 1895 he announced he was retiring and handed the belt to Peter Maher. Many people refused to accept that."},
+  {"t": 330, "chapter": "The challenger", "text": "Fitzsimmons beat Maher in 1896, and Corbett came back to the ring. Corbett was the favourite. Fitzsimmons was the lighter man."},
+  {"t": 400, "chapter": "Look at the ring wall", "text": "Look at the letters along the wall below the ring. Copyrighted, the Veriscope Company. Even the fight itself was branded for the film."},
+  {"t": 470, "chapter": "Knocked down", "text": "These fragments jump between rounds, so we can't always tell which one we are watching. In the sixth round, Corbett knocked Fitzsimmons down. He got up at nine, and the count was argued about for years."},
+  {"t": 545, "chapter": "Hit him in the slats", "text": "Fitzsimmons' wife Rose watched from a box with other women. During that count, Corbett grinned at her. She is reported to have shouted to her husband: hit him in the slats, Bob!"},
+  {"t": 615, "chapter": "Fire", "text": "This film was printed on nitrate, which burns. In May 1897, a reel with rounds three to five went up in flames, and in October a projector exploded during a show in Minnesota."},
+  {"t": 680, "chapter": "The first widescreen film", "text": "The picture was shot on film sixty three millimetres wide, with an aspect ratio of about one point six five to one. It is often called the first widescreen film ever shown. Rector brought forty eight thousand feet of film stock and used eleven thousand."},
+  {"t": 745, "chapter": "Ladies welcome", "text": "Women were generally kept out of boxing matches, but nobody stopped them buying a ticket to the film. Promoters avoided the word prizefight and invited ladies. In Chicago, women may have made up sixty percent of the audience."},
+  {"t": 815, "chapter": "Ban this film", "text": "Many cities and states tried to ban the film. The Women's Christian Temperance Union fought it, and the New York Times wrote an editorial against using the new invention for a prizefight. Almost none of these efforts succeeded."},
+  {"t": 880, "chapter": "Every defect", "text": "Rector even told the San Francisco Examiner that his film had every defect known to photography, a way of playing down the protests."},
+  {"t": 935, "chapter": "The fake fight", "text": "A rival, Siegmund Lubin, staged his own Reproduction of the fight with two freight handlers on a rooftop. Audiences who felt cheated were furious."},
+  {"t": 990, "chapter": "Round fourteen", "text": "In the fourteenth round, Fitzsimmons faked a low right. Corbett leaned back, and Fitzsimmons drove a left into his stomach. The famous solar plexus punch."}
+ ],
+ "outro": {
+  "text": "Corbett could not get up by the count of ten, and Fitzsimmons was the new champion. Wyatt Earp, covering the fight for the New York World, argued the result. The producer William Brady claimed a profit of seven hundred and fifty thousand dollars. Historian Charles Musser put it closer to a hundred thousand. The film was withdrawn in 1900, and today only fragments survive. In 2012 the Library of Congress added it to the National Film Registry. Subscribe for more of the oldest fights ever filmed. Would you have paid a dollar in 1897 to watch a boxing match on a screen?"
+ },
+ "outro_frame": 1006,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-750583-father-of-victory-march.mp3",
+  "/home/claude/long/music/loc-jukebox-721765-chariot-race-march.mp3",
+  "/home/claude/long/music/loc-jukebox-122422-the-buffalo-rag.mp3",
+  "/home/claude/long/music/loc-jukebox-238724-circus-galop.mp3"
+ ],
+ "voice": {"model": "/home/claude/odd/voice/en_US-libritts-high.onnx", "speaker": 6, "length_scale": 1.0}
+}
