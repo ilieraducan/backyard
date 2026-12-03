@@ -1,0 +1,313 @@
+{
+ "out": "/home/claude/hvh/out/titanic_long.mp4",
+ "workdir": "/home/claude/hvh/work",
+ "title": "TITANIC",
+ "subtitle": "The movie vs what really happened · 1912",
+ "title_bg": "/home/claude/hvh/img/book6_saloon.jpg",
+ "title_after": 1,
+ "intro_chapter": "The movie vs the newspapers",
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-762933-largo.mp3",
+  "/home/claude/long/music/loc-jukebox-655458-andante-cantabile.mp3",
+  "/home/claude/long/music/loc-jukebox-262192-nearer-my-god-to-thee.mp3",
+  "/home/claude/long/music/loc-jukebox-133349-andante.mp3"
+ ],
+ "endcard": "SUBSCRIBE · YESTERDAY'S ODDITIES",
+ "segments": [
+  {
+   "text": "In nineteen ninety-seven, one movie made the whole world cry over the Titanic. It won eleven Oscars. But a few months later, the studio sent an executive to a small town in Scotland, to apologize. Why? Because the movie had turned one of that town's real heroes into a coward and a killer. So tonight, we press pause on Hollywood. We open the newspapers of nineteen twelve, and we find out what really happened.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_news.mp4",
+     "ss": 0
+    }
+   ],
+   "quote": "THE MOVIE vs THE NEWSPAPERS OF 1912"
+  },
+  {
+   "chapter": "The ship was real",
+   "text": "Let's start with what the movie got right. The Titanic was real, and it really was a floating palace. Grand dining rooms, a café with palm trees, long promenade decks. On April tenth, nineteen twelve, it left Southampton on its very first voyage, bound for New York. More than two thousand two hundred people were aboard. Four days later, just before midnight, it struck an iceberg in the North Atlantic. By morning, more than fifteen hundred of them were dead.",
+   "shots": [
+    {
+     "img": "/home/claude/hvh/img/book6_saloon.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_96503948.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_96503958.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/book6_iceberg.jpg"
+    }
+   ]
+  },
+  {
+   "chapter": "Myth one: Jack Dawson",
+   "text": "Now the first big question. Was there a real Jack Dawson? No. Jack and Rose were invented for the film. But here is the strange part. In a cemetery in Halifax, Canada, where more than a hundred Titanic victims are buried, there is a plain grey stone with the name J. Dawson. It belongs to Joseph Dawson, a thirty-year-old crewman from the engine rooms. When the film came out, fans found his grave and started leaving flowers and movie ticket stubs on it. James Cameron has said the name was not taken from him. The fans kept coming anyway.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2002735755.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2014690331.jpg"
+    }
+   ],
+   "quote": "MOVIE: Jack Dawson  ·  REALITY: Joseph Dawson, crewman, buried in Halifax"
+  },
+  {
+   "chapter": "Myth two: the officer who shot himself",
+   "text": "Now the scene that started a real scandal. In the movie, First Officer William Murdoch takes a bribe, shoots a passenger, and then shoots himself. The real William Murdoch came from Dalbeattie, in Scotland, and his town had honored him as a hero since nineteen twelve. Survivors remembered him working to get lifeboats away until the very end. No evidence ever showed that he took money, shot anyone, or took his own life. After the film, his family and his town were furious. Twentieth Century Fox admitted in a letter that it had no such evidence. In April nineteen ninety-eight, studio vice president Scott Neeson travelled to Dalbeattie in person and gave five thousand pounds to the school prize named after Murdoch.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2002721386.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2014690329.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2001704327.jpg"
+    }
+   ],
+   "quote": "MOVIE: a coward  ·  REALITY: no evidence — his hometown calls him a hero"
+  },
+  {
+   "chapter": "Did it really break in two?",
+   "text": "Here the movie beat the history books. In the film, the ship snaps in half before it sinks. In nineteen twelve, many people did not believe that. Some survivors said they saw the ship break apart. But at the American inquiry, the most senior surviving officer, Charles Lightoller, was asked if the vessel broke in two. His answer: absolutely intact. For seventy-three years, the official story was that Titanic went down in one piece. Then, on September first, nineteen eighty-five, a French and American team led by Jean-Louis Michel and Robert Ballard found the wreck. It lay in two pieces, the stern about a third of a mile from the bow.",
+   "shots": [
+    {
+     "img": "/home/claude/hvh/img/loc_96508534.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2002721386.jpg"
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_news.mp4",
+     "ss": 0
+    }
+   ],
+   "quote": "MOVIE: it broke in two  ·  REALITY: true — proven only in 1985"
+  },
+  {
+   "chapter": "Unsinkable Molly Brown",
+   "text": "Remember loud, kind Molly Brown? She was real. But nobody called her Molly while she was alive. Her friends called her Maggie. The name Molly came later, after her death. On the night itself, she was in lifeboat number six. When the ship went down, she and other women wanted to row back and pull people out of the water. Quartermaster Robert Hichens, who was in charge of the boat, refused. According to accounts from the boat, Margaret Brown took an oar herself, and at one point threatened to throw him overboard. The movie shows a softer version of that fight.",
+   "shots": [
+    {
+     "img": "/home/claude/hvh/img/loc_92521036.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2002721365.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2001704327.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2014691298.jpg"
+    }
+   ],
+   "quote": "MOVIE: “Molly”  ·  REALITY: Margaret “Maggie” Brown"
+  },
+  {
+   "chapter": "The band played on",
+   "text": "And yes, the band really did keep playing. Bandmaster Wallace Hartley and his seven musicians played to calm the passengers, and all eight of them died. Hartley's body was recovered from the sea with a leather case strapped to it. Inside was his violin, an engagement gift from his fiancée Maria, with a small silver plate engraved with her words. In twenty thirteen, that violin was sold at auction for nine hundred thousand pounds, about one point four five million dollars, a world record for anything from the Titanic.",
+   "shots": [
+    {
+     "img": "/home/claude/hvh/img/loc_96503948.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2014690332.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2001704324.jpg"
+    }
+   ],
+   "quote": "MOVIE: the band played to the end  ·  REALITY: true"
+  },
+  {
+   "chapter": "The baker and the whisky",
+   "text": "Did you notice the man holding the rail at the very back of the ship, as it rose into the air? He was real too. Charles Joughin was the ship's chief baker. He later said he had been drinking whisky, rode the stern down almost like an elevator, and stepped into the water without even wetting his hair. Then, by his own account, he paddled and treaded water for about two hours before he was pulled to a lifeboat. Historians doubt the exact timing. But he survived, when almost everyone around him did not.",
+   "shots": [
+    {
+     "img": "/home/claude/hvh/img/book211_icebergs.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2014690331.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2001704327.jpg"
+    }
+   ],
+   "quote": "MOVIE: the man on the rail  ·  REALITY: chief baker Charles Joughin"
+  },
+  {
+   "chapter": "The old couple",
+   "text": "And the elderly couple holding each other in bed as the water rises? The film was inspired by Isidor and Ida Straus, owners of Macy's department store in New York. Newspapers in nineteen twelve reported that Ida was offered a seat in a lifeboat and refused, saying her place was with her husband. They had been together for forty years, and they died together.",
+   "shots": [
+    {
+     "img": "/home/claude/hvh/img/book157_straus.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2014690329.jpg"
+    }
+   ],
+   "quote": "MOVIE: the couple in bed  ·  REALITY: Isidor and Ida Straus"
+  },
+  {
+   "chapter": "Our verdict",
+   "text": "So, how true is Titanic? The ship, the band, the baker, the fight in lifeboat six, the ship breaking in two: all real. Jack and Rose: invented. And the cruelest invention fell on a real man, William Murdoch. Our take: the movie is mostly true about the ship, and least fair to one of its officers. Which movie should we fact-check next? Tell us in the comments. And subscribe, for more true stories that the movies changed.",
+   "shots": [
+    {
+     "img": "/home/claude/hvh/img/loc_2001704324.jpg"
+    },
+    {
+     "img": "/home/claude/hvh/img/loc_2014690334.jpg"
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 0
+    }
+   ],
+   "quote": "OUR TAKE: mostly true — except for one real man"
+  }
+ ],
+ "shorts": [
+  {
+   "out": "/home/claude/hvh/out/short_murdoch.mp4",
+   "hook": "HOLLYWOOD APOLOGIZED",
+   "segments": [
+    {
+     "text": "In the Titanic movie, First Officer William Murdoch takes a bribe, shoots a passenger, and then shoots himself.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv.mp4",
+       "ss": 0
+      }
+     ]
+    },
+    {
+     "text": "But the real Murdoch was a hero in his Scottish hometown, Dalbeattie. No evidence ever showed he did any of it.",
+     "shots": [
+      {
+       "img": "/home/claude/hvh/img/loc_2002721386.jpg"
+      }
+     ]
+    },
+    {
+     "text": "So in nineteen ninety-eight, a studio vice president travelled to Dalbeattie in person, and gave five thousand pounds to the school prize named after him.",
+     "shots": [
+      {
+       "img": "/home/claude/hvh/img/loc_2014690329.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: a movie can rewrite a real man in two minutes. Should films be allowed to do that? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_news.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/hvh/out/short_molly.mp4",
+   "hook": "HER NAME WASN'T MOLLY",
+   "segments": [
+    {
+     "text": "Everyone knows the Unsinkable Molly Brown from Titanic. But nobody called her Molly while she was alive.",
+     "shots": [
+      {
+       "img": "/home/claude/hvh/img/loc_92521036.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Her friends called her Maggie. The name Molly came later, after her death.",
+     "shots": [
+      {
+       "img": "/home/claude/hvh/img/loc_2002721365.jpg"
+      }
+     ]
+    },
+    {
+     "text": "On the night itself, she wanted lifeboat six to row back for people in the water. The quartermaster refused. So, by the accounts, she took an oar, and threatened to throw him overboard.",
+     "shots": [
+      {
+       "img": "/home/claude/hvh/img/loc_2001704327.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: the real Maggie was tougher than the movie. Would you have rowed back? Full story on our channel.",
+     "shots": [
+      {
+       "img": "/home/claude/hvh/img/loc_2014691298.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/hvh/out/short_violin.mp4",
+   "hook": "THE VIOLIN SURVIVED",
+   "segments": [
+    {
+     "text": "As the Titanic sank, bandmaster Wallace Hartley and his seven musicians kept playing. All eight died.",
+     "shots": [
+      {
+       "img": "/home/claude/hvh/img/loc_96503948.jpg"
+      }
+     ]
+    },
+    {
+     "text": "When his body was found, a leather case was strapped to it. Inside was his violin, an engagement gift from his fiancée Maria.",
+     "shots": [
+      {
+       "img": "/home/claude/hvh/img/loc_2014690332.jpg"
+      }
+     ]
+    },
+    {
+     "text": "In twenty thirteen it sold for nine hundred thousand pounds, a world record for anything from the Titanic.",
+     "shots": [
+      {
+       "img": "/home/claude/hvh/img/loc_2001704324.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: the movie got this one right. What would you have done in his place? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_news.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
