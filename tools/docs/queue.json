@@ -40,6 +40,19 @@
     "https://youtube.com/shorts/MqOjC73Wh9Q",
     "https://youtube.com/shorts/nKi1vjvZIO4"
    ]
+  },
+  {
+   "case": "Дело Пеньковского: полковник ГРУ, который работал на ЦРУ и МИ-6 (1960–1963)",
+   "published": "2026-12-05",
+   "length": "40:04",
+   "spec": "specs/penkovsky.json",
+   "youtube": "https://youtu.be/xWE8hwEMoP8",
+   "shorts": [
+    "https://youtube.com/shorts/nAB-xhQOMQk",
+    "https://youtube.com/shorts/Rq64Y0KHijg",
+    "https://youtube.com/shorts/0BwAyR87y18"
+   ],
+   "schedule": "long 2026-12-05 19:00; shorts 12-05 21:00, 12-06 13:00, 12-06 16:00 (Europe/Berlin)"
   }
  ],
  "next": [
@@ -54,10 +67,6 @@
   {
    "case": "Кыштымская авария 1957: ядерная катастрофа, о которой молчали 30 лет",
    "type": "long"
-  },
-  {
-   "case": "Полковник Пеньковский — шпион, который предупредил о Кубе",
-   "lead": "CIA Reading Room Penkovsky documents"
   },
   {
    "case": "Перевал Дятлова: что на самом деле в уголовном деле 1959 года",
@@ -112,5 +121,9 @@
    "lead": "archive.org trudy-vyschey-shkoly-kgb-* (official Soviet documents)"
   }
  ],
- "format_2026_12_02": "long 40-60 min Tue/Thu/Sat 19:00, 3 Shorts daily linked to long, Sunday 2-3h compilation; see README"
+ "format_2026_12_02": "long 40-60 min Tue/Thu/Sat 19:00, 3 Shorts daily linked to long, Sunday 2-3h compilation; see README",
+ "tts_month": {
+  "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked"
+ },
+ "notes_2026_12_03": "Novocherkassk/Chernobyl/Kyshtym skipped for now: not enough public-domain visuals for a 40-min film (only document text; Commons blocked from the sandbox). Shorts cannot be linked to the long ('Видео по теме') until the channel passes one-time verification in Studio; long link put into Shorts descriptions instead."
 }

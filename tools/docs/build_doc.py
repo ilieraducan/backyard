@@ -72,9 +72,18 @@ def still(src, box, W, H, dur, out, k):
          "-t", f"{dur:.3f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", out])
 
 def clip(src, ss, W, H, dur, out):
+    # keep the cut inside the source (a short source would end early and desync the timeline)
+    D = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src],
+                             capture_output=True, text=True).stdout.strip() or 0)
+    if D and ss + dur > D - 0.3:
+        ss = max(0.0, D - dur - 0.3)
+    if D and dur > D - 0.3:
+        loop = ["-stream_loop", "-1"]
+    else:
+        loop = []
     vf = (f"[0:v]split[a][b];[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=30:3,eq=brightness=-0.3[bg];"
           f"[b]scale={W}:{H}:force_original_aspect_ratio=decrease,eq=contrast=1.05[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,fps={FPS},format=yuv420p[v]")
-    run(["ffmpeg", "-v", "error", "-y", "-ss", str(ss), "-t", f"{dur:.3f}", "-i", src, "-filter_complex", vf,
+    run(["ffmpeg", "-v", "error", "-y", *loop, "-ss", str(ss), "-t", f"{dur:.3f}", "-i", src, "-filter_complex", vf,
          "-map", "[v]", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", out])
 
 def title_card(text, sub, bgimg, W, H, dur, out):
@@ -82,7 +91,7 @@ def title_card(text, sub, bgimg, W, H, dur, out):
     run(["ffmpeg", "-v", "error", "-y", "-i", out + ".raw.mp4", "-vf", "eq=brightness=-0.35,boxblur=6:1", "-c:v", "libx264",
          "-preset", "veryfast", "-crf", "20", out])
 
-def build(segments, W, H, S, W_dir, tag, title=None, hook=None):
+def build(segments, W, H, S, W_dir, tag, title=None, hook=None, endcard=None):
     v = S["voice"]; parts = []; t = 0.0; events = []; ass_ev = []; chapters = []
     GAP = 0.5
     for i, sg in enumerate(segments):
@@ -152,8 +161,9 @@ def build(segments, W, H, S, W_dir, tag, title=None, hook=None):
         tag2 = {"Title": "{\\fad(400,400)" + pos_t + "}", "Sub": "{\\fad(400,400)" + pos_s + "}", "Chap": "{\\fad(300,300)}",
                 "Quote": "{\\fad(300,300)}", "Cap": "", "Hook": "{\\fad(150,300)}"}[st]
         ass.append(f"Dialogue: 0,{ts(a)},{ts(b)},{st},,0,0,0,,{tag2}{txt}")
-    if S.get("endcard"):
-        ass.append(f"Dialogue: 1,{ts(max(0,total-6))},{ts(total)},Hook,,0,0,0,,{{\\fad(300,0)}}{S['endcard']}")
+    endcard = endcard or S.get("endcard")
+    if endcard:
+        ass.append(f"Dialogue: 1,{ts(max(0,total-6))},{ts(total)},Hook,,0,0,0,,{{\\fad(300,0)}}{endcard}")
     if hook:
         ass.append(f"Dialogue: 1,{ts(0)},{ts(3.2)},Hook,,0,0,0,,{{\\fad(100,300)}}{hook}")
     open(f"{W_dir}/{tag}.ass", "w").write("\n".join(ass) + "\n")
@@ -163,7 +173,7 @@ def main():
     S = json.load(open(sys.argv[1])); W_dir = S["workdir"]; os.makedirs(W_dir, exist_ok=True)
     if "--short" in sys.argv:
         n = int(sys.argv[sys.argv.index("--short") + 1]); sh = S["shorts"][n]; tag = f"short{n}"
-        total, _ = build(sh["segments"], 1080, 1920, S, W_dir, tag, hook=sh["hook"])
+        total, _ = build(sh["segments"], 1080, 1920, S, W_dir, tag, hook=sh["hook"], endcard=sh.get("endcard"))
         out = sh["out"]
     else:
         tag = "long"
