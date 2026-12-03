@@ -1,1 +1,13 @@
-{"done":[{"id":"jobcenter-einladung","date":"2026-12-02"}]}
+{
+ "done": [
+  {
+   "id": "jobcenter-einladung",
+   "date": "2026-12-02"
+  },
+  {
+   "id": "nebenkosten",
+   "date": "2026-12-03",
+   "metricool_id": 452829286
+  }
+ ]
+}

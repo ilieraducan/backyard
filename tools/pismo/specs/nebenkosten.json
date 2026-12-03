@@ -1,0 +1,46 @@
+{
+  "id": "nebenkosten",
+  "hook": "Пришла Nebenkosten-\nabrechnung?",
+  "hook_say": "Пришёл расчёт «Нэбенкостенабрэхнунг» от арендодателя? Разбираем коротко и по делу.",
+  "letter": {
+    "sender": "Hausverwaltung Musterstadt",
+    "subject": "Nebenkostenabrechnung 2025",
+    "date": "20.11.2026",
+    "body": [
+      "Sehr geehrter Herr Muster,",
+      "anbei erhalten Sie die Betriebskostenabrechnung für den Zeitraum 01.01.2025 – 31.12.2025.",
+      "Ihre Vorauszahlungen wurden berücksichtigt. Es ergibt sich eine Nachzahlung zu Ihren Lasten.",
+      "Bitte überweisen Sie den Betrag innerhalb von 30 Tagen auf das unten genannte Konto."
+    ],
+    "highlight": [
+      "Zeitraum",
+      "01.01.2025 – 31.12.2025",
+      "Vorauszahlungen",
+      "Nachzahlung",
+      "30 Tagen"
+    ]
+  },
+  "letter_say": "Так оно выглядит. Смотрите на три вещи: расчётный период, ваши авансы и итог внизу.",
+  "scenes": [
+    {
+      "title": "Что это",
+      "text": "Расчёт за отопление, воду, мусор и т.д. за год — против ваших авансов (Vorauszahlungen)",
+      "say": "Это годовой расчёт: сколько реально стоили отопление, вода, мусор — и сколько вы уже заплатили авансом, «Фораусцалунген»."
+    },
+    {
+      "title": "Итог",
+      "text": "Nachzahlung — надо доплатить.\nGuthaben — вам вернут",
+      "say": "Внизу итог. «Нахцалунг» — нужно доплатить. «Гутхабен» — деньги вернут вам."
+    },
+    {
+      "title": "Проверьте срок",
+      "text": "Расчёт должен прийти не позже 12 месяцев после конца периода",
+      "say": "Расчёт должен прийти не позже двенадцати месяцев после конца расчётного периода. Если пришёл позже, доплату по закону обычно можно не платить."
+    },
+    {
+      "title": "Сомневаетесь?",
+      "text": "Попросите показать документы (Belegeinsicht). Возражение — в течение 12 месяцев",
+      "say": "Сомневаетесь в цифрах — попросите показать чеки и документы, «Белегайнзихт». Возразить можно в течение двенадцати месяцев после получения."
+    }
+  ]
+}
