@@ -1,0 +1,46 @@
+{
+  "id": "steuer-einspruch",
+  "hook": "Пришёл Steuerbescheid\nиз Finanzamt?",
+  "hook_say": "Пришёл «Штойербешайд» из налоговой, «Финанцамт»? Что проверить — за полминуты.",
+  "letter": {
+    "sender": "Finanzamt Musterstadt",
+    "subject": "Steuerbescheid 2025",
+    "date": "24.11.2026",
+    "body": [
+      "Sehr geehrte Frau Muster,",
+      "die Steuer wird festgesetzt. Abweichungen von Ihrer Steuererklärung entnehmen Sie bitte den Erläuterungen.",
+      "Es ergibt sich eine Nachzahlung. Bitte zahlen Sie den Betrag bis zum angegebenen Fälligkeitstag.",
+      "Rechtsbehelfsbelehrung: Der Bescheid kann mit dem Einspruch angefochten werden. Die Frist beträgt einen Monat."
+    ],
+    "highlight": [
+      "Erläuterungen",
+      "Nachzahlung",
+      "Fälligkeitstag",
+      "Einspruch",
+      "einen Monat"
+    ]
+  },
+  "letter_say": "Так он выглядит. Главное — итог, раздел «Эрлойтерунген» с пояснениями и срок для возражения.",
+  "scenes": [
+    {
+      "title": "Итог",
+      "text": "Erstattung — вам вернут.\nNachzahlung — надо доплатить",
+      "say": "Сначала итог. «Эрштаттунг» — налоговая вернёт деньги. «Нахцалунг» — нужно доплатить."
+    },
+    {
+      "title": "Сравните с декларацией",
+      "text": "Что Finanzamt не учёл — написано в «Erläuterungen»",
+      "say": "Сравните цифры со своей декларацией. Если налоговая что-то не учла, это объяснено в разделе «Эрлойтерунген»."
+    },
+    {
+      "title": "Einspruch — 1 месяц",
+      "text": "Письменно или через ELSTER, бесплатно. Срок — в конце письма (Rechtsbehelfsbelehrung)",
+      "say": "Не согласны — можно подать возражение, «Айншпрух». Срок — один месяц, он указан в конце письма. Подать можно письменно или через «Эльстер», это бесплатно."
+    },
+    {
+      "title": "Доплата — в срок",
+      "text": "Einspruch не отменяет оплату. Отсрочка — только по заявлению (Aussetzung der Vollziehung)",
+      "say": "Важно: возражение не отменяет доплату. Платить нужно в срок, если вы отдельно не попросили отсрочку — «Аусзетцунг дер Фольциюнг»."
+    }
+  ]
+}

@@ -8,6 +8,11 @@
    "id": "nebenkosten",
    "date": "2026-12-03",
    "metricool_id": 452829286
+  },
+  {
+   "id": "steuer-einspruch",
+   "date": "2026-12-04",
+   "metricool_id": 454385794
   }
  ]
 }
