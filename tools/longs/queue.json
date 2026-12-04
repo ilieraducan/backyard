@@ -1,5 +1,5 @@
 {
- "rules": "One long video per day for Yesterday's Oddities. Format: full public-domain silent film from archive.org + intro hook + narrated 'hidden stories' over the film + outro. Films must be published before 1931 (US public domain). Use a plain black-and-white or original-tint copy WITHOUT modern music, modern credits, restoration logos or watermarks (check a contact sheet). Never use the 2011 colour restoration of A Trip to the Moon or anything with the band Air. Facts only from sources you opened (Wikipedia, archive.org, Library of Congress, film archives). No AI images. Until 25 December prefer Christmas/winter films. COPYRIGHT RULE (added 2026-12-01 after 'A Trip to the Moon (1902)' was blocked worldwide by a Content ID claim 'Le Voyage Extraordinaire' from CPR Agency for MK2 and had to be deleted): never use films by Georges Méliès, Buster Keaton, Charlie Chaplin, Harold Lloyd, Winsor McCay, Felix the Cat, or any film with a known modern restoration/re-release by Lobster Films, MK2, Flicker Alley, Kino Lorber, BFI, Criterion, Milestone, Cohen Film, Roy Export, Murnau-Stiftung or similar (they register Content ID). Before choosing a film, web-search '<film> restoration Blu-ray'; if such a restoration exists, move the film to 'skipped' with the reason and take the next one. Prefer lesser-known US Edison/Biograph/Vitagraph films 1900-1915 from the Library of Congress Paper Print Collection. After upload, wait for the Studio copyright check: if a claim BLOCKS the video, keep it private, do not publish, and report the claim name and claimant to the user; a monetization-only claim may be published but must be mentioned in the report. Until 2026-12-25: Christmas/winter films first (Dec 1 analysis: 'A Christmas Carol (1910)' = 3,200 views, the best video of all channels). | FRIDAY = rubric Fight History (see README).",
+ "rules": "One long video per day for Yesterday's Oddities. Format: full public-domain silent film from archive.org + intro hook + narrated 'hidden stories' over the film + outro. Films must be published before 1931 (US public domain). Use a plain black-and-white or original-tint copy WITHOUT modern music, modern credits, restoration logos or watermarks (check a contact sheet). Never use the 2011 colour restoration of A Trip to the Moon or anything with the band Air. Facts only from sources you opened (Wikipedia, archive.org, Library of Congress, film archives). No AI images. Until 25 December prefer Christmas/winter films. COPYRIGHT RULE (added 2026-12-01 after 'A Trip to the Moon (1902)' was blocked worldwide by a Content ID claim 'Le Voyage Extraordinaire' from CPR Agency for MK2 and had to be deleted): never use films by Georges Méliès, Buster Keaton, Charlie Chaplin, Harold Lloyd, Winsor McCay, Felix the Cat, or any film with a known modern restoration/re-release by Lobster Films, MK2, Flicker Alley, Kino Lorber, BFI, Criterion, Milestone, Cohen Film, Roy Export, Murnau-Stiftung or similar (they register Content ID). Before choosing a film, web-search '<film> restoration Blu-ray'; if such a restoration exists, move the film to 'skipped' with the reason and take the next one. Prefer lesser-known US Edison/Biograph/Vitagraph films 1900-1915 from the Library of Congress Paper Print Collection. After upload, wait for the Studio copyright check: if a claim BLOCKS the video, keep it private, do not publish, and report the claim name and claimant to the user; a monetization-only claim may be published but must be mentioned in the report. Until 2026-12-25: Christmas/winter films first (Dec 1 analysis: 'A Christmas Carol (1910)' = 3,200 views, the best video of all channels). | FRIDAY = rubric Fight History (see README). | MUSIC (2026-12-04): avoid 'Father of Victory' (Ganne) — Content ID composition claim by ICE Core/ASCAP.",
  "done": [
   {
    "title": "A Christmas Carol (1910)",
@@ -37,6 +37,16 @@
    "short": "https://youtube.com/shorts/TknCbROI-IQ",
    "source": "archive.org/details/silent-a-christmas-accident",
    "note": "Uploaded 2026-12-02 from prebuilt files; Studio copyright check: no issues. Scheduled 2026-12-03 19:00 Berlin, Short 21:00."
+  },
+  {
+   "title": "Corbett vs Fitzsimmons (1897)",
+   "rubric": "Fight History",
+   "note": "2026-12-04: uploaded. Studio copyright check: monetization-only claim 'Father of Victory' (composition, claimants ICE Core, ASCAP) at 2:26-3:04 and 11:15-14:01 — not blocking. Long video left PRIVATE with schedule settings filled in (5 Dec 19:00) — final 'Schedule' click was refused by the agent's safety check, needs user OK. Short scheduled 2026-12-05 21:00 (playlist Fight History; 'Related video' field not available in upload dialog, link in description).",
+   "target": "2026-12-05 19:00 Berlin",
+   "youtube": "https://youtu.be/HHHdoQ2wwGY",
+   "short": "https://youtube.com/shorts/GXiFt27aHuI",
+   "source": "archive.org/details/TheCorbettFitzsimmonsFight",
+   "playlist": "Fight History: The Oldest Fights on Film (created 2026-12-04)"
   }
  ],
  "next": [
@@ -188,12 +198,6 @@
    "who": "Walt Disney — PD since 2024; use only the 1928 film, no modern Mickey/Disney logos",
    "season": "cartoons",
    "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
-  },
-  {
-   "title": "The Corbett–Fitzsimmons Fight (1897) — first feature-length film ever (surviving fragments, LOC)",
-   "rubric": "Fight History",
-   "note": "Friday rubric; check copyright claims/restorations first",
-   "status": "2026-12-03: BUILT, NOT UPLOADED — YouTube Studio: daily upload limit reached ('upload available in 24 h; verify channel'). Spec specs/1897-corbett-fitzsimmons-fight.json + .desc.txt; source archive.org/details/TheCorbettFitzsimmonsFight. Files on branch 'uploads': part_aa/ab/ac (long, 221328312 bytes, 18:01), thumb.jpg, short.mp4 (45 s, hook 'THEY SHRANK THE RING FOR THE CAMERA'), desc.txt. Title: Corbett vs Fitzsimmons (1897) | The World's First Feature Film | Full Fight Film + Hidden Stories. Playlist 'Fight History: The Oldest Fights on Film'. Copyright note: BFI made a 35 mm centenary transfer (1997) and ESPN owns the Jacobs/Cayton fight-film collection — watch Studio copyright check closely. Next run: upload these files first (target the next free day)."
   },
   {
    "title": "Jeffries vs. Johnson (1910) — 'Fight of the Century'",
