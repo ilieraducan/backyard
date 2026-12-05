@@ -52,6 +52,12 @@
    "found": 76,
    "shown": 16,
    "note": "KA 63 новых/14 показано; FB 13/2; markt.de не открылся; hamburg-tourism 404"
+  },
+  {
+   "date": "2026-12-05 07:24",
+   "found": 0,
+   "shown": 0,
+   "note": "остановка: Claude in Chrome недоступен в облачном запуске; WebFetch заблокирован robots.txt"
   }
  ]
 }
