@@ -1,0 +1,384 @@
+{
+ "out": "/home/claude/hvh/out/christmas_truce_long.mp4",
+ "workdir": "/home/claude/hvh/work_xmt",
+ "title": "THE CHRISTMAS TRUCE",
+ "subtitle": "The movie vs what really happened · 1914",
+ "title_bg": "/home/claude/xmt/img/iln_cover_pic.jpg",
+ "title_after": 1,
+ "intro_chapter": "The movie vs the newspapers",
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-659763-memories-of-christmas.mp3",
+  "/home/claude/long/music/loc-jukebox-762933-largo.mp3",
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-655458-andante-cantabile.mp3"
+ ],
+ "endcard": "SUBSCRIBE · YESTERDAY'S ODDITIES",
+ "segments": [
+  {
+   "text": "In two thousand five, a Christmas movie about the First World War was nominated for an Oscar. It was called Zhwah-yuh No-ell. And its director later admitted that he cut one true scene, because he thought no audience would believe it. A cat that wandered between the trenches was arrested by the French army as a spy, and shot. So tonight, we press pause on the movie. We open the newspapers and diaries of nineteen fourteen, and we find out what really happened on the most famous Christmas of the war.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_xmas.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_news14.mp4",
+     "ss": 0
+    }
+   ],
+   "quote": "THE MOVIE vs THE NEWSPAPERS OF 1914",
+   "cap": "In two thousand five, a Christmas movie about the First World War was nominated for an Oscar. It was called Joyeux Noël. And its director later admitted that he cut one true scene, because he thought no audience would believe it. A cat that wandered between the trenches was arrested by the French army as a spy, and shot. So tonight, we press pause on the movie. We open the newspapers and diaries of nineteen fourteen, and we find out what really happened on the most famous Christmas of the war."
+  },
+  {
+   "chapter": "The truce was real",
+   "text": "Let's start with what the movie got right. The Christmas truce really happened. By December nineteen fourteen, the war that was supposed to be over by Christmas had turned into a line of muddy trenches from the North Sea to the Swiss border. Then, from Christmas Eve to Boxing Day, along stretches of the Western Front, the shooting stopped. Historians estimate that about one hundred thousand British and German soldiers took part.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/loc_2014699692.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/loc_2014697186.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/iln_spread.jpg"
+    }
+   ],
+   "quote": "MOVIE: A CHRISTMAS TRUCE · REALITY: IT REALLY HAPPENED"
+  },
+  {
+   "chapter": "The Pope asked first",
+   "text": "And it was not the generals' idea. On December seventh, Pope Benedict the Fifteenth asked the warring nations for an official Christmas truce. Every government said no. A small American newspaper reported it this way: the powers refused the Pope's plan, but thousands of tons of Christmas presents were on their way to the front, and a lull was expected anyway.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/loc_2014697350.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/np_iron_unoff.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/loc_2014697999.jpg"
+    }
+   ],
+   "quote": "1914: THE GOVERNMENTS SAID NO"
+  },
+  {
+   "chapter": "Candles and Christmas trees",
+   "text": "In the movie, the truce begins with a song and a small Christmas tree. That part is close to the truth. On Christmas Eve, German soldiers put candles and little Christmas trees on top of their trenches, and sang carols. British soldiers answered with carols of their own. Two weeks later, the Illustrated London News put the scene on its front page: a German soldier walking toward the British wire, holding up a tiny Christmas tree.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/loc_2014698374.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/iln_cover_pic.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/iln_cover.jpg"
+    }
+   ],
+   "quote": "MOVIE: A SINGER WITH A TREE · REALITY: CANDLES AND TREES ON THE TRENCHES"
+  },
+  {
+   "chapter": "The singer was real",
+   "text": "The movie's German opera star is a made-up character, but he was inspired by a real man. Walter Keerk-hoff was a tenor of the Royal Opera in Berlin, and an officer serving with the German Crown Prince. That Christmas, he sang to the troops at the front, close enough for the enemy on the other side to hear him. And according to the accounts, the enemy soldiers applauded.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/loc_2014699063.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/loc_2014699064.jpg"
+    }
+   ],
+   "quote": "MOVIE: A FICTIONAL TENOR · REALITY: WALTER KIRCHHOFF",
+   "cap": "The movie's German opera star is a made-up character, but he was inspired by a real man. Walter Kirchhoff was a tenor of the Royal Opera in Berlin, and an officer serving with the German Crown Prince. That Christmas, he sang to the troops at the front, close enough for the enemy on the other side to hear him. And according to the accounts, the enemy soldiers applauded."
+  },
+  {
+   "chapter": "Myth one: the diva in the trenches",
+   "text": "But the movie also gives us a famous soprano, in a perfect gown, singing in the frozen trenches beside her lover. There was no such woman. Even historians of the truce call the scene hard to believe. The real soldiers' Christmas was mud, frost, and parcels from home.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/loc_2014698438.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/loc_2014698378.jpg"
+    }
+   ],
+   "quote": "MOVIE: A DIVA IN NO MAN'S LAND · REALITY: NEVER HAPPENED"
+  },
+  {
+   "chapter": "Buttons, cigars and a haircut",
+   "text": "Here is what one British officer actually saw. His name was Bruce Bairnsfather, a machine-gun officer who later became a famous cartoonist. In his book, printed in nineteen sixteen, he writes that on Christmas Eve a German voice shouted across in English: come over here. A sergeant walked out along a hedge, and came back with German cigars. On Christmas morning, men from both sides climbed out and met halfway. Bairnsfather traded buttons with a German lieutenant, snipping them off with his wire cutters. A German ran back for a camera, and took group photos. And one of his machine gunners, a barber before the war, gave a German soldier a haircut, right there in no man's land.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/bb_92.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/bb_93.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/bb_99.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/bb_100.jpg", "box": [0, 0, 2164, 1900]
+    }
+   ],
+   "quote": "REALITY: SWAPPED BUTTONS, CIGARS — AND A HAIRCUT"
+  },
+  {
+   "chapter": "Burying the dead",
+   "text": "The movie also shows both sides burying their dead together. That is true, and for many soldiers it was the most important part of the truce. Bodies had been lying between the lines for weeks. An American newspaper put it in a headline on December thirty-first: Foes enter truce to bury the dead. In some places, the two sides even held joint services over the graves.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/np_iron_head.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/loc_2014697883.jpg"
+    }
+   ],
+   "quote": "MOVIE: A SHARED BURIAL · REALITY: TRUE"
+  },
+  {
+   "chapter": "Myth two: the football match",
+   "text": "And the football? The movie shows a game in no man's land, and many people believe there was one big match, Britain against Germany. The truth is messier. A lieutenant of the German one hundred thirty-third Saxon regiment later recalled a game against Scottish soldiers, which the Germans won, three to two. The Illustrated London News wrote that an Anglo-German football match was even played. But many historians think most of it was informal kickabouts, on frozen, shell-torn ground, not a real match with teams and a referee.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/iln_spread.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/iln_caption.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/iln_17.jpg",
+     "box": [
+      300,
+      446,
+      2084,
+      2486
+     ]
+    }
+   ],
+   "quote": "MOVIE: A GAME · REALITY: PROBABLY KICKABOUTS"
+  },
+  {
+   "chapter": "Myth three: the cat",
+   "text": "Now, the cat. In the movie, a cat wanders between the French and the German trenches, and both sides feed it. In the end, the French arrest it. According to the director, in real life it went further. The French army accused the cat of spying for the enemy, and it was shot by a firing squad. He filmed that scene, and then cut it, because he thought nobody would believe it.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv_xmas.mp4",
+     "ss": 2
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 3
+    }
+   ],
+   "quote": "MOVIE: THE CAT IS ARRESTED · REALITY: SHOT AS A SPY (SAYS THE DIRECTOR)"
+  },
+  {
+   "chapter": "Not a silent night everywhere",
+   "text": "The movie makes it feel as if the whole front fell silent. It didn't. In many sectors the shooting went on. The Commonwealth War Graves Commission commemorates around seventy-nine men from Britain and its empire who died in France and Belgium on Christmas Day, nineteen fourteen. And not every soldier liked the truce. A young German corporal named Adolf Hitler was one of those who opposed it.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/loc_2014697186.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/loc_2014699692.jpg"
+    }
+   ],
+   "quote": "REALITY: ABOUT 79 BRITISH AND EMPIRE DEATHS ON CHRISTMAS DAY"
+  },
+  {
+   "chapter": "Myth four: the punishment",
+   "text": "At the end of the movie, the generals punish everyone. A Scottish battalion is disbanded, and a German regiment is shipped off to the Russian front. Those characters and their fates are invented. The real reaction was quieter, but firm. British General Horace Smith-Dorrien ordered that friendly contact with the enemy was forbidden. A year later, before Christmas nineteen fifteen, commanders ordered raids and artillery fire to stop it from happening again. And one Scots Guards officer who arranged a short truce to bury the dead in nineteen fifteen was court-martialed and reprimanded, although the punishment was later cancelled.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/loc_2014697994.jpg"
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_news14.mp4",
+     "ss": 2
+    }
+   ],
+   "quote": "MOVIE: UNITS PUNISHED · REALITY: ORDERS, NOT EXILE"
+  },
+  {
+   "chapter": "How the world found out",
+   "text": "So how did the world learn about it? The New York Times broke the story on December thirty-first. Within a week, British papers printed real photographs of the two armies standing together. On January ninth, nineteen fifteen, the Illustrated London News gave it two full pages. In France, the censors kept the story quiet, and the official line was that the truce had only happened in the British sector.",
+   "shots": [
+    {
+     "img": "/home/claude/xmt/img/iln_cover.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/iln_spread.jpg"
+    },
+    {
+     "img": "/home/claude/xmt/img/np_iron_head.jpg"
+    }
+   ],
+   "quote": "REALITY: FRONT PAGES IN LONDON, SILENCE IN PARIS"
+  },
+  {
+   "chapter": "Our verdict",
+   "text": "So, how true is Zhwah-yuh No-ell? Our take: the big picture is real. The candles, the carols, the handshakes, the shared burials, and the singer who inspired the hero. But the diva, the big football match and the punishments are movie magic. And the strangest true detail, the cat shot as a spy, never made it to the screen. Would you have climbed out of your trench that Christmas Eve? And which movie should we fact-check next? Tell us in the comments.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv_xmas.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 6
+    }
+   ],
+   "quote": "OUR TAKE: THE TRUCE IS REAL — THE DIVA, THE MATCH AND THE PUNISHMENTS ARE NOT",
+   "cap": "So, how true is Joyeux Noël? Our take: the big picture is real. The candles, the carols, the handshakes, the shared burials, and the singer who inspired the hero. But the diva, the big football match and the punishments are movie magic. And the strangest true detail, the cat shot as a spy, never made it to the screen. Would you have climbed out of your trench that Christmas Eve? And which movie should we fact-check next? Tell us in the comments."
+  }
+ ],
+ "shorts": [
+  {
+   "out": "/home/claude/hvh/out/xmt_short_cat.mp4",
+   "hook": "THE ARMY SHOT A CAT AS A SPY",
+   "segments": [
+    {
+     "text": "In the Christmas movie Zhwah-yuh No-ell, a cat wanders between the French and German trenches, and both sides feed it.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_xmas.mp4",
+       "ss": 0
+      }
+     ],
+     "cap": "In the Christmas movie Joyeux Noël, a cat wanders between the French and German trenches, and both sides feed it."
+    },
+    {
+     "text": "The director says the real story was darker. The French army accused the cat of spying for the enemy.",
+     "shots": [
+      {
+       "img": "/home/claude/xmt/img/loc_2014699692.jpg"
+      }
+     ]
+    },
+    {
+     "text": "And it was shot by a firing squad. He filmed that scene, then cut it, because he thought nobody would believe it.",
+     "shots": [
+      {
+       "img": "/home/claude/xmt/img/iln_cover_pic.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: war makes even the truth unbelievable. Would you have kept that scene? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_news14.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/hvh/out/xmt_short_haircut.mp4",
+   "hook": "ENEMIES GAVE EACH OTHER HAIRCUTS",
+   "segments": [
+    {
+     "text": "Christmas Day, nineteen fourteen. British and German soldiers climb out of their trenches and meet in no man's land.",
+     "shots": [
+      {
+       "img": "/home/claude/xmt/img/iln_17.jpg",
+       "box": [
+        300,
+        446,
+        2084,
+        2486
+       ]
+      }
+     ]
+    },
+    {
+     "text": "A British officer, Bruce Bairnsfather, cuts the buttons off a German lieutenant's coat, and trades him his own.",
+     "shots": [
+      {
+       "img": "/home/claude/xmt/img/bb_99.jpg"
+      }
+     ]
+    },
+    {
+     "text": "A German runs back for a camera, and takes group photos. Then a British machine gunner, a barber before the war, gives a German soldier a haircut.",
+     "shots": [
+      {
+       "img": "/home/claude/xmt/img/bb_100.jpg", "box": [0, 0, 2164, 1900]
+      },
+      {
+       "img": "/home/claude/xmt/img/iln_18.jpg",
+       "box": [
+        15,
+        446,
+        1756,
+        2486
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Our take: the strangest Christmas in history. Would you have climbed out? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_xmas.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/hvh/out/xmt_short_football.mp4",
+   "hook": "DID ENEMIES REALLY PLAY FOOTBALL?",
+   "segments": [
+    {
+     "text": "The famous Christmas truce of nineteen fourteen. Did British and German soldiers really play football in no man's land?",
+     "shots": [
+      {
+       "img": "/home/claude/xmt/img/iln_spread.jpg"
+      }
+     ]
+    },
+    {
+     "text": "A German lieutenant of the Saxon regiment said yes: a game against Scottish soldiers, and the Germans won, three to two.",
+     "shots": [
+      {
+       "img": "/home/claude/xmt/img/loc_2014698374.jpg"
+      }
+     ]
+    },
+    {
+     "text": "A London newspaper even printed that a football match was played. But many historians think it was mostly kickabouts on frozen ground.",
+     "shots": [
+      {
+       "img": "/home/claude/xmt/img/iln_caption.jpg"
+      },
+      {
+       "img": "/home/claude/xmt/img/iln_cover.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: a kickabout, not a cup final. Do you believe the three to two? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_news14.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

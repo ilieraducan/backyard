@@ -15,3 +15,6 @@ Related-video linking for Shorts needs a one-time channel verification by the us
 
 Done: Titanic (1997) — long https://youtu.be/KGqsNLIy9Co (published 2026-12-03),
 Shorts -j7S8_w8UBg (12:00), nO3PcWHhUxg (14:00), 4seouJ79DAo (16:00) on 2026-12-04.
+Christmas truce — Joyeux Noël (2005): long https://youtu.be/z66zx5w_Arg (scheduled 2026-12-05 17:00),
+Shorts Xrr8CIKjed4 (cat, 06.12 12:00), Igcme-MR5Is (haircut, 06.12 14:00), MvSEo0ankt8 (football, 06.12 16:00).
+Note: Bullets & Billets scan index = printed page + 3 (n99 = p.96 buttons, n100 = p.97 haircut).
