@@ -4,7 +4,8 @@
   "Facts only from opened sources; MEANWHILE events must be verified for the same year.",
   "Images: public domain only. Never modern films/games.",
   "CHRISTMAS (user decision 2026-12-05): on the dates in christmas_dated publish THAT episode instead of the next queue item; EVERY title (long and its 3 Shorts) must contain the word \"Christmas\". Playlist \"Christmas in History\".",
-  "SECOND CHRISTMAS VIDEO (user decision 2026-12-05 19:39: \"можно каждый день и даже по два в день\"): until 31.12 a second long video (6–8 min, no Shorts) is made by a chained task from the main chat, taken from christmas_pool (mark \"made\"), published 21:30 Europe/Berlin. \"Christmas\" in every title."
+  "SECOND CHRISTMAS VIDEO (user decision 2026-12-05 19:39: \"можно каждый день и даже по два в день\"): until 31.12 a second long video (6–8 min, no Shorts) is made by a chained task from the main chat, taken from christmas_pool (mark \"made\"), published 21:30 Europe/Berlin. \"Christmas\" in every title.",
+  "WINTER HOLIDAYS (user decision 2026-12-05 19:45): on dates in winter_dated make THAT episode (same as christmas_dated); the holiday name (New Year's Day / MLK Day / Black History Month / Valentine's Day / Presidents' Day / Lunar New Year / Mardi Gras) must be in the title. Playlist «American Holidays in History»."
  ],
  "next": [
   {
@@ -362,6 +363,98 @@
    "slug": "henry2-dublin-christmas-1171",
    "title": "Christmas 1171: The King Who Feasted With Irish Kings in Dublin",
    "angle": "Henry II's Christmas court in a wicker palace."
+  }
+ ],
+ "winter_dated": [
+  {
+   "date": "2027-01-01",
+   "slug": "emancipation-new-year-1863",
+   "title": "New Year's Day 1863: The Day the Emancipation Proclamation Took Effect",
+   "angle": "Lincoln signs on 1 Jan 1863; \"Watch Night\" services; Meanwhile 1863 elsewhere."
+  },
+  {
+   "date": "2027-01-06",
+   "slug": "orthodox-christmas-napoleon-1812",
+   "title": "The Christmas Napoleon Lost: Russia, January 1812–13",
+   "angle": "Orthodox Christmas (7 Jan) 1812 Alexander I declares the invasion over; Grande Armée remnants."
+  },
+  {
+   "date": "2027-01-17",
+   "slug": "mlk-march-washington-1963",
+   "title": "Martin Luther King Jr. Day: The Road to \"I Have a Dream\" (1963)",
+   "angle": "Montgomery 1955 → Birmingham → March on Washington; US gov / LOC photos with no known restrictions only."
+  },
+  {
+   "date": "2027-01-18",
+   "slug": "mlk-montgomery-1955",
+   "title": "MLK Day Special: 381 Days — The Montgomery Bus Boycott",
+   "angle": "Rosa Parks, boycott 1955–56, Supreme Court ruling."
+  },
+  {
+   "date": "2027-01-30",
+   "slug": "tet-lunar-new-year-1968",
+   "title": "Lunar New Year 1968: The Tet Offensive Surprise",
+   "angle": "neutral, factual; US Army photos (PD)."
+  },
+  {
+   "date": "2027-02-01",
+   "slug": "robert-smalls-1862",
+   "title": "Black History Month: Robert Smalls Steals a Confederate Ship (1862)",
+   "angle": "escape with the Planter; later Congressman."
+  },
+  {
+   "date": "2027-02-04",
+   "slug": "tubman-combahee-1863",
+   "title": "Black History Month: Harriet Tubman's Combahee River Raid (1863)",
+   "angle": "first woman to lead an armed raid in the Civil War; ~700 freed."
+  },
+  {
+   "date": "2027-02-07",
+   "slug": "tuskegee-airmen",
+   "title": "Black History Month: The Tuskegee Airmen",
+   "angle": "Red Tails; US gov photos (PD)."
+  },
+  {
+   "date": "2027-02-09",
+   "slug": "mardi-gras-history",
+   "title": "Mardi Gras History: How New Orleans Got Its Carnival",
+   "angle": "1857 Krewe of Comus, 1872 Rex; PD photos/LOC."
+  },
+  {
+   "date": "2027-02-11",
+   "slug": "buffalo-soldiers",
+   "title": "Black History Month: The Buffalo Soldiers",
+   "angle": "10th Cavalry, frontier and San Juan Hill 1898."
+  },
+  {
+   "date": "2027-02-12",
+   "slug": "lincoln-birthday-gettysburg",
+   "title": "Lincoln's Birthday: 272 Words at Gettysburg (1863)",
+   "angle": "Meanwhile 1863 elsewhere."
+  },
+  {
+   "date": "2027-02-14",
+   "slug": "saint-valentine-history",
+   "title": "Valentine's Day History: Who Was the Real Saint Valentine?",
+   "angle": "Roman martyrs, Chaucer 1382 first link to love, paper valentines."
+  },
+  {
+   "date": "2027-02-15",
+   "slug": "presidents-day-washington-power",
+   "title": "Presidents' Day: The General Who Gave Up Power — George Washington",
+   "angle": "Newburgh 1783, resigning commission, two terms. Meanwhile: George III's reaction."
+  },
+  {
+   "date": "2027-02-18",
+   "slug": "douglass-frederick",
+   "title": "Black History Month: Frederick Douglass — From Slavery to the White House",
+   "angle": "escape 1838, Narrative 1845, meetings with Lincoln."
+  },
+  {
+   "date": "2027-02-22",
+   "slug": "washington-birthday-trenton-princeton",
+   "title": "Washington's Birthday: The Ten Crucial Days That Saved America",
+   "angle": "Trenton–Princeton (link to the Christmas episodes)."
   }
  ]
 }

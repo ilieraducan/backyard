@@ -1,4 +1,16 @@
 # Yesterday's Oddities — daily long video ("Full Film + Hidden Stories")
+
+> ❄️ **User decision 2026-12-05 — US winter holidays Jan–Feb 2027 (Yesterday's Oddities):** after Christmas/New Year (until 06.01) give priority to holiday stories from old newspapers (Chronicling America / LOC, PD):
+> - 1–6 Jan: strange New Year's resolutions, Polar Bear plunges (Coney Island 1903), Twelfth Night.
+> - January: winter oddities — Great Blizzard of 1888, ice palaces (St Paul Winter Carnival 1886), 1910s ski-jumping, frozen Niagara 1912; old winter films on archive.org.
+> - **Groundhog Day (2 Feb):** Short series 26 Jan–2 Feb — Punxsutawney 1887 origins, "groundhog picnics", groundhog meat recipes in 1900s papers; a long «Groundhog Day: the strangest weather prophets in old newspapers» on 01.02.
+> - **Super Bowl week (~8–14 Feb):** oddities of early football — 1905 deadly season & Roosevelt, the first Super Bowl 1967 (newspapers only, no NFL footage/logos).
+> - **Valentine's (1–14 Feb):** "vinegar valentines" (insulting Victorian cards, PD scans), strange love ads/lonely-hearts columns, 1900s proposal stunts; long video on 12–13 Feb.
+> - **Mardi Gras (9 Feb 2027):** Edison/LOC Mardi Gras films 1898–1900s, old parade photos.
+> - **Presidents' Day (15 Feb):** presidential pets & White House oddities (already a Short series — make a long compilation).
+> - Lunar New Year (6 Feb): Chinatown celebrations in 1900s papers, respectful tone.
+> Holiday words go into titles (e.g. «Valentine's Day 1905: …»).
+
 > 🆕 **User decision 2026-12-02 (competitor research — OVERRIDES the task prompt and older rules where they differ):**
 > - **Pick films by RECOGNIZABLE TITLE (search demand), not by age.** Data: A Christmas Carol (1910) 6,500 views, Frankenstein (1910) 442 — obscure films (A Trap for Santa Claus, The Night Before Christmas 1905) 12–68. Full-film channels (PizzaFlix 755k subs, Cult Cinema Classics "Alice in Wonderland 1915" 776k) win with famous titles.
 >   Priority = famous story/character/author (Dickens, Shelley, Stevenson, Baum, Carroll, Irving, Andersen, Grimm, Twain, Verne, Poe, Stowe, Robin Hood, Cinderella, Snow White, Peter Pan, Sherlock Holmes…) — US public domain, AND still passing the COPYRIGHT RULE (no Méliès/Keaton/Chaplin/Lloyd/McCay/Felix, no known Blu-ray restoration by the listed companies → web-search first). Title format: "<Famous title> (<year>) | <hook> | Full Film + Hidden Stories".
