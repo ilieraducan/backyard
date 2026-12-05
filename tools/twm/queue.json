@@ -3,7 +3,8 @@
   "One episode per day: 1 long + 3 Shorts. Follow tools/twm/README.md.",
   "Facts only from opened sources; MEANWHILE events must be verified for the same year.",
   "Images: public domain only. Never modern films/games.",
-  "CHRISTMAS (user decision 2026-12-05): on the dates in christmas_dated publish THAT episode instead of the next queue item; EVERY title (long and its 3 Shorts) must contain the word \"Christmas\". Playlist \"Christmas in History\"."
+  "CHRISTMAS (user decision 2026-12-05): on the dates in christmas_dated publish THAT episode instead of the next queue item; EVERY title (long and its 3 Shorts) must contain the word \"Christmas\". Playlist \"Christmas in History\".",
+  "SECOND CHRISTMAS VIDEO (user decision 2026-12-05 19:39: \"можно каждый день и даже по два в день\"): until 31.12 a second long video (6–8 min, no Shorts) is made by a chained task from the main chat, taken from christmas_pool (mark \"made\"), published 21:30 Europe/Berlin. \"Christmas\" in every title."
  ],
  "next": [
   {
@@ -157,10 +158,52 @@
  ],
  "christmas_dated": [
   {
+   "date": "2026-12-06",
+   "slug": "saint-nicholas",
+   "title": "The Real Saint Nicholas: How a 4th-Century Bishop Became Santa | Christmas History",
+   "angle": "St Nicholas Day; bishop of Myra, legends, relics taken to Bari 1087, Sinterklaas → Santa Claus."
+  },
+  {
+   "date": "2026-12-07",
+   "slug": "churchill-christmas-1941",
+   "title": "Christmas 1941: Churchill's Secret Christmas at the White House",
+   "angle": "weeks after Pearl Harbor; tree-lighting speech with FDR 24 Dec 1941."
+  },
+  {
+   "date": "2026-12-08",
+   "slug": "paris-christmas-1870",
+   "title": "Christmas in Besieged Paris, 1870: When the Zoo Animals Were on the Menu",
+   "angle": "Prussian siege, famous Christmas menu, elephants Castor and Pollux."
+  },
+  {
+   "date": "2026-12-09",
+   "slug": "christmas-banned-1647",
+   "title": "The Year Christmas Was Banned: Puritan England 1647 and Boston 1659",
+   "angle": "Parliament ban, Canterbury plum-pudding riots, Massachusetts fine of five shillings."
+  },
+  {
+   "date": "2026-12-10",
+   "slug": "napoleon-christmas-eve-1800",
+   "title": "Christmas Eve 1800: The Bomb That Almost Killed Napoleon",
+   "angle": "plot of the rue Saint-Nicaise on the way to Haydn's Creation."
+  },
+  {
+   "date": "2026-12-11",
+   "slug": "becket-christmas-1170",
+   "title": "Christmas 1170: The Angry Words That Killed Thomas Becket",
+   "angle": "Henry II's Christmas court, murder in Canterbury 29 Dec."
+  },
+  {
    "date": "2026-12-12",
    "slug": "columbus-christmas-1492",
    "title": "Christmas 1492: The Shipwreck That Built the First Spanish Fort in the Americas",
    "angle": "Santa María runs aground on Christmas Eve night off Haiti; La Navidad built from her timbers. Meanwhile: same year elsewhere."
+  },
+  {
+   "date": "2026-12-13",
+   "slug": "greccio-christmas-1223",
+   "title": "Christmas 1223: How St Francis Created the First Nativity Scene",
+   "angle": "Greccio, live animals; PD paintings (Giotto)."
   },
   {
    "date": "2026-12-14",
@@ -169,16 +212,34 @@
    "angle": "coronation by Pope Leo III in St Peter's. Meanwhile: Harun al-Rashid in Baghdad, Tang China."
   },
   {
+   "date": "2026-12-15",
+   "slug": "silent-night-1818",
+   "title": "Christmas Eve 1818: The Broken Organ Story Behind \"Silent Night\"",
+   "angle": "Oberndorf, Mohr & Gruber, guitar; truth vs legend."
+  },
+  {
    "date": "2026-12-16",
    "slug": "william-christmas-1066",
    "title": "Christmas Day 1066: William the Conqueror's Coronation in Flames",
    "angle": "Westminster Abbey, guards mistake cheers for revolt and set houses on fire (Orderic Vitalis, William of Poitiers)."
   },
   {
+   "date": "2026-12-17",
+   "slug": "south-pole-christmas-1911",
+   "title": "Christmas 1911: The Race to the South Pole",
+   "angle": "Amundsen at the Pole 14 Dec, Scott's men celebrating Christmas on the plateau."
+  },
+  {
    "date": "2026-12-18",
    "slug": "ghent-new-orleans",
    "title": "The Christmas Eve Peace Nobody Heard About: Treaty of Ghent & the Battle of New Orleans",
    "angle": "peace signed 24 Dec 1814, battle fought 8 Jan 1815 because news crossed the ocean too slowly."
+  },
+  {
+   "date": "2026-12-19",
+   "slug": "lewis-clark-christmas-1805",
+   "title": "Christmas 1805: Lewis and Clark's Rainy Christmas at the Pacific",
+   "angle": "Fort Clatsop, journals (PD)."
   },
   {
    "date": "2026-12-20",
@@ -217,10 +278,22 @@
    "angle": "first humans to orbit the Moon read Genesis on Christmas Eve; NASA images (PD)."
   },
   {
+   "date": "2026-12-26",
+   "slug": "hungnam-christmas-1950",
+   "title": "Christmas 1950: The Ship of Miracles at Hungnam",
+   "angle": "Meredith Victory carries ~14,000 refugees, arrives Christmas Day; US gov photos (PD)."
+  },
+  {
    "date": "2026-12-27",
    "slug": "valley-forge-christmas-1777",
    "title": "Christmas at Valley Forge: The Winter That Made an Army",
    "angle": "arrival 19 Dec 1777, hunger, Steuben drills; PD paintings."
+  },
+  {
+   "date": "2026-12-28",
+   "slug": "hong-kong-christmas-1941",
+   "title": "Black Christmas 1941: The Fall of Hong Kong",
+   "angle": "surrender on 25 Dec 1941 after 18 days."
   },
   {
    "date": "2026-12-29",
@@ -229,10 +302,66 @@
    "angle": "New Year's Eve storm attack, Montgomery killed, Benedict Arnold wounded."
   },
   {
+   "date": "2026-12-30",
+   "slug": "halley-christmas-1758",
+   "title": "Christmas 1758: The Comet That Proved Halley Right (and Newton, Born on Christmas)",
+   "angle": "Palitzsch sights the comet 25 Dec 1758; Newton born 25 Dec 1642 (Julian)."
+  },
+  {
    "date": "2026-12-31",
    "slug": "bodenplatte-1945",
    "title": "After Christmas 1944: The Luftwaffe's New Year's Day Gamble (Operation Bodenplatte)",
    "angle": "1 Jan 1945 mass strike on Allied airfields; many German planes downed by their own flak."
+  }
+ ],
+ "christmas_pool": [
+  {
+   "date": "",
+   "slug": "prince-albert-tree-1848",
+   "title": "How One Royal Picture Gave America the Christmas Tree (1848)",
+   "angle": "Illustrated London News engraving of Victoria & Albert's tree, Godey's 1850 copy."
+  },
+  {
+   "date": "",
+   "slug": "gemini-jingle-bells-1965",
+   "title": "Christmas in Space 1965: The Astronauts Who Played \"Jingle Bells\"",
+   "angle": "Gemini 6 prank 16 Dec 1965, harmonica & bells now in the Smithsonian; NASA PD."
+  },
+  {
+   "date": "",
+   "slug": "shackleton-christmas-1914",
+   "title": "Christmas 1914 in the Ice: Shackleton's Endurance",
+   "angle": "Christmas feast in the pack ice; Frank Hurley photos — check PD status before use."
+  },
+  {
+   "date": "",
+   "slug": "stones-river-christmas-1862",
+   "title": "The Christmas Week Battle of Stones River (1862)",
+   "angle": "31 Dec 1862 – 2 Jan 1863, the bands' battle of songs the night before."
+  },
+  {
+   "date": "",
+   "slug": "wake-island-christmas-1941",
+   "title": "Christmas 1941: The Last Stand on Wake Island",
+   "angle": "fell 23 Dec 1941."
+  },
+  {
+   "date": "",
+   "slug": "princeton-christmas-1777",
+   "title": "After Christmas 1776: Washington's Night March to Princeton",
+   "angle": "3 Jan 1777, ten crucial days."
+  },
+  {
+   "date": "",
+   "slug": "ceausescu-christmas-1989",
+   "title": "Christmas Day 1989: The Fall of Romania's Dictator",
+   "angle": "revolution, Christmas celebrated openly again; neutral, factual tone."
+  },
+  {
+   "date": "",
+   "slug": "henry2-dublin-christmas-1171",
+   "title": "Christmas 1171: The King Who Feasted With Irish Kings in Dublin",
+   "angle": "Henry II's Christmas court in a wicker palace."
   }
  ]
 }
