@@ -123,7 +123,14 @@
  ],
  "format_2026_12_02": "long 40-60 min Tue/Thu/Sat 19:00, 3 Shorts daily linked to long, Sunday 2-3h compilation; see README",
  "tts_month": {
-  "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked"
+  "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked; +0.5k chars (Short D, 2026-12-05 run)"
  },
- "notes_2026_12_03": "Novocherkassk/Chernobyl/Kyshtym skipped for now: not enough public-domain visuals for a 40-min film (only document text; Commons blocked from the sandbox). Shorts cannot be linked to the long ('Видео по теме') until the channel passes one-time verification in Studio; long link put into Shorts descriptions instead."
+ "notes_2026_12_03": "Novocherkassk/Chernobyl/Kyshtym skipped for now: not enough public-domain visuals for a 40-min film (only document text; Commons blocked from the sandbox). Shorts cannot be linked to the long ('Видео по теме') until the channel passes one-time verification in Studio; long link put into Shorts descriptions instead.",
+ "pending_upload": {
+  "what": "Short D Пеньковский «Мемуары шпиона написало ЦРУ» (44 c), spec shorts[3] in specs/penkovsky.json, file uploads-docs/sD.mp4",
+  "planned": "2026-12-06 21:00 Europe/Berlin (or next free Shorts slot)",
+  "title": "Рассекречено: мемуары шпиона Пеньковского написало ЦРУ #shorts",
+  "blocked": "2026-12-05: Studio 'Загрузка недоступна — можно через 24 часа' (daily upload limit; channel not verified)"
+ },
+ "notes_2026_12_05": "Sunday compilation not built: only the Penkovsky long render survives (uploads-docs parts); earlier longs are 6-9 min and their renders were not kept. Keep long renders on uploads-docs (add commits, don't force-replace) so Sunday compilations can be cut without new TTS."
 }
