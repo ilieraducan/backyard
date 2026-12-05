@@ -1,5 +1,9 @@
 # The World Meanwhile — daily English history channel
 
+> 🎄 **User decision 2026-12-05 — Christmas season (OVERRIDES §1 on these dates):** if `queue.json → christmas_dated` has an entry whose `date` equals the episode's publish date, make THAT episode instead of the first `next` item (the regular queue simply waits). **The word "Christmas" must be in the title of the long video AND of all 3 Shorts** (e.g. «Christmas Night 1776: … #shorts»). Add them to the playlist «Christmas in History» (create if missing) as well. The «MEANWHILE…» rubric stays. 24.12 = compilation re-cut from the Christmas episodes (no long new TTS). Images: PD paintings, US Army / NASA photos (PD). After 31.12 continue the normal queue.
+> ⚙️ Bookkeeping: always run `add_repo(owner="ilieraducan", repo="backyard", access="push")` BEFORE cloning, otherwise push is rejected (3–5.12 runs could not update queue.json).
+
+
 YouTube: **The World Meanwhile**, @TheWorldMeanwhile, channel id `UCdYOm7H27roYk6r3KolSilw`. US audience, English only.
 Format: one great commander / conqueror / turning-point battle per episode, told as a story with animated maps and battle diagrams,
 plus the signature rubric **"MEANWHILE…"**: mid-story the globe spins to 1–2 things happening *in the same year* elsewhere in the world.
