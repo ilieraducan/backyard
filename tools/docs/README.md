@@ -1,4 +1,13 @@
 # «Архивные досье» — daily Russian documentary (YouTube channel UC_rG3G6Jhh6HGsUBj7TRSSA, @RassekrechenoeDelo)
+> 🆕🆕 **User decision 2026-12-05 (after analytics: Shorts ~1,000–1,450 views each, long videos 56 impressions / 0–9 views; OVERRIDES the blocks below where they differ):**
+> Diagnosis: no clickable path from Shorts to long videos («Видео по теме» is empty — it needs one-time phone verification of the channel, the user will do it himself), Shorts tell the WHOLE story so nobody needs the long one, and long videos get almost no impressions. Long-video retention is fine (avg 4:48 of 8:50) — the content is OK, the funnel is broken. Shorts audience: 41 % Germany, 17 % Ukraine, 11 % Russia, men 65+.
+> 1. **Shorts = trailers, not summaries.** Hook in the first 2 s → 2–3 escalating facts → STOP before the outcome/answer. Last spoken line and on-screen text: «Чем всё закончилось — в полном деле. Ссылка — под видео» (or «…в полном выпуске на канале»). Never reveal the ending in a Short. Title of every Short starts with the case name so it is searchable, e.g. «ДЕЛО ПЕНЬКОВСКОГО: …#shorts».
+> 2. **Order:** a case's Shorts are scheduled only AFTER its long video is public (long 19:00 → Shorts from 21:00 the same day and the next 2 days). On days without a new long video the Shorts tease the LATEST long case (new trailer angles), not a new story.
+> 3. **Link every Short:** in Studio open the Short → «Видео по теме» → pick its long video. If YouTube shows «Пройдите разовую проверку» — press «Отмена», do NOT try to verify, and say once in the report «канал ещё не подтверждён — связка Shorts не работает». Always also: description first line «Полное дело: «<название длинного видео>» — на канале» and a pinned comment «Полное дело (≈N мин): <youtu.be link>».
+> 4. **Playlists:** every long video → «Рассекреченные дела — полные истории»; every Short → the playlist of its case topic or «Рассекреченные дела — полные истории» as well (create if missing). Sunday compilations → «Секретные дела — для сна».
+> 5. **End screens on every long video** (Studio → Редактор → Конечная заставка): «Подписаться» + «Лучшее для зрителя» (or the previous long case), last 20 s.
+> 6. **One-time catch-up (next run after 2026-12-05):** for all existing videos — add the playlists (4), end screens (5), and try the «Видео по теме» link (3) on all Shorts; record in queue.json → "fixes_2026_12_05": "done".
+
 > 🆕 **User decision 2026-12-02 (after competitor research — OVERRIDES everything below and the task prompt):**
 > Long videos of 6–10 min get 0–4 views; Shorts get 200–1,200. Russian niche hits are 40 min – 2 h (АБАДДОН, ХРОНИКА АРХИВА, Утерянные страницы СССР), compilations 2–9 h.
 > **New schedule (Europe/Berlin):**
