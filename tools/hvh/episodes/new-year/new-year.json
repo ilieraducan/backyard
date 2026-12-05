@@ -1,0 +1,325 @@
+{
+ "out": "/home/claude/hvh/out/newyear_long.mp4",
+ "workdir": "/home/claude/hvh/work_ny",
+ "title": "NEW YEAR'S EVE",
+ "subtitle": "Strange true stories from old newspapers",
+ "title_bg": "/home/claude/ny/img/loc_2003689456.jpg",
+ "title_after": 1,
+ "intro_chapter": "Strange New Year stories",
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-762933-largo.mp3",
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-659763-memories-of-christmas.mp3"
+ ],
+ "endcard": "SUBSCRIBE · YESTERDAY'S ODDITIES",
+ "segments": [
+  {
+   "text": "On New Year's Eve, nineteen oh seven, six men hauled a seven-hundred-pound ball of iron and wood up a flagpole above New York. Why? Because the city had stopped the fireworks. That was the first Times Square ball drop. And it is only one of the strange New Year stories hiding in old newspapers. Tonight: a kaiser who could not count to one hundred, a city where women waited at home for strangers to call, and the year Times Square went silent.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_ny_ball.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_ny_puck.mp4",
+     "ss": 0
+    }
+   ],
+   "quote": "NEW YEAR'S EVE — FROM THE OLD NEWSPAPERS"
+  },
+  {
+   "chapter": "Fireworks on the roof",
+   "text": "It starts in nineteen oh four. The New York Times had just moved into a brand-new skyscraper on Forty-second Street. To show it off, the paper's owner, Adolph Ochs, put on a midnight fireworks show from the roof. About two hundred thousand people came to watch. The square was even renamed after the newspaper: Times Square.",
+   "shots": [
+    {
+     "img": "/home/claude/ny/img/loc_2017649871.jpg",
+     "box": [
+      0,
+      0,
+      960,
+      998
+     ]
+    },
+    {
+     "img": "/home/claude/ny/img/loc_2016800541.jpg"
+    }
+   ],
+   "quote": "1904: FIREWORKS FOR 200,000 PEOPLE"
+  },
+  {
+   "chapter": "Then came the ball",
+   "text": "After a few years, the city banned launching fireworks over the crowd. Ochs wanted something just as spectacular. His chief electrician, Walter Palmer, had an idea: a time ball, like the one on the Western Union building downtown. A Ukrainian-born metalworker named Jacob Starr built it. Iron and wood, five feet wide, seven hundred pounds, with one hundred light bulbs. On December thirty-first, nineteen oh seven, it began to drop ten seconds before midnight.",
+   "shots": [
+    {
+     "img": "/home/claude/ny/img/loc_2003689456.jpg"
+    },
+    {
+     "img": "/home/claude/ny/img/loc_2017656297.jpg",
+     "box": [
+      0,
+      0,
+      960,
+      1021
+     ]
+    }
+   ],
+   "quote": "1907: 700 POUNDS · 100 BULBS · 10 SECONDS"
+  },
+  {
+   "chapter": "A signal from Washington",
+   "text": "Midnight itself was serious business. The next morning, The Sun reported that the United States Naval Observatory had sent a telegraph time signal across the country to announce the new year. Five minutes before midnight, all other business was cleared off the wires, and the signal ended exactly at twelve. Then the same was done for each time zone, one by one, heading west.",
+   "shots": [
+    {
+     "img": "/home/claude/ny/img/sun1908_signal.jpg",
+     "box": [
+      0,
+      468,
+      864,
+      1755
+     ]
+    },
+    {
+     "img": "/home/claude/ny/img/sun1908_signal.jpg"
+    }
+   ],
+   "quote": "THE SUN · JANUARY 1, 1908"
+  },
+  {
+   "chapter": "The year Times Square went silent",
+   "text": "The ball has dropped almost every year since. Almost. During the Second World War, lights in New York were dimmed, and for the New Years of nineteen forty-three and nineteen forty-four, there was no ball at all. Instead, the crowd stood for a minute of silence just before midnight. Then church bells rang out, played from loudspeakers on sound trucks.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv_ny_ball.mp4",
+     "ss": 3
+    },
+    {
+     "img": "/home/claude/ny/img/loc_2016800541.jpg"
+    }
+   ],
+   "quote": "1942–1943: NO BALL — A MINUTE OF SILENCE"
+  },
+  {
+   "chapter": "1900 or 1901?",
+   "text": "Now let's go back further, to the biggest New Year argument of all. When does a new century begin? In eighteen ninety-nine, newspapers fought about it for months. Was it January first, nineteen hundred? Or nineteen oh one? This Montana paper, in December eighteen ninety-nine, took the careful view, and even worked out that the twentieth century would contain exactly thirty-six thousand, five hundred and twenty-five days, with its middle day on January first, nineteen fifty-one.",
+   "shots": [
+    {
+     "img": "/home/claude/ny/img/loc_2011661369.jpg"
+    },
+    {
+     "img": "/home/claude/ny/img/butte1899.jpg",
+     "box": [
+      0,
+      0,
+      1700,
+      884
+     ]
+    },
+    {
+     "img": "/home/claude/ny/img/butte1899.jpg",
+     "box": [
+      340,
+      265,
+      1700,
+      1657
+     ]
+    }
+   ],
+   "quote": "1899: THE GREAT CENTURY ARGUMENT"
+  },
+  {
+   "chapter": "The kaiser who couldn't count",
+   "text": "Germany chose the other side. Kaiser Wilhelm's imperial council officially decreed that the new century began on January first, nineteen hundred. American papers loved it. One answered: now let it decree that black is white. Another joked that the kaiser was the only prominent man who could not count to a hundred. In the end, most Americans waited, and threw their big new-century celebrations a year later, on January first, nineteen oh one.",
+   "shots": [
+    {
+     "img": "/home/claude/ny/img/loc_2012647453.jpg"
+    },
+    {
+     "img": "/home/claude/ny/img/butte1899.jpg",
+     "box": [
+      340,
+      265,
+      1700,
+      1657
+     ]
+    }
+   ],
+   "quote": "GERMANY: 1900 · AMERICA: 1901"
+  },
+  {
+   "chapter": "Ladies at home, gentlemen on the run",
+   "text": "And here is a New Year custom you have probably never heard of. In old New York, New Year's Day belonged to calling. It was an old Dutch tradition. The women stayed home and laid out food and punch, and the men raced across the city, visiting as many houses as they could in one day. In some towns, single women even put notices in the newspapers inviting gentlemen to call. One etiquette manual insisted that no intoxicating drinks should be served. The custom faded at the end of the century, and the party moved to the night before: New Year's Eve.",
+   "shots": [
+    {
+     "img": "/home/claude/ny/img/loc_2017647813.jpg",
+     "box": [
+      0,
+      0,
+      960,
+      997
+     ]
+    },
+    {
+     "img": "/home/claude/ny/img/loc_2011647381.jpg"
+    }
+   ],
+   "quote": "OLD NEW YORK: NEW YEAR'S DAY WAS FOR CALLING"
+  },
+  {
+   "chapter": "Our take",
+   "text": "So what did we learn? The ball drop was born because fireworks were banned. A whole empire decided the century started a year early. And before New Year's Eve parties, New Yorkers spent New Year's Day knocking on doors. Our take: every tradition we have was once a strange new idea. Which year should we open next? Name a year in the comments, and we'll dig up its strangest stories. Happy New Year from Yesterday's Oddities.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv_ny_puck.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 6
+    }
+   ],
+   "quote": "NAME A YEAR — WE'LL OPEN ITS NEWSPAPERS"
+  }
+ ],
+ "shorts": [
+  {
+   "out": "/home/claude/hvh/out/ny_short_ball.mp4",
+   "hook": "THE BALL DROP EXISTS BECAUSE OF A BAN",
+   "segments": [
+    {
+     "text": "In nineteen oh four, the New York Times celebrated New Year's Eve with fireworks from its new skyscraper.",
+     "shots": [
+      {
+       "img": "/home/claude/ny/img/loc_2016800541.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Then the city banned fireworks over the crowd. So the paper's electrician suggested something else: a time ball.",
+     "shots": [
+      {
+       "img": "/home/claude/ny/img/loc_2017649871.jpg",
+       "box": [
+        0,
+        0,
+        960,
+        998
+       ]
+      }
+     ]
+    },
+    {
+     "text": "December thirty-first, nineteen oh seven. Seven hundred pounds of iron and wood, one hundred bulbs, dropping ten seconds before midnight.",
+     "shots": [
+      {
+       "img": "/home/claude/ny/img/loc_2003689456.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: the most famous countdown on Earth began as a plan B. Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_ny_ball.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/hvh/out/ny_short_kaiser.mp4",
+   "hook": "THE KAISER COULDN'T COUNT TO 100",
+   "segments": [
+    {
+     "text": "Eighteen ninety-nine. The world argues: does the new century begin in nineteen hundred, or nineteen oh one?",
+     "shots": [
+      {
+       "img": "/home/claude/ny/img/loc_2011661369.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Germany's kaiser settled it by decree: nineteen hundred.",
+     "shots": [
+      {
+       "img": "/home/claude/ny/img/loc_2012647453.jpg"
+      }
+     ]
+    },
+    {
+     "text": "American papers mocked him as the only famous man who could not count to a hundred, and celebrated a year later.",
+     "shots": [
+      {
+       "img": "/home/claude/ny/img/butte1899.jpg",
+       "box": [
+        340,
+        265,
+        1700,
+        1657
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Our take: you can decree a lot of things, but not arithmetic. Who was right? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_ny_puck.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/hvh/out/ny_short_silent.mp4",
+   "hook": "THE YEAR TIMES SQUARE WENT SILENT",
+   "segments": [
+    {
+     "text": "Since nineteen oh seven, a ball has dropped over Times Square on New Year's Eve. Almost every year.",
+     "shots": [
+      {
+       "img": "/home/claude/ny/img/loc_2003689456.jpg"
+      }
+     ]
+    },
+    {
+     "text": "During the Second World War, New York dimmed its lights. For nineteen forty-three and forty-four, there was no ball.",
+     "shots": [
+      {
+       "img": "/home/claude/ny/img/loc_2016800541.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Instead, the crowd stood for a minute of silence before midnight. Then church bells rang from loudspeakers on sound trucks.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_ny_ball.mp4",
+       "ss": 2
+      }
+     ]
+    },
+    {
+     "text": "Our take: the quietest New Year was maybe the most moving. Would you have been there? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_ny_puck.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

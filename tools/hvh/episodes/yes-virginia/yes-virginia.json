@@ -1,0 +1,340 @@
+{
+ "out": "/home/claude/hvh/out/yesvirginia_long.mp4",
+ "workdir": "/home/claude/hvh/work_yv",
+ "title": "YES, VIRGINIA",
+ "subtitle": "The legend vs the real newspaper · 1897",
+ "title_bg": "/home/claude/yv/img/sun6_head.jpg",
+ "title_after": 1,
+ "intro_chapter": "The legend vs the newspaper",
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-659763-memories-of-christmas.mp3",
+  "/home/claude/long/music/loc-jukebox-655458-andante-cantabile.mp3",
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3"
+ ],
+ "endcard": "SUBSCRIBE · YESTERDAY'S ODDITIES",
+ "segments": [
+  {
+   "text": "It is the most reprinted newspaper editorial in history. Yes, Virginia, there is a Santa Claus. Most people imagine it like a Christmas movie: a little girl writes at Christmas, the newspaper answers on the front page, and a famous editor signs it. None of that is true. It was September. It was buried under an article about bicycles. And the man who wrote it stayed anonymous until he died. Tonight, we open the real newspaper from eighteen ninety-seven.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_yv_puck.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_yv_ed.mp4",
+     "ss": 0
+    }
+   ],
+   "quote": "THE LEGEND vs THE NEWSPAPER OF 1897"
+  },
+  {
+   "chapter": "The letter",
+   "text": "Virginia Oh-Hanlon was eight years old, and lived at one hundred fifteen West Ninety-fifth Street, in New York. Her friends told her there was no Santa Claus. Her father, a doctor named Philip Oh-Hanlon, gave her a famous piece of advice: if you see it in The Sun, it's so. He also warned her the paper would probably be too busy to answer. So she wrote: Dear Editor, I am eight years old. Some of my little friends say there is no Santa Claus. Please tell me the truth. Is there a Santa Claus?",
+   "shots": [
+    {
+     "img": "/home/claude/yv/img/loc_2016794177.jpg"
+    },
+    {
+     "img": "/home/claude/yv/img/sun6_ed.jpg",
+     "box": [
+      0,
+      90,
+      980,
+      620
+     ]
+    }
+   ],
+   "quote": "REALITY: VIRGINIA, AGE 8, 115 WEST 95TH STREET",
+   "cap": "Virginia O'Hanlon was eight years old, and lived at one hundred fifteen West Ninety-fifth Street, in New York. Her friends told her there was no Santa Claus. Her father, a doctor named Philip O'Hanlon, gave her a famous piece of advice: if you see it in The Sun, it's so. He also warned her the paper would probably be too busy to answer. So she wrote: Dear Editor, I am eight years old. Some of my little friends say there is no Santa Claus. Please tell me the truth. Is there a Santa Claus?"
+  },
+  {
+   "chapter": "Myth one: a Christmas answer",
+   "text": "Here is the first surprise. The answer was not printed at Christmas. It appeared on Tuesday, September twenty-first, eighteen ninety-seven, three months before the holiday.",
+   "shots": [
+    {
+     "img": "/home/claude/yv/img/sun1.jpg",
+     "box": [
+      0,
+      0,
+      2592,
+      700
+     ]
+    },
+    {
+     "img": "/home/claude/yv/img/sun1.jpg"
+    }
+   ],
+   "quote": "MYTH: PRINTED AT CHRISTMAS · REALITY: SEPTEMBER 21, 1897"
+  },
+  {
+   "chapter": "Myth two: the front page",
+   "text": "And it was not on the front page. It ran on the editorial page, in the third and last column, below short items about a Connecticut election law, British ships in American waters, and a new chainless bicycle. Its headline was simple: Is there a Santa Claus?",
+   "shots": [
+    {
+     "img": "/home/claude/yv/img/sun6.jpg"
+    },
+    {
+     "img": "/home/claude/yv/img/sun6_head.jpg"
+    }
+   ],
+   "quote": "MYTH: FRONT PAGE · REALITY: BELOW A BICYCLE STORY"
+  },
+  {
+   "chapter": "The answer",
+   "text": "But the words were extraordinary. Virginia, your little friends are wrong. They have been affected by the skepticism of a skeptical age. Yes, Virginia, there is a Santa Claus. He exists as certainly as love and generosity and devotion exist. Nobody sees Santa Claus, but that is no sign that there is no Santa Claus. The most real things in the world are those that neither children nor men can see.",
+   "shots": [
+    {
+     "img": "/home/claude/yv/img/sun6_ed.jpg",
+     "box": [
+      0,
+      560,
+      980,
+      1180
+     ]
+    },
+    {
+     "img": "/home/claude/yv/img/sun6_ed.jpg",
+     "box": [
+      0,
+      1150,
+      980,
+      1730
+     ]
+    },
+    {
+     "img": "/home/claude/yv/img/sun6_ed.jpg",
+     "box": [
+      0,
+      1700,
+      980,
+      2400
+     ]
+    }
+   ],
+   "quote": "THE SUN · SEPTEMBER 21, 1897"
+  },
+  {
+   "chapter": "Myth three: the famous editor",
+   "text": "Who wrote it? The editorial was unsigned. When it was reprinted that December, it was even credited to the paper's famous editor, Charles Dana. Wrong man. The real author was Francis Pharcellus Church, a veteran newspaperman who had co-founded the Army and Navy Journal during the Civil War. His name was only revealed after his death, in nineteen oh six.",
+   "shots": [
+    {
+     "img": "/home/claude/yv/img/sun6_ed.jpg",
+     "box": [
+      0,
+      2350,
+      980,
+      2850
+     ]
+    },
+    {
+     "img": "/home/claude/yv/img/ca1917.jpg"
+    }
+   ],
+   "quote": "MYTH: SIGNED BY A FAMOUS EDITOR · REALITY: ANONYMOUS — FRANCIS P. CHURCH"
+  },
+  {
+   "chapter": "How it went viral",
+   "text": "At first, The Sun did not even repeat it. It waited five years, until readers kept asking, and reprinted it in nineteen oh two. Other papers began copying it every December. Here it is in nineteen seventeen, and again on a front page on Christmas Eve, nineteen nineteen. From nineteen twenty-four, The Sun reprinted it every Christmas, until the paper itself closed in nineteen fifty.",
+   "shots": [
+    {
+     "img": "/home/claude/yv/img/ca1917.jpg"
+    },
+    {
+     "img": "/home/claude/yv/img/ca1919.jpg"
+    },
+    {
+     "img": "/home/claude/yv/img/loc_2006676061.jpg"
+    }
+   ],
+   "quote": "REALITY: REPRINTED EVERY CHRISTMAS UNTIL 1950"
+  },
+  {
+   "chapter": "What happened to Virginia",
+   "text": "And Virginia? She grew up to be a teacher in New York. All her life, strangers kept writing to her about that letter, and she often answered with a copy of the editorial. She died in nineteen seventy-one. Her handwritten letter survived in the family. In nineteen ninety-eight, an appraiser on Antiques Roadshow authenticated it, and the show later valued it at about fifty thousand dollars.",
+   "shots": [
+    {
+     "img": "/home/claude/yv/img/loc_2012648684.jpg"
+    },
+    {
+     "img": "/home/claude/yv/img/loc_2012647645.jpg"
+    }
+   ],
+   "quote": "REALITY: THE LETTER WAS VALUED AT ABOUT $50,000"
+  },
+  {
+   "chapter": "Our verdict",
+   "text": "So, is the legend true? Our take: the girl, the letter and the words are real. The Christmas timing, the front page and the famous editor are not. The most famous Christmas message in American history was printed in September, below a bicycle story, by a man nobody knew. Did you believe in Santa Claus when you were eight? Tell us in the comments.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv_yv_ed.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 6
+    }
+   ],
+   "quote": "OUR TAKE: THE WORDS ARE REAL — THE LEGEND AROUND THEM ISN'T"
+  }
+ ],
+ "shorts": [
+  {
+   "out": "/home/claude/hvh/out/yv_short_september.mp4",
+   "hook": "YES VIRGINIA WAS PRINTED IN SEPTEMBER",
+   "segments": [
+    {
+     "text": "Yes, Virginia, there is a Santa Claus. Everyone thinks it was a Christmas answer.",
+     "shots": [
+      {
+       "img": "/home/claude/yv/img/sun6_ed.jpg",
+       "box": [
+        0,
+        1150,
+        980,
+        1730
+       ]
+      }
+     ]
+    },
+    {
+     "text": "It was printed on September twenty-first, eighteen ninety-seven. Three months before Christmas.",
+     "shots": [
+      {
+       "img": "/home/claude/yv/img/sun1.jpg",
+       "box": [
+        0,
+        0,
+        2592,
+        700
+       ]
+      }
+     ]
+    },
+    {
+     "text": "And it was not on the front page. It ran in the last column of the editorial page, below a story about a chainless bicycle.",
+     "shots": [
+      {
+       "img": "/home/claude/yv/img/sun6_head.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: the most famous Christmas message almost got lost. Did you know? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_yv_ed.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/hvh/out/yv_short_author.mp4",
+   "hook": "NOBODY KNEW WHO WROTE IT",
+   "segments": [
+    {
+     "text": "The answer to Virginia had no signature. Some papers even credited the wrong man, the famous editor Charles Dana.",
+     "shots": [
+      {
+       "img": "/home/claude/yv/img/sun6_ed.jpg",
+       "box": [
+        0,
+        560,
+        980,
+        1180
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The real author was Francis Pharcellus Church, a quiet veteran newspaperman.",
+     "shots": [
+      {
+       "img": "/home/claude/yv/img/ca1917.jpg"
+      }
+     ]
+    },
+    {
+     "text": "His name only came out after he died, in nineteen oh six.",
+     "shots": [
+      {
+       "img": "/home/claude/yv/img/sun6_ed.jpg",
+       "box": [
+        0,
+        2350,
+        980,
+        2850
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Our take: the best Christmas words ever printed came from nobody you'd know. Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_yv_puck.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/hvh/out/yv_short_letter.mp4",
+   "hook": "HER LETTER IS WORTH $50,000",
+   "segments": [
+    {
+     "text": "In eighteen ninety-seven, eight-year-old Virginia Oh-Hanlon asked a newspaper: is there a Santa Claus?",
+     "shots": [
+      {
+       "img": "/home/claude/yv/img/sun6_ed.jpg",
+       "box": [
+        0,
+        90,
+        980,
+        620
+       ]
+      }
+     ],
+     "cap": "In eighteen ninety-seven, eight-year-old Virginia O'Hanlon asked a newspaper: is there a Santa Claus?"
+    },
+    {
+     "text": "Her father had told her: if you see it in The Sun, it's so.",
+     "shots": [
+      {
+       "img": "/home/claude/yv/img/loc_2016794177.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Her handwritten letter stayed in the family. Antiques Roadshow authenticated it, and later valued it at about fifty thousand dollars.",
+     "shots": [
+      {
+       "img": "/home/claude/yv/img/loc_2012648684.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: the most valuable letter to Santa never reached the North Pole. Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_yv_ed.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

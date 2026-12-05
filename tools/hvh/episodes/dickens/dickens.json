@@ -1,0 +1,340 @@
+{
+ "out": "/home/claude/hvh/out/dickens_long.mp4",
+ "workdir": "/home/claude/hvh/work_dk",
+ "title": "A CHRISTMAS CAROL",
+ "subtitle": "The movie vs what really happened · 1843",
+ "title_bg": "/home/claude/dk/img/cc_90.jpg",
+ "title_after": 1,
+ "intro_chapter": "The movie vs the first edition",
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-655458-andante-cantabile.mp3",
+  "/home/claude/long/music/loc-jukebox-659763-memories-of-christmas.mp3",
+  "/home/claude/long/music/loc-jukebox-762933-largo.mp3"
+ ],
+ "endcard": "SUBSCRIBE · YESTERDAY'S ODDITIES",
+ "segments": [
+  {
+   "text": "In the movie The Man Who Invented Christmas, Charles Dickens writes A Christmas Carol in six weeks, broke, desperate, and haunted by Scrooge himself. The six weeks are true. But the real story has a twist the movie barely touches. The most famous Christmas book in history sold out in days, and barely made its author any money. Then pirates copied it, and that cost him even more. So tonight, we press pause on the movie, and open the original edition of eighteen forty-three.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_dk_plate.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_dk_title.mp4",
+     "ss": 0
+    }
+   ],
+   "quote": "THE MOVIE vs THE FIRST EDITION OF 1843"
+  },
+  {
+   "chapter": "Broke in 1843",
+   "text": "The movie opens with Dickens short of money, and that part is true. In eighteen forty-three, his new novel, Martin Chuzzlewit, was selling about twenty thousand copies a month. That sounds like a lot, but his earlier hit had sold as many as one hundred thousand. His publishers were unhappy, his house was expensive, and his wife was expecting their fifth child.",
+   "shots": [
+    {
+     "img": "/home/claude/dk/img/loc_97506807.jpg"
+    },
+    {
+     "img": "/home/claude/dk/img/cc_0.jpg"
+    }
+   ],
+   "quote": "MOVIE: DICKENS IS BROKE · REALITY: TRUE"
+  },
+  {
+   "chapter": "A pamphlet that became a ghost story",
+   "text": "What the movie mostly skips is why he wrote it. In February eighteen forty-three, a government report described children working in mines and factories. Dickens was furious. He visited a ragged school for poor children in London, and planned an angry pamphlet. Then, after a speech in Manchester in October, he changed his mind. A Christmas story, he decided, would hit harder than any pamphlet.",
+   "shots": [
+    {
+     "img": "/home/claude/dk/img/iln48_11.jpg",
+     "box": [
+      85,
+      1510,
+      2050,
+      2778
+     ]
+    },
+    {
+     "img": "/home/claude/dk/img/iln48_7.jpg",
+     "box": [
+      84,
+      1510,
+      2027,
+      2778
+     ]
+    }
+   ],
+   "quote": "REALITY: IT STARTED AS A PROTEST"
+  },
+  {
+   "chapter": "Six weeks, fifteen miles a night",
+   "text": "He began in October, and finished in early December. About six weeks, just like in the movie. And he worked it out on long night walks through London, fifteen or twenty miles at a time, while the city slept. His preface is signed simply: December, eighteen forty-three.",
+   "shots": [
+    {
+     "img": "/home/claude/dk/img/iln48_7.jpg",
+     "box": [
+      84,
+      151,
+      2027,
+      1419
+     ]
+    },
+    {
+     "img": "/home/claude/dk/img/cc_7.jpg"
+    }
+   ],
+   "quote": "MOVIE: SIX WEEKS · REALITY: TRUE"
+  },
+  {
+   "chapter": "Myth one: the real Scrooge",
+   "text": "Now a famous legend. Dickens, it is said, saw a gravestone in Edinburgh for one Ebenezer Scroggie, a meal man, meaning a grain dealer, and misread it as mean man. It is a great story. But researchers have found no Ebenezer Scroggie in the city directories of the time, no burial record, and no stone. One writer even called it a probable hoax. The movie, by the way, invents its own origin: a lonely rich man's funeral.",
+   "shots": [
+    {
+     "img": "/home/claude/dk/img/cc_11.jpg"
+    },
+    {
+     "img": "/home/claude/dk/img/cc_35.jpg"
+    }
+   ],
+   "quote": "MYTH: SCROOGE WAS A REAL GRAVESTONE · REALITY: NO EVIDENCE"
+  },
+  {
+   "chapter": "Myth two: the ghosts in the study",
+   "text": "In the movie, Scrooge appears in the room and argues with Dickens, and a young Irish maid helps him find the ending. That is movie magic. The film's makers say the characters are drawn from real people around Dickens, but the scenes are invented. And when the movie sends an adult Dickens back to the blacking factory where he worked as a boy, that is impossible: the building had already been torn down in the early eighteen-thirties.",
+   "shots": [
+    {
+     "img": "/home/claude/dk/img/cc_90.jpg"
+    },
+    {
+     "img": "/home/claude/dk/img/cc_164.jpg"
+    }
+   ],
+   "quote": "MOVIE: SCROOGE IN THE STUDY · REALITY: INVENTED"
+  },
+  {
+   "chapter": "He paid for it himself",
+   "text": "Here the movie is right again. His publishers would not take the risk, so Dickens paid for the printing himself. And he did not do it cheaply. He wanted a beautiful little book: a red cloth cover, gilt edges, and eight illustrations by John Leech, four of them coloured by hand. The price was five shillings.",
+   "shots": [
+    {
+     "img": "/home/claude/dk/img/cc_4.jpg"
+    },
+    {
+     "img": "/home/claude/dk/img/cc_3.jpg"
+    }
+   ],
+   "quote": "REALITY: DICKENS SELF-FUNDED A LUXURY BOOK"
+  },
+  {
+   "chapter": "Sold out, and still a flop",
+   "text": "A Christmas Carol came out on December nineteenth, eighteen forty-three. All six thousand copies were gone by Christmas Eve. Dickens expected to earn about a thousand pounds. Because the book was so expensive to make, the first edition brought him only about two hundred and thirty.",
+   "shots": [
+    {
+     "img": "/home/claude/dk/img/cc_0.jpg"
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv_dk_title.mp4",
+     "ss": 3
+    }
+   ],
+   "quote": "REALITY: SOLD OUT IN 5 DAYS · PROFIT ABOUT £230"
+  },
+  {
+   "chapter": "The pirates",
+   "text": "Then came the pirates. In January eighteen forty-four, a cheap magazine printed a shortened copy of the story for just two pennies. Dickens sued, and he won. But the pirates declared bankruptcy, and Dickens was left to pay about seven hundred pounds in legal costs. More than his book had earned him.",
+   "shots": [
+    {
+     "img": "/home/claude/dk/img/cc_35.jpg"
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 4
+    }
+   ],
+   "quote": "REALITY: HE WON THE CASE AND LOST £700"
+  },
+  {
+   "chapter": "Did he really invent Christmas?",
+   "text": "So, did Dickens invent Christmas? No. Christmas was centuries old. But his little book helped spread the phrase Merry Christmas, and Bah, humbug. It helped make Christmas a time for family dinners, games, and generosity, and it is often credited with putting turkey on the British Christmas table. And the Christmas tree? Not Dickens. Five years later, this picture of the royal family's tree in the Illustrated London News helped make that fashionable.",
+   "shots": [
+    {
+     "img": "/home/claude/dk/img/iln48_3.jpg",
+     "box": [
+      84,
+      151,
+      2023,
+      1419
+     ]
+    },
+    {
+     "img": "/home/claude/dk/img/iln48_8.jpg"
+    },
+    {
+     "img": "/home/claude/dk/img/iln48_3.jpg",
+     "box": [
+      84,
+      1510,
+      2023,
+      2778
+     ]
+    }
+   ],
+   "quote": "REALITY: HE DIDN'T INVENT IT — HE REINVENTED IT"
+  },
+  {
+   "chapter": "The last reading",
+   "text": "For the rest of his life, Dickens read the story aloud to packed halls, starting at Birmingham Town Hall at Christmas eighteen fifty-three. He performed it one hundred and twenty-seven times. The last time was in eighteen seventy, the year he died.",
+   "shots": [
+    {
+     "img": "/home/claude/dk/img/loc_2002713195.jpg"
+    },
+    {
+     "img": "/home/claude/dk/img/loc_97506807.jpg"
+    }
+   ],
+   "quote": "REALITY: 127 READINGS · THE LAST IN 1870"
+  },
+  {
+   "chapter": "Our verdict",
+   "text": "So, how true is The Man Who Invented Christmas? Our take: the money panic, the six weeks and the self-publishing are real. Scrooge in the study, the helpful maid and the factory visit are movie magic. And the real ending is stranger than the film's: a book that sold out in five days, made almost nothing, and then cost its author a fortune in court. Which Christmas movie should we fact-check next? Tell us in the comments.",
+   "shots": [
+    {
+     "clip": "/home/claude/hvh/clips/tv_dk_plate.mp4",
+     "ss": 4
+    },
+    {
+     "clip": "/home/claude/hvh/clips/tv.mp4",
+     "ss": 6
+    }
+   ],
+   "quote": "OUR TAKE: THE STRUGGLE IS REAL — THE GHOSTS ARE NOT"
+  }
+ ],
+ "shorts": [
+  {
+   "out": "/home/claude/hvh/out/dk_short_flop.mp4",
+   "hook": "THE BESTSELLER THAT MADE ALMOST NOTHING",
+   "segments": [
+    {
+     "text": "December nineteenth, eighteen forty-three. Charles Dickens publishes A Christmas Carol, and pays for the printing himself.",
+     "shots": [
+      {
+       "img": "/home/claude/dk/img/cc_4.jpg"
+      }
+     ]
+    },
+    {
+     "text": "All six thousand copies sell out by Christmas Eve. He expects a thousand pounds.",
+     "shots": [
+      {
+       "img": "/home/claude/dk/img/cc_3.jpg"
+      }
+     ]
+    },
+    {
+     "text": "He gets about two hundred and thirty. The gilt edges and hand-coloured pictures ate the profit.",
+     "shots": [
+      {
+       "img": "/home/claude/dk/img/cc_90.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: the best Christmas gift Dickens ever gave was to us. Would you have made it so fancy? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_dk_plate.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/hvh/out/dk_short_scroggie.mp4",
+   "hook": "WAS SCROOGE A REAL MAN?",
+   "segments": [
+    {
+     "text": "The legend: Dickens saw an Edinburgh gravestone for Ebenezer Scroggie, meal man, and misread it as mean man.",
+     "shots": [
+      {
+       "img": "/home/claude/dk/img/cc_11.jpg"
+      }
+     ]
+    },
+    {
+     "text": "That is how Scrooge was born, or so the story goes.",
+     "shots": [
+      {
+       "img": "/home/claude/dk/img/cc_35.jpg"
+      }
+     ]
+    },
+    {
+     "text": "But there is no Scroggie in the city directories, no burial record, and no gravestone. One writer called it a probable hoax.",
+     "shots": [
+      {
+       "img": "/home/claude/dk/img/cc_164.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: Scrooge was invented, and so was his gravestone. Did you believe it? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_dk_title.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/hvh/out/dk_short_pirates.mp4",
+   "hook": "PIRATES STOLE A CHRISTMAS CAROL",
+   "segments": [
+    {
+     "text": "January eighteen forty-four. A cheap magazine copies Dickens's new Christmas story, and sells it for two pennies.",
+     "shots": [
+      {
+       "img": "/home/claude/dk/img/cc_0.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Dickens sues, and wins.",
+     "shots": [
+      {
+       "img": "/home/claude/dk/img/loc_97506807.jpg"
+      }
+     ]
+    },
+    {
+     "text": "But the pirates go bankrupt, and Dickens pays about seven hundred pounds in legal costs. More than the book had earned him.",
+     "shots": [
+      {
+       "img": "/home/claude/dk/img/cc_35.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Our take: he won the case and lost the money. Would you have sued? Full story on our channel.",
+     "shots": [
+      {
+       "clip": "/home/claude/hvh/clips/tv_dk_plate.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
