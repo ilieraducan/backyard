@@ -1,0 +1,527 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/hannibal-cannae_long.mp4",
+ "workdir": "/home/claude/twm_work/hannibal-cannae/work",
+ "title": "HANNIBAL AT CANNAE",
+ "subtitle": "The perfect trap · 216 BC",
+ "title_bg": "/home/claude/twm_work/hannibal-cannae/img/trumbull.jpg",
+ "title_after": 1,
+ "intro_chapter": "The perfect trap",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-246587-der-freisch-tz-overture.mp3",
+  "/home/claude/long/music/loc-jukebox-131097-forza-del-destino-overture.mp3",
+  "/home/claude/long/music/loc-jukebox-134137-siegfried-s-funeral-march.mp3",
+  "/home/claude/long/music/loc-jukebox-245872-william-tell-overture.mp3"
+ ],
+ "endcard": "SUBSCRIBE · THE WORLD MEANWHILE",
+ "segments": [
+  {
+   "text": "The second of August, two hundred sixteen BC, by the Roman calendar. On a dusty plain beside a river in southern Italy, the largest army Rome had ever sent into battle marches out to crush one man. The Romans have about eighty thousand infantry. The man in front of them has about half that many, a long way from home, with no reinforcements coming. His name is Hannibal. By evening, the Roman army will be surrounded, and tens of thousands of its soldiers will lie dead on that field. This is the Battle of Cannae, the most famous trap in military history. And while Rome was living through its darkest day, on the other side of the world, the most powerful man in China was about to have a very bad night of his own.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/trumbull.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/trumbull.jpg",
+     "box": [
+      550,
+      250,
+      1500,
+      900
+     ]
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_b4_trap.mp4",
+     "ss": 9
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/qin.jpg",
+     "box": [
+      250,
+      0,
+      1350,
+      1150
+     ]
+    }
+   ]
+  },
+  {
+   "text": "Hannibal was born around two hundred forty-seven BC, into a leading family of Carthage, a rich trading city in North Africa. His father, Hamilcar, had fought Rome in the First Punic War and lost. The Greek historian Polybius tells a famous story. When Hannibal was nine years old, his father led him to an altar and made him swear that he would never be a friend of Rome. Hannibal grew up in Carthage's new lands in Spain, and by the age of twenty-six he commanded the army there.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/slodtz.jpg",
+     "box": [
+      350,
+      150,
+      1450,
+      1350
+     ]
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_oath.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/slodtz.jpg"
+    }
+   ],
+   "chapter": "A promise to his father"
+  },
+  {
+   "text": "In two hundred eighteen BC, war broke out again. Rome expected to fight in Spain and in Africa. Instead, Hannibal marched the other way. He led his army from New Carthage, on the coast of Spain, across the Pyrenees, over the river Rhône, and then over the Alps, with war elephants, in the autumn snow. The crossing was a disaster of cold, landslides and ambushes. According to Polybius, he came down into Italy with only about twenty thousand infantry and six thousand cavalry. Rome should have been able to finish him off.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_route.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/leutemann.jpg",
+     "box": [
+      100,
+      150,
+      1900,
+      1150
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/turner.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/goya.jpg",
+     "box": [
+      650,
+      60,
+      1550,
+      760
+     ]
+    }
+   ],
+   "chapter": "Over the Alps"
+  },
+  {
+   "text": "Rome could not. That December, at the river Trebia, Hannibal hid his brother Mago with a picked force in a stream bed, and caught a Roman army from behind. The next summer, at Lake Trasimene, he hid his whole army in the hills above the shore. A Roman column marched along the lake in the morning fog, straight into the trap. The consul Flaminius was killed, and about fifteen thousand Romans died with him.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_route.mp4",
+     "ss": 12
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/leutemann.jpg",
+     "box": [
+      100,
+      1100,
+      1900,
+      2150
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/fresco.jpg"
+    }
+   ],
+   "chapter": "Two Roman disasters"
+  },
+  {
+   "text": "Rome appointed a dictator, Quintus Fabius Maximus. His plan was simple: never give Hannibal the big battle he wanted. Shadow him, starve him, wait. It worked, but Romans hated it. They gave Fabius a mocking nickname, Cunctator, \"the Delayer.\" For the year two hundred sixteen, the voters elected two new consuls, Lucius Aemilius Paullus and Gaius Terentius Varro, and gave them the biggest army in Roman history: eight legions, together with as many allied troops. Their job was to end the war in one blow.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_fabius.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_fabius.mp4",
+     "ss": 11.2
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/fresco.jpg",
+     "box": [
+      550,
+      0,
+      1650,
+      900
+     ]
+    }
+   ],
+   "chapter": "The Delayer"
+  },
+  {
+   "text": "That summer, Hannibal captured the Roman supply depot at Cannae, in Apulia, near the river Aufidus. The Romans followed him there. The two consuls shared command, and took turns, one day each. Ancient writers paint Paullus as careful and Varro as eager to fight, though both men wanted this battle. On the morning of Varro's day, the Roman army crossed the river and lined up for battle.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_route.mp4",
+     "ss": 20
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/slodtz.jpg",
+     "box": [
+      350,
+      150,
+      1450,
+      1350
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/trumbull.jpg",
+     "box": [
+      550,
+      250,
+      1500,
+      900
+     ]
+    }
+   ],
+   "chapter": "The Romans march out"
+  },
+  {
+   "text": "The Roman plan was brute force. The infantry stood in an unusually deep and narrow block, to smash straight through Hannibal's centre. Roman cavalry guarded the right wing, by the river. Allied cavalry stood on the left. Hannibal did something strange. In his centre he placed his Gauls and Spaniards, and pushed the middle of their line forward, into a bulge, a crescent pointing at the Romans. Hannibal and Mago stood there with them. On each end of that line, held back, stood his best troops: veteran African infantry, armed with Roman equipment taken at Trasimene. Heavy cavalry under his officer Hasdrubal stood by the river. Fast Numidian horsemen stood on the other wing.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_b1_deploy.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_b1_deploy.mp4",
+     "ss": 8
+    }
+   ],
+   "chapter": "The battle lines"
+  },
+  {
+   "text": "The battle began on the wings. By the river there was no room to manoeuvre. Polybius says the horsemen fought like infantry, many jumping down to wrestle on foot. Hasdrubal's heavier cavalry won. The Roman horsemen were cut down or driven off. Then Hasdrubal did what made Cannae famous. Instead of chasing them, he led his riders all the way behind the Roman army to the far wing, and helped the Numidians scatter the allied cavalry there.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_b2_cavalry.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "The cavalry clash"
+  },
+  {
+   "text": "In the centre, the giant Roman block slammed into the crescent. The Gauls and Spaniards gave ground, slowly, step by step. The bulge flattened, then bent backwards. The Romans pushed forward into the gap, sure that they were winning. In fact, they were walking deeper into a pocket. Now the African veterans on both sides simply turned inward and attacked the Roman flanks. And Hasdrubal's cavalry crashed into the Roman rear. An army of eighty thousand was surrounded by an army half its size.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_b3_bend.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_b4_trap.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "The crescent bends"
+  },
+  {
+   "text": "What followed was not a battle. It was a slaughter. The Romans were packed so tightly that most could not even swing a sword. The consul Paullus was badly wounded early on. The historian Livy says a young officer offered him his horse, and Paullus refused, telling him to save himself and warn Rome. He died on the field. Varro escaped with a few horsemen to the town of Venusia.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_b4_trap.mp4",
+     "ss": 15
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/trumbull.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/trumbull.jpg",
+     "box": [
+      550,
+      250,
+      1500,
+      900
+     ]
+    }
+   ],
+   "chapter": "The killing ground",
+   "quote": "\"Go, tell the senators to fortify Rome.\" — Paullus, as told by Livy"
+  },
+  {
+   "text": "History never happens in one place at a time. So let's spin the globe to the summer of two hundred sixteen BC.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_globe_intro.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile…"
+  },
+  {
+   "text": "More than five thousand miles to the east, the man who called himself the First Emperor ruled China. Five years earlier, the king of Qin had conquered the last of his rivals and united China for the first time. He made one writing system, one set of coins, one set of weights and measures. That year, according to the great Han historian Sima Qian, the emperor went out at night in his own capital, Xianyang, in disguise, with only four armed guards. At a place called the Orchid Pool, bandits attacked him. For a moment the most powerful man in Asia was in real danger. His guards killed the robbers. Then a manhunt swept the whole region around the capital for twenty days. That same year, the records say, rice sold for a ruinous sixteen hundred coins a measure.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_globe_china.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_china.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_china.mp4",
+     "ss": 12.2
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/qin.jpg",
+     "box": [
+      250,
+      0,
+      1350,
+      1150
+     ]
+    }
+   ],
+   "chapter": "Meanwhile in China"
+  },
+  {
+   "text": "That same summer, King Philip the Fifth of Macedon was watching Rome very closely. He had built a hundred light warships and sailed for the coast of Illyria, on the Adriatic, Rome's back door. Then a report came that Roman warships were on their way. According to Polybius, Philip panicked and fled back home in disorder. In fact, Rome had sent only ten ships. Polybius mocks him for it. But once the news of Cannae arrived, Philip suddenly found his courage. Within a year he signed an alliance with Hannibal.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_globe_adriatic.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_philip.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_philip.mp4",
+     "ss": 11.1
+    }
+   ],
+   "chapter": "Meanwhile on the Adriatic"
+  },
+  {
+   "text": "At Cannae, the numbers are still hard to believe. Polybius says about seventy thousand Romans and allies died. Livy gives a lower figure, about fifty thousand. Either way, it was one of the bloodiest single days of battle in all of history. Livy says eighty senators, or men who had held high office, lay among the dead. Hannibal lost about six thousand men, most of them the Gauls of his centre.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_cost.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_cost.mp4",
+     "ss": 13.2
+    }
+   ],
+   "chapter": "The cost"
+  },
+  {
+   "text": "Livy tells a famous story. Hannibal's brother Mago sailed home to Carthage and poured out a heap of gold rings in front of the council. They had been pulled from the fingers of dead Roman knights. Some claimed the rings filled more than three pecks. Livy himself thought one peck was nearer the truth. Hannibal's cavalry commander Maharbal urged him to march on Rome at once. When Hannibal hesitated, Livy has Maharbal say: \"You know how to win a victory, Hannibal. You do not know how to use one.\"",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/annibale_canne.jpg",
+     "box": [
+      0,
+      0,
+      1920,
+      1225
+     ]
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_rings.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_rings.mp4",
+     "ss": 9.7
+    }
+   ],
+   "chapter": "Rings of gold"
+  },
+  {
+   "text": "Any other state might have asked for peace. Rome did not. It refused to pay ransom for the thousands of captured soldiers. It raised new legions, and even bought eight thousand slaves from their owners and armed them. Capua and much of southern Italy went over to Hannibal, but Rome went back to the slow plan of Fabius. Hannibal stayed in Italy for thirteen more years, and never took Rome. Among the few Roman officers who escaped from Cannae was a young man named Publius Cornelius Scipio. Fourteen years later, at Zama in Africa, Scipio defeated Hannibal.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_rome.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_rome.mp4",
+     "ss": 11.85
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_aftermath.mp4",
+     "ss": 8
+    }
+   ],
+   "chapter": "Rome refuses to lose"
+  },
+  {
+   "text": "Hannibal won the battle and lost the war. But his trap at Cannae became the model of the perfect victory. Generals have studied it for more than two thousand years. A German chief of staff even wrote a whole study called simply \"Cannae.\" And while all this happened, an emperor in China was hunting robbers through his capital, and a king in Greece was running from ten ships. History happens all at once. If you enjoyed this, subscribe to The World Meanwhile. And tell me in the comments: was Hannibal right not to march on Rome?",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_legacy.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/hc_b4_trap.mp4",
+     "ss": 12
+    },
+    {
+     "img": "/home/claude/twm_work/hannibal-cannae/img/goya.jpg"
+    }
+   ],
+   "chapter": "History happens all at once"
+  }
+ ],
+ "shorts": [
+  {
+   "out": "/home/claude/backyard/tools/twm/out/hannibal-cannae_short_trap.mp4",
+   "hook": "THE PERFECT TRAP",
+   "segments": [
+    {
+     "text": "In two hundred sixteen BC, at Cannae in southern Italy, Rome sent about eighty thousand infantry against Hannibal. He had about half as many.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_b1_deploy.mp4",
+       "ss": 2
+      },
+      {
+       "img": "/home/claude/twm_work/hannibal-cannae/img/slodtz.jpg",
+       "box": [
+        350,
+        150,
+        1450,
+        1350
+       ]
+      }
+     ]
+    },
+    {
+     "text": "He put his weakest troops in the centre, in a bulge facing the Romans. They gave ground, step by step, and the Romans pushed deeper and deeper into the pocket.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_b3_bend.mp4",
+       "ss": 1
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_b3_bend.mp4",
+       "ss": 8
+      }
+     ]
+    },
+    {
+     "text": "Then his veterans turned in on both flanks, and his cavalry closed the back door. An army was surrounded by an army half its size. Generals still study it today. Follow for more.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_b4_trap.mp4",
+       "ss": 3
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_b4_trap.mp4",
+       "ss": 11
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/backyard/tools/twm/out/hannibal-cannae_short_china.mp4",
+   "hook": "MEANWHILE IN CHINA…",
+   "segments": [
+    {
+     "text": "In two hundred sixteen BC, while Hannibal was destroying a Roman army in Italy, the First Emperor of China went for a walk.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_globe_china.mp4",
+       "ss": 4
+      },
+      {
+       "img": "/home/claude/twm_work/hannibal-cannae/img/qin.jpg",
+       "box": [
+        250,
+        0,
+        1350,
+        1150
+       ]
+      }
+     ]
+    },
+    {
+     "text": "He went out at night in his own capital, in disguise, with only four guards. At a place called the Orchid Pool, bandits attacked him.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_china.mp4",
+       "ss": 8.15
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_china.mp4",
+       "ss": 12.2
+      }
+     ]
+    },
+    {
+     "text": "His guards killed the robbers. Then soldiers hunted through the whole region for twenty days. That is the story told by the historian Sima Qian. History happens all at once. Follow for more.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_china.mp4",
+       "ss": 16.3
+      },
+      {
+       "img": "/home/claude/twm_work/hannibal-cannae/img/qin.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "out": "/home/claude/backyard/tools/twm/out/hannibal-cannae_short_rings.mp4",
+   "hook": "RINGS OF THE DEAD",
+   "segments": [
+    {
+     "text": "After his victory at Cannae, in two hundred sixteen BC, Hannibal sent his brother Mago home to Carthage with a strange kind of proof.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/hannibal-cannae/img/slodtz.jpg",
+       "box": [
+        350,
+        150,
+        1450,
+        1350
+       ]
+      },
+      {
+       "img": "/home/claude/twm_work/hannibal-cannae/img/annibale_canne.jpg",
+       "box": [
+        0,
+        0,
+        1920,
+        1225
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Mago poured out a heap of gold rings in front of the council. They had been taken from the fingers of dead Roman knights. Some said they filled more than three pecks.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_rings.mp4",
+       "ss": 6.5
+      },
+      {
+       "img": "/home/claude/twm_work/hannibal-cannae/img/slodtz.jpg",
+       "box": [
+        700,
+        1500,
+        1800,
+        2700
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Hannibal's cavalry commander begged him to march on Rome at once. When Hannibal waited, he said: you know how to win a victory, but not how to use it. Rome survived. Follow for more.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_rings.mp4",
+       "ss": 12.95
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/hc_aftermath.mp4",
+       "ss": 6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
