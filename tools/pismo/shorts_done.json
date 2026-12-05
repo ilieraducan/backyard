@@ -13,6 +13,11 @@
    "id": "steuer-einspruch",
    "date": "2026-12-04",
    "metricool_id": 454385794
+  },
+  {
+   "id": "bussgeld",
+   "date": "2026-12-05",
+   "metricool_id": 455553865
   }
  ]
 }

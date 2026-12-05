@@ -1,0 +1,46 @@
+{
+  "id": "bussgeld",
+  "hook": "Пришёл Bußgeldbescheid?\nШтраф за ПДД",
+  "hook_say": "Пришёл «Бусгельдбешайд» — штраф за нарушение правил дорожного движения? Что важно знать — за полминуты.",
+  "letter": {
+    "sender": "Bußgeldstelle Musterstadt",
+    "subject": "Bußgeldbescheid",
+    "date": "27.11.2026",
+    "body": [
+      "Sehr geehrter Herr Muster,",
+      "Ihnen wird vorgeworfen, die zulässige Höchstgeschwindigkeit überschritten zu haben.",
+      "Gegen Sie wird eine Geldbuße festgesetzt. Bitte zahlen Sie den Betrag nach Eintritt der Rechtskraft.",
+      "Rechtsbehelfsbelehrung: Gegen diesen Bescheid kann innerhalb von zwei Wochen nach Zustellung Einspruch eingelegt werden."
+    ],
+    "highlight": [
+      "Geldbuße",
+      "Rechtskraft",
+      "zwei Wochen",
+      "Zustellung",
+      "Einspruch"
+    ]
+  },
+  "letter_say": "Так он выглядит. Главное — сумма штрафа, «Рехтсбехельфсбелерунг» в конце и срок: две недели.",
+  "scenes": [
+    {
+      "title": "Сначала — Anhörung",
+      "text": "Часто сначала приходит опросный лист. Данные о себе — обязательно, о нарушении — по желанию",
+      "say": "Часто сначала приходит «Анхёрунг» — опросный лист. Данные о себе указать обязательно. Отвечать по существу нарушения — не обязательно."
+    },
+    {
+      "title": "Einspruch — 2 недели",
+      "text": "Срок считается с даты доставки (Zustellung) — она часто на конверте",
+      "say": "На возражение, «Айншпрух», есть всего две недели со дня доставки письма. Дата доставки часто стоит на жёлтом конверте."
+    },
+    {
+      "title": "Ничего не сделали?",
+      "text": "Штраф станет окончательным (rechtskräftig). Возможны баллы во Flensburg и Fahrverbot",
+      "say": "Если не возразить вовремя, штраф становится окончательным. Тогда могут добавиться баллы во «Фленсбург» и запрет на вождение — «Фарфербот»."
+    },
+    {
+      "title": "За рулём были не вы?",
+      "text": "Напишите об этом в ответе ведомству — до истечения срока",
+      "say": "Если за рулём были не вы — сообщите об этом в ответе ведомству, и не тяните со сроком."
+    }
+  ]
+}
