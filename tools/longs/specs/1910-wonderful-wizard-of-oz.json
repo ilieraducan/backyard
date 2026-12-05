@@ -1,0 +1,177 @@
+{
+ "src": "/home/claude/long/oz/src.mp4",
+ "src_note": "archive.org/details/The_Wonderful_Wizard_of_Oz (WonderfulWizardofOz1910.mp4), original Selig intertitles, audio track discarded; modern-looking opening title card (0-16s) and 'The End' card (796s+) trimmed off",
+ "trim": [
+  16.5,
+  796.5
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/oz/wizard_of_oz_1910.mp4",
+ "workdir": "/home/claude/long/oz/work",
+ "title": "THE WONDERFUL WIZARD OF OZ",
+ "subtitle": "SELIG · 1910 · THE FIRST OZ MOVIE THAT SURVIVES · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "The Oz movie made from a bankruptcy",
+ "film_chapter": "The original 1910 title",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [
+   [
+    100,
+    4
+   ],
+   [
+    170,
+    4
+   ],
+   [
+    380,
+    4
+   ],
+   [
+    505,
+    4
+   ],
+   [
+    762,
+    4
+   ],
+   [
+    700,
+    5
+   ]
+  ],
+  "text": "In 1908, the man who wrote The Wizard of Oz went broke. His Oz stage show sold out, and still lost money, and he could not pay the film company that worked on it. Two years later, that company made its own Wizard of Oz. Twenty nine years before Judy Garland, this is the oldest Oz movie that survives. A cow instead of Toto, a witch called Momba, and a little Dorothy who grew up to be a Hollywood star. Here it is in full, with the hidden stories behind every scene."
+ },
+ "cues": [
+  {
+   "t": 17,
+   "chapter": "",
+   "text": "The Wonderful Wizard of Oz. Made by the Selig Polyscope Company of Chicago, and released on March twenty fourth, 1910. One reel, about thirteen minutes."
+  },
+  {
+   "t": 28,
+   "chapter": "A farm in Kansas",
+   "text": "Dorothy and Imogene the cow are chased around the farm by Hank the mule. Imogene is not in Baum's book. She replaced Toto in the hit 1902 stage musical, and the film kept her."
+  },
+  {
+   "t": 48,
+   "chapter": "The living Scarecrow",
+   "text": "In the cornfield, Dorothy finds that the family scarecrow is alive. The credits list seven actors, but not who played whom. Oz scholar Mark Evan Swartz believes the Scarecrow was Hobart Bosworth."
+  },
+  {
+   "t": 75,
+   "chapter": "",
+   "text": "Bosworth had been a stage actor until tuberculosis took his voice. In silent films he did not need it. He later said motion pictures had saved his life."
+  },
+  {
+   "t": 98,
+   "chapter": "The cyclone",
+   "text": "A cyclone is coming. Dorothy, the Scarecrow and the animals hide in a haystack, and the whole haystack is swept away."
+  },
+  {
+   "t": 128,
+   "chapter": "Blown into the Land of Oz",
+   "text": "They land in Oz. Many costumes here copy the 1902 Broadway show, which ran for two hundred and ninety three performances."
+  },
+  {
+   "t": 160,
+   "chapter": "Momba the witch",
+   "text": "Meet the Witch Momba. She is a threat to the Wizard's reign. Much of this film follows its wicked witch, a character the stage musical left out."
+  },
+  {
+   "t": 178,
+   "chapter": "",
+   "text": "Look at the marching guards and dancing courtiers. Swartz noted that they almost duplicate the choruses of the 1902 play."
+  },
+  {
+   "t": 200,
+   "chapter": "The Wizard's proclamation",
+   "text": "A proclamation from the Wizard of Oz. Hold on to it. It comes back at the end of the story."
+  },
+  {
+   "t": 236,
+   "chapter": "",
+   "text": "Baum himself had no direct part in this film. Selig made it to fulfill a contract left behind by Baum's money troubles."
+  },
+  {
+   "t": 262,
+   "chapter": "Toto the protector",
+   "text": "Here is Toto at last. The good witch Glinda changes him into a real protector, big enough to fight for Dorothy."
+  },
+  {
+   "t": 300,
+   "chapter": "",
+   "text": "Dorothy is probably played by Bebe Daniels, eight or nine years old. She had been acting on stage since the age of four."
+  },
+  {
+   "t": 344,
+   "chapter": "The Rusty Tin Woodman",
+   "text": "They find the Rusty Woodman, and oil his joints. Swartz suggests he was played by Robert Leonard."
+  },
+  {
+   "t": 372,
+   "chapter": "The Cowardly Lion",
+   "text": "The Cowardly Lion joins them, and Eureka the cat. Eureka does not come from the first Oz book at all, but from a later one, Dorothy and the Wizard in Oz."
+  },
+  {
+   "t": 440,
+   "chapter": "The witch's lair",
+   "text": "Our friends meet Momba the witch. Now, the story behind this film. In 1908 Baum toured with The Fairylogue and Radio Plays, a show of films, hand coloured slides and live actors."
+  },
+  {
+   "t": 468,
+   "chapter": "",
+   "text": "Baum lectured in a white suit, and stepped behind the screen into the film. The show played to full houses, but cost more than they paid. It folded after about two months."
+  },
+  {
+   "t": 496,
+   "chapter": "Water is fatal to a witch",
+   "text": "Dorothy learns that water is fatal to a witch. One bucket, and Momba is gone."
+  },
+  {
+   "t": 536,
+   "chapter": "The Emerald City",
+   "text": "On to the Emerald City. The Fairylogue films are lost. But its music survives on paper, by Nathaniel Mann. It is the earliest original film score known to history."
+  },
+  {
+   "t": 580,
+   "chapter": "",
+   "text": "Baum could not pay his debts to the company that produced those films. To get back on his feet, he sold the royalty rights to his early books, including The Wonderful Wizard of Oz."
+  },
+  {
+   "t": 630,
+   "chapter": "The Scarecrow is crowned",
+   "text": "Remember the proclamation? The Wizard has declared the Scarecrow king of Oz."
+  },
+  {
+   "t": 672,
+   "chapter": "The Wizard's balloon",
+   "text": "The Wizard prepares for flight. Selig made three more Oz films the same year, Dorothy and the Scarecrow in Oz, The Land of Oz, and John Dough and the Cherub. All three are lost."
+  },
+  {
+   "t": 760,
+   "chapter": "",
+   "text": "And away he goes."
+  },
+  {
+   "t": 770,
+   "chapter": "The little Dorothy",
+   "text": "Bebe Daniels became a star. She acted with Harold Lloyd, sang in 42nd Street, and made about two hundred and thirty films."
+  }
+ ],
+ "outro": {
+  "text": "In August 1911, L. Frank Baum declared bankruptcy. He had already put most of his property in his wife's name, and kept his clothes, his typewriter and his library. He moved to Hollywood, and in 1914 started his own Oz Film Manufacturing Company. It failed. Baum died in 1919, twenty years before the most famous Oz movie of all. Subscribe for more lost films and the strange stories behind them. Imogene the cow or Toto the dog? Tell us in the comments."
+ },
+ "outro_frame": 790,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-238724-circus-galop.mp3",
+  "/home/claude/long/music/loc-jukebox-67349-witches-dance.mp3",
+  "/home/claude/long/music/loc-jukebox-127143-dance-of-the-hours.mp3",
+  "/home/claude/long/music/loc-jukebox-646176-hungarian-dance-no-5-danza-hungara-de-brahms-no-5.mp3"
+ ],
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ }
+}
