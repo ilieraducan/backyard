@@ -2,20 +2,6 @@
  "rotation": "A (Tue), A (Thu), B (Sat)",
  "next": [
   {
-   "type": "A",
-   "topic": "Project MKUltra: the CIA's mind-control program (1953-1973) and the Church Committee",
-   "status": "built 2026-12-02, NOT uploaded",
-   "note": "Cloud run had no Claude in Chrome. Video parts + thumb + short are on branch uploads-dd (mkultra.mp4.part_*, mkultra_thumb.jpg, mkultra_short.mp4). Upload these instead of rebuilding.",
-   "title": "Project MKUltra: The Entire Declassified Story | Full Documentary",
-   "short_title": "The CIA Spiked Their Own Drinks With LSD #shorts",
-   "description_file": "tools/dd/specs/mkultra.desc.txt",
-   "duration": "41:20"
-  },
-  {
-   "type": "A",
-   "topic": "Project Azorian: the CIA, Howard Hughes and the stolen Soviet submarine K-129"
-  },
-  {
    "type": "B",
    "topic": "Cold War Secrets to Fall Asleep To (MKUltra + Azorian + earlier chapters)"
   },
@@ -64,5 +50,31 @@
    "topic": "Acoustic Kitty, spy gadgets and the CIA's strangest experiments"
   }
  ],
- "done": []
+ "done": [
+  {
+   "type": "A",
+   "topic": "Project MKUltra: the CIA's mind-control program (1953-1973) and the Church Committee",
+   "title": "Project MKUltra: The Entire Declassified Story | Full Documentary",
+   "short_title": "The CIA Spiked Their Own Drinks With LSD #shorts",
+   "description_file": "tools/dd/specs/mkultra.desc.txt",
+   "duration": "41:20",
+   "date": "2026-12-03",
+   "status": "published",
+   "long": "https://youtu.be/E_CgZw2Zaa0",
+   "short": "https://youtu.be/shKLX0MHMPI",
+   "note": "Uploaded by an earlier run (queue was not updated then); bookkeeping fixed 2026-12-05."
+  },
+  {
+   "type": "A",
+   "topic": "Project Azorian: the CIA, Howard Hughes and the stolen Soviet submarine K-129",
+   "title": "Project Azorian: The Entire Declassified Story | Full Documentary",
+   "short_title": "A Soviet Ship Watched the CIA Steal Their Own Sub #shorts",
+   "description_file": "tools/dd/specs/azorian.desc.txt",
+   "duration": "40:43",
+   "date": "2026-12-05",
+   "status": "scheduled 2026-12-05 19:00 (Short 21:00)",
+   "long": "https://youtu.be/a0G8U-SCIMA",
+   "short": "https://youtu.be/Tk_hciqpI9M"
+  }
+ ]
 }
