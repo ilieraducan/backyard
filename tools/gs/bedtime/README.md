@@ -3,3 +3,11 @@ Audio-only sleep stories: Grandpa voice (Google Chirp3-HD en-US Enceladus, rate 
 Build: put 00_intro.txt..05_outro.txt in a folder, `python3 synth.py en-US-Chirp3-HD-Enceladus 0.85` -> voice.wav; `python3 sky.py` -> loop.mp4; loudnorm -18 LUFS; `ffmpeg -stream_loop -1 -i loop.mp4 -i voice.m4a -c copy -t <dur>`.
 Content: public-domain tales (Grimm, Andersen, Aesop, Kipling), retold in our own words, calm, no scary parts. Made for kids = YES. Cost: 0 credits.
 Pilot: https://youtu.be/knTPExv3_GM (18 min). Decision after 3 days (05.12).
+
+## 🎄 Christmas & New Year season (user decision 2026-12-05) — until 2027-01-01
+Pilot was the channel's best video (16 views, mostly «suggested»), the illustrated Christmas compilation got 1 → keep THIS format (night sky + Grandpa voice), only the stories become festive.
+- One new 18–25 min episode every 2 days, published 00:30 Europe/Berlin (= 18:30 New York, US bedtime). Made for kids = YES. No Shorts.
+- 2–3 gentle public-domain stories per episode, retold in our own words, happy endings only (no Little Match Girl, no sad Fir Tree ending, no scary parts).
+- Order (tick off in queue.json → "bedtime_done"): 1) Christmas Every Day (W.D. Howells 1892) + The Elves' Christmas Gift-style short Grimm tale (pick a Grimm/Andersen winter tale not used in ep1) + 'Twas the Night Before Christmas (C.C. Moore 1823, read in full — PD); 2) The Life and Adventures of Santa Claus (Baum 1902) part 1; 3) Baum part 2; 4) The Nutcracker (Hoffmann 1816) part 1; 5) Nutcracker part 2; 6) Why the Chimes Rang (Alden 1908) + Mother Holle (Grimm, snow!) ; 7) The Snow Queen part 1 (gentle); 8) Snow Queen part 2 (24.12 — Christmas Eve special, "A Christmas Eve Bedtime Story"); 9) The Twelve Months (Slavic, Němcová) — New Year special published 30.12/31.12; then back to normal tales.
+- Title pattern: «<Story> | Christmas Bedtime Story for Kids 🎄 | Grandpa Reads (25 min)»; description like desc.txt with chapters, sources, «Grandpa's voice is AI-generated (synthesized).», hashtags #christmasstories #bedtimestories #sleepstories. Playlist «Christmas Bedtime Stories» (create if missing).
+- Night sky: add gentle falling snow to sky.py for these episodes (keep it calm, no flashes).
