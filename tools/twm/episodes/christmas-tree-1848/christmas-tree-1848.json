@@ -1,0 +1,324 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/christmas_tree_long.mp4",
+ "workdir": "/home/claude/backyard/tools/twm/work_tree",
+ "title": "THE CHRISTMAS TREE",
+ "subtitle": "The royal picture that crossed the ocean · 1848",
+ "title_bg": "/home/claude/twm_work/tree/img/iln48_8.jpg",
+ "title_after": 1,
+ "intro_chapter": "A picture and a missing crown",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-659763-memories-of-christmas.mp3",
+  "/home/claude/long/music/loc-jukebox-655458-andante-cantabile.mp3",
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3"
+ ],
+ "endcard": "SUBSCRIBE · THE WORLD MEANWHILE",
+ "segments": [
+  {
+   "text": "In December eighteen forty-eight, a London newspaper printed a picture of a family standing around a little fir tree. The tree was covered in candles, sweets and tiny presents. The family was the Queen of England's. Two years later, an American magazine printed the same picture, with one quiet change: it erased the crown. And that small act of editing helped put a Christmas tree in almost every American home.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg",
+     "box": [
+      560,
+      840,
+      1680,
+      2240
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/godey1850.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg",
+     "box": [
+      840,
+      840,
+      1360,
+      1600
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "A German custom",
+   "text": "The Christmas tree was not English, and it was not American. It came from the German lands, where families had decorated evergreens for Christmas for centuries. Britain's first known royal tree belonged to a German-born queen. In eighteen hundred, Queen Charlotte, the wife of King George the Third, set up a yew tree in a large tub at Queen's Lodge, Windsor, for a children's Christmas party.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/tree_cards_1800.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/christnacht.jpg"
+    }
+   ]
+  },
+  {
+   "chapter": "A princess and two trees",
+   "text": "Her granddaughter grew up with the custom. On Christmas Eve, eighteen thirty-two, thirteen-year-old Princess Victoria wrote in her journal about two large round tables, each with a tree hung with lights and sugar ornaments, and all the presents placed around them. Five years later, she was Queen.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_0.jpg",
+     "box": [
+      0,
+      0,
+      2240,
+      1500
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_3.jpg",
+     "box": [
+      150,
+      150,
+      2000,
+      1500
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Albert of Coburg",
+   "text": "In February eighteen forty, Victoria married her German cousin, Prince Albert of Saxe-Coburg and Gotha. Albert loved Christmas the way he remembered it from home. Every Christmas of their marriage, twenty in all, was spent at Windsor Castle. There were trees for the Queen, for Albert, for the children and for Victoria's mother, each standing on a table piled with gifts.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/tree/img/albert1847.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/tree_route.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "chapter": "The picture",
+   "text": "For Christmas eighteen forty-eight, the Illustrated London News published a special supplement. In the middle, framed by holly, fruit and game, was an engraving titled Christmas Tree at Windsor Castle. The Queen and Prince Albert stand with their children around a tree on a table, its branches full of candles, sweets and little toys. For most readers, this was a first look inside the royal family's Christmas.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg",
+     "box": [
+      560,
+      840,
+      1680,
+      2240
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg",
+     "box": [
+      760,
+      1280,
+      1600,
+      1640
+     ]
+    }
+   ],
+   "quote": "\"Christmas Tree at Windsor Castle\" — The Illustrated London News, Christmas Supplement, 1848"
+  },
+  {
+   "chapter": "Who drew it",
+   "text": "The engraving was signed by the artist J. L. Williams, and it was printed on a whole page of the paper. Look closely and you can see what a royal tree held in eighteen forty-eight: rows of small candles, strings of sweets, little baskets and toys, and an angel on top. There are no electric lights, of course. Every candle on that tree was a real flame, and someone had to watch it the whole time it burned.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg",
+     "box": [
+      840,
+      840,
+      1360,
+      1300
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg",
+     "box": [
+      300,
+      2600,
+      1950,
+      2850
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg",
+     "box": [
+      900,
+      1350,
+      1500,
+      1700
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Christmas goes public",
+   "text": "In Britain, people copied what the royal family did. Within a few years, decorated trees were spreading in middle-class homes, and the newspaper's Christmas pages were full of puddings, markets and parties. The royal picture did not invent the Christmas tree. It made it fashionable.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_7.jpg",
+     "box": [
+      100,
+      150,
+      2000,
+      1350
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_3.jpg",
+     "box": [
+      150,
+      1550,
+      2000,
+      2900
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_11.jpg",
+     "box": [
+      100,
+      150,
+      2050,
+      1400
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Dickens and the tree",
+   "text": "Two years later, in December eighteen fifty, Charles Dickens published a Christmas story simply called A Christmas Tree, about the memories that hang on its branches. By then, the Queen's own journal shows how central the tree had become at Windsor. On Christmas Eve eighteen fifty, she wrote that her beloved Albert first took her to her tree and table, covered with numberless gifts, really too much, too magnificent.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_11.jpg",
+     "box": [
+      100,
+      150,
+      2050,
+      1400
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/albert1847.jpg"
+    }
+   ],
+   "quote": "\"…covered by such numberless gifts, really too much, too magnificent.\" — Queen Victoria's journal, Christmas Eve 1850"
+  },
+  {
+   "chapter": "Meanwhile…",
+   "text": "But while the Queen's family gathered around their tree, the world outside was changing fast.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/tree_globe_intro.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "chapter": "Meanwhile in America",
+   "text": "On December fifth, eighteen forty-eight, President James Polk sent his annual message to Congress. In it, he confirmed what had been rumoured for months: gold had been found in California, and lots of it. The news set off the gold rush. In eighteen forty-nine, tens of thousands of people headed west, many of them spending Christmas in tents, far from any tree.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/tree_globe_cal.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/polk1849.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/marshall.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/goldcamp.jpg"
+    }
+   ]
+  },
+  {
+   "chapter": "Meanwhile in France",
+   "text": "And on December tenth, eighteen forty-eight, France chose its first president by a vote of the people. Earlier that year, Paris had fought on the barricades, and a king had fled. The winner was a man with a famous name: Louis-Napoleon Bonaparte, nephew of Napoleon. Four years later, he would make himself an emperor.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/tree_globe_paris.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/barricade2.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/barricade.jpg"
+    }
+   ]
+  },
+  {
+   "chapter": "Philadelphia, 1850",
+   "text": "Now back to the tree. In December eighteen fifty, Godey's Lady's Book, the most popular women's magazine in America, printed the Windsor picture. But it was changed. The Queen's tiara was gone. Prince Albert lost his moustache. Without the royal details, they looked like any well-dressed American family. The caption simply said: The Christmas Tree.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/tree/img/godey1850.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/godey1850.jpg",
+     "box": [
+      300,
+      560,
+      1100,
+      960
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg",
+     "box": [
+      760,
+      1280,
+      1600,
+      1640
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "How a picture became a habit",
+   "text": "German families in America already had Christmas trees. But Godey's reached far beyond them. By eighteen sixty, it had about one hundred fifty thousand subscribers, and it printed the picture again that year. One historian of the custom wrote that in the eighteen fifties, nothing did more to spread the Christmas tree in America. By the eighteen seventies, a decorated tree was a normal part of an American Christmas.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/tree_cards_godey.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/godey1850.jpg",
+     "box": [
+      0,
+      0,
+      1280,
+      1300
+     ]
+    }
+   ]
+  },
+  {
+   "chapter": "Our take",
+   "text": "So who gave America the Christmas tree? German immigrants brought the custom. A German-born queen and a German prince made it royal. But it was a magazine in Philadelphia that made it American, by quietly removing a crown. If you enjoyed this story, subscribe to The World Meanwhile for more history happening all at once. And tell us in the comments: does your family put up a tree, and when did that tradition start?",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg",
+     "box": [
+      840,
+      840,
+      1360,
+      1600
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/godey1850.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/tree/img/iln48_8.jpg"
+    }
+   ]
+  }
+ ],
+ "shorts": []
+}

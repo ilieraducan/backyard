@@ -155,6 +155,17 @@
     "25NBFar_rHk"
    ],
    "note": "bookkeeping added from main chat: task had no push access; episode files only in Drive patch twm-hannibal-cannae-2026-12-05.patch"
+  },
+  {
+   "slug": "saint-nicholas",
+   "date": "2026-12-06",
+   "long": "-8sYA2JDegs",
+   "shorts": [
+    "Bjm8hKhBWSY",
+    "X2eNOZMeRXM",
+    "p7NBs6bASpU"
+   ],
+   "note": "bookkeeping from main chat; episode files in Drive patch twm-saint-nicholas-2026-12-06.patch"
   }
  ],
  "christmas_dated": [
@@ -162,7 +173,8 @@
    "date": "2026-12-06",
    "slug": "saint-nicholas",
    "title": "The Real Saint Nicholas: How a 4th-Century Bishop Became Santa | Christmas History",
-   "angle": "St Nicholas Day; bishop of Myra, legends, relics taken to Bari 1087, Sinterklaas → Santa Claus."
+   "angle": "St Nicholas Day; bishop of Myra, legends, relics taken to Bari 1087, Sinterklaas → Santa Claus.",
+   "made": true
   },
   {
    "date": "2026-12-07",
@@ -320,7 +332,9 @@
    "date": "",
    "slug": "prince-albert-tree-1848",
    "title": "How One Royal Picture Gave America the Christmas Tree (1848)",
-   "angle": "Illustrated London News engraving of Victoria & Albert's tree, Godey's 1850 copy."
+   "angle": "Illustrated London News engraving of Victoria & Albert's tree, Godey's 1850 copy.",
+   "built": "2026-12-06",
+   "upload": "pending: branch uploads-twm2 (tree_up.mp4, tree_thumb.jpg, desc.txt); title \"Christmas 1848: The Royal Picture That Gave America the Christmas Tree\""
   },
   {
    "date": "",
