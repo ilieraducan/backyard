@@ -1,5 +1,5 @@
 {
- "rules": "One long video per day for Yesterday's Oddities. Format: full public-domain silent film from archive.org + intro hook + narrated 'hidden stories' over the film + outro. Films must be published before 1931 (US public domain). Use a plain black-and-white or original-tint copy WITHOUT modern music, modern credits, restoration logos or watermarks (check a contact sheet). Never use the 2011 colour restoration of A Trip to the Moon or anything with the band Air. Facts only from sources you opened (Wikipedia, archive.org, Library of Congress, film archives). No AI images. Until 25 December prefer Christmas/winter films. COPYRIGHT RULE (added 2026-12-01 after 'A Trip to the Moon (1902)' was blocked worldwide by a Content ID claim 'Le Voyage Extraordinaire' from CPR Agency for MK2 and had to be deleted): never use films by Georges Méliès, Buster Keaton, Charlie Chaplin, Harold Lloyd, Winsor McCay, Felix the Cat, or any film with a known modern restoration/re-release by Lobster Films, MK2, Flicker Alley, Kino Lorber, BFI, Criterion, Milestone, Cohen Film, Roy Export, Murnau-Stiftung or similar (they register Content ID). Before choosing a film, web-search '<film> restoration Blu-ray'; if such a restoration exists, move the film to 'skipped' with the reason and take the next one. Prefer lesser-known US Edison/Biograph/Vitagraph films 1900-1915 from the Library of Congress Paper Print Collection. After upload, wait for the Studio copyright check: if a claim BLOCKS the video, keep it private, do not publish, and report the claim name and claimant to the user; a monetization-only claim may be published but must be mentioned in the report. Until 2026-12-25: Christmas/winter films first (Dec 1 analysis: 'A Christmas Carol (1910)' = 3,200 views, the best video of all channels). | FRIDAY = rubric Fight History (see README). | MUSIC (2026-12-04): avoid 'Father of Victory' (Ganne) — Content ID composition claim by ICE Core/ASCAP. | MUSIC (2026-12-05): avoid loc-jukebox-67349-witches-dance (Guiomar Novaes 1923) — Content ID audio claim.",
+ "rules": "One long video per day for Yesterday's Oddities. Format: full public-domain silent film from archive.org + intro hook + narrated 'hidden stories' over the film + outro. Films must be published before 1931 (US public domain). Use a plain black-and-white or original-tint copy WITHOUT modern music, modern credits, restoration logos or watermarks (check a contact sheet). Never use the 2011 colour restoration of A Trip to the Moon or anything with the band Air. Facts only from sources you opened (Wikipedia, archive.org, Library of Congress, film archives). No AI images. Until 25 December prefer Christmas/winter films. COPYRIGHT RULE (added 2026-12-01 after 'A Trip to the Moon (1902)' was blocked worldwide by a Content ID claim 'Le Voyage Extraordinaire' from CPR Agency for MK2 and had to be deleted): never use films by Georges Méliès, Buster Keaton, Charlie Chaplin, Harold Lloyd, Winsor McCay, Felix the Cat, or any film with a known modern restoration/re-release by Lobster Films, MK2, Flicker Alley, Kino Lorber, BFI, Criterion, Milestone, Cohen Film, Roy Export, Murnau-Stiftung or similar (they register Content ID). Before choosing a film, web-search '<film> restoration Blu-ray'; if such a restoration exists, move the film to 'skipped' with the reason and take the next one. Prefer lesser-known US Edison/Biograph/Vitagraph films 1900-1915 from the Library of Congress Paper Print Collection. After upload, wait for the Studio copyright check: if a claim BLOCKS the video, keep it private, do not publish, and report the claim name and claimant to the user; a monetization-only claim may be published but must be mentioned in the report. Until 2026-12-25: Christmas/winter films first (Dec 1 analysis: 'A Christmas Carol (1910)' = 3,200 views, the best video of all channels). | FRIDAY = rubric Fight History (see README). | MUSIC (2026-12-04): avoid 'Father of Victory' (Ganne) — Content ID composition claim by ICE Core/ASCAP. | MUSIC (2026-12-05): avoid loc-jukebox-67349-witches-dance (Guiomar Novaes 1923) — Content ID audio claim. | USER DECISION 2026-12-06: Christmas & New Year content got the most views — until 06.01.2027 EVERY long film must be Christmas/winter/New Year themed (Christmas items are at the top of next); after 25.12 prefer winter/New Year films. Holiday word (Christmas / New Year / Winter) in every title.",
  "done": [
   {
    "title": "A Christmas Carol (1910)",
@@ -64,10 +64,6 @@
    "note": "famous Christmas title | 2026-12-05: archive.org search found no 1913/1922 Scrooge copy (only Scrooge, or Marley's Ghost 1901 = British R.W. Paul/BFI → copyright risk); kept for a later check"
   },
   {
-   "title": "Dr. Jekyll and Mr. Hyde (1912)",
-   "note": "famous title — check copyright rule first"
-  },
-  {
    "title": "The Christmas Burglars (1908)",
    "who": "D. W. Griffith, Biograph",
    "season": "christmas",
@@ -78,6 +74,87 @@
    "who": "Edison",
    "season": "christmas",
    "status": "added 2026-12-01 (Christmas push until 25.12); check archive.org copy + restoration rule"
+  },
+  {
+   "title": "Gertie the Dinosaur (1914)",
+   "who": "Winsor McCay",
+   "season": "cartoons",
+   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
+  },
+  {
+   "title": "Little Nemo (1911)",
+   "who": "Winsor McCay",
+   "season": "cartoons",
+   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
+  },
+  {
+   "title": "The Sinking of the Lusitania (1918)",
+   "who": "Winsor McCay",
+   "season": "cartoons",
+   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
+  },
+  {
+   "title": "Fantasmagorie (1908)",
+   "who": "Émile Cohl",
+   "season": "cartoons",
+   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
+  },
+  {
+   "title": "Humorous Phases of Funny Faces (1906)",
+   "who": "J. Stuart Blackton",
+   "season": "cartoons",
+   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
+  },
+  {
+   "title": "Alice's Wonderland (1923)",
+   "who": "Walt Disney, Laugh-O-Gram",
+   "season": "cartoons",
+   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
+  },
+  {
+   "title": "Feline Follies (1919)",
+   "who": "Otto Messmer / Pat Sullivan (Felix) — film PD; avoid Felix logo in thumbnail",
+   "season": "cartoons",
+   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
+  },
+  {
+   "title": "Steamboat Willie (1928)",
+   "who": "Walt Disney — PD since 2024; use only the 1928 film, no modern Mickey/Disney logos",
+   "season": "cartoons",
+   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
+  },
+  {
+   "title": "Big Business (1929) — Laurel & Hardy selling Christmas trees",
+   "note": "1929 = US public domain since 2025; check carefully for restoration/claimant copies (skip if any claim)"
+  },
+  {
+   "title": "The Insects' Christmas (1913, Starewicz)",
+   "note": "stop-motion; US PD (pre-1931); check copy without modern score"
+  },
+  {
+   "title": "The Night Before Christmas (1913, Starewicz)",
+   "note": "Russian stop-motion after Gogol; check clean copy"
+  },
+  {
+   "title": "The Christmas Accident (1912, Edison)"
+  },
+  {
+   "title": "Santa Claus (1925, John Brayton — filmed in Alaska with real reindeer)"
+  },
+  {
+   "title": "Santa Claus (1898, G.A. Smith) + other 1890s–1900s Christmas shorts compilation",
+   "note": "see specs/1898-santa-claus-christmas-shorts.json — reuse if already made"
+  },
+  {
+   "title": "The Little Match Seller (1902, James Williamson)",
+   "note": "sad ending — fine for adult audience, tell it gently"
+  },
+  {
+   "title": "A Winter Straw Ride (1906) / Winter sports films 1900s — New Year/winter compilation"
+  },
+  {
+   "title": "Dr. Jekyll and Mr. Hyde (1912)",
+   "note": "famous title — check copyright rule first"
   },
   {
    "title": "Jack and the Beanstalk (1902)",
@@ -155,54 +232,6 @@
   {
    "title": "A Corner in Wheat (1909)",
    "who": "D. W. Griffith, Biograph"
-  },
-  {
-   "title": "Gertie the Dinosaur (1914)",
-   "who": "Winsor McCay",
-   "season": "cartoons",
-   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
-  },
-  {
-   "title": "Little Nemo (1911)",
-   "who": "Winsor McCay",
-   "season": "cartoons",
-   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
-  },
-  {
-   "title": "The Sinking of the Lusitania (1918)",
-   "who": "Winsor McCay",
-   "season": "cartoons",
-   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
-  },
-  {
-   "title": "Fantasmagorie (1908)",
-   "who": "Émile Cohl",
-   "season": "cartoons",
-   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
-  },
-  {
-   "title": "Humorous Phases of Funny Faces (1906)",
-   "who": "J. Stuart Blackton",
-   "season": "cartoons",
-   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
-  },
-  {
-   "title": "Alice's Wonderland (1923)",
-   "who": "Walt Disney, Laugh-O-Gram",
-   "season": "cartoons",
-   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
-  },
-  {
-   "title": "Feline Follies (1919)",
-   "who": "Otto Messmer / Pat Sullivan (Felix) — film PD; avoid Felix logo in thumbnail",
-   "season": "cartoons",
-   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
-  },
-  {
-   "title": "Steamboat Willie (1928)",
-   "who": "Walt Disney — PD since 2024; use only the 1928 film, no modern Mickey/Disney logos",
-   "season": "cartoons",
-   "status": "added 2026-12-02: rubric 'Old Cartoons' (user decision 2026-12-02): early animation for grown-ups — the story of how it was made; NOT a kids video (no bedtime framing, adult hook). After the Christmas push (from 26.12) alternate 1 cartoon : 2 live-action films."
   },
   {
    "title": "Jeffries vs. Johnson (1910) — 'Fight of the Century'",
