@@ -113,6 +113,12 @@
    "found": 135,
    "shown": 15,
    "note": "главный чат; markt.de/lot-tissimo/FB-группы не проверены"
+  },
+  {
+   "date": "2026-12-06 08:53",
+   "found": 0,
+   "shown": 0,
+   "note": "остановка: Claude in Chrome недоступен в облачном запуске; WebFetch заблокирован robots.txt"
   }
  ]
 }
