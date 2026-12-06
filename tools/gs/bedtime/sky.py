@@ -1,4 +1,5 @@
-import numpy as np, subprocess, math
+import numpy as np, subprocess, math, os
+SNOW=os.environ.get('SNOW')=='1'
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 W,H,FPS,SEC=1920,1080,15,120; N=FPS*SEC
 rng=np.random.default_rng(7)
@@ -52,6 +53,7 @@ d.text((W-470,H-62),"Grandpa's Bedtime Stories",font=font,fill=(200,205,240,150)
 def arr(im): a=np.asarray(im).astype(np.float32); return a[...,:3], a[...,3:4]/255.0
 mC,mA=arr(moon); fC,fA=arr(fg); wC,wA=arr(win)
 cC,cA=arr(clouds)
+nf=260; fx=rng.uniform(0,W,nf); fy=rng.uniform(0,H,nf); fk=rng.choice([1,1,2],nf); fsz=rng.choice([1,2,2,3],nf); fph=rng.random(nf)*2*np.pi; fa=rng.uniform(0.35,0.8,nf)
 p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-c:v','libx264','-preset','veryfast','-crf','24','-pix_fmt','yuv420p','-g','150','loop.mp4'],stdin=subprocess.PIPE)
 for f in range(N):
     t=f/N
@@ -72,6 +74,14 @@ for f in range(N):
             a=int(220*(1-j/14)*max(0,1-abs(k-0.5)*1.8))
             d2.line([x0-j*14,y0-j*4,x0-(j+1)*14,y0-(j+1)*4],fill=(255,255,240,a),width=2)
         sC,sA=arr(ss); img=img*(1-sA)+sC*sA
+    if SNOW:
+        yy0=(fy+fk*t*H*2)%H; xx0=(fx+18*np.sin(2*np.pi*(2*t)+fph)+W)%W
+        for s_ in (1,2,3):
+            m=fsz==s_
+            for dx in range(s_):
+                for dy in range(s_):
+                    yy=np.clip(yy0[m].astype(int)+dy,0,H-1); xx=np.clip(xx0[m].astype(int)+dx,0,W-1)
+                    img[yy,xx]=img[yy,xx]*(1-fa[m,None])+np.array([235,240,255])*fa[m,None]
     img=img*(1-fA)+fC*fA
     fl=0.9+0.1*math.sin(2*math.pi*6*t); a=wA*fl
     img=img*(1-a)+wC*a

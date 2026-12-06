@@ -67,5 +67,19 @@
    "date": "2026-12-02",
    "note": "pilot"
   }
+ ],
+ "bedtime_done": [
+  {
+   "ep": "christmas-1",
+   "date": "2026-12-06",
+   "publish": "2026-12-07 00:30",
+   "id": "8t2hMxeAgis",
+   "stories": [
+    "Christmas Every Day (Howells 1892)",
+    "Snow White and Rose Red (Grimm)",
+    "'Twas the Night Before Christmas (Moore 1823)"
+   ],
+   "minutes": 16.2
+  }
  ]
 }
