@@ -1,3 +1,5 @@
+> 🎄 **User decision 2026-12-06 — Christmas/New Year season:** on the dates in `queue.json → holiday_dated` the long case is THAT topic (overrides `next`). Titles must contain «Рождество»/«Новый год» (or «Сочельник»/«перед Рождеством»). Shorts of those days = trailers of that case (rules of 05.12). Playlist «Рождественские и новогодние тайны» in addition. 31.12 = compilation (no new TTS except links).
+
 # «Архивные досье» — daily Russian documentary (YouTube channel UC_rG3G6Jhh6HGsUBj7TRSSA, @RassekrechenoeDelo)
 > 🆕🆕 **User decision 2026-12-05 (after analytics: Shorts ~1,000–1,450 views each, long videos 56 impressions / 0–9 views; OVERRIDES the blocks below where they differ):**
 > Diagnosis: no clickable path from Shorts to long videos («Видео по теме» is empty — it needs one-time phone verification of the channel, the user will do it himself), Shorts tell the WHOLE story so nobody needs the long one, and long videos get almost no impressions. Long-video retention is fine (avg 4:48 of 8:50) — the content is OK, the funnel is broken. Shorts audience: 41 % Germany, 17 % Ukraine, 11 % Russia, men 65+.
