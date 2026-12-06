@@ -55,7 +55,7 @@
    "youtube": "https://youtu.be/fI3nnOcaXg4",
    "source": "archive.org/details/The_Wonderful_Wizard_of_Oz",
    "spec": "specs/1910-wonderful-wizard-of-oz.json",
-   "note": "2026-12-05: uploaded + scheduled. Studio copyright: monetization-only claim on audio '2 Fantasiestücke, Op. 17: No. 2, Hexentanz' (Guiomar Novaes 1923 recording, loc-jukebox-67349-witches-dance) — not blocking. Short (cyclone scene, file in uploads branch oz_short.mp4) NOT uploaded: YouTube daily upload limit reached ('Загрузка недоступна… через 24 часа', phone verification offered). Accidental duplicate draft RlThmSzkkMw 'wizard of oz 1910' left in Studio (draft, unpublished)."
+   "note": "2026-12-05: uploaded + scheduled. Studio copyright: monetization-only claim on audio '2 Fantasiestücke, Op. 17: No. 2, Hexentanz' (Guiomar Novaes 1923 recording, loc-jukebox-67349-witches-dance) — not blocking. Short (cyclone scene, file in uploads branch oz_short.mp4) NOT uploaded: YouTube daily upload limit reached ('Загрузка недоступна… через 24 часа', phone verification offered). Accidental duplicate draft RlThmSzkkMw 'wizard of oz 1910' left in Studio (draft, unpublished). | 2026-12-06 11:00: retry still blocked by the daily upload limit. Short file kept on branch oz-short (raw.githubusercontent.com/ilieraducan/backyard/oz-short/oz_short.mp4); upload as a Short with link to https://youtu.be/fI3nnOcaXg4 once the limit allows (or after phone verification)."
   },
   {
    "title": "The Adventure of the Wrong Santa Claus (1914)",
