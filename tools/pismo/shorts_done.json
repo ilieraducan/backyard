@@ -18,6 +18,11 @@
    "id": "bussgeld",
    "date": "2026-12-05",
    "metricool_id": 455553865
+  },
+  {
+   "id": "jahresende-verjaehrung",
+   "date": "2026-12-06",
+   "metricool_id": 456566881
   }
  ]
 }

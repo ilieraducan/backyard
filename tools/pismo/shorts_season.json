@@ -1,17 +1,52 @@
 {
  "note": "Решение пользователя 06.12.2026: до 31.12 Shorts Pismo+ — про «как закрыть год» и что меняется с 1 января. Брать по порядку, пока список не кончится (затем снова posts.json). Каждый факт/срок/сумму проверить свежим веб-поиском на официальных сайтах (bundesregierung.de, bmf, verbraucherzentrale, arbeitsagentur, finanztip); если не уверен — сумму не называть, сформулировать общо. Без советов по конкретному делу.",
  "topics": [
-  {"id": "jahresende-verjaehrung", "title": "31 декабря: какие долги и требования «сгорают» (Verjährung, 3 года с конца года) — и почему перед Новым годом приходят напоминания и Mahnbescheid"},
-  {"id": "jahresende-steuer-2022", "title": "Последний шанс: до 31.12.2026 можно подать добровольную налоговую декларацию за 2022 год и вернуть деньги (Antragsveranlagung, 4 года)"},
-  {"id": "jahresende-nebenkosten", "title": "Счёт за Nebenkosten за 2025 год: арендодатель должен прислать его до 31.12.2026 — что будет, если опоздал"},
-  {"id": "jahresende-resturlaub", "title": "Сгорает ли неиспользованный отпуск 31 декабря (Resturlaub, перенос до 31 марта, обязанность работодателя предупредить)"},
-  {"id": "jahresende-freistellungsauftrag", "title": "Freistellungsauftrag в банке: проверьте до конца года, чтобы не платить налог с процентов"},
-  {"id": "jahresende-handwerker", "title": "Мастер, уборка, ремонт: что оплатить до 31 декабря, чтобы вычесть из налогов (Handwerkerleistungen, haushaltsnahe Dienstleistungen, только переводом)"},
-  {"id": "jahresende-krankenkasse", "title": "Письмо от Krankenkasse о повышении Zusatzbeitrag: право на Sonderkündigung и смену кассы"},
-  {"id": "neu-2027", "title": "Что меняется с 1 января 2027 года (минимальная зарплата и другие изменения — только подтверждённые)"},
-  {"id": "jahresende-jobcenter", "title": "Jobcenter / Grundsicherungsgeld в конце года: Weiterbewilligungsantrag, новые суммы с 1 января и письма-изменения (Änderungsbescheid)"},
-  {"id": "januar-lohnsteuerbescheinigung", "title": "Какие письма придут в январе: Lohnsteuerbescheinigung, Jahressteuerbescheinigung банка, Beitragsrechnung — что с ними делать"},
-  {"id": "silvester-feuerwerk", "title": "Silvester: правила фейерверка в Германии — когда можно покупать и запускать, где запрещено, какие штрафы"}
+  {
+   "id": "jahresende-verjaehrung",
+   "title": "31 декабря: какие долги и требования «сгорают» (Verjährung, 3 года с конца года) — и почему перед Новым годом приходят напоминания и Mahnbescheid"
+  },
+  {
+   "id": "jahresende-steuer-2022",
+   "title": "Последний шанс: до 31.12.2026 можно подать добровольную налоговую декларацию за 2022 год и вернуть деньги (Antragsveranlagung, 4 года)"
+  },
+  {
+   "id": "jahresende-nebenkosten",
+   "title": "Счёт за Nebenkosten за 2025 год: арендодатель должен прислать его до 31.12.2026 — что будет, если опоздал"
+  },
+  {
+   "id": "jahresende-resturlaub",
+   "title": "Сгорает ли неиспользованный отпуск 31 декабря (Resturlaub, перенос до 31 марта, обязанность работодателя предупредить)"
+  },
+  {
+   "id": "jahresende-freistellungsauftrag",
+   "title": "Freistellungsauftrag в банке: проверьте до конца года, чтобы не платить налог с процентов"
+  },
+  {
+   "id": "jahresende-handwerker",
+   "title": "Мастер, уборка, ремонт: что оплатить до 31 декабря, чтобы вычесть из налогов (Handwerkerleistungen, haushaltsnahe Dienstleistungen, только переводом)"
+  },
+  {
+   "id": "jahresende-krankenkasse",
+   "title": "Письмо от Krankenkasse о повышении Zusatzbeitrag: право на Sonderkündigung и смену кассы"
+  },
+  {
+   "id": "neu-2027",
+   "title": "Что меняется с 1 января 2027 года (минимальная зарплата и другие изменения — только подтверждённые)"
+  },
+  {
+   "id": "jahresende-jobcenter",
+   "title": "Jobcenter / Grundsicherungsgeld в конце года: Weiterbewilligungsantrag, новые суммы с 1 января и письма-изменения (Änderungsbescheid)"
+  },
+  {
+   "id": "januar-lohnsteuerbescheinigung",
+   "title": "Какие письма придут в январе: Lohnsteuerbescheinigung, Jahressteuerbescheinigung банка, Beitragsrechnung — что с ними делать"
+  },
+  {
+   "id": "silvester-feuerwerk",
+   "title": "Silvester: правила фейерверка в Германии — когда можно покупать и запускать, где запрещено, какие штрафы"
+  }
  ],
- "done": []
+ "done": [
+  "jahresende-verjaehrung"
+ ]
 }
