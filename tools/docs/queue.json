@@ -53,6 +53,15 @@
     "https://youtube.com/shorts/0BwAyR87y18"
    ],
    "schedule": "long 2026-12-05 19:00; shorts 12-05 21:00, 12-06 13:00, 12-06 16:00 (Europe/Berlin)"
+  },
+  {
+   "case": "Дело Голицына: перебежчик КГБ и охота ЦРУ на кротов (декабрь 1961) — рождественское дело",
+   "built": "2026-12-06",
+   "length": "37:56",
+   "spec": "specs/golitsyn.json",
+   "planned": "long 2026-12-08 19:00; shorts 12-08 21:00, 12-09 13:00, 12-09 16:00 (Europe/Berlin)",
+   "status": "BUILT, NOT UPLOADED — Studio daily upload limit on 2026-12-06",
+   "files": "branch uploads-docs: gol_part_* (long), gol_sA/B/C.mp4, gol_thumb.jpg, gol_descs.json (titles/descriptions/schedule; replace LONG_URL)"
   }
  ],
  "next": [
@@ -123,21 +132,30 @@
  ],
  "format_2026_12_02": "long 40-60 min Tue/Thu/Sat 19:00, 3 Shorts daily linked to long, Sunday 2-3h compilation; see README",
  "tts_month": {
-  "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked; +0.5k chars (Short D, 2026-12-05 run)"
+  "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked; +0.5k chars (Short D, 2026-12-05 run); +30.2k chars (Golitsyn long 28.6k + 3 Shorts 1.6k, 2026-12-06 run)"
  },
  "notes_2026_12_03": "Novocherkassk/Chernobyl/Kyshtym skipped for now: not enough public-domain visuals for a 40-min film (only document text; Commons blocked from the sandbox). Shorts cannot be linked to the long ('Видео по теме') until the channel passes one-time verification in Studio; long link put into Shorts descriptions instead.",
- "pending_upload": {
-  "what": "Short D Пеньковский «Мемуары шпиона написало ЦРУ» (44 c), spec shorts[3] in specs/penkovsky.json, file uploads-docs/sD.mp4",
-  "planned": "2026-12-06 21:00 Europe/Berlin (or next free Shorts slot)",
-  "title": "Рассекречено: мемуары шпиона Пеньковского написало ЦРУ #shorts",
-  "blocked": "2026-12-05: Studio 'Загрузка недоступна — можно через 24 часа' (daily upload limit; channel not verified)"
- },
+ "pending_upload": [
+  {
+   "what": "Short D Пеньковский «Мемуары шпиона написало ЦРУ» (44 c), spec shorts[3] in specs/penkovsky.json, file uploads-docs/sD.mp4",
+   "planned": "2026-12-06 21:00 Europe/Berlin (or next free Shorts slot)",
+   "title": "Рассекречено: мемуары шпиона Пеньковского написало ЦРУ #shorts",
+   "blocked": "2026-12-05: Studio 'Загрузка недоступна — можно через 24 часа' (daily upload limit; channel not verified)"
+  },
+  {
+   "what": "Golitsyn long + 3 Shorts",
+   "files": "uploads-docs gol_*",
+   "descs": "uploads-docs/gol_descs.json",
+   "blocked": "2026-12-06 ~11:10: 'Загрузка недоступна — можно через 24 часа'"
+  }
+ ],
  "notes_2026_12_05": "Sunday compilation not built: only the Penkovsky long render survives (uploads-docs parts); earlier longs are 6-9 min and their renders were not kept. Keep long renders on uploads-docs (add commits, don't force-replace) so Sunday compilations can be cut without new TTS.",
  "holiday_dated": [
   {
    "date": "2026-12-08",
    "title": "ДЕКАБРЬ 1961: перебежчик Голицын и охота ЦРУ на «крота» | Рождественское дело",
-   "angle": "ушёл к ЦРУ в Хельсинки 15.12.1961; Angleton, «крот»; документы CIA Reading Room"
+   "angle": "ушёл к ЦРУ в Хельсинки 15.12.1961; Angleton, «крот»; документы CIA Reading Room",
+   "status": "built 2026-12-06, waiting for upload (see done[-1])"
   },
   {
    "date": "2026-12-10",
@@ -190,5 +208,6 @@
    "angle": "сборник из выпусков месяца, без новой озвучки, кроме связок"
   }
  ],
- "rules": []
+ "rules": [],
+ "fixes_2026_12_05": "done 2026-12-06: all 6 longs + 15 Shorts in playlist «Рассекреченные дела — полные истории»; end screens (template 1 video + Subscribe) on all 6 longs; «Видео по теме» needs one-time channel verification (cancelled)"
 }
