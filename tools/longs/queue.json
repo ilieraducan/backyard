@@ -56,6 +56,19 @@
    "source": "archive.org/details/The_Wonderful_Wizard_of_Oz",
    "spec": "specs/1910-wonderful-wizard-of-oz.json",
    "note": "2026-12-05: uploaded + scheduled. Studio copyright: monetization-only claim on audio '2 Fantasiestücke, Op. 17: No. 2, Hexentanz' (Guiomar Novaes 1923 recording, loc-jukebox-67349-witches-dance) — not blocking. Short (cyclone scene, file in uploads branch oz_short.mp4) NOT uploaded: YouTube daily upload limit reached ('Загрузка недоступна… через 24 часа', phone verification offered). Accidental duplicate draft RlThmSzkkMw 'wizard of oz 1910' left in Studio (draft, unpublished)."
+  },
+  {
+   "title": "The Adventure of the Wrong Santa Claus (1914)",
+   "who": "Edison",
+   "season": "christmas",
+   "status": "added 2026-12-01 (Christmas push until 25.12); check archive.org copy + restoration rule",
+   "published": "2026-12-07",
+   "target": "2026-12-07 19:00 Berlin",
+   "youtube": "https://youtu.be/F5F8FYva0g8",
+   "short": "https://youtube.com/shorts/RYCKvJkZYrA",
+   "source": "archive.org/details/silent-the-adventure-of-the-wrong-santa-claus",
+   "spec": "specs/1914-wrong-santa-claus.json",
+   "note": "2026-12-06: uploaded + scheduled (long 19:00, Short 21:00 on 07.12). Studio copyright check: no issues for both. Note: film also on Kino's 2001 'A Christmas Past' DVD (piano score) — our copy is silent, no claim. Short 'Related video' field needs one-time channel verification (phone) — link in description instead."
   }
  ],
  "next": [
@@ -68,12 +81,6 @@
    "who": "D. W. Griffith, Biograph",
    "season": "christmas",
    "note": "2026-12-01: no copy found on archive.org; skipped for now"
-  },
-  {
-   "title": "The Adventure of the Wrong Santa Claus (1914)",
-   "who": "Edison",
-   "season": "christmas",
-   "status": "added 2026-12-01 (Christmas push until 25.12); check archive.org copy + restoration rule"
   },
   {
    "title": "Gertie the Dinosaur (1914)",

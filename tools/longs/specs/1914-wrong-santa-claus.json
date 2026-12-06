@@ -1,0 +1,192 @@
+{
+ "src": "/home/claude/long/wrong-santa/src.mp4",
+ "src_note": "archive.org/details/silent-the-adventure-of-the-wrong-santa-claus, original Edison titles, no soundtrack; modern-looking 'THE END' card trimmed off",
+ "trim": [
+  0.0,
+  823.5
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/wrong-santa/wrong_santa_1914.mp4",
+ "workdir": "/home/claude/long/wrong-santa/work",
+ "title": "THE ADVENTURE OF THE WRONG SANTA CLAUS",
+ "subtitle": "EDISON · 1914 · A BURGLAR IN A SANTA SUIT · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "Two Santas, one Christmas Eve",
+ "film_chapter": "The original 1914 title",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [
+   [
+    385,
+    4
+   ],
+   [
+    500,
+    4
+   ],
+   [
+    610,
+    4
+   ],
+   [
+    490,
+    4
+   ],
+   [
+    600,
+    4
+   ],
+   [
+    770,
+    5
+   ]
+  ],
+  "text": "Christmas Eve, 1914. A family hires a Santa Claus for the children's party. But two men in Santa suits arrive, and one of them is a burglar. He walks out with every present under the tree. Only an amateur detective who never solves anything can get them back. This is Edison's Adventure of the Wrong Santa Claus, in full, with the hidden stories behind every scene."
+ },
+ "cues": [
+  {
+   "t": 2,
+   "chapter": "",
+   "text": "Thomas A. Edison, Incorporated. The Adventure of the Wrong Santa Claus, released on December nineteenth, 1914. Look at the small print: Edison even put his patent number on the title card."
+  },
+  {
+   "t": 11,
+   "chapter": "A story from a magazine",
+   "text": "Read this story in the Pictorial Review for December. This film was half of a media tie in. The same story appeared in a women's magazine, the Pictorial Review, that same month."
+  },
+  {
+   "t": 16,
+   "chapter": "Meet Octavius",
+   "text": "Octavius was a comic hero. Edison's trade announcement called the series a burlesque upon the detective story. Octavius is a young man who suddenly comes into money, and decides to become a detective."
+  },
+  {
+   "t": 36,
+   "chapter": "The invitation",
+   "text": "We are going to give the children a Christmas party, and want you to come down to Oakville and play Santa Claus. Don't disappoint us, whatever you do. Sincerely, Bertha Randall."
+  },
+  {
+   "t": 52,
+   "chapter": "",
+   "text": "Octavius is played by Barry O'Moore. That was not his real name. He was Herbert Yost, a stage actor, and like many Broadway actors of his time, he hid behind another name when he worked in movies, which were thought far less respectable than the theatre."
+  },
+  {
+   "t": 76,
+   "chapter": "Shopping for a beard",
+   "text": "So Octavius buys his own Santa Claus costume, beard and all. Behind him, a toy shop of 1914: drums, dolls and tin toys."
+  },
+  {
+   "t": 106,
+   "chapter": "",
+   "text": "The stories were written by Frederic Arnold Kummer. He was a railroad engineer until his paving company went bust in the panic of 1907. Then he turned to writing stories, plays and screenplays."
+  },
+  {
+   "t": 136,
+   "chapter": "Just in time for dinner",
+   "text": "Just in time for dinner. Octavius reaches the Randall house in Oakville. Mister Randall is played by Richard Neill, Mrs. Randall by Bliss Milford."
+  },
+  {
+   "t": 168,
+   "chapter": "The man at the back door",
+   "text": "And here is the man to watch. A burglar, played by John Sturgeon, has his eye on the house, and on the presents."
+  },
+  {
+   "t": 200,
+   "chapter": "Christmas Eve, 1914",
+   "text": "Look at the tree. Christmas 1914 was the first Christmas of the First World War in Europe. America was not yet in the war, and films like this one kept the holiday light and funny."
+  },
+  {
+   "t": 220,
+   "chapter": "The Santa suit upstairs",
+   "text": "You will find a Santa Claus outfit upstairs, in the closet of the spare room. But Octavius has bought his own costume, and decides to wear it. So now there are two Santa suits in the house."
+  },
+  {
+   "t": 276,
+   "chapter": "Two Santas",
+   "text": "While Octavius dresses in one room, the burglar finds the other costume. Herbert Yost made about ninety one reel films for Edison between 1912 and 1914. Octavius, the bumbling amateur detective, was his best known role."
+  },
+  {
+   "t": 330,
+   "chapter": "",
+   "text": "A trade paper of the time called Octavius a gentle and genial idiot."
+  },
+  {
+   "t": 365,
+   "chapter": "The wrong Santa",
+   "text": "The wrong Santa Claus gets to the tree first. The children think he is the real one."
+  },
+  {
+   "t": 385,
+   "chapter": "",
+   "text": "And the presents go into his basket, one by one."
+  },
+  {
+   "t": 425,
+   "chapter": "Octavius is locked in",
+   "text": "Octavius is locked in. The detective is trapped in the spare room, while the thief walks out the door with Christmas."
+  },
+  {
+   "t": 470,
+   "chapter": "He never fails",
+   "text": "That man was a burglar. Octavius will recover your presents. He never fails."
+  },
+  {
+   "t": 490,
+   "chapter": "The chase to the station",
+   "text": "These scenes were shot outdoors, on real railroad tracks, with a real train. Edison's own studio, built in 1907, stood in the Bedford Park neighborhood of the Bronx, in New York."
+  },
+  {
+   "t": 540,
+   "chapter": "",
+   "text": "Having failed in his first attempt, Octavius waits patiently."
+  },
+  {
+   "t": 570,
+   "chapter": "Santa versus the police",
+   "text": "Two men in Santa suits and one policeman. Who is the real Santa Claus? The policeman has to decide."
+  },
+  {
+   "t": 625,
+   "chapter": "",
+   "text": "I told you to go away once. Now you call me a boob. I'll lock you up for it."
+  },
+  {
+   "t": 640,
+   "chapter": "The presents come home",
+   "text": "And the basket of presents finally comes back to Oakville."
+  },
+  {
+   "t": 680,
+   "chapter": "",
+   "text": "The children get their dolls and toys after all. The girls are played by Kathleen Coughlin and Edith Peters, and the boy by Kenneth Lawlor."
+  },
+  {
+   "t": 700,
+   "chapter": "One more case",
+   "text": "But the story is not quite finished. Octavius has another case in this house: Grace Randall, played by Elsie MacLeod."
+  },
+  {
+   "t": 761,
+   "chapter": "The finish of Octavius",
+   "text": "The finish of Octavius, detective. This was one of the last films of the series. The silent film database lists it as number twelve or fourteen, nobody is quite sure."
+  },
+  {
+   "t": 786,
+   "chapter": "Cupid never fails",
+   "text": "Cupid never fails."
+  }
+ ],
+ "outro": {
+  "text": "After 1914, Herbert Yost went back to the stage, and used his real name again. He played on Broadway for thirty more years and toured until the summer of 1945. Edison's film studio closed in 1918. This print survived in the collection of film historian Paul Killiam, and today the film is in the public domain. Subscribe for more lost Christmas films and the strange stories behind them. Would you have let the wrong Santa Claus in? Tell us in the comments."
+ },
+ "outro_frame": 795,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-422532-silver-sleigh-bells-march.mp3",
+  "/home/claude/long/music/loc-jukebox-647668-a-jolly-sleigh-ride-party.mp3",
+  "/home/claude/long/music/loc-jukebox-238724-circus-galop.mp3",
+  "/home/claude/long/music/loc-jukebox-719212-merry-sleigh-bells.mp3"
+ ],
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ }
+}
