@@ -11,6 +11,8 @@
 > 6. **One-time catch-up (next run after 2026-12-05):** for all existing videos — add the playlists (4), end screens (5), and try the «Видео по теме» link (3) on all Shorts; record in queue.json → "fixes_2026_12_05": "done".
 
 > 🆕 **User decision 2026-12-02 (after competitor research — OVERRIDES everything below and the task prompt):**
+> ⏱ **User decision 2026-12-07 (project review): long episodes 12–20 min** (not 40–60 / 38 min — retention collapsed and the TTS budget is shared with Oddities/TWM/Grandpa). 8–12 chapters, ~10–14k chars of narration. Shorts unchanged. This overrides the "LONG case 40–60 min" line below.
+
 > Long videos of 6–10 min get 0–4 views; Shorts get 200–1,200. Russian niche hits are 40 min – 2 h (АБАДДОН, ХРОНИКА АРХИВА, Утерянные страницы СССР), compilations 2–9 h.
 > **New schedule (Europe/Berlin):**
 > - **Tue, Thu, Sat — LONG case 40–60 min** (18–30 chapters) at 19:00. Not every day.
