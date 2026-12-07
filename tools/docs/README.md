@@ -1,3 +1,10 @@
+> 🔢🎄 **User decision 2026-12-07 19:07 (OVERRIDES every cadence rule below and the task prompt):** «каждый день одно длинное видео и один шорт, пока не наберём аудиторию»; «сначала про Рождество и Новый год — рассекреченные архивы на эту тему»; «Голицына оставь на потом».
+> - **Every day: exactly 1 long video (19:00) + 1 Short (16:00, a trailer of that day's long case or of the latest long case).** No 3-Shorts days, no Tue/Thu/Sat-only longs, no Sunday compilations until the user says otherwise.
+> - Until 06.01.2027 every long case is a **Christmas / New Year** declassified-archive story (title MUST contain «Рождество» and/or «Новый год» — or «Дед Мороз» (user 07.12 19:07/19:10); «Сочельник»/«новогодн…» only in addition). Use `holiday_dated` topics and add more of the same kind; the dates in `holiday_dated` are now just order, not fixed days.
+> - **Golitsyn (built, uploads-docs gol_*) — postponed:** do not upload until the user asks; skip it in the order. Penkovsky Short D — also leave.
+> - Long 12–20 min (rule of 07.12), TTS budget shared (`tts_month`).
+> - **NEXT RUN FIRST: upload `pending_upload[0]` (Afghanistan Christmas 1979, already built, files on uploads-docs afg_*) as that day's long 19:00 + Short 21:00, and build NOTHING new that day.** If Studio again says «Загрузка недоступна», stop and report: the user must enable the channel's advanced features (video verification) in Studio → Настройки → Канал → Доступность функций (phone is already verified).
+
 > 🎄 **User decision 2026-12-06 — Christmas/New Year season:** on the dates in `queue.json → holiday_dated` the long case is THAT topic (overrides `next`). Titles must contain «Рождество»/«Новый год» (or «Сочельник»/«перед Рождеством»). Shorts of those days = trailers of that case (rules of 05.12). Playlist «Рождественские и новогодние тайны» in addition. 31.12 = compilation (no new TTS except links).
 
 # «Архивные досье» — daily Russian documentary (YouTube channel UC_rG3G6Jhh6HGsUBj7TRSSA, @RassekrechenoeDelo)

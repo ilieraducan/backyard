@@ -132,10 +132,21 @@
  ],
  "format_2026_12_02": "long 40-60 min Tue/Thu/Sat 19:00, 3 Shorts daily linked to long, Sunday 2-3h compilation; see README",
  "tts_month": {
-  "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked; +0.5k chars (Short D, 2026-12-05 run); +30.2k chars (Golitsyn long 28.6k + 3 Shorts 1.6k, 2026-12-06 run); +5.0k chars (TWM second video, Christmas tree 1848, 2026-12-06)"
+  "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked; +0.5k chars (Short D, 2026-12-05 run); +30.2k chars (Golitsyn long 28.6k + 3 Shorts 1.6k, 2026-12-06 run); +5.0k chars (TWM second video, Christmas tree 1848, 2026-12-06); +13.5k chars (Afghanistan 1979 long 13.0k + Short 0.5k, 2026-12-07 evening)"
  },
  "notes_2026_12_03": "Novocherkassk/Chernobyl/Kyshtym skipped for now: not enough public-domain visuals for a 40-min film (only document text; Commons blocked from the sandbox). Shorts cannot be linked to the long ('Видео по теме') until the channel passes one-time verification in Studio; long link put into Shorts descriptions instead.",
  "pending_upload": [
+  {
+   "what": "РОЖДЕСТВО И НОВЫЙ ГОД 1979 (Афганистан) — long 15:56 + Short 0:47, BUILT 2026-12-07",
+   "files": "uploads-docs: afg_part_00..02 (join in order, 264361261 bytes), afg_thumb.jpg, afg_short.mp4",
+   "title": "РОЖДЕСТВО И НОВЫЙ ГОД 1979: приказ «К положению в А» | Ввод войск в Афганистан по документам ЦРУ",
+   "desc": "tools/docs/specs/afghan1979.desc.txt",
+   "short_title": "РОЖДЕСТВО 1979: ЦРУ насчитало 300 советских самолётов за 3 дня #shorts",
+   "short_desc_first_line": "Полное дело: «РОЖДЕСТВО И НОВЫЙ ГОД 1979: приказ «К положению в А»» — на канале",
+   "schedule": "first free day: long 19:00, Short same day 21:00 (user rule 07.12: 1 long + 1 Short per day)",
+   "playlists": "«Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны»",
+   "blocked": "2026-12-07 19:40: 'Загрузка недоступна — можно через 24 часа' (daily limit; channel's advanced features not enabled)"
+  },
   {
    "what": "Short D Пеньковский «Мемуары шпиона написало ЦРУ» (44 c), spec shorts[3] in specs/penkovsky.json, file uploads-docs/sD.mp4",
    "planned": "2026-12-06 21:00 Europe/Berlin (or next free Shorts slot)",
@@ -155,7 +166,7 @@
    "date": "2026-12-08",
    "title": "ДЕКАБРЬ 1961: перебежчик Голицын и охота ЦРУ на «крота» | Рождественское дело",
    "angle": "ушёл к ЦРУ в Хельсинки 15.12.1961; Angleton, «крот»; документы CIA Reading Room",
-   "status": "built 2026-12-06, waiting for upload (see done[-1])"
+   "status": "POSTPONED by user 07.12 — do not upload until asked"
   },
   {
    "date": "2026-12-10",
@@ -190,7 +201,8 @@
   {
    "date": "2026-12-24",
    "title": "СОЧЕЛЬНИК 1979: что скрывал КГБ о вводе войск в Афганистан",
-   "angle": "решение Политбюро 12.12.1979, ввод 25.12, штурм дворца Амина 27.12"
+   "angle": "решение Политбюро 12.12.1979, ввод 25.12, штурм дворца Амина 27.12",
+   "status": "BUILT 2026-12-07 as afghan1979 — see pending_upload[0]"
   },
   {
    "date": "2026-12-26",
@@ -209,5 +221,8 @@
   }
  ],
  "rules": [],
- "fixes_2026_12_05": "done 2026-12-06: all 6 longs + 15 Shorts in playlist «Рассекреченные дела — полные истории»; end screens (template 1 video + Subscribe) on all 6 longs; «Видео по теме» needs one-time channel verification (cancelled)"
+ "fixes_2026_12_05": "done 2026-12-06: all 6 longs + 15 Shorts in playlist «Рассекреченные дела — полные истории»; end screens (template 1 video + Subscribe) on all 6 longs; «Видео по теме» needs one-time channel verification (cancelled)",
+ "cadence_2026_12_07": {
+  "rule": "1 long 19:00 + 1 Short 16:00 every day until audience grows; Christmas/New Year cases first until 06.01; Golitsyn postponed (user 07.12 19:07)"
+ }
 }
