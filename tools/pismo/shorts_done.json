@@ -23,6 +23,11 @@
    "id": "jahresende-verjaehrung",
    "date": "2026-12-06",
    "metricool_id": 456566881
+  },
+  {
+   "id": "jahresende-steuer-2022",
+   "date": "2026-12-07",
+   "metricool_id": 458031462
   }
  ]
 }
