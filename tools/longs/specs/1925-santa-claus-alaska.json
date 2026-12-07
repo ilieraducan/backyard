@@ -1,0 +1,226 @@
+{
+ "src": "/home/claude/long/santa-1925/src.mp4",
+ "src_note": "archive.org/details/silent-santa-claus, original 1925 intertitles, no soundtrack, plays at native ~18 fps",
+ "trim": [
+  0.0,
+  1724.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/santa-1925/santa_claus_1925.mp4",
+ "workdir": "/home/claude/long/santa-1925/work",
+ "title": "SANTA CLAUS",
+ "subtitle": "1925 · FILMED IN THE REAL ARCTIC · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "A Santa Claus filmed in the real Arctic",
+ "film_chapter": "The original 1925 title",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [
+   [
+    1215,
+    4
+   ],
+   [
+    240,
+    3
+   ],
+   [
+    790,
+    4
+   ],
+   [
+    703,
+    4
+   ],
+   [
+    1470,
+    4
+   ],
+   [
+    1395,
+    4
+   ],
+   [
+    1690,
+    5
+   ]
+  ],
+  "text": "In 1925, a real Arctic explorer took Santa Claus to the top of the world. Real reindeer, real glaciers, polar bears and walruses, and a Santa who calls on his neighbors in an igloo village. The man behind the camera had filmed the First World War from the trenches, and from an airplane. This is Santa Claus, 1925, in full, with the hidden stories behind it."
+ },
+ "cues": [
+  {
+   "t": 1,
+   "chapter": "",
+   "text": "Mister and Missus F. E. Kleinschmidt present: a fantasy, actually filmed in northern Alaska. Santa Claus, 1925."
+  },
+  {
+   "t": 20,
+   "chapter": "The night before Christmas",
+   "text": "The film opens with the most famous Christmas poem in America, A Visit from Saint Nicholas, first printed in 1823. That poem is where Santa's reindeer come from."
+  },
+  {
+   "t": 75,
+   "chapter": "",
+   "text": "Two children make a plan: stay awake, catch Santa, and ask him what he does when it isn't Christmas."
+  },
+  {
+   "t": 110,
+   "chapter": "Santa arrives late",
+   "text": "But children who wait for Santa Claus find that he is very late arriving."
+  },
+  {
+   "t": 150,
+   "chapter": "What Santa does all year",
+   "text": "So you want Santa to tell you what he is doing the rest of the year. And now the film does something no other Santa movie of its time could do."
+  },
+  {
+   "t": 175,
+   "chapter": "The real Arctic",
+   "text": "This is not a studio set. A title card at the start calls it a fantasy actually filmed in northern Alaska. A trade review in 1925 promised glaciers, polar bears, walruses and a tremendous herd of reindeer in their native haunts."
+  },
+  {
+   "t": 238,
+   "chapter": "",
+   "text": "A polar bear, filmed in the wild by a man who had hunted and filmed in the Arctic for years."
+  },
+  {
+   "t": 262,
+   "chapter": "The explorer behind the camera",
+   "text": "Frank Kleinschmidt was born in Germany in 1871. He worked as a sailor on tramp steamers, came to America in 1893, and went north to Alaska in the Klondike gold rush of 1897. Around 1909 he made his first film: a walrus hunt."
+  },
+  {
+   "t": 320,
+   "chapter": "Santa's workshop",
+   "text": "Then the film moves indoors, to Santa's workshop. Kleinschmidt told The Film Daily he began the picture in Alaska and finished the interior scenes in New York."
+  },
+  {
+   "t": 385,
+   "chapter": "",
+   "text": "Such a hammering and pounding and sawing you never heard. Look at the toys of 1925: tin trains, dolls, carousels and a toy town."
+  },
+  {
+   "t": 425,
+   "chapter": "The telescope",
+   "text": "Santa keeps a giant book of names, and watches the children through a telescope. Here he watches Billy Smith, on a city street, with a blind violinist."
+  },
+  {
+   "t": 535,
+   "chapter": "",
+   "text": "You are sure it will work, Tweedledee? Santa's elves test every toy."
+  },
+  {
+   "t": 612,
+   "chapter": "Reindeer or airplane?",
+   "text": "Santa, do you still drive reindeer, or did you come in an airplane? A very 1925 question. Santa says he could never give up his reindeer."
+  },
+  {
+   "t": 632,
+   "chapter": "",
+   "text": "The hidden story of these reindeer: they were not native to Alaska. In 1892 the American government landed one hundred and seventy one tame reindeer bought in Siberia, at the new Teller Reindeer Station, to bring food to Alaska Natives. Herders came from Siberia and later from Lapland."
+  },
+  {
+   "t": 675,
+   "chapter": "Breaking the reindeer",
+   "text": "Donner was a bad boy and gave me a lot of trouble. This is real reindeer training, filmed in the snow."
+  },
+  {
+   "t": 735,
+   "chapter": "",
+   "text": "When the hard work is over, Santa has a glass of reindeer milk."
+  },
+  {
+   "t": 765,
+   "chapter": "The neighbors",
+   "text": "On my nearest neighbors, the Eskimos. Santa visits an igloo village, and the children tell him what they want for Christmas. The word Eskimo is what the film used in 1925. Today many people in Alaska say Inuit, Inupiat or Yupik."
+  },
+  {
+   "t": 840,
+   "chapter": "Jack Frost",
+   "text": "A swift, silent messenger, the snow white ptarmigan, brings the special delivery letters. And here comes Santa's closest friend, Jack Frost, the greatest artist in the world."
+  },
+  {
+   "t": 935,
+   "chapter": "",
+   "text": "When he reaches the cities, Jack Frost paints ferns and flowers on every window pane."
+  },
+  {
+   "t": 990,
+   "chapter": "The naughty list",
+   "text": "Back to the telescope. New York, 1925, under the elevated railway."
+  },
+  {
+   "t": 1035,
+   "chapter": "",
+   "text": "But sometimes Santa sees things that make him very, very sad. A spoiled little girl in a chauffeured car, putting on her lipstick."
+  },
+  {
+   "t": 1110,
+   "chapter": "Christmas Eve",
+   "text": "At last the great day arrives, and on the castle walls the warder sounds his silver trumpet. Christmas Eve."
+  },
+  {
+   "t": 1172,
+   "chapter": "",
+   "text": "Pack the sleigh! Bring Prancer and Dancer, and Donner and Blitzen. The children all over the world are waiting."
+  },
+  {
+   "t": 1192,
+   "chapter": "",
+   "text": "Real reindeer, really pulling a sleigh across the Arctic snow."
+  },
+  {
+   "t": 1260,
+   "chapter": "A mean elf named Hard Times",
+   "text": "Sometimes Santa meets a mean little elf named Hard Times, who upsets the sleigh. Then the children don't get so many toys."
+  },
+  {
+   "t": 1290,
+   "chapter": "The Eskimo children come first",
+   "text": "Even before he starts, the little Eskimo children are hurried to bed, because Santa calls on them first. Dolls and toys and gumdrops."
+  },
+  {
+   "t": 1395,
+   "chapter": "",
+   "text": "Reindeer even carried the United States mail in Alaska. The first known reindeer mail route began on December first, 1899, with round trips of twelve hundred and forty miles."
+  },
+  {
+   "t": 1440,
+   "chapter": "Nome, Alaska",
+   "text": "But I am really racing the winds, and I soon reach the first town: Nome, Alaska."
+  },
+  {
+   "t": 1478,
+   "chapter": "",
+   "text": "Most homes have nice comfortable chimneys, just Santa's size."
+  },
+  {
+   "t": 1548,
+   "chapter": "It wasn't a dream",
+   "text": "Oh, Santa Claus has been here! It wasn't a dream."
+  },
+  {
+   "t": 1590,
+   "chapter": "Santa goes home",
+   "text": "And when you are playing with your toys on Christmas morning, remember, Santa is returning to his home, tired but happy. The little fairies dance and sing him to sleep."
+  },
+  {
+   "t": 1708,
+   "chapter": "Merry Christmas to all",
+   "text": "Merry Christmas to all, and to all a good night."
+  }
+ ],
+ "outro": {
+  "text": "Santa Claus became Frank Kleinschmidt's most successful film. He toured America with it at Christmas, and in 1925 he said two hundred prints were already in circulation. One year later, in the winter of 1926, the Lomen brothers of Nome, who ran the biggest reindeer business in Alaska, teamed up with Macy's to send real reindeer to pull Santa's sleigh at Christmas events across the country. Kleinschmidt moved to Hollywood and died in Los Angeles in 1949. This print survived in the collection of film historian Paul Killiam, and today the film is in the public domain. Subscribe for more lost Christmas films and the strange stories behind them. Would you rather Santa came by reindeer or by airplane? Tell us in the comments."
+ },
+ "outro_frame": 1690,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-121020-les-patineurs-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-762750-berceuse-lullaby.mp3"
+ ],
+ "voice": {
+  "model": "/home/claude/odd/voice/en_US-libritts-high.onnx",
+  "speaker": 6,
+  "length_scale": 1.0
+ }
+}
