@@ -1,50 +1,1241 @@
-<!doctype html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!doctype html><html><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Читальня</title>
-<meta name="robots" content="noindex">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Читальня">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#26575B">
+<meta name="robots" content="noindex">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Manrope:wght@400;500;600;700&family=Noto+Serif+Hebrew:wght@400;600&display=swap">
 <style>
-  :root{--bg:#21474B;--fg:#FBF8F0;--muted:#B9CFCC;--gold:#D9A441}
-  *{box-sizing:border-box}
-  html,body{margin:0;min-height:100%;background:linear-gradient(#2F6A6F,#21474B);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-  main{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;padding:calc(24px + env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left))}
-  img{width:132px;height:132px;border-radius:30px;box-shadow:0 12px 40px rgba(0,0,0,.35)}
-  h1{font-family:Georgia,"PT Serif",serif;font-size:34px;margin:0}
-  p{margin:0;color:var(--muted);max-width:26rem;line-height:1.5}
-  a.btn{display:inline-block;background:var(--fg);color:#21474B;text-decoration:none;font-weight:700;padding:14px 26px;border-radius:14px;font-size:17px}
-  .how{font-size:14px;text-align:left;background:rgba(0,0,0,.18);border-radius:14px;padding:14px 16px;max-width:26rem}
-  .how b{color:var(--fg)}
+/* Layout: library shelf (books | quotes) → full-screen reader with sticky header, side sheet, bottom sheets */
+:root{
+  --bg:#F6F6F2; --surface:#FFFFFF; --fg:#1E2124; --muted:#646B6E; --line:#DDDFD9;
+  --accent:#2F5D62; --accent-fg:#FFFFFF; --soft:#E9EEEC;
+  --hl-yellow:#F7E39A; --hl-green:#C6E6C3; --hl-blue:#C9DDF2; --hl-ink:#1E2124;
+  --shadow:0 8px 30px rgba(20,30,30,.14);
+  --f-read:"Literata","PT Serif",Georgia,"Times New Roman",serif;
+  --f-ui:"Manrope","Segoe UI",system-ui,-apple-system,sans-serif;
+  --read-size:19px; --read-lh:1.65; --read-w:40rem;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141719; --surface:#1C2023; --fg:#D9DDD8; --muted:#939A9A; --line:#2D3336;
+  --accent:#7FB6B0; --accent-fg:#0E1415; --soft:#22292B;
+  --hl-yellow:#5E5221; --hl-green:#2E4A30; --hl-blue:#27405A; --hl-ink:#ECEFEA;
+  --shadow:0 8px 30px rgba(0,0,0,.5); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141719; --surface:#1C2023; --fg:#D9DDD8; --muted:#939A9A; --line:#2D3336;
+  --accent:#7FB6B0; --accent-fg:#0E1415; --soft:#22292B;
+  --hl-yellow:#5E5221; --hl-green:#2E4A30; --hl-blue:#27405A; --hl-ink:#ECEFEA;
+  --shadow:0 8px 30px rgba(0,0,0,.5); color-scheme:dark}
+html:root[data-reader="light"]{
+  --bg:#F6F6F2; --surface:#FFFFFF; --fg:#1E2124; --muted:#646B6E; --line:#DDDFD9;
+  --accent:#2F5D62; --accent-fg:#FFFFFF; --soft:#E9EEEC;
+  --hl-yellow:#F7E39A; --hl-green:#C6E6C3; --hl-blue:#C9DDF2; --hl-ink:#1E2124; color-scheme:light}
+html:root[data-reader="sepia"]{
+  --bg:#F2E8D5; --surface:#F8F0E1; --fg:#3A2E22; --muted:#7A6A57; --line:#DCCDB3;
+  --accent:#8A5A2B; --accent-fg:#FFF8EE; --soft:#E8DCC4;
+  --hl-yellow:#EBCF7A; --hl-green:#C9D9A6; --hl-blue:#BFD0D9; --hl-ink:#3A2E22; color-scheme:light}
+html:root[data-reader="dark"]{
+  --bg:#141719; --surface:#1C2023; --fg:#D9DDD8; --muted:#939A9A; --line:#2D3336;
+  --accent:#7FB6B0; --accent-fg:#0E1415; --soft:#22292B;
+  --hl-yellow:#5E5221; --hl-green:#2E4A30; --hl-blue:#27405A; --hl-ink:#ECEFEA; color-scheme:dark}
+
+[hidden]{display:none!important}
+*{box-sizing:border-box}
+html,body{min-height:100%}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-ui);font-size:15px;line-height:1.45;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--bg)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:68rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.icon{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:9px 14px;font-weight:600;font-size:14px}
+.btn:hover{border-color:var(--muted)}
+.btn.primary{background:var(--accent);color:var(--accent-fg);border-color:var(--accent)}
+.btn.ghost{background:transparent;border-color:transparent}
+.btn.danger{color:#B3261E}
+.ibtn{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:10px;border:0;background:transparent;color:var(--fg)}
+.ibtn:hover{background:var(--soft)}
+.ibtn[aria-pressed="true"]{color:var(--accent)}
+.muted{color:var(--muted)}
+.label{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:700}
+
+/* ---------- Library ---------- */
+#library header{padding-block:28px 8px}
+.brand{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.brand .logo{width:42px;height:42px;flex:none;align-self:center}
+.brand h1{font-family:var(--f-read);font-weight:600;font-size:34px;margin:0;letter-spacing:-.01em}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-top:18px}
+.tab{border:0;background:none;padding:10px 14px;font-weight:600;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px}
+.tab[aria-selected="true"]{color:var(--fg);border-color:var(--accent)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding-block:18px}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:22px 18px;padding-block:6px 40px}
+.book{display:flex;flex-direction:column;gap:8px;border:0;background:none;padding:0;text-align:left;min-width:0}
+.cover{aspect-ratio:2/3;max-width:100%;border-radius:4px 8px 8px 4px;padding:16px 14px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;box-shadow:inset 6px 0 0 rgba(0,0,0,.18),0 4px 14px rgba(0,0,0,.15);position:relative;overflow:hidden}
+.cover .ct{font-family:var(--f-read);font-weight:600;font-size:16px;line-height:1.2;text-wrap:balance;overflow-wrap:anywhere}
+.cover .ca{font-size:11.5px;opacity:.85;letter-spacing:.04em}
+.cover .rule{height:1px;background:rgba(255,255,255,.5);margin:8px 0}
+.book .meta{font-size:13px;min-width:0}
+.book .meta b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.prog{height:3px;background:var(--line);border-radius:2px;overflow:hidden;margin-top:6px}
+.prog i{display:block;height:100%;background:var(--accent)}
+.drop{border:1.5px dashed var(--line);border-radius:14px;padding:18px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;color:var(--muted)}
+.drop.over{border-color:var(--accent);background:var(--soft)}
+.syncst{margin-left:auto;font-size:12.5px;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
+.syncst::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--line)}
+.syncst[data-s="ok"]::before{background:#3E8E5A}
+.syncst[data-s="busy"]::before{background:var(--accent)}
+.syncst[data-s="err"]::before{background:#C07A1E}
+.bgroup{margin-block:18px 6px}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.bbook{display:flex;justify-content:space-between;gap:8px;align-items:baseline;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;text-align:left;font-weight:600;min-width:0}
+.bbook:hover{border-color:var(--accent)}
+.bbook span{font-weight:500;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;flex:none}
+.bbook b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bcont{display:flex;gap:10px;align-items:center;flex-wrap:wrap;background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:6px}
+.text .vs{margin:0 0 .45em}
+.text .vs sup{font-family:var(--f-ui);font-size:.62em;color:var(--accent);font-weight:700;margin-right:.35em;vertical-align:.45em;user-select:none}
+.text .vs.o.he{font-family:"Noto Serif Hebrew","SBL Hebrew","Times New Roman",serif;font-size:1.12em;line-height:1.75;text-align:right}
+.text .vs.o.he sup{margin-right:0;margin-left:.35em}
+.text .vs.o.grc{font-family:var(--f-read)}
+.text .pv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 22px;margin-bottom:.5em;padding-bottom:.4em;border-bottom:1px dashed var(--line)}
+.text .pv .vs{margin:0}
+@media (max-width:640px){.text .pv{grid-template-columns:minmax(0,1fr)}}
+.text .ilv{margin:0 0 1.1em;padding-bottom:.6em;border-bottom:1px dashed var(--line)}
+.text .ilw{display:flex;flex-wrap:wrap;gap:.35em .7em;align-items:flex-start}
+.text .ilw[dir="rtl"]{direction:rtl}
+.text .w{display:inline-flex;flex-direction:column;align-items:center;text-align:center;line-height:1.25;max-width:9em}
+.text .w b{font-weight:400;font-size:1.05em}
+.text .ilw.he .w b{font-family:"Noto Serif Hebrew","SBL Hebrew","Times New Roman",serif;font-size:1.2em}
+.text .w i{font-style:normal;font-family:var(--f-ui);font-size:.62em;color:var(--accent);direction:ltr;overflow-wrap:anywhere}
+.text .ilv .vs{font-size:.86em;color:var(--muted);margin:.45em 0 0}
+.text .ilv sup.n{font-family:var(--f-ui);font-size:.62em;color:var(--accent);font-weight:700;align-self:center}
+.text.bible h2{font-size:1.15em;margin:1.8em 0 .7em}
+.hint{font-size:13px;color:var(--muted);max-width:44rem}
+.hint a{color:var(--accent)}
+
+/* Quotes */
+.qlayout{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;padding-block:18px 48px}
+@media (max-width:720px){.qlayout{grid-template-columns:minmax(0,1fr);gap:14px}}
+.folders{display:flex;flex-direction:column;gap:2px}
+@media (max-width:720px){.folders{flex-direction:row;overflow-x:auto;padding-bottom:4px}}
+.folder{display:flex;justify-content:space-between;gap:10px;align-items:center;border:0;background:none;padding:9px 12px;border-radius:9px;text-align:left;font-weight:600;white-space:nowrap}
+.folder:hover{background:var(--soft)}
+.folder[aria-current="true"]{background:var(--soft);color:var(--accent)}
+.folder .n{font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums;font-size:13px}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.qhead h2{font-family:var(--f-read);font-weight:600;font-size:24px;margin:0}
+.qlist{display:flex;flex-direction:column;gap:14px}
+.qcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.qtext{font-family:var(--f-read);font-size:17px;line-height:1.55;margin:0;padding-left:14px;border-left:3px solid var(--qc,var(--hl-yellow));overflow-wrap:anywhere}
+.qmeta{font-size:12.5px;color:var(--muted)}
+.qnote{font-size:14px;background:var(--soft);border-radius:8px;padding:8px 10px;white-space:pre-wrap}
+.qact{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.qact .btn{padding:6px 10px;font-size:13px}
+.qact select{border:1px solid var(--line);background:var(--surface);border-radius:8px;padding:6px 8px;font-size:13px;max-width:100%}
+.empty{border:1.5px dashed var(--line);border-radius:14px;padding:28px 20px;color:var(--muted);text-align:center}
+.empty b{display:block;color:var(--fg);margin-bottom:4px;font-size:16px}
+
+/* ---------- Reader ---------- */
+#reader{min-height:100vh}
+.rbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);transition:transform .25s}
+.rbar .in{display:flex;align-items:center;gap:4px;height:54px}
+.rbar .ttl{flex:1;min-width:0;text-align:center;font-size:13px;line-height:1.25}
+.rbar .ttl b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.rbar .ttl span{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--muted)}
+.rbar.hide{transform:translateY(-110%)}
+.page{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:28px 120px}
+.text{max-width:var(--read-w);margin:0 auto;font-family:var(--f-read);font-size:var(--read-size);line-height:var(--read-lh);overflow-wrap:break-word;hyphens:auto}
+.text.sans{font-family:var(--f-ui)}
+.text h1,.text h2,.text h3,.text h4{font-family:var(--f-read);line-height:1.25;text-wrap:balance;font-weight:600}
+.text.sans h1,.text.sans h2,.text.sans h3{font-family:var(--f-ui)}
+.text h1{font-size:1.8em;margin:.4em 0 .6em}
+.text h2{font-size:1.45em;margin:2.4em 0 .8em;padding-top:1.2em;border-top:1px solid var(--line)}
+.text h3{font-size:1.12em;margin:1.8em 0 .5em}
+.text p{margin:0 0 .85em}
+.text blockquote{margin:1.2em 0 .3em;padding:.2em 0 .2em 1em;border-left:3px solid var(--accent);font-style:italic}
+.text blockquote p{margin:0 0 .4em}
+.text blockquote + p{font-size:.82em;color:var(--muted);margin-bottom:1.3em}
+.text ul,.text ol{padding-left:1.3em;margin:0 0 1em}
+.text li{margin-bottom:.4em}
+.text a{color:var(--accent)}
+.text img{max-width:100%;height:auto}
+.text .tablewrap{overflow-x:auto;margin:1em 0}
+.text table{border-collapse:collapse;font-size:.78em;font-family:var(--f-ui);min-width:30rem}
+.text th,.text td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+.text hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+.text .byline{color:var(--muted);font-size:.85em;font-family:var(--f-ui)}
+mark.hl{background:var(--qc,var(--hl-yellow));color:var(--hl-ink);border-radius:2px;padding:0 1px;cursor:pointer}
+.flash{animation:flash 1.6s ease}
+@keyframes flash{0%,40%{background:var(--soft);box-shadow:0 0 0 6px var(--soft)}100%{background:transparent;box-shadow:0 0 0 6px transparent}}
+@media (prefers-reduced-motion:reduce){.flash{animation:none}.rbar{transition:none}}
+.foot{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+.foot .in{display:flex;align-items:center;gap:10px;height:42px;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+.foot .bar{flex:1;height:3px;background:var(--line);border-radius:2px;overflow:hidden}
+.foot .bar i{display:block;height:100%;background:var(--accent);width:0}
+
+/* selection toolbar */
+#selbar{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(56px + env(safe-area-inset-bottom,0px));z-index:40;background:var(--fg);color:var(--bg);border-radius:12px;padding:6px;display:flex;gap:4px;box-shadow:var(--shadow);max-width:calc(100vw - 32px)}
+#selbar button{border:0;background:transparent;color:inherit;padding:9px 12px;border-radius:8px;font-weight:600;display:flex;align-items:center;gap:8px;white-space:nowrap}
+#selbar button:hover{background:rgba(127,127,127,.25)}
+
+/* sheets */
+.scrim{position:fixed;inset:0;background:rgba(10,15,15,.38);z-index:50}
+.side{position:fixed;top:0;right:0;bottom:0;width:min(420px,100vw);background:var(--surface);z-index:51;display:flex;flex-direction:column;box-shadow:var(--shadow);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);padding-right:env(safe-area-inset-right,0px)}
+.side .sh{display:flex;align-items:center;gap:4px;padding:8px 8px 0 12px}
+.side .tabs{margin:0 12px;flex-wrap:nowrap;overflow-x:auto}
+.side .body{flex:1;overflow-y:auto;padding:12px 16px 24px}
+.toc a{display:block;padding:7px 8px;border-radius:8px;color:var(--fg);text-decoration:none;font-size:14px}
+.toc a:hover{background:var(--soft)}
+.toc a.l2{font-weight:600;margin-top:6px}
+.toc a.l3{padding-left:22px;color:var(--muted);font-size:13.5px}
+.toc a.cur{color:var(--accent);background:var(--soft)}
+.res{display:block;width:100%;text-align:left;border:0;background:none;padding:9px 8px;border-radius:8px;font-size:13.5px;border-bottom:1px solid var(--line)}
+.res:hover{background:var(--soft)}
+.res em{font-style:normal;background:var(--hl-yellow);color:var(--hl-ink);border-radius:2px}
+.field{width:100%;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px}
+.bottom{position:fixed;left:0;right:0;bottom:0;z-index:51;background:var(--surface);border-radius:16px 16px 0 0;box-shadow:var(--shadow);max-height:88vh;overflow-y:auto;padding:18px max(16px,env(safe-area-inset-right,0px)) calc(18px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.bottom .in{max-width:34rem;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.bottom h3{margin:0;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 13px;font-weight:600;font-size:13.5px}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-fg)}
+.swatches{display:flex;gap:10px}
+.sw{width:30px;height:30px;border-radius:50%;border:2px solid var(--line)}
+.sw[aria-pressed="true"]{border-color:var(--fg)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.row.end{justify-content:flex-end}
+.set{display:flex;flex-direction:column;gap:16px}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{flex:1;border:0;background:var(--bg);padding:9px 6px;font-weight:600;font-size:13.5px;border-right:1px solid var(--line)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg)}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(64px + env(safe-area-inset-bottom,0px));background:var(--fg);color:var(--bg);padding:10px 16px;border-radius:10px;z-index:60;font-weight:600;font-size:14px;box-shadow:var(--shadow);max-width:calc(100vw - 32px)}
 </style>
-</head>
-<body>
-<main>
-  <img src="icon-512.png" alt="">
-  <h1>Читальня</h1>
-  <p id="msg">Открываю…</p>
-  <a class="btn" id="go" href="https://claude.ai/artifact/1RRctT6vu8DJ5ZHEZ4rHHf">Открыть Читальню</a>
-  <div class="how" id="how" hidden>
-    <b>Установить как приложение:</b><br>
-    iPhone/iPad (Safari): «Поделиться» → «На экран „Домой“».<br>
-    Android (Chrome): меню ⋮ → «Установить приложение» или «Добавить на главный экран».<br>
-    Компьютер (Chrome/Edge): значок установки в адресной строке.
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></symbol>
+  <symbol id="i-type" viewBox="0 0 24 24"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 24 24"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M7 7h4v4c0 3-1.5 5-4 6M15 7h4v4c0 3-1.5 5-4 6"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6L6 18M6 6l12 12"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+</svg>
+
+<!-- LIBRARY -->
+<section id="library">
+  <div class="wrap">
+    <header>
+      <div class="brand"><svg class="logo" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F6A6F"/><stop offset="1" stop-color="#21474B"/></linearGradient>
+    <linearGradient id="pl" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#E9E2D0"/><stop offset=".25" stop-color="#FBF8F0"/></linearGradient>
+    <linearGradient id="pr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E9E2D0"/><stop offset=".25" stop-color="#FBF8F0"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  
+  <path d="M80 168 Q168 140 256 176 Q344 140 432 168 L432 380 Q344 352 256 388 Q168 352 80 380 Z" fill="#163437" opacity=".55" transform="translate(0 14)"/>
+  
+  <path d="M92 160 Q170 132 256 166 L256 378 Q170 344 92 372 Z" fill="#D9CFB8"/>
+  <path d="M420 160 Q342 132 256 166 L256 378 Q342 344 420 372 Z" fill="#D9CFB8"/>
+  
+  <path d="M100 150 Q174 122 256 158 L256 368 Q174 334 100 362 Z" fill="url(#pl)"/>
+  <path d="M412 150 Q338 122 256 158 L256 368 Q338 334 412 362 Z" fill="url(#pr)"/>
+  
+  <g stroke="#B9AE95" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M128 190 Q178 174 228 190"/><path d="M128 222 Q178 206 228 222"/><path d="M128 254 Q178 238 228 254"/><path d="M128 286 Q170 272 208 284"/>
+    <path d="M284 190 Q334 174 384 190"/><path d="M284 222 Q334 206 384 222"/><path d="M284 254 Q334 238 384 254"/>
+  </g>
+  
+  <path d="M256 158 L256 368" stroke="#A89C80" stroke-width="4"/>
+  
+  <path d="M330 148 L330 300 L346 284 L362 300 L362 140 Z" fill="#D9A441"/>
+</svg><h1>Читальня</h1><span class="muted">книги и цитаты для себя</span><span id="sync" class="syncst"></span></div>
+      <div class="tabs" role="tablist">
+        <button class="tab" role="tab" id="tab-books" aria-selected="true">Книги</button>
+        <button class="tab" role="tab" id="tab-bible" aria-selected="false">Библия</button>
+        <button class="tab" role="tab" id="tab-quotes" aria-selected="false">Цитаты <span id="qcount" class="muted"></span></button>
+      </div>
+    </header>
+
+    <div id="pane-books">
+      <div class="toolbar">
+        <label class="drop" id="drop" for="file">
+          <svg class="icon"><use href="#i-plus"/></svg>
+          <span><b style="color:var(--fg)">Добавить книгу</b> — выберите или перетащите файл EPUB, FB2, TXT или MD</span>
+          <input type="file" id="file" accept=".epub,.fb2,.txt,.md,.markdown,application/epub+zip,text/plain" multiple hidden>
+        </label>
+      </div>
+      <div class="shelf" id="shelf"></div>
+      <p class="hint">Где брать книги бесплатно: <a href="https://www.gutenberg.org" target="_blank" rel="noopener">Project Gutenberg</a> и <a href="https://archive.org/details/texts" target="_blank" rel="noopener">archive.org</a> — скачайте EPUB и добавьте сюда. Книги, закладки, место чтения и цитаты синхронизируются через ваш аккаунт Claude на всех устройствах.</p>
+    </div>
+
+    <div id="pane-bible" hidden>
+      <div id="bcont"></div>
+      <div id="bbooks"><p class="muted" style="padding-block:18px">Загружаю список книг…</p></div>
+      <p class="hint" style="padding-block:16px 40px">Синодальный перевод — все 77 книг. Оригинал: Ветхий Завет на иврите (Ленинградский кодекс), Новый Завет на греческом (Нестле, 1904), неканонические книги — по греческой Септуагинте (Свит). Переключить «перевод / оригинал / рядом» можно в настройках текста (Aa) во время чтения.</p>
+    </div>
+
+    <div id="pane-quotes" hidden>
+      <div class="qlayout">
+        <nav class="folders" id="folders" aria-label="Папки"></nav>
+        <div style="min-width:0">
+          <div class="qhead">
+            <h2 id="qtitle">Все цитаты</h2>
+            <div class="row">
+              <button class="btn" id="q-copyall"><svg class="icon"><use href="#i-copy"/></svg>Скопировать папку</button>
+              <button class="btn" id="q-newfolder"><svg class="icon"><use href="#i-plus"/></svg>Папка</button>
+              <button class="btn ghost" id="q-folderedit" hidden>Переименовать</button>
+              <button class="btn ghost danger" id="q-folderdel" hidden>Удалить папку</button>
+            </div>
+          </div>
+          <div class="qlist" id="qlist"></div>
+        </div>
+      </div>
+    </div>
   </div>
-</main>
+</section>
+
+<!-- READER -->
+<section id="reader" hidden>
+  <div class="rbar" id="rbar">
+    <div class="in" style="padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))">
+      <button class="ibtn" id="r-back" aria-label="В библиотеку"><svg class="icon"><use href="#i-back"/></svg></button>
+      <button class="ibtn" id="r-toc" aria-label="Оглавление"><svg class="icon"><use href="#i-list"/></svg></button>
+      <div class="ttl"><b id="r-title"></b><span id="r-chap"></span></div>
+      <button class="ibtn" id="r-search" aria-label="Поиск"><svg class="icon"><use href="#i-search"/></svg></button>
+      <button class="ibtn" id="r-type" aria-label="Шрифт и тема"><svg class="icon"><use href="#i-type"/></svg></button>
+      <button class="ibtn" id="r-mark" aria-label="Закладка" aria-pressed="false"><svg class="icon"><use href="#i-mark"/></svg></button>
+    </div>
+  </div>
+  <div class="page"><article class="text" id="text" lang="ru"></article></div>
+  <div class="foot"><div class="in wrap"><span id="f-pct">0%</span><div class="bar"><i id="f-bar"></i></div><span id="f-left"></span></div></div>
+</section>
+
+<div id="selbar" hidden>
+  <button id="sel-save"><svg class="icon"><use href="#i-quote"/></svg>Сохранить цитату</button>
+  <button id="sel-copy"><svg class="icon"><use href="#i-copy"/></svg>Копировать</button>
+</div>
+
+<div class="scrim" id="scrim" hidden></div>
+
+<aside class="side" id="side" hidden aria-label="Навигация по книге">
+  <div class="sh"><b style="flex:1" id="side-title">Книга</b><button class="ibtn" id="side-close" aria-label="Закрыть"><svg class="icon"><use href="#i-x"/></svg></button></div>
+  <div class="tabs" role="tablist">
+    <button class="tab" data-st="toc" role="tab">Оглавление</button>
+    <button class="tab" data-st="marks" role="tab">Закладки</button>
+    <button class="tab" data-st="quotes" role="tab">Цитаты</button>
+    <button class="tab" data-st="search" role="tab">Поиск</button>
+  </div>
+  <div class="body" id="side-body"></div>
+</aside>
+
+<div class="bottom" id="qsheet" hidden role="dialog" aria-labelledby="qs-h">
+  <div class="in">
+    <div class="row" style="justify-content:space-between"><h3 id="qs-h">Сохранить цитату</h3><button class="ibtn" id="qs-close" aria-label="Закрыть"><svg class="icon"><use href="#i-x"/></svg></button></div>
+    <blockquote class="qtext" id="qs-text" style="max-height:9em;overflow:auto"></blockquote>
+    <div><div class="label" style="margin-bottom:8px">Папка</div><div class="chips" id="qs-folders"></div>
+      <div class="row" style="margin-top:10px"><input class="field" id="qs-newname" placeholder="Новая папка…" style="flex:1;min-width:0"><button class="btn" id="qs-newbtn">Создать</button></div></div>
+    <div><div class="label" style="margin-bottom:8px">Цвет</div><div class="swatches" id="qs-colors"></div></div>
+    <div><div class="label" style="margin-bottom:8px">Заметка</div><textarea class="field" id="qs-note" rows="2" placeholder="Почему понравилось, что сделать…"></textarea></div>
+    <div class="row end"><button class="btn ghost danger" id="qs-del" hidden>Удалить</button><button class="btn" id="qs-cancel">Отмена</button><button class="btn primary" id="qs-ok">Сохранить</button></div>
+  </div>
+</div>
+
+<div class="bottom" id="tsheet" hidden role="dialog" aria-labelledby="ts-h">
+  <div class="in set">
+    <div class="row" style="justify-content:space-between"><h3 id="ts-h">Текст</h3><button class="ibtn" id="ts-close" aria-label="Закрыть"><svg class="icon"><use href="#i-x"/></svg></button></div>
+    <div><div class="label" style="margin-bottom:8px">Тема</div><div class="seg" id="ts-theme">
+      <button data-v="auto">Авто</button><button data-v="light">Светлая</button><button data-v="sepia">Сепия</button><button data-v="dark">Тёмная</button></div></div>
+    <div id="ts-bwrap" hidden><div class="label" style="margin-bottom:8px">Библия: что показывать</div><div class="seg" id="ts-bmode"><button data-v="syn">Перевод</button><button data-v="orig">Оригинал</button><button data-v="par">Рядом</button><button data-v="il">Подстрочник</button></div></div>
+    <div><div class="label" style="margin-bottom:8px">Размер шрифта</div><div class="row"><button class="btn" id="ts-minus">A−</button><span id="ts-size" style="min-width:3em;text-align:center;font-variant-numeric:tabular-nums"></span><button class="btn" id="ts-plus">A+</button></div></div>
+    <div><div class="label" style="margin-bottom:8px">Шрифт</div><div class="seg" id="ts-font"><button data-v="serif">С засечками</button><button data-v="sans">Без засечек</button></div></div>
+    <div><div class="label" style="margin-bottom:8px">Интервал</div><div class="seg" id="ts-lh"><button data-v="1.45">Плотно</button><button data-v="1.65">Обычно</button><button data-v="1.9">Свободно</button></div></div>
+    <div><div class="label" style="margin-bottom:8px">Ширина колонки</div><div class="seg" id="ts-w"><button data-v="34rem">Узкая</button><button data-v="40rem">Средняя</button><button data-v="48rem">Широкая</button></div></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/marked/4.3.0/marked.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script>
-  const URL_APP = "https://claude.ai/artifact/1RRctT6vu8DJ5ZHEZ4rHHf";
-  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true || location.search.includes("app=1");
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
-  if (standalone) { location.replace(URL_APP); }
-  else { document.getElementById("msg").textContent = "Личная читалка: книги, Библия и цитаты."; document.getElementById("how").hidden = false; }
+(() => {
+"use strict";
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+
+/* ---------- storage (IndexedDB, falls back to memory) ---------- */
+const mem = new Map();
+let dbp = null;
+function db() {
+  if (dbp) return dbp;
+  dbp = new Promise(res => {
+    try {
+      const r = indexedDB.open("chitalnya", 1);
+      r.onupgradeneeded = () => r.result.createObjectStore("kv");
+      r.onsuccess = () => res(r.result);
+      r.onerror = () => res(null);
+    } catch (e) { res(null); }
+  });
+  return dbp;
+}
+async function get(k, d) {
+  const d0 = await db();
+  if (!d0) return mem.has(k) ? mem.get(k) : d;
+  return new Promise(res => {
+    try {
+      const q = d0.transaction("kv").objectStore("kv").get(k);
+      q.onsuccess = () => res(q.result === undefined ? d : q.result);
+      q.onerror = () => res(d);
+    } catch (e) { res(mem.has(k) ? mem.get(k) : d); }
+  });
+}
+async function put(k, v) {
+  mem.set(k, v);
+  const d0 = await db();
+  if (!d0) return;
+  try { d0.transaction("kv", "readwrite").objectStore("kv").put(v, k); } catch (e) {}
+}
+async function del(k) {
+  mem.delete(k);
+  const d0 = await db();
+  if (!d0) return;
+  try { d0.transaction("kv", "readwrite").objectStore("kv").delete(k); } catch (e) {}
+}
+
+/* ---------- state ---------- */
+const BUILTINS = [
+  { id: "doko", title: "Доккодо", subtitle: "Путь одиночества: 21 правило", author: "Миямото Мусаси", builtin: true, color: "#4A4A4A", src: "book-doko", byline: "Конспект своими словами для личного чтения" },
+  { id: "rings", title: "Книга пяти колец", subtitle: "Земля, Вода, Огонь, Ветер, Пустота", author: "Миямото Мусаси", builtin: true, color: "#8A3B2E", src: "book-rings", byline: "Конспект своими словами для личного чтения" },
+  { id: "hagak", title: "Хагакурэ", subtitle: "Сокрытое в листве", author: "Ямамото Цунэтомо", builtin: true, color: "#3D5A3A", src: "book-hagak", byline: "Конспект своими словами для личного чтения" },
+  { id: "suzuki", title: "Сознание дзен, сознание начинающего", subtitle: "практика, отношение, понимание", author: "Сюнрю Судзуки", builtin: true, color: "#8A7A4E", src: "book-suzuki", byline: "Конспект своими словами для личного чтения" },
+  { id: "shadow", title: "Похвала тени", subtitle: "японская красота полумрака", author: "Дзюнъитиро Танидзаки", builtin: true, color: "#2B2B3A", src: "book-shadow", byline: "Конспект своими словами для личного чтения" },
+  { id: "silva", title: "Метод Сильвы", subtitle: "конспект и практикум на 30 дней", author: "По идеям Хосе Сильвы", builtin: true, color: "#3E5C8A", src: "book-silva", byline: "Пересказ своими словами для личного чтения" },
+  { id: "bpsy", title: "Библия глазами психологии", subtitle: "чувства, вина, надежда, смысл", author: "Синодальный перевод + психология", builtin: true, color: "#7A3E48", src: "book-bpsy", byline: "Цитаты — слово в слово из Синодального перевода" },
+  { id: "psy", title: "Как устроен человек", subtitle: "психология в старых книгах", author: "Сборник 24 книг, 1841–1923", builtin: true, color: "#5B4B8A", src: "book-psy", byline: "Собрано из 24 книг 1841–1923 годов, перевод на русский" },
+  { id: "psom", title: "Тело и душа", subtitle: "психосоматика в старых книгах", author: "Сборник 18 книг, 1871–1922", builtin: true, color: "#2F5D62", src: "book-psom", byline: "Собрано из 18 книг 1871–1922 годов, перевод на русский" }
+];
+const COLORS = [["yellow","var(--hl-yellow)"],["green","var(--hl-green)"],["blue","var(--hl-blue)"]];
+let S = {
+  books: [],        // meta of uploaded books
+  pos: {},          // bookId -> {b: blockIdx, pct}
+  marks: [],        // {id, book, b, text, at}
+  quotes: [],       // {id, book, bookTitle, chap, sb, so, eb, eo, text, folder, color, note, at}
+  folders: [],      // {id, name}
+  set: { theme: "auto", size: 19, font: "serif", lh: "1.65", w: "40rem" }
+};
+let cur = null;     // {meta, blocks:[], heads:[]}
+let qFolder = "all";
+
+function toast(msg) {
+  const t = $("#toast"); t.textContent = msg; t.hidden = false;
+  clearTimeout(toast.t); toast.t = setTimeout(() => t.hidden = true, 1800);
+}
+const save = k => { if (C.on) stamp(k); put(k, S[k]); if (C.on) cloudSave(k); };
+
+/* ---------- cloud sync (own Cloudflare store, private: needs the owner key) ---------- */
+const SYNC_URL = "https://chitalnya-sync.katovski32.workers.dev";
+const C = { on: false, key: null, busy: false, last: {}, dirty: {}, tomb: { quotes: {}, marks: {}, books: {} }, t: null };
+const sortDeep = o => Array.isArray(o) ? o.map(sortDeep) : (o && typeof o === "object") ? Object.keys(o).sort().reduce((a, k) => (a[k] = sortDeep(o[k]), a), {}) : o;
+const stable = o => JSON.stringify(sortDeep(o));
+const bare = x => { const { u, ...r } = x; return stable(r); };
+C.snap = {};
+function resnap() { for (const k of ["books", "folders", "marks", "quotes"]) C.snap[k] = new Map((S[k] || []).map(x => [x.id, bare(x)])); }
+function stamp(k) {
+  if (k === "set") { S.set._at = Date.now(); return; }
+  const list = S[k]; if (!Array.isArray(list) || !C.snap[k]) return;
+  const now = Date.now();
+  list.forEach(x => { const b = bare(x); if (C.snap[k].get(x.id) !== b) { x.u = now; C.snap[k].set(x.id, b); } });
+}
+function syncKey() {
+  const m = location.hash.match(/(?:^#|&)key=([A-Za-z0-9_-]{16,})/);
+  if (m) { localSet("key", m[1]); history.replaceState(null, "", location.pathname + location.search); }
+  return localGet("key");
+}
+async function kv(method, name, body) {
+  const r = await fetch(SYNC_URL + "/kv/" + encodeURIComponent(name), { method, headers: { "X-Key": C.key }, body, cache: "no-store" });
+  if (r.status === 404 && method === "GET") return null;
+  if (r.status === 403) { C.on = false; localSet("key", ""); setSync("nokey"); throw new Error("bad key"); }
+  if (!r.ok) throw new Error("sync " + r.status);
+  return method === "GET" ? r.text() : true;
+}
+const kvGet = async n => { const t = await kv("GET", n); return t == null ? null : t; };
+const kvJson = async n => { const t = await kvGet(n); try { return t ? JSON.parse(t) : null; } catch (e) { return null; } };
+const kvPut = (n, v) => kv("PUT", n, typeof v === "string" ? v : JSON.stringify(v));
+const kvDel = n => kv("DELETE", n);
+const group = k => (k === "books" || k === "folders" || k === "set") ? "meta" : k;
+function cloudSave(k) {
+  const g = group(k); C.dirty[g] = true;
+  const due = Date.now() + (g === "pos" ? 20000 : 1500);
+  if (C.t && C.due <= due) return;
+  clearTimeout(C.t); C.due = due; C.t = setTimeout(() => { C.t = null; syncNow(); }, due - Date.now());
+}
+function setSync(s) {
+  const el = document.getElementById("sync"); if (!el) return;
+  const map = { local: "Только на этом устройстве", nokey: "Синхронизация выключена — нажмите, чтобы ввести ключ", busy: "Синхронизация…", ok: "Синхронизировано", err: "Нет связи — сохранено на устройстве" };
+  el.textContent = map[s] || ""; el.dataset.s = s;
+  el.style.cursor = (s === "nokey" || s === "local") ? "pointer" : "";
+}
+async function uploadBookAsset(meta, html) {
+  if (!C.on) return false;
+  try { await kvPut("book:" + meta.id, html); meta.asset = "kv"; return true; } catch (e) { console.warn("book upload", e); return false; }
+}
+async function decBooks(b64) {
+  const raw = Uint8Array.from(atob(b64.trim()), c => c.charCodeAt(0));
+  const h = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(C.key + "|chitalnya-books"));
+  const k = await crypto.subtle.importKey("raw", h, "AES-GCM", false, ["decrypt"]);
+  return new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, k, raw.slice(12)));
+}
+async function fetchEnc(name) {
+  const r = await fetch("books/" + name + ".enc", { cache: "no-cache" });
+  if (!r.ok) throw new Error("book " + r.status);
+  return decBooks(await r.text());
+}
+async function loadBuiltin(meta) {
+  let md = await get("bi:" + meta.id, null);
+  if (md) return md;
+  if (!C.key) return null;
+  toast("Загружаю книгу…");
+  try { md = await fetchEnc(meta.id); } catch (e) { console.warn(e); md = null; }
+  if (md) put("bi:" + meta.id, md);
+  return md;
+}
+async function seedOnce() {
+  if (localGet("seeded") === "1") return;
+  try {
+    const d = JSON.parse(await fetchEnc("_seed"));
+    S.folders = mergeList(S.folders, d.folders || [], {});
+    S.quotes = mergeList(S.quotes, d.quotes || [], {});
+    S.marks = mergeList(S.marks, d.marks || [], {});
+    for (const [k, v] of Object.entries(d.pos || {})) if (!S.pos[k] || (v.at || 0) > (S.pos[k].at || 0)) S.pos[k] = v;
+    if (d.set && !S.set._at) S.set = { ...S.set, ...d.set };
+    localSet("seeded", "1");
+  } catch (e) { console.warn("seed", e); if (e.name === "OperationError") throw e; }
+}
+function noteDeletes() {
+  // remember ids that disappeared locally, so other devices drop them too
+  const now = Date.now();
+  for (const [k, list] of [["quotes", S.quotes], ["marks", S.marks], ["books", S.books]]) {
+    const have = new Set(list.map(x => x.id));
+    (C.last[k] || []).forEach(id => { if (!have.has(id)) C.tomb[k][id] = now; });
+    C.last[k] = [...have];
+  }
+}
+function mergeList(local, remote, tomb) {
+  const out = new Map();
+  const ts = x => x.u || x.at || x.added || 0;
+  [...(remote || []), ...local].forEach(x => {
+    if (tomb[x.id]) return;
+    const p = out.get(x.id);
+    if (!p || ts(x) > ts(p)) out.set(x.id, { ...x });
+  });
+  return [...out.values()];
+}
+async function syncNow() {
+  if (!C.on || C.busy) { if (C.on && !C.t) { C.due = Date.now() + 3000; C.t = setTimeout(() => { C.t = null; syncNow(); }, 3000); } return; }
+  C.busy = true; setSync("busy");
+  try {
+    noteDeletes();
+    const [rt, rm, rp, rk, rq] = await Promise.all(["tomb", "meta", "pos", "marks", "quotes"].map(kvJson));
+    for (const k of ["quotes", "marks", "books"]) Object.assign(C.tomb[k], (rt || {})[k] || {});
+    const beforeQ = new Map(S.quotes.map(q => [q.id, stable(q)]));
+    // meta: books + folders + settings
+    const md = rm || {};
+    S.books = mergeList(S.books, md.books, C.tomb.books);
+    S.folders = mergeList(S.folders, md.folders, {});
+    if (md.set && (md.setAt || 0) > (S.set._at || 0) && !C.dirty.meta) S.set = { ...S.set, ...md.set, _at: md.setAt };
+    // positions: newest wins per book
+    for (const [k, v] of Object.entries((rp || {}).map || {})) if (!S.pos[k] || (v.at || 0) > (S.pos[k].at || 0)) S.pos[k] = { ...v };
+    S.marks = mergeList(S.marks, (rk || {}).list, C.tomb.marks);
+    S.quotes = mergeList(S.quotes, (rq || {}).list, C.tomb.quotes).sort((a, b) => (b.at || 0) - (a.at || 0));
+    const changedQ = S.quotes.length !== beforeQ.size || S.quotes.some(q => beforeQ.get(q.id) !== stable(q));
+    // push merged state
+    const meta = { books: S.books, folders: S.folders, set: S.set, setAt: S.set._at || 0 };
+    const puts = [];
+    if (stable(meta) !== stable(md)) puts.push(kvPut("meta", meta));
+    if (stable({ map: S.pos }) !== stable(rp || {})) puts.push(kvPut("pos", { map: S.pos }));
+    if (stable({ list: S.marks }) !== stable(rk || {})) puts.push(kvPut("marks", { list: S.marks }));
+    if (stable({ list: S.quotes }) !== stable(rq || {})) puts.push(kvPut("quotes", { list: S.quotes }));
+    if (stable(C.tomb) !== stable(rt || { quotes: {}, marks: {}, books: {} })) puts.push(kvPut("tomb", C.tomb));
+    await Promise.all(puts);
+    C.dirty = {};
+    ["books", "pos", "marks", "quotes", "folders", "set"].forEach(k => put(k, S[k]));
+    C.last = { quotes: S.quotes.map(x => x.id), marks: S.marks.map(x => x.id), books: S.books.map(x => x.id) };
+    resnap();
+    if (changedQ && cur) {
+      const ids = new Set(S.quotes.map(q => q.id));
+      beforeQ.forEach((_, id) => { if (!ids.has(id)) unwrapQuote(id); });
+      S.quotes.forEach(q => {
+        if (q.book !== cur.meta.id) return;
+        if (!document.querySelector(`mark.hl[data-q="${q.id}"]`)) applyHighlight(q); else recolor(q);
+      });
+    }
+    if (!cur) { renderShelf(); applySettings(); }
+    updateQCount(); if (!$("#pane-quotes").hidden) renderQuotes();
+    setSync("ok");
+  } catch (e) { console.warn("sync", e); if (C.on) setSync("err"); }
+  finally { C.busy = false; }
+}
+async function initCloud() {
+  C.key = syncKey();
+  if (!C.key) return setSync("nokey");
+  try { await seedOnce(); } catch (e) { localSet("key", ""); C.key = null; toast("Неверный ключ"); return setSync("nokey"); }
+  C.on = true; resnap();
+  C.last = { quotes: S.quotes.map(x => x.id), marks: S.marks.map(x => x.id), books: S.books.map(x => x.id) };
+  await syncNow();
+  // upload books that exist only on this device
+  for (const b of S.books) {
+    if (b.asset === "kv") continue;
+    const html = await get("book:" + b.id, null);
+    if (html && await uploadBookAsset(b, html)) cloudSave("books");
+  }
+  setInterval(() => { if (document.visibilityState === "visible") syncNow(); }, 45000);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") syncNow(); else if (Object.keys(C.dirty).length) syncNow(); });
+}
+document.addEventListener("click", e => {
+  const el = e.target.closest && e.target.closest("#sync");
+  if (!el || (el.dataset.s !== "nokey" && el.dataset.s !== "local")) return;
+  const k = prompt("Ключ синхронизации Читальни (один раз на каждом устройстве):");
+  if (k && /^[A-Za-z0-9_-]{16,}$/.test(k.trim())) { localSet("key", k.trim()); initCloud(); }
+});
+
+/* ---------- covers ---------- */
+const PALETTE = ["#2F5D62","#5B4B8A","#7A3E48","#3E6B48","#8A5A2B","#35506E","#6B5B3E","#4E4E5E"];
+function colorFor(s) { let h = 0; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return PALETTE[h % PALETTE.length]; }
+
+/* ---------- library ---------- */
+function allBooks() { return [...BUILTINS, ...S.books]; }
+function renderShelf() {
+  const el = $("#shelf");
+  el.innerHTML = allBooks().map(b => {
+    const p = S.pos[b.id]?.pct || 0;
+    return `<div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+      <button class="book" data-open="${esc(b.id)}" aria-label="Открыть ${esc(b.title)}">
+        <div class="cover" style="background:${b.color || colorFor(b.title)}">
+          <div><div class="ct">${esc(b.title)}</div>${b.subtitle ? `<div class="rule"></div><div class="ca">${esc(b.subtitle)}</div>` : ""}</div>
+          <div class="ca">${esc(b.author || "")}</div>
+        </div>
+        <div class="meta"><b>${esc(b.title)}</b><span class="muted">${p ? Math.round(p) + "% прочитано" : (b.builtin ? "встроенная книга" : "не начата")}</span>
+          <div class="prog"><i style="width:${p}%"></i></div></div>
+      </button>
+      ${b.builtin ? "" : `<button class="btn ghost danger" style="padding:4px 0;font-size:12.5px;justify-content:flex-start" data-del="${esc(b.id)}">Удалить</button>`}
+    </div>`;
+  }).join("");
+}
+$("#shelf").addEventListener("click", async e => {
+  const o = e.target.closest("[data-open]");
+  if (o) return openBook(o.dataset.open);
+  const d = e.target.closest("[data-del]");
+  if (d) {
+    if (d.dataset.armed) {
+      const gone = S.books.find(b => b.id === d.dataset.del);
+      if (gone?.asset === "kv" && C.on) { try { await kvDel("book:" + gone.id); } catch (e) {} }
+      S.books = S.books.filter(b => b.id !== d.dataset.del);
+      await save("books"); await del("book:" + d.dataset.del);
+      delete S.pos[d.dataset.del]; save("pos");
+      renderShelf(); toast("Книга удалена");
+    } else { d.dataset.armed = 1; d.textContent = "Точно удалить? Нажмите ещё раз"; setTimeout(() => { delete d.dataset.armed; d.textContent = "Удалить"; }, 3000); }
+  }
+});
+
+function showTab(which) {
+  ["books","bible","quotes"].forEach(w => { $("#tab-" + w).setAttribute("aria-selected", which === w); $("#pane-" + w).hidden = which !== w; });
+  if (which === "quotes") renderQuotes();
+  if (which === "bible") renderBiblePane();
+  if (location.hash !== "#" + which && !$("#library").hidden) history.replaceState(null, "", which === "books" ? location.pathname + location.search : "#" + which);
+}
+$("#tab-books").onclick = () => showTab("books");
+$("#tab-bible").onclick = () => showTab("bible");
+$("#tab-quotes").onclick = () => showTab("quotes");
+
+/* ---------- Bible ---------- */
+let BIDX = null; const bcache = {};
+async function bibleIndex() { if (!BIDX) { const r = await fetch("bible/index.json"); BIDX = (await r.json()).books; } return BIDX; }
+const ilcache = {};
+async function bibleIL(code) { if (!(code in ilcache)) { try { const r = await fetch("bible/il/" + code + ".json"); ilcache[code] = r.ok ? await r.json() : null; } catch (e) { ilcache[code] = null; } } return ilcache[code]; }
+async function bibleBook(code) { if (!bcache[code]) { const r = await fetch("bible/" + code + ".json"); if (!r.ok) throw new Error("bible " + code); bcache[code] = await r.json(); } return bcache[code]; }
+const BMODES = { syn: "перевод", orig: "оригинал", par: "рядом", il: "подстрочник" };
+async function renderBiblePane() {
+  let idx; try { idx = await bibleIndex(); } catch (e) { $("#bbooks").innerHTML = '<p class="muted">Не удалось загрузить Библию. Проверьте интернет и откройте вкладку ещё раз.</p>'; return; }
+  const groups = [["ot", "Ветхий Завет"], ["deutero", "Неканонические книги"], ["nt", "Новый Завет"]];
+  $("#bbooks").innerHTML = groups.map(([g, name]) => `<div class="bgroup label">${name}</div><div class="bgrid">${idx.filter(b => b.group === g).map(b => `<button class="bbook" data-bible="${b.code}"><b>${esc(b.ru)}</b><span>${b.chapters}</span></button>`).join("")}</div>`).join("");
+  const last = Object.entries(S.pos).filter(([k]) => k.startsWith("bible:")).sort((a, b) => (b[1].at || 0) - (a[1].at || 0))[0];
+  if (last) {
+    const [, code, mode] = last[0].split(":"); const info = idx.find(b => b.code === code);
+    $("#bcont").innerHTML = info ? `<div class="bcont"><span>Продолжить: <b>${esc(info.ru)}</b> <span class="muted">(${BMODES[mode] || ""}, ${Math.round(last[1].pct || 0)}%)</span></span><button class="btn primary" data-open="${esc(last[0])}">Открыть</button></div>` : "";
+  } else $("#bcont").innerHTML = "";
+}
+$("#pane-bible").addEventListener("click", e => {
+  const b = e.target.closest("[data-bible]"); if (b) return openBook("bible:" + b.dataset.bible + ":" + (S.set.bmode || "syn"));
+  const o = e.target.closest("[data-open]"); if (o) openBook(o.dataset.open);
+});
+function bibleHtml(b, info, mode, il) {
+  const lang = b.orig_lang; const dir = lang === "he" ? "rtl" : "ltr";
+  let h = `<h1>${esc(b.ru)}</h1>`;
+  const ilmap = {};
+  if (mode === "il" && il) {
+    for (const ch of il.chapters || []) for (const v of ch.v) ilmap[`${info.short} ${ch.n}:${v[0]}`] = [v[1], typeof v[2] === "string" ? v[2] : null];
+    if (il.appendix && b.appendix) for (const v of il.appendix.v || []) ilmap[`${b.appendix.title || ""} ${v[0]}`] = [v[1], null];
+    h += `<p class="byline">Подстрочник: под каждым словом оригинала — его словарное значение (по словарю Стронга, перевод на русский). Ниже — синодальный перевод стиха.</p>`;
+  } else if (mode === "il") h += `<p class="byline">Подстрочник для этой книги недоступен — показан перевод.</p>`;
+  if (mode !== "syn" && !lang) h += `<p class="byline">Оригинальный текст этой книги не сохранился — показан перевод.</p>`;
+  const verse = (n, ru, o, ref, l) => {
+    const d = l === "he" ? "rtl" : "ltr";
+    const R = `<p class="vs" data-ref="${ref}"><sup>${n}</sup>${esc(ru)}</p>`;
+    const O = `<p class="vs o ${l}" dir="${d}" lang="${l}" data-ref="${ref}"><sup>${n}</sup>${o ? esc(o) : "—"}</p>`;
+    if (!l || mode === "syn") return R;
+    if (mode === "orig") return o ? O : "";
+    if (mode === "il") {
+      const toks = ilmap && ilmap[ref];
+      if (!toks) return `<div class="ilv">${R}</div>`;
+      const ws = toks[0].map(([w, g]) => `<span class="w"><b>${esc(w)}</b><i>${esc(g || "·")}</i></span>`).join("");
+      return `<div class="ilv"><p class="ilw ${l}" dir="${d}" lang="${l}" data-ref="${ref}"><sup class="n">${n}</sup>${toks[1] ? `<span class="muted" style="font-size:.7em;direction:ltr">⟨${esc(toks[1])}⟩</span>` : ""}${ws}</p>${R}</div>`;
+    }
+    return `<div class="pv">${R}${O}</div>`;
+  };
+  for (const ch of b.chapters) {
+    h += `<h2>${info.code === "psa" ? "Псалом " : "Глава "}${ch.n}</h2>`;
+    for (const [n, ru, o] of ch.v) h += verse(n, ru, o, `${info.short} ${ch.n}:${n}`, lang);
+  }
+  if (b.appendix && b.appendix.v) {
+    h += `<h2>${esc(b.appendix.title || "Приложение")}</h2>`;
+    for (const [n, ru, o] of b.appendix.v) h += verse(n, ru, o, `${b.appendix.title || ""} ${n}`, b.appendix.orig_lang);
+  }
+  return h;
+}
+
+/* ---------- importing ---------- */
+const drop = $("#drop");
+["dragover","dragenter"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave","drop"].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", e => importFiles(e.dataTransfer.files));
+$("#file").addEventListener("change", e => { importFiles(e.target.files); e.target.value = ""; });
+
+async function importFiles(files) {
+  for (const f of files) {
+    try {
+      toast("Загружаю «" + f.name + "»…");
+      const book = await parseFile(f);
+      const id = uid();
+      const meta = { id, title: book.title || f.name.replace(/\.[^.]+$/, ""), author: book.author || "", added: Date.now() };
+      meta.color = colorFor(meta.title);
+      await put("book:" + id, book.html);
+      if (C.on) { toast("Сохраняю в облако…"); await uploadBookAsset(meta, book.html); }
+      S.books.unshift(meta); await save("books");
+      renderShelf(); toast("Добавлено: " + meta.title);
+    } catch (err) {
+      console.error(err);
+      toast("Не удалось открыть «" + f.name + "». Подходят EPUB, FB2, TXT, MD.");
+    }
+  }
+}
+function clean(root) {
+  root.querySelectorAll("script,style,link,meta,iframe,object,embed,form,input,button,svg,video,audio,img,image").forEach(n => n.remove());
+  root.querySelectorAll("*").forEach(n => {
+    for (const a of [...n.attributes]) if (!["href","colspan","rowspan"].includes(a.name)) n.removeAttribute(a.name);
+    if (n.tagName === "A") { const h = n.getAttribute("href") || ""; if (!/^https?:/i.test(h)) { n.replaceWith(...n.childNodes); } else { n.setAttribute("target","_blank"); n.setAttribute("rel","noopener"); } }
+  });
+  return root;
+}
+async function parseFile(f) {
+  const name = f.name.toLowerCase();
+  if (name.endsWith(".epub")) return parseEpub(f);
+  const text = await f.text();
+  if (name.endsWith(".fb2") || /<FictionBook/i.test(text.slice(0, 500))) return parseFb2(text);
+  if (name.endsWith(".md") || name.endsWith(".markdown")) {
+    const div = document.createElement("div"); div.innerHTML = marked.parse(text);
+    const h = div.querySelector("h1"); return { title: h ? h.textContent : "", html: clean(div).innerHTML };
+  }
+  return parseTxt(text);
+}
+function parseTxt(t) {
+  t = t.replace(/\r\n?/g, "\n");
+  let title = "", author = "";
+  const tm = t.match(/^Title:\s*(.+)$/m); if (tm) title = tm[1].trim();
+  const am = t.match(/^Author:\s*(.+)$/m); if (am) author = am[1].trim();
+  const s = t.search(/\*\*\* ?START OF (THE|THIS) PROJECT GUTENBERG[^\n]*\n/i);
+  if (s >= 0) t = t.slice(t.indexOf("\n", s) + 1);
+  const e = t.search(/\*\*\* ?END OF (THE|THIS) PROJECT GUTENBERG/i);
+  if (e >= 0) t = t.slice(0, e);
+  const paras = t.split(/\n\s*\n/).map(p => p.replace(/\s*\n\s*/g, " ").trim()).filter(Boolean);
+  const html = paras.map(p => {
+    if (p.length < 80 && /^(chapter|глава|part|часть|book|книга|section|раздел|preface|предисловие|introduction|введение|[IVXLC]+\.?$)/i.test(p)) return `<h2>${esc(p)}</h2>`;
+    return `<p>${esc(p)}</p>`;
+  }).join("");
+  return { title, author, html: html || "<p>(пустой файл)</p>" };
+}
+function parseFb2(xml) {
+  const doc = new DOMParser().parseFromString(xml, "application/xml");
+  const q = (sel, r = doc) => r.getElementsByTagName(sel)[0];
+  const ti = q("title-info");
+  const title = ti && q("book-title", ti) ? q("book-title", ti).textContent.trim() : "";
+  let author = "";
+  if (ti && q("author", ti)) { const a = q("author", ti); author = ["first-name","last-name"].map(n => q(n, a)?.textContent || "").join(" ").trim(); }
+  const out = [];
+  function walk(node, depth) {
+    for (const n of node.children) {
+      const tag = n.localName;
+      if (tag === "section") walk(n, depth + 1);
+      else if (tag === "title") out.push(`<h${Math.min(depth + 1, 4)}>${esc(n.textContent.trim().replace(/\s+/g, " "))}</h${Math.min(depth + 1, 4)}>`);
+      else if (tag === "p") out.push(`<p>${inl(n)}</p>`);
+      else if (tag === "subtitle") out.push(`<h4>${esc(n.textContent.trim())}</h4>`);
+      else if (tag === "epigraph" || tag === "cite") { out.push("<blockquote>"); walk(n, depth); out.push("</blockquote>"); }
+      else if (tag === "poem" || tag === "stanza") walk(n, depth);
+      else if (tag === "v") out.push(`<p>${inl(n)}</p>`);
+      else if (tag === "text-author") out.push(`<p><em>${esc(n.textContent.trim())}</em></p>`);
+      else if (tag === "empty-line") out.push("<p>&nbsp;</p>");
+    }
+  }
+  function inl(n) {
+    let s = "";
+    for (const c of n.childNodes) {
+      if (c.nodeType === 3) s += esc(c.textContent);
+      else if (c.localName === "emphasis") s += `<em>${inl(c)}</em>`;
+      else if (c.localName === "strong") s += `<strong>${inl(c)}</strong>`;
+      else s += inl(c);
+    }
+    return s;
+  }
+  const bodies = [...doc.getElementsByTagName("body")].filter(b => b.getAttribute("name") !== "notes");
+  bodies.forEach(b => walk(b, 1));
+  if (!out.length) throw new Error("empty fb2");
+  return { title, author, html: out.join("") };
+}
+async function parseEpub(f) {
+  const zip = await JSZip.loadAsync(f);
+  const cx = await zip.file("META-INF/container.xml").async("text");
+  const opfPath = new DOMParser().parseFromString(cx, "application/xml").getElementsByTagName("rootfile")[0].getAttribute("full-path");
+  const base = opfPath.includes("/") ? opfPath.slice(0, opfPath.lastIndexOf("/") + 1) : "";
+  const opf = new DOMParser().parseFromString(await zip.file(opfPath).async("text"), "application/xml");
+  const byTag = t => [...opf.getElementsByTagName("*")].filter(n => n.localName === t);
+  const title = byTag("title")[0]?.textContent.trim() || "";
+  const author = byTag("creator")[0]?.textContent.trim() || "";
+  const man = {}; byTag("item").forEach(i => man[i.getAttribute("id")] = i.getAttribute("href"));
+  const parts = [];
+  for (const ir of byTag("itemref")) {
+    const href = man[ir.getAttribute("idref")]; if (!href) continue;
+    const path = decodeURIComponent(base + href).replace(/[^/]+\/\.\.\//g, "");
+    const zf = zip.file(path); if (!zf) continue;
+    const src = await zf.async("text");
+    let d = new DOMParser().parseFromString(src, "application/xhtml+xml");
+    if (d.getElementsByTagName("parsererror").length) d = new DOMParser().parseFromString(src, "text/html");
+    const body = d.body || d.getElementsByTagName("body")[0]; if (!body) continue;
+    const div = document.createElement("div"); div.innerHTML = new XMLSerializer().serializeToString(body).replace(/^<body[^>]*>|<\/body>$/g, "");
+    clean(div);
+    if (div.textContent.trim().length > 20) parts.push(div.innerHTML);
+  }
+  if (!parts.length) throw new Error("empty epub");
+  return { title, author, html: parts.join("<hr>") };
+}
+
+/* ---------- reader ---------- */
+const BLOCK_SEL = "p,h1,h2,h3,h4,h5,h6,li,td,th,pre";
+async function openBook(id, goHead) {
+  let meta, html;
+  if (id.startsWith("bible:")) {
+    const [, code, mode] = id.split(":");
+    try {
+      toast("Открываю…");
+      const idx = await bibleIndex(); const info = idx.find(b => b.code === code); if (!info) return;
+      const b = await bibleBook(code);
+      meta = { id, title: info.ru, bible: code, mode, color: "#35506E" };
+      html = bibleHtml(b, info, mode, mode === "il" ? await bibleIL(code) : null);
+      $("#toast").hidden = true;
+    } catch (e) { return toast("Не удалось загрузить книгу, проверьте интернет"); }
+  } else meta = allBooks().find(b => b.id === id);
+  if (!meta) return;
+  if (meta.bible) {} else if (meta.builtin) {
+    let md = await loadBuiltin(meta);
+    if (!md) return toast(C.key ? "Не удалось загрузить книгу — проверьте интернет" : "Введите ключ синхронизации (внизу на полке), чтобы открыть книгу");
+    md = md.replace(/^(.*·[ \t]*)?@\w+[ \t]*$/m, '<p class="byline">' + meta.byline + '</p>\n');
+    html = marked.parse(md);
+  } else {
+    html = await get("book:" + id, null);
+    if (!html && meta.asset) {
+      toast("Загружаю книгу из аккаунта…");
+      try { html = await kvGet("book:" + id); if (html) put("book:" + id, html); } catch (e) {}
+    }
+    if (!html) return toast(meta.asset ? "Не удалось загрузить книгу, проверьте интернет" : "Эта книга сохранена только на другом устройстве");
+  }
+  const text = $("#text");
+  text.innerHTML = html; text.classList.toggle("bible", !!meta.bible);
+  $("#ts-bwrap").hidden = !meta.bible;
+  text.querySelectorAll("table").forEach(t => { const w = document.createElement("div"); w.className = "tablewrap"; t.replaceWith(w); w.appendChild(t); });
+  text.querySelectorAll("a[href^='http']").forEach(a => { a.target = "_blank"; a.rel = "noopener"; });
+  const all = [...text.querySelectorAll(BLOCK_SEL)];
+  const blocks = all.filter(e => !e.querySelector(BLOCK_SEL));
+  blocks.forEach((b, i) => b.dataset.b = i);
+  let words = 0; const cum = blocks.map(b => (words += (b.textContent.match(/\S+/g) || []).length));
+  const heads = [...text.querySelectorAll("h1,h2,h3")].map((h, i) => { h.id = "h" + i; return { el: h, lvl: +h.tagName[1], text: h.textContent.trim(), b: +(h.dataset.b || 0) }; });
+  cur = { meta, blocks, heads, cum, words };
+  $("#r-title").textContent = meta.title;
+  $("#side-title").textContent = meta.title;
+  S.quotes.filter(q => q.book === id).forEach(applyHighlight);
+  $("#library").hidden = true; $("#reader").hidden = false;
+  applySettings();
+  history.replaceState(null, "", "#read");
+  const p = S.pos[id];
+  requestAnimationFrame(() => { if (goHead != null && heads.filter(h => h.lvl === 2)[goHead]) scrollToBlock(heads.filter(h => h.lvl === 2)[goHead].b, false); else if (p && blocks[p.b]) scrollToBlock(p.b, false); else window.scrollTo(0, 0); onScroll(); });
+  try { if (navigator.wakeLock) cur.lock = await navigator.wakeLock.request("screen"); } catch (e) {}
+}
+let cur0 = null;
+function closeBook() {
+  cur0 = cur?.meta; savePos(); hideSel();
+  try { cur?.lock?.release(); } catch (e) {}
+  cur = null; $("#reader").hidden = true; $("#library").hidden = false;
+  $("#text").innerHTML = ""; document.documentElement.removeAttribute("data-reader");
+  renderShelf(); const was = cur0; showTab(location.hash === "#quotes" ? "quotes" : was?.bible ? "bible" : "books"); window.scrollTo(0, 0);
+}
+$("#r-back").onclick = () => { history.replaceState(null, "", location.pathname + location.search); closeBook(); };
+
+function headerH() { return $("#rbar").getBoundingClientRect().bottom; }
+function scrollToBlock(i, flash = true) {
+  const el = cur.blocks[i]; if (!el) return;
+  const y = el.getBoundingClientRect().top + window.scrollY - 70;
+  window.scrollTo({ top: Math.max(0, y), behavior: "auto" });
+  if (flash) { el.classList.remove("flash"); void el.offsetWidth; el.classList.add("flash"); }
+}
+function currentBlock() {
+  const top = Math.max(headerH(), 0) + 8;
+  const bl = cur.blocks; let lo = 0, hi = bl.length - 1, ans = 0;
+  while (lo <= hi) { const m = (lo + hi) >> 1; if (bl[m].getBoundingClientRect().bottom < top) lo = m + 1; else { ans = m; hi = m - 1; } }
+  return ans;
+}
+let lastY = 0, ticking = false, saveT = null;
+function onScroll() {
+  if (!cur) return;
+  const b = currentBlock();
+  const atEnd = window.innerHeight + window.scrollY >= document.body.scrollHeight - 4;
+  const read = atEnd ? cur.words : (cur.cum[b - 1] || 0);
+  const pct = cur.words ? read / cur.words * 100 : 0;
+  $("#f-pct").textContent = Math.round(pct) + "%";
+  $("#f-bar").style.width = pct + "%";
+  const mins = Math.round((cur.words - read) / 170);
+  $("#f-left").textContent = mins > 59 ? `≈ ${Math.floor(mins / 60)} ч ${mins % 60} мин` : mins > 0 ? `≈ ${mins} мин` : "конец";
+  let ch = ""; for (const h of cur.heads) { if (h.lvl <= 2 && h.b <= b) ch = h.text; }
+  $("#r-chap").textContent = ch;
+  $("#r-mark").setAttribute("aria-pressed", S.marks.some(m => m.book === cur.meta.id && Math.abs(m.b - b) <= 1));
+  cur.b = b; cur.pct = pct;
+  const y = window.scrollY;
+  $("#rbar").classList.toggle("hide", y > lastY + 6 && y > 200 && $("#side").hidden);
+  if (y < lastY - 6) $("#rbar").classList.remove("hide");
+  lastY = y;
+  clearTimeout(saveT); saveT = setTimeout(savePos, 600);
+}
+function savePos() { if (!cur || cur.b == null) return; S.pos[cur.meta.id] = { b: cur.b, pct: cur.pct, at: Date.now() }; save("pos"); }
+window.addEventListener("scroll", () => { if (!ticking) { ticking = true; requestAnimationFrame(() => { ticking = false; onScroll(); }); } }, { passive: true });
+document.addEventListener("visibilitychange", () => { if (document.hidden) savePos(); else if (cur && cur.lock === null) { try { navigator.wakeLock?.request("screen").then(l => cur.lock = l).catch(() => {}); } catch (e) {} } });
+document.addEventListener("keydown", e => {
+  if (!cur || /INPUT|TEXTAREA/.test(document.activeElement?.tagName)) return;
+  if (e.key === "Escape") closeSheets();
+});
+
+/* bookmarks */
+$("#r-mark").onclick = () => {
+  const b = cur.b ?? currentBlock();
+  const ex = S.marks.find(m => m.book === cur.meta.id && Math.abs(m.b - b) <= 1);
+  if (ex) { S.marks = S.marks.filter(m => m !== ex); toast("Закладка убрана"); }
+  else { S.marks.unshift({ id: uid(), book: cur.meta.id, b, text: cur.blocks[b].textContent.trim().slice(0, 140), chap: $("#r-chap").textContent, at: Date.now() }); toast("Закладка добавлена"); }
+  save("marks"); onScroll();
+};
+
+/* ---------- side sheet ---------- */
+let sideTab = "toc";
+function openSide(tab) {
+  sideTab = tab; $("#scrim").hidden = false; $("#side").hidden = false; $("#rbar").classList.remove("hide");
+  document.querySelectorAll("#side .tab").forEach(t => t.setAttribute("aria-selected", t.dataset.st === tab));
+  renderSide();
+  if (tab === "search") setTimeout(() => $("#sq")?.focus(), 30);
+}
+function closeSheets() { ["#scrim","#side","#qsheet","#tsheet"].forEach(s => $(s).hidden = true); }
+$("#scrim").onclick = closeSheets; $("#side-close").onclick = closeSheets;
+document.querySelectorAll("#side .tab").forEach(t => t.onclick = () => openSide(t.dataset.st));
+$("#r-toc").onclick = () => openSide("toc");
+$("#r-search").onclick = () => openSide("search");
+let lastQuery = "";
+function renderSide() {
+  const body = $("#side-body");
+  if (sideTab === "toc") {
+    const b = cur.b || 0; let curH = null; for (const h of cur.heads) if (h.b <= b) curH = h;
+    body.innerHTML = cur.heads.length ? `<nav class="toc">${cur.heads.map((h, i) => `<a href="#" data-hb="${h.b}" class="l${Math.max(2, h.lvl)}${h === curH ? " cur" : ""}">${esc(h.text)}</a>`).join("")}</nav>` : `<p class="muted">В этой книге нет оглавления.</p>`;
+    body.querySelector(".cur")?.scrollIntoView({ block: "center" });
+  } else if (sideTab === "marks") {
+    const ms = S.marks.filter(m => m.book === cur.meta.id).sort((a, b) => a.b - b.b);
+    body.innerHTML = ms.length ? ms.map(m => `<div style="display:flex;gap:6px;align-items:flex-start;border-bottom:1px solid var(--line)"><button class="res" style="border:0" data-hb="${m.b}"><b style="display:block">${esc(m.chap || "")}</b><span class="muted">${esc(m.text)}…</span></button><button class="ibtn" data-delmark="${m.id}" aria-label="Удалить закладку"><svg class="icon"><use href="#i-x"/></svg></button></div>`).join("") : `<div class="empty"><b>Закладок пока нет</b>Нажмите на значок закладки вверху, чтобы запомнить место.</div>`;
+  } else if (sideTab === "quotes") {
+    const qs = S.quotes.filter(q => q.book === cur.meta.id).sort((a, b) => a.sb - b.sb);
+    body.innerHTML = qs.length ? qs.map(q => `<button class="res" data-hb="${q.sb}" data-q="${q.id}"><span class="qtext" style="display:block;font-size:14.5px;--qc:${colorVar(q.color)}">${esc(q.text.slice(0, 220))}${q.text.length > 220 ? "…" : ""}</span><span class="qmeta" style="display:block;margin-top:6px">${esc(folderName(q.folder))}${q.chap ? " · " + esc(q.chap) : ""}</span></button>`).join("") : `<div class="empty"><b>Цитат из этой книги пока нет</b>Выделите текст пальцем или мышкой и нажмите «Сохранить цитату».</div>`;
+  } else {
+    body.innerHTML = `<input class="field" id="sq" type="search" placeholder="Слово или фраза…" value="${esc(lastQuery)}"><div id="sres" style="margin-top:10px"></div>`;
+    const inp = $("#sq"); let t;
+    inp.addEventListener("input", () => { clearTimeout(t); t = setTimeout(() => runSearch(inp.value), 220); });
+    if (lastQuery) runSearch(lastQuery);
+  }
+}
+function runSearch(q) {
+  lastQuery = q; const out = $("#sres"); q = q.trim();
+  if (q.length < 2) { out.innerHTML = ""; return; }
+  const ql = q.toLowerCase(); const res = [];
+  for (let i = 0; i < cur.blocks.length && res.length < 200; i++) {
+    const t = cur.blocks[i].textContent; const k = t.toLowerCase().indexOf(ql);
+    if (k >= 0) res.push({ i, s: t.slice(Math.max(0, k - 50), k), m: t.slice(k, k + q.length), e: t.slice(k + q.length, k + q.length + 70), pre: k > 50 });
+  }
+  out.innerHTML = `<p class="muted" style="font-size:13px">${res.length >= 200 ? "200+" : res.length} совпадений</p>` + res.map(r => `<button class="res" data-hb="${r.i}">${r.pre ? "…" : ""}${esc(r.s)}<em>${esc(r.m)}</em>${esc(r.e)}…</button>`).join("");
+}
+$("#side-body").addEventListener("click", e => {
+  const dm = e.target.closest("[data-delmark]");
+  if (dm) { S.marks = S.marks.filter(m => m.id !== dm.dataset.delmark); save("marks"); renderSide(); onScroll(); return; }
+  const h = e.target.closest("[data-hb]");
+  if (h) { e.preventDefault(); closeSheets(); scrollToBlock(+h.dataset.hb); }
+});
+
+/* ---------- settings ---------- */
+function applySettings() {
+  const s = S.set, root = document.documentElement;
+  if (s.theme === "auto") root.removeAttribute("data-reader"); else root.setAttribute("data-reader", s.theme);
+  root.style.setProperty("--read-size", s.size + "px");
+  root.style.setProperty("--read-lh", s.lh);
+  root.style.setProperty("--read-w", s.w);
+  $("#text").classList.toggle("sans", s.font === "sans");
+  $("#ts-size").textContent = s.size + " px";
+  [["#ts-theme","theme"],["#ts-font","font"],["#ts-lh","lh"],["#ts-w","w"],["#ts-bmode","bmode"]].forEach(([sel, k]) => document.querySelectorAll(sel + " button").forEach(b => b.setAttribute("aria-pressed", b.dataset.v === String(s[k]))));
+}
+function setOpt(k, v) { const b = cur && currentBlock(); S.set[k] = v; save("set"); applySettings(); if (cur) requestAnimationFrame(() => scrollToBlock(b, false)); }
+$("#r-type").onclick = () => { $("#scrim").hidden = false; $("#tsheet").hidden = false; applySettings(); };
+$("#ts-close").onclick = closeSheets;
+[["#ts-theme","theme"],["#ts-font","font"],["#ts-lh","lh"],["#ts-w","w"]].forEach(([sel, k]) => $(sel).addEventListener("click", e => { const b = e.target.closest("button"); if (b) setOpt(k, b.dataset.v); }));
+$("#ts-bmode").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b || !cur?.meta.bible) return;
+  const v = b.dataset.v; if (v === cur.meta.mode) return;
+  const bb = currentBlock(); let hi = -1; cur.heads.filter(h => h.lvl === 2).forEach((h, i) => { if (h.b <= bb) hi = i; });
+  savePos(); S.set.bmode = v; save("set"); closeSheets();
+  openBook("bible:" + cur.meta.bible + ":" + v, hi < 0 ? null : hi);
+});
+$("#ts-minus").onclick = () => setOpt("size", Math.max(14, S.set.size - 1));
+$("#ts-plus").onclick = () => setOpt("size", Math.min(30, S.set.size + 1));
+
+/* ---------- selection → quote ---------- */
+function blockOf(node) { const el = node.nodeType === 1 ? node : node.parentElement; return el?.closest("[data-b]"); }
+function offsetIn(block, node, off) { const r = document.createRange(); r.selectNodeContents(block); r.setEnd(node, off); return r.toString().length; }
+let pending = null;
+function readSel() {
+  const sel = window.getSelection();
+  if (!cur || !sel || sel.isCollapsed || !sel.rangeCount) return null;
+  const r = sel.getRangeAt(0);
+  if (!$("#text").contains(r.commonAncestorContainer)) return null;
+  const text = sel.toString().replace(/\s+\n/g, "\n").trim();
+  if (text.length < 2) return null;
+  let sbEl = blockOf(r.startContainer), ebEl = blockOf(r.endContainer);
+  if (!sbEl || !ebEl) return null;
+  let so = offsetIn(sbEl, r.startContainer, r.startOffset), eo = offsetIn(ebEl, r.endContainer, r.endOffset);
+  let sb = +sbEl.dataset.b, eb = +ebEl.dataset.b;
+  if (eo === 0 && eb > sb) { eb--; eo = cur.blocks[eb].textContent.length; }
+  return { sb, so, eb, eo, text };
+}
+function hideSel() { $("#selbar").hidden = true; }
+document.addEventListener("selectionchange", () => {
+  clearTimeout(readSel.t);
+  readSel.t = setTimeout(() => { pending = readSel(); $("#selbar").hidden = !pending; }, 120);
+});
+$("#selbar").addEventListener("mousedown", e => e.preventDefault());
+$("#sel-copy").onclick = () => { const t = pending?.text; if (!t) return; copyText(t, "Скопировано"); };
+$("#sel-save").onclick = () => { if (!pending) return; openQSheet({ ...pending, isNew: true }); };
+
+function chapAt(b) { let ch = ""; for (const h of cur.heads) if (h.lvl <= 2 && h.b <= b) ch = h.text; return ch; }
+function colorVar(c) { return (COLORS.find(x => x[0] === c) || COLORS[0])[1]; }
+function folderName(id) { return S.folders.find(f => f.id === id)?.name || "Без папки"; }
+
+let editing = null, qsFolder = null, qsColor = "yellow";
+function openQSheet(q) {
+  editing = q; qsFolder = q.folder || localGet("lastFolder") || S.folders[0]?.id || null; qsColor = q.color || "yellow";
+  if (!S.folders.some(f => f.id === qsFolder)) qsFolder = S.folders[0]?.id || null;
+  $("#qs-h").textContent = q.isNew ? "Сохранить цитату" : "Цитата";
+  $("#qs-text").textContent = q.text; $("#qs-text").style.setProperty("--qc", colorVar(qsColor));
+  $("#qs-note").value = q.note || ""; $("#qs-newname").value = "";
+  $("#qs-del").hidden = !!q.isNew; $("#qs-ok").textContent = q.isNew ? "Сохранить" : "Готово";
+  renderQsFolders(); renderQsColors();
+  $("#scrim").hidden = false; $("#qsheet").hidden = false; hideSel();
+}
+function renderQsFolders() {
+  $("#qs-folders").innerHTML = S.folders.map(f => `<button class="chip" data-f="${f.id}" aria-pressed="${f.id === qsFolder}">${esc(f.name)}</button>`).join("");
+}
+function renderQsColors() {
+  $("#qs-colors").innerHTML = COLORS.map(([k, v]) => `<button class="sw" data-c="${k}" style="background:${v}" aria-label="${k}" aria-pressed="${k === qsColor}"></button>`).join("");
+}
+$("#qs-folders").addEventListener("click", e => { const b = e.target.closest("[data-f]"); if (b) { qsFolder = b.dataset.f; renderQsFolders(); } });
+$("#qs-colors").addEventListener("click", e => { const b = e.target.closest("[data-c]"); if (b) { qsColor = b.dataset.c; renderQsColors(); $("#qs-text").style.setProperty("--qc", colorVar(qsColor)); } });
+function addFolder(name) { name = name.trim(); if (!name) return null; const ex = S.folders.find(f => f.name.toLowerCase() === name.toLowerCase()); if (ex) return ex; const f = { id: uid(), name }; S.folders.push(f); save("folders"); return f; }
+$("#qs-newbtn").onclick = () => { const f = addFolder($("#qs-newname").value); if (f) { qsFolder = f.id; $("#qs-newname").value = ""; renderQsFolders(); } };
+$("#qs-newname").addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); $("#qs-newbtn").click(); } });
+$("#qs-close").onclick = $("#qs-cancel").onclick = closeSheets;
+$("#qs-ok").onclick = () => {
+  const typed = $("#qs-newname").value.trim(); if (typed) { const f = addFolder(typed); if (f) qsFolder = f.id; }
+  const q = editing; q.folder = qsFolder; q.color = qsColor; q.note = $("#qs-note").value.trim();
+  localSet("lastFolder", qsFolder);
+  if (q.isNew) {
+    delete q.isNew; q.id = uid(); q.book = cur.meta.id; q.bookTitle = cur.meta.title; q.chap = chapAt(q.sb); q.at = Date.now();
+    const r1 = cur.blocks[q.sb]?.dataset.ref, r2 = cur.blocks[q.eb]?.dataset.ref;
+    if (r1) { const [c1, v1] = r1.split(/:(?=[^:]*$)/), [c2, v2] = (r2 || r1).split(/:(?=[^:]*$)/); q.chap = r1 === (r2 || r1) ? r1 : c1 === c2 ? `${c1}:${v1}–${v2}` : `${r1} – ${r2}`; q.bookTitle = "Библия"; }
+    S.quotes.unshift(q); applyHighlight(q); window.getSelection()?.removeAllRanges();
+    toast("Сохранено в «" + folderName(q.folder) + "»");
+  } else { recolor(q); toast("Сохранено"); }
+  save("quotes"); updateQCount(); closeSheets();
+  if (!$("#pane-quotes").hidden) renderQuotes();
+};
+$("#qs-del").onclick = () => {
+  const b = $("#qs-del");
+  if (!b.dataset.armed) { b.dataset.armed = 1; b.textContent = "Точно удалить?"; setTimeout(() => { delete b.dataset.armed; b.textContent = "Удалить"; }, 3000); return; }
+  delete b.dataset.armed; b.textContent = "Удалить";
+  removeQuote(editing.id); closeSheets(); toast("Цитата удалена");
+};
+function removeQuote(id) {
+  S.quotes = S.quotes.filter(q => q.id !== id); save("quotes"); updateQCount();
+  unwrapQuote(id);
+}
+function unwrapQuote(id) {
+  document.querySelectorAll(`mark.hl[data-q="${id}"]`).forEach(m => m.replaceWith(...m.childNodes));
+  $("#text").normalize();
+}
+function recolor(q) { document.querySelectorAll(`mark.hl[data-q="${q.id}"]`).forEach(m => m.style.setProperty("--qc", colorVar(q.color))); }
+
+/* wrap a quote's character range in <mark> elements */
+function applyHighlight(q) {
+  if (!cur) return;
+  for (let b = q.sb; b <= q.eb; b++) {
+    const el = cur.blocks[b]; if (!el) continue;
+    const s = b === q.sb ? q.so : 0, e = b === q.eb ? q.eo : el.textContent.length;
+    if (e > s) wrapRange(el, s, e, q);
+  }
+}
+function wrapRange(el, s, e, q) {
+  const w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT); const nodes = []; let pos = 0, n;
+  while ((n = w.nextNode())) { const len = n.nodeValue.length; if (pos + len > s && pos < e) nodes.push([n, Math.max(0, s - pos), Math.min(len, e - pos)]); pos += len; if (pos >= e) break; }
+  for (const [node, a, b] of nodes) {
+    if (b <= a) continue;
+    let t = node; if (a > 0) t = t.splitText(a); if (b - a < t.nodeValue.length) t.splitText(b - a);
+    const m = document.createElement("mark"); m.className = "hl"; m.dataset.q = q.id; m.style.setProperty("--qc", colorVar(q.color));
+    t.parentNode.insertBefore(m, t); m.appendChild(t);
+  }
+}
+$("#text").addEventListener("click", e => {
+  const m = e.target.closest("mark.hl"); if (!m) return;
+  if (!window.getSelection().isCollapsed) return;
+  const q = S.quotes.find(x => x.id === m.dataset.q); if (q) openQSheet(q);
+});
+
+/* ---------- quotes view ---------- */
+function updateQCount() { $("#qcount").textContent = S.quotes.length ? S.quotes.length : ""; }
+function renderQuotes() {
+  const counts = {}; S.quotes.forEach(q => counts[q.folder || "none"] = (counts[q.folder || "none"] || 0) + 1);
+  const items = [["all", "Все цитаты", S.quotes.length], ...S.folders.map(f => [f.id, f.name, counts[f.id] || 0])];
+  if (counts.none) items.push(["none", "Без папки", counts.none]);
+  if (!items.some(i => i[0] === qFolder)) qFolder = "all";
+  $("#folders").innerHTML = items.map(([id, name, n]) => `<button class="folder" data-fold="${id}" aria-current="${id === qFolder}"><span>${esc(name)}</span><span class="n">${n}</span></button>`).join("");
+  const isReal = S.folders.some(f => f.id === qFolder);
+  $("#qtitle").textContent = items.find(i => i[0] === qFolder)[1];
+  $("#q-folderedit").hidden = $("#q-folderdel").hidden = !isReal;
+  const list = S.quotes.filter(q => qFolder === "all" || (q.folder || "none") === qFolder);
+  $("#qlist").innerHTML = list.length ? list.map(q => `<article class="qcard" data-qid="${q.id}">
+      <blockquote class="qtext" style="--qc:${colorVar(q.color)}">${esc(q.text)}</blockquote>
+      <div class="qmeta">${esc(q.bookTitle || "")}${q.chap ? " · " + esc(q.chap) : ""} · ${new Date(q.at).toLocaleDateString("ru-RU", { day: "numeric", month: "long", year: "numeric" })}</div>
+      ${q.note ? `<div class="qnote">${esc(q.note)}</div>` : ""}
+      <div class="qact">
+        <button class="btn" data-act="go">Открыть в книге</button>
+        <button class="btn" data-act="copy"><svg class="icon" style="width:16px;height:16px"><use href="#i-copy"/></svg>Копировать</button>
+        <select data-act="move" aria-label="Переместить в папку">${S.folders.map(f => `<option value="${f.id}" ${f.id === q.folder ? "selected" : ""}>${esc(f.name)}</option>`).join("")}${q.folder ? "" : `<option selected value="">Без папки</option>`}</select>
+        <button class="btn ghost danger" data-act="del">Удалить</button>
+      </div></article>`).join("")
+    : `<div class="empty"><b>${qFolder === "all" ? "Цитат пока нет" : "В этой папке пусто"}</b>Откройте книгу, выделите понравившийся текст и нажмите «Сохранить цитату» — она появится здесь.</div>`;
+}
+$("#folders").addEventListener("click", e => { const b = e.target.closest("[data-fold]"); if (b) { qFolder = b.dataset.fold; renderQuotes(); } });
+$("#qlist").addEventListener("click", async e => {
+  const b = e.target.closest("[data-act]"); if (!b || b.tagName === "SELECT") return;
+  const q = S.quotes.find(x => x.id === b.closest("[data-qid]").dataset.qid); if (!q) return;
+  if (b.dataset.act === "copy") copyText(`«${q.text}»\n— ${q.bookTitle}${q.chap ? ", " + q.chap : ""}${q.note ? "\n\nЗаметка: " + q.note : ""}`, "Цитата скопирована");
+  if (b.dataset.act === "go") { await openBook(q.book); requestAnimationFrame(() => scrollToBlock(q.sb)); }
+  if (b.dataset.act === "del") {
+    if (!b.dataset.armed) { b.dataset.armed = 1; b.textContent = "Точно?"; setTimeout(() => { if (b.isConnected) { delete b.dataset.armed; b.textContent = "Удалить"; } }, 3000); return; }
+    removeQuote(q.id); renderQuotes();
+  }
+});
+$("#qlist").addEventListener("change", e => {
+  const s = e.target.closest("select[data-act='move']"); if (!s) return;
+  const q = S.quotes.find(x => x.id === s.closest("[data-qid]").dataset.qid); if (!q) return;
+  q.folder = s.value || null; save("quotes"); renderQuotes(); toast("Перемещено в «" + folderName(q.folder) + "»");
+});
+$("#q-copyall").onclick = () => {
+  const list = S.quotes.filter(q => qFolder === "all" || (q.folder || "none") === qFolder);
+  if (!list.length) return toast("Нечего копировать");
+  copyText(list.map(q => `«${q.text}»\n— ${q.bookTitle}${q.chap ? ", " + q.chap : ""}${q.note ? "\nЗаметка: " + q.note : ""}`).join("\n\n"), "Скопировано цитат: " + list.length);
+};
+/* inline folder name editing (no prompt() in the viewer) */
+function folderInput(initial, onDone) {
+  const head = $(".qhead"); const old = head.innerHTML;
+  head.innerHTML = `<div class="row" style="flex:1"><input class="field" id="fname" style="flex:1;min-width:0" value="${esc(initial)}" placeholder="Название папки"><button class="btn primary" id="fok">Готово</button><button class="btn" id="fno">Отмена</button></div>`;
+  const inp = $("#fname"); inp.focus(); inp.select();
+  const restore = () => { head.innerHTML = old; bindHead(); renderQuotes(); };
+  $("#fok").onclick = () => { onDone(inp.value); restore(); };
+  $("#fno").onclick = restore;
+  inp.addEventListener("keydown", e => { if (e.key === "Enter") $("#fok").click(); if (e.key === "Escape") restore(); });
+}
+function bindHead() {
+  $("#q-copyall").onclick = $("#q-copyall").onclick || null;
+  $("#q-newfolder").onclick = () => folderInput("", v => { const f = addFolder(v); if (f) qFolder = f.id; });
+  $("#q-folderedit").onclick = () => { const f = S.folders.find(x => x.id === qFolder); if (f) folderInput(f.name, v => { if (v.trim()) { f.name = v.trim(); save("folders"); } }); };
+  $("#q-folderdel").onclick = e => {
+    const b = e.currentTarget;
+    if (!b.dataset.armed) { b.dataset.armed = 1; b.textContent = "Цитаты перейдут в «Без папки». Удалить?"; setTimeout(() => { if (b.isConnected) { delete b.dataset.armed; b.textContent = "Удалить папку"; } }, 3500); return; }
+    S.quotes.forEach(q => { if (q.folder === qFolder) q.folder = null; });
+    S.folders = S.folders.filter(f => f.id !== qFolder); qFolder = "all";
+    save("folders"); save("quotes"); renderQuotes(); toast("Папка удалена");
+  };
+  const ca = $("#q-copyall"); if (ca && !ca.onclick) ca.onclick = copyAllHandler;
+}
+const copyAllHandler = $("#q-copyall").onclick;
+bindHead();
+
+/* ---------- helpers ---------- */
+function copyText(t, ok) {
+  try {
+    navigator.clipboard.writeText(t).then(() => toast(ok), () => fallbackCopy(t, ok));
+  } catch (e) { fallbackCopy(t, ok); }
+}
+function fallbackCopy(t, ok) {
+  const ta = document.createElement("textarea"); ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
+  let done = false; try { done = document.execCommand("copy"); } catch (e) {}
+  ta.remove(); toast(done ? ok : "Выделите текст и скопируйте вручную");
+}
+function localGet(k) { try { return localStorage.getItem("chit:" + k); } catch (e) { return null; } }
+function localSet(k, v) { try { localStorage.setItem("chit:" + k, v); } catch (e) {} }
+
+/* ---------- boot ---------- */
+(async () => {
+  for (const k of ["books","pos","marks","quotes","folders","set"]) {
+    const v = await get(k, null); if (v != null) S[k] = k === "set" ? { ...S.set, ...v } : v;
+  }
+  if (!S.folders.length) { S.folders = [{ id: "f-important", name: "Важное" }, { id: "f-practice", name: "Упражнения" }, { id: "f-self", name: "Для себя" }]; save("folders"); }
+  renderShelf(); updateQCount(); setSync("busy");
+  initCloud();
+  const h = location.hash;
+  if (h === "#quotes") showTab("quotes");
+  else if (h === "#bible") showTab("bible");
+  else if (h === "#read") { const last = Object.entries(S.pos).sort((a, b) => (b[1].at || 0) - (a[1].at || 0))[0]; if (last) openBook(last[0]); }
+})();
+window.addEventListener("hashchange", () => { if (location.hash === "#quotes") { if (cur) closeBook(); showTab("quotes"); } });
+})();
 </script>
-</body>
-</html>
+
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});</script>
+</body></html>

@@ -3,7 +3,7 @@
   "short_name": "Читальня",
   "description": "Личная читалка: книги, Библия и цитаты",
   "lang": "ru",
-  "start_url": "./?app=1",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#21474B",
