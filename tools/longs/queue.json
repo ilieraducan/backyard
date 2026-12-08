@@ -69,18 +69,21 @@
    "source": "archive.org/details/silent-the-adventure-of-the-wrong-santa-claus",
    "spec": "specs/1914-wrong-santa-claus.json",
    "note": "2026-12-06: uploaded + scheduled (long 19:00, Short 21:00 on 07.12). Studio copyright check: no issues for both. Note: film also on Kino's 2001 'A Christmas Past' DVD (piano score) — our copy is silent, no claim. Short 'Related video' field needs one-time channel verification (phone) — link in description instead."
-  }
- ],
- "next": [
+  },
   {
    "title": "Santa Claus (1925)",
    "who": "Mr. and Mrs. F. E. Kleinschmidt (Arctic explorer), filmed in northern Alaska",
    "season": "christmas",
    "source": "archive.org/details/silent-santa-claus",
    "spec": "specs/1925-santa-claus-alaska.json",
-   "target": "2026-12-08 19:00 Berlin (Short 21:00)",
-   "status": "2026-12-07: BUILT, NOT UPLOADED — YouTube daily upload limit ('Загрузка недоступна… подтвердите номер телефона'). Ready files on branch santa1925: santa_part_00..03 (long, join in order, 334885066 bytes), santa_thumb.jpg, santa1925_short.mp4. Title: 'Santa Claus (1925) | A Christmas Movie Filmed in the Real Arctic | Full Film + Hidden Stories'; description specs/1925-santa-claus-alaska.desc.txt. Short title idea: 'Santa Claus Was Filmed in the REAL Arctic in 1925 #shorts'. Copyright check: same Killiam print as Kino's 2001 'A Christmas Past' DVD (other films from it had no claims); our copy is silent."
-  },
+   "target": "2026-12-08 19:00 Berlin (Short 16:00)",
+   "published": "2026-12-08",
+   "youtube": "https://youtu.be/exENRZUnagg",
+   "short": "https://youtube.com/shorts/fHXwufhnbsI",
+   "note": "Built 07.12; upload blocked by daily limit on 07.12 (twice), uploaded + scheduled 08.12 morning. Playlist Lost Films. Short at 16:00 per cadence rule 07.12."
+  }
+ ],
+ "next": [
   {
    "title": "Scrooge / A Christmas Carol — another pre-1928 version (e.g. Scrooge 1913, 1922 'Scrooge' with Henry V. Esmond) — check copyright rule",
    "note": "famous Christmas title | 2026-12-05: archive.org search found no 1913/1922 Scrooge copy (only Scrooge, or Marley's Ghost 1901 = British R.W. Paul/BFI → copyright risk); kept for a later check"
