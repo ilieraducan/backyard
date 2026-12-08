@@ -1,0 +1,48 @@
+{
+ "src": "/home/claude/long/cricket/b.mp4",
+ "src_note": "archive.org/details/silent-the-cricket-on-the-hearth (LOC Paper Print, Renovare/Academy transfer, Biograph-style intertitles, no soundtrack); Renovare/LOC card and 1909 info card (0-24 s) trimmed",
+ "trim": [24.0, 870.5],
+ "speed": 1.0,
+ "out": "/home/claude/long/cricket/cricket_on_the_hearth_1909.mp4",
+ "workdir": "/home/claude/long/cricket/work",
+ "title": "THE CRICKET ON THE HEARTH",
+ "subtitle": "D. W. GRIFFITH · BIOGRAPH · 1909 · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "Dickens's forgotten Christmas hit",
+ "film_chapter": "Edward goes to sea",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [[742, 4], [404, 4], [512, 4], [250, 3], [300, 3], [580, 3], [852, 5]],
+  "text": "In December 1845, Charles Dickens wrote a Christmas story that, for years, was more popular on stage than A Christmas Carol. Seventeen stage versions opened in a single Christmas season. In 1909, D. W. Griffith filmed it, with an actor who would secretly marry Mary Pickford, and a future pioneer of screen comedy in the cast. This is The Cricket on the Hearth, in full, with the hidden stories behind it."
+ },
+ "cues": [
+  {"t": 26, "chapter": "", "text": "Edward Plummer, a young sailor, says goodbye to his father Caleb, a poor toymaker, and to his blind sister Bertha."},
+  {"t": 62, "chapter": "His sweetheart", "text": "His sweetheart is May Fielding. She promises to wait for him."},
+  {"t": 80, "chapter": "", "text": "The sailor is played by Owen Moore, born in Ireland in 1886. In January 1911 he married a young Biograph actress named Gladys Smith. The world knew her as Mary Pickford. Her mother was so strongly against it that the marriage was kept secret at first."},
+  {"t": 110, "chapter": "Dickens's other Christmas book", "text": "Dickens wrote this story in about six weeks, in the autumn of 1845. It was the third of his five Christmas books, after A Christmas Carol and The Chimes. The first printing, sixteen thousand five hundred copies, sold out before the new year."},
+  {"t": 158, "chapter": "Three years later", "text": "Three years later, Edward comes home. He finds his sweetheart May promised to old Tackleton, a hard, mean toy merchant."},
+  {"t": 230, "chapter": "A future pioneer of comedy", "text": "Somewhere in this cast is Mack Sennett, credited as Merry Andrew. Born Michael Sinnott, he joined Biograph as an actor in 1908 and learned the craft from Griffith. In 1912 he left to start his own Keystone Company, the home of the Keystone Kops. In 1937 the Academy gave him a special award for his contribution to screen comedy."},
+  {"t": 296, "chapter": "The carrier's cart", "text": "This is John Peerybingle, the carrier, with his cart. A carrier delivered parcels and passengers from town to town."},
+  {"t": 336, "chapter": "The cricket on the hearth", "text": "John's home, and his young wife, Dot. The title comes from the cricket chirping on their hearth, a sign of good luck for a happy home. Dickens first planned a magazine called The Cricket. When it fell through, he turned the idea into this Christmas book."},
+  {"t": 380, "chapter": "", "text": "For years this story was more popular in the theatre than A Christmas Carol. One stage version, approved by Dickens, opened on the very day the book came out."},
+  {"t": 414, "chapter": "The old stranger", "text": "This old man with the white beard is no stranger at all. It is Edward, in disguise."},
+  {"t": 440, "chapter": "The director's secret wife", "text": "Also in this cast is Linda Arvidson. At Biograph, few people knew her secret: she was married to the director, D. W. Griffith. They had married in 1906 and kept it quiet for professional reasons. They separated around 1912, and in 1925 she published one of the first memoirs of early movie making, When the Movies Were Young."},
+  {"t": 490, "chapter": "Jealousy", "text": "John sees his young wife with the stranger, and wrongly suspects her of being unfaithful."},
+  {"t": 506, "chapter": "", "text": "Alone by the fire, he takes down his gun. Look at the edges of the frame: the white blotches are damage on the surviving copy."},
+  {"t": 578, "chapter": "Next morning", "text": "Next morning. The cricket is silent. John makes a sacrifice. I am old, she is young. Why stand in her way?"},
+  {"t": 596, "chapter": "How this film survived", "text": "Why does this film still exist? Until 1912, American studios copyrighted their films by sending a copy printed on rolls of paper to the Library of Congress. Thousands of those paper rolls lay forgotten in a vault until 1939. Later, Kemp Niver and his Renovare Company copied them back onto film, with support from the Academy. This film was copyrighted on the twenty sixth of May, 1909."},
+  {"t": 620, "chapter": "May's wedding day", "text": "May's wedding day to old Tackleton. But Edward and Dot have a surprise."},
+  {"t": 738, "chapter": "A wedding in the road", "text": "Dot and Edward carry May away, and the young couple are married in the road, just as Tackleton arrives."},
+  {"t": 768, "chapter": "The truth comes out", "text": "Back home, the truth comes out. Dot was never false to John. She was only helping Edward win back his May."},
+  {"t": 806, "chapter": "", "text": "And Tackleton? Like Scrooge two years earlier, the miserly toy merchant has a change of heart."},
+  {"t": 840, "chapter": "", "text": "The cricket can sing again."}
+ ],
+ "outro": {"text": "The Cricket on the Hearth was filmed again and again: in America in 1914 and 1923, in Russia in 1915, and in France in 1922 with a young Charles Boyer. In 1967 it became an animated television special, told by the cricket himself. Not everyone loved it. Lenin once walked out of a performance, finding it dull and too sentimental. Subscribe for more lost Christmas films and the strange stories behind them. Have you ever read Dickens's other Christmas books? Tell us in the comments."},
+ "outro_frame": 852,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-121332-hearts-and-flowers.mp3",
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-762750-berceuse-lullaby.mp3",
+  "/home/claude/long/music/loc-jukebox-733638-medley-of-christmas-carols.mp3"
+ ],
+ "voice": {"model": "/home/claude/odd/voice/en_US-libritts-high.onnx", "speaker": 6, "length_scale": 1.0}
+}

@@ -81,6 +81,18 @@
    "youtube": "https://youtu.be/exENRZUnagg",
    "short": "https://youtube.com/shorts/fHXwufhnbsI",
    "note": "Built 07.12; upload blocked by daily limit on 07.12 (twice), uploaded + scheduled 08.12 morning. Playlist Lost Films. Short at 16:00 per cadence rule 07.12."
+  },
+  {
+   "title": "The Cricket on the Hearth (1909)",
+   "who": "D. W. Griffith, Biograph (Dickens)",
+   "season": "christmas",
+   "source": "archive.org/details/silent-the-cricket-on-the-hearth",
+   "spec": "specs/1909-cricket-on-the-hearth.json",
+   "target": "2026-12-09 19:00 Berlin",
+   "published": "2026-12-09",
+   "youtube": "https://youtu.be/aLjHjEkwg5k",
+   "short": null,
+   "note": "2026-12-08: uploaded + scheduled 09.12 19:00, playlist Lost Films, not for kids; Studio copyright check: no issues. No Short (09.12 already has the Scrooge Short, rule 07.12). Voice Piper (Chirp key setup was blocked in this run). IG trial reel version c scheduled in Metricool 10.12 00:30 (clip_2026-12-09_a/b/c.mp4 in uploads branch); versions a/b + TikTok not scheduled (tool permission denied)."
   }
  ],
  "next": [
