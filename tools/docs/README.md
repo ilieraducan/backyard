@@ -1,3 +1,5 @@
+> ✅ **2026-12-08: «Продвинутые функции» ВКЛЮЧЕНЫ** (проверено в Studio → Настройки → Канал → Доступность функций на Oddities, TWM и Архивных досье). Дневной лимит загрузок больше не мешает; внешние ссылки и «Видео по теме» у Shorts работают. Старые пометки про «канал не подтверждён / лимит» устарели.
+
 > 🔢🎄 **User decision 2026-12-07 19:07 (OVERRIDES every cadence rule below and the task prompt):** «каждый день одно длинное видео и один шорт, пока не наберём аудиторию»; «сначала про Рождество и Новый год — рассекреченные архивы на эту тему»; «Голицына оставь на потом».
 > - **Every day: exactly 1 long video (19:00) + 1 Short (16:00, a trailer of that day's long case or of the latest long case).** No 3-Shorts days, no Tue/Thu/Sat-only longs, no Sunday compilations until the user says otherwise.
 > - Until 06.01.2027 every long case is a **Christmas / New Year** declassified-archive story (title MUST contain «Рождество» and/or «Новый год» — or «Дед Мороз» (user 07.12 19:07/19:10); «Сочельник»/«новогодн…» only in addition). Use `holiday_dated` topics and add more of the same kind; the dates in `holiday_dated` are now just order, not fixed days.
