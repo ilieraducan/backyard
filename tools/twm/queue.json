@@ -1,474 +1,477 @@
 {
- "rules": [
-  "One episode per day: 1 long + 3 Shorts. Follow tools/twm/README.md.",
-  "Facts only from opened sources; MEANWHILE events must be verified for the same year.",
-  "Images: public domain only. Never modern films/games.",
-  "CHRISTMAS (user decision 2026-12-05): on the dates in christmas_dated publish THAT episode instead of the next queue item; EVERY title (long and its 3 Shorts) must contain the word \"Christmas\". Playlist \"Christmas in History\".",
-  "SECOND CHRISTMAS VIDEO (user decision 2026-12-05 19:39: \"можно каждый день и даже по два в день\"): until 31.12 a second long video (6–8 min, no Shorts) is made by a chained task from the main chat, taken from christmas_pool (mark \"made\"), published 21:30 Europe/Berlin. \"Christmas\" in every title.",
-  "WINTER HOLIDAYS (user decision 2026-12-05 19:45): on dates in winter_dated make THAT episode (same as christmas_dated); the holiday name (New Year's Day / MLK Day / Black History Month / Valentine's Day / Presidents' Day / Lunar New Year / Mardi Gras) must be in the title. Playlist «American Holidays in History»."
- ],
- "next": [
-  {
-   "slug": "caesar-alesia",
-   "title": "Julius Caesar at Alesia, 52 BC",
-   "angle": "a siege inside a siege"
-  },
-  {
-   "slug": "thermopylae",
-   "title": "Leonidas and Xerxes at Thermopylae, 480 BC",
-   "angle": "300 Spartans and the real numbers"
-  },
-  {
-   "slug": "hastings",
-   "title": "William the Conqueror at Hastings, 1066",
-   "angle": "the day England changed hands"
-  },
-  {
-   "slug": "constantinople-1453",
-   "title": "Mehmed II and the Fall of Constantinople, 1453",
-   "angle": "the end of the Roman Empire"
-  },
-  {
-   "slug": "austerlitz",
-   "title": "Napoleon at Austerlitz, 1805",
-   "angle": "the Battle of the Three Emperors"
-  },
-  {
-   "slug": "genghis-khwarazm",
-   "title": "Genghis Khan destroys the Khwarazmian Empire, 1219–1221",
-   "angle": "an insult that cost an empire"
-  },
-  {
-   "slug": "hattin",
-   "title": "Saladin at Hattin, 1187",
-   "angle": "the battle that won Jerusalem"
-  },
-  {
-   "slug": "zama",
-   "title": "Scipio Africanus vs Hannibal at Zama, 202 BC",
-   "angle": "student beats master"
-  },
-  {
-   "slug": "cyrus-babylon",
-   "title": "Cyrus the Great takes Babylon, 539 BC",
-   "angle": "the empire before Darius"
-  },
-  {
-   "slug": "kadesh",
-   "title": "Ramesses II at Kadesh, c. 1274 BC",
-   "angle": "the first battle we can reconstruct"
-  },
-  {
-   "slug": "catalaunian-plains",
-   "title": "Attila at the Catalaunian Plains, 451",
-   "angle": "the Scourge of God stopped"
-  },
-  {
-   "slug": "orleans",
-   "title": "Joan of Arc at Orléans, 1429",
-   "angle": "a teenager lifts a siege"
-  },
-  {
-   "slug": "tenochtitlan",
-   "title": "Cortés and the fall of Tenochtitlan, 1521",
-   "angle": "an empire falls to a few hundred men and their allies"
-  },
-  {
-   "slug": "ankara-1402",
-   "title": "Tamerlane vs Bayezid at Ankara, 1402",
-   "angle": "two conquerors collide"
-  },
-  {
-   "slug": "arsuf",
-   "title": "Richard the Lionheart at Arsuf, 1191",
-   "angle": "the crusader king vs Saladin"
-  },
-  {
-   "slug": "waterloo",
-   "title": "Wellington and Napoleon at Waterloo, 1815",
-   "angle": "the last hundred days"
-  },
-  {
-   "slug": "hydaspes",
-   "title": "Alexander at the Hydaspes, 326 BC",
-   "angle": "elephants and the edge of the world"
-  },
-  {
-   "slug": "breitenfeld",
-   "title": "Gustavus Adolphus at Breitenfeld, 1631",
-   "angle": "the Lion of the North"
-  },
-  {
-   "slug": "leuthen",
-   "title": "Frederick the Great at Leuthen, 1757",
-   "angle": "the oblique order"
-  },
-  {
-   "slug": "suvorov-alps",
-   "title": "Suvorov crosses the Alps, 1799",
-   "angle": "an army over the Gotthard"
-  },
-  {
-   "slug": "agincourt",
-   "title": "Henry V at Agincourt, 1415",
-   "angle": "the longbow's greatest day"
-  },
-  {
-   "slug": "trajan-dacia",
-   "title": "Trajan conquers Dacia, 101–106",
-   "angle": "the war carved on a column"
-  },
-  {
-   "slug": "belisarius",
-   "title": "Belisarius retakes Rome, 536",
-   "angle": "the last Roman general"
-  },
-  {
-   "slug": "isandlwana",
-   "title": "Isandlwana, 1879",
-   "angle": "the Zulu victory that shocked an empire"
-  }
- ],
- "done": [
-  {
-   "slug": "gaugamela",
-   "title": "Alexander the Great at Gaugamela, 331 BC",
-   "date": "2026-12-02",
-   "note": "pilot; meanwhile: Rome poison trial (Livy 8.18), Agis III revolt",
-   "videos": {
-    "long": "xDt9arlQhNA",
-    "short_rome": "XSb6YhNeWr4",
-    "short_eclipse": "esx_0qClas8",
-    "short_chariots": "MEjHSgHmLlI"
-   },
-   "scheduled": "2026-12-02 14:00/15:30/17:00 shorts, 19:00 long (Berlin)"
-  },
-  {
-   "slug": "hannibal-cannae",
-   "title": "Hannibal at Cannae, 216 BC",
-   "angle": "the double envelopment that destroyed a Roman army",
-   "date": "2026-12-05",
-   "long": "bsz46OSKUKY",
-   "shorts": [
-    "ElJK2SAyQ_4",
-    "avBp_MXZj_Q",
-    "25NBFar_rHk"
-   ],
-   "note": "bookkeeping added from main chat: task had no push access; episode files only in Drive patch twm-hannibal-cannae-2026-12-05.patch"
-  },
-  {
-   "slug": "saint-nicholas",
-   "date": "2026-12-06",
-   "long": "-8sYA2JDegs",
-   "shorts": [
-    "Bjm8hKhBWSY",
-    "X2eNOZMeRXM",
-    "p7NBs6bASpU"
-   ],
-   "note": "bookkeeping from main chat; episode files in Drive patch twm-saint-nicholas-2026-12-06.patch"
-  }
- ],
- "christmas_dated": [
-  {
-   "date": "2026-12-06",
-   "slug": "saint-nicholas",
-   "title": "The Real Saint Nicholas: How a 4th-Century Bishop Became Santa | Christmas History",
-   "angle": "St Nicholas Day; bishop of Myra, legends, relics taken to Bari 1087, Sinterklaas → Santa Claus.",
-   "made": true
-  },
-  {
-   "date": "2026-12-07",
-   "slug": "churchill-christmas-1941",
-   "title": "Christmas 1941: Churchill's Secret Christmas at the White House",
-   "angle": "weeks after Pearl Harbor; tree-lighting speech with FDR 24 Dec 1941."
-  },
-  {
-   "date": "2026-12-08",
-   "slug": "paris-christmas-1870",
-   "title": "Christmas in Besieged Paris, 1870: When the Zoo Animals Were on the Menu",
-   "angle": "Prussian siege, famous Christmas menu, elephants Castor and Pollux."
-  },
-  {
-   "date": "2026-12-09",
-   "slug": "christmas-banned-1647",
-   "title": "The Year Christmas Was Banned: Puritan England 1647 and Boston 1659",
-   "angle": "Parliament ban, Canterbury plum-pudding riots, Massachusetts fine of five shillings."
-  },
-  {
-   "date": "2026-12-10",
-   "slug": "napoleon-christmas-eve-1800",
-   "title": "Christmas Eve 1800: The Bomb That Almost Killed Napoleon",
-   "angle": "plot of the rue Saint-Nicaise on the way to Haydn's Creation."
-  },
-  {
-   "date": "2026-12-11",
-   "slug": "becket-christmas-1170",
-   "title": "Christmas 1170: The Angry Words That Killed Thomas Becket",
-   "angle": "Henry II's Christmas court, murder in Canterbury 29 Dec."
-  },
-  {
-   "date": "2026-12-12",
-   "slug": "columbus-christmas-1492",
-   "title": "Christmas 1492: The Shipwreck That Built the First Spanish Fort in the Americas",
-   "angle": "Santa María runs aground on Christmas Eve night off Haiti; La Navidad built from her timbers. Meanwhile: same year elsewhere."
-  },
-  {
-   "date": "2026-12-13",
-   "slug": "greccio-christmas-1223",
-   "title": "Christmas 1223: How St Francis Created the First Nativity Scene",
-   "angle": "Greccio, live animals; PD paintings (Giotto)."
-  },
-  {
-   "date": "2026-12-14",
-   "slug": "charlemagne-christmas-800",
-   "title": "Christmas Day 800: The Crown That Made Charlemagne Emperor",
-   "angle": "coronation by Pope Leo III in St Peter's. Meanwhile: Harun al-Rashid in Baghdad, Tang China."
-  },
-  {
-   "date": "2026-12-15",
-   "slug": "silent-night-1818",
-   "title": "Christmas Eve 1818: The Broken Organ Story Behind \"Silent Night\"",
-   "angle": "Oberndorf, Mohr & Gruber, guitar; truth vs legend."
-  },
-  {
-   "date": "2026-12-16",
-   "slug": "william-christmas-1066",
-   "title": "Christmas Day 1066: William the Conqueror's Coronation in Flames",
-   "angle": "Westminster Abbey, guards mistake cheers for revolt and set houses on fire (Orderic Vitalis, William of Poitiers)."
-  },
-  {
-   "date": "2026-12-17",
-   "slug": "south-pole-christmas-1911",
-   "title": "Christmas 1911: The Race to the South Pole",
-   "angle": "Amundsen at the Pole 14 Dec, Scott's men celebrating Christmas on the plateau."
-  },
-  {
-   "date": "2026-12-18",
-   "slug": "ghent-new-orleans",
-   "title": "The Christmas Eve Peace Nobody Heard About: Treaty of Ghent & the Battle of New Orleans",
-   "angle": "peace signed 24 Dec 1814, battle fought 8 Jan 1815 because news crossed the ocean too slowly."
-  },
-  {
-   "date": "2026-12-19",
-   "slug": "lewis-clark-christmas-1805",
-   "title": "Christmas 1805: Lewis and Clark's Rainy Christmas at the Pacific",
-   "angle": "Fort Clatsop, journals (PD)."
-  },
-  {
-   "date": "2026-12-20",
-   "slug": "washington-delaware-1776",
-   "title": "Christmas Night 1776: Washington Crosses the Delaware",
-   "angle": "icy crossing, Trenton 26 Dec; Leutze painting (PD). Meanwhile: Europe 1776."
-  },
-  {
-   "date": "2026-12-21",
-   "slug": "cuxhaven-christmas-1914",
-   "title": "The Christmas Day Air Raid of 1914: Cuxhaven",
-   "angle": "first air strike launched from ships, near the German coast; same day as the Christmas Truce."
-  },
-  {
-   "date": "2026-12-22",
-   "slug": "sherman-savannah-1864",
-   "title": "A City for Christmas: Sherman's Gift to Lincoln (1864)",
-   "angle": "March to the Sea, telegram of 22 Dec 1864 offering Savannah as a Christmas present."
-  },
-  {
-   "date": "2026-12-23",
-   "slug": "bastogne-christmas-1944",
-   "title": "Christmas at Bastogne 1944: \"Nuts!\" and the Siege of the Bulge",
-   "angle": "McAuliffe's reply 22 Dec, Patton's weather prayer, relief 26 Dec; US Army photos (PD)."
-  },
-  {
-   "date": "2026-12-24",
-   "slug": "christmas-compilation",
-   "title": "Christmas Days That Changed History | 1 Hour of True Christmas Stories",
-   "angle": "COMPILATION 40-60 min re-cut from the Christmas episodes above (reuse rendered audio/video, new TTS only for short links between stories); calm, chapters."
-  },
-  {
-   "date": "2026-12-25",
-   "slug": "apollo8-christmas-1968",
-   "title": "Christmas Eve 1968: Apollo 8, Earthrise and the Broadcast From the Moon",
-   "angle": "first humans to orbit the Moon read Genesis on Christmas Eve; NASA images (PD)."
-  },
-  {
-   "date": "2026-12-26",
-   "slug": "hungnam-christmas-1950",
-   "title": "Christmas 1950: The Ship of Miracles at Hungnam",
-   "angle": "Meredith Victory carries ~14,000 refugees, arrives Christmas Day; US gov photos (PD)."
-  },
-  {
-   "date": "2026-12-27",
-   "slug": "valley-forge-christmas-1777",
-   "title": "Christmas at Valley Forge: The Winter That Made an Army",
-   "angle": "arrival 19 Dec 1777, hunger, Steuben drills; PD paintings."
-  },
-  {
-   "date": "2026-12-28",
-   "slug": "hong-kong-christmas-1941",
-   "title": "Black Christmas 1941: The Fall of Hong Kong",
-   "angle": "surrender on 25 Dec 1941 after 18 days."
-  },
-  {
-   "date": "2026-12-29",
-   "slug": "quebec-1775",
-   "title": "Christmas Week 1775: The Blizzard Assault on Quebec",
-   "angle": "New Year's Eve storm attack, Montgomery killed, Benedict Arnold wounded."
-  },
-  {
-   "date": "2026-12-30",
-   "slug": "halley-christmas-1758",
-   "title": "Christmas 1758: The Comet That Proved Halley Right (and Newton, Born on Christmas)",
-   "angle": "Palitzsch sights the comet 25 Dec 1758; Newton born 25 Dec 1642 (Julian)."
-  },
-  {
-   "date": "2026-12-31",
-   "slug": "bodenplatte-1945",
-   "title": "After Christmas 1944: The Luftwaffe's New Year's Day Gamble (Operation Bodenplatte)",
-   "angle": "1 Jan 1945 mass strike on Allied airfields; many German planes downed by their own flak."
-  }
- ],
- "christmas_pool": [
-  {
-   "date": "",
-   "slug": "prince-albert-tree-1848",
-   "title": "How One Royal Picture Gave America the Christmas Tree (1848)",
-   "angle": "Illustrated London News engraving of Victoria & Albert's tree, Godey's 1850 copy.",
-   "built": "2026-12-06",
-   "upload": "pending: branch uploads-twm2 (tree_up.mp4, tree_thumb.jpg, desc.txt); title \"Christmas 1848: The Royal Picture That Gave America the Christmas Tree\""
-  },
-  {
-   "date": "",
-   "slug": "gemini-jingle-bells-1965",
-   "title": "Christmas in Space 1965: The Astronauts Who Played \"Jingle Bells\"",
-   "angle": "Gemini 6 prank 16 Dec 1965, harmonica & bells now in the Smithsonian; NASA PD."
-  },
-  {
-   "date": "",
-   "slug": "shackleton-christmas-1914",
-   "title": "Christmas 1914 in the Ice: Shackleton's Endurance",
-   "angle": "Christmas feast in the pack ice; Frank Hurley photos — check PD status before use."
-  },
-  {
-   "date": "",
-   "slug": "stones-river-christmas-1862",
-   "title": "The Christmas Week Battle of Stones River (1862)",
-   "angle": "31 Dec 1862 – 2 Jan 1863, the bands' battle of songs the night before."
-  },
-  {
-   "date": "",
-   "slug": "wake-island-christmas-1941",
-   "title": "Christmas 1941: The Last Stand on Wake Island",
-   "angle": "fell 23 Dec 1941."
-  },
-  {
-   "date": "",
-   "slug": "princeton-christmas-1777",
-   "title": "After Christmas 1776: Washington's Night March to Princeton",
-   "angle": "3 Jan 1777, ten crucial days."
-  },
-  {
-   "date": "",
-   "slug": "ceausescu-christmas-1989",
-   "title": "Christmas Day 1989: The Fall of Romania's Dictator",
-   "angle": "revolution, Christmas celebrated openly again; neutral, factual tone."
-  },
-  {
-   "date": "",
-   "slug": "henry2-dublin-christmas-1171",
-   "title": "Christmas 1171: The King Who Feasted With Irish Kings in Dublin",
-   "angle": "Henry II's Christmas court in a wicker palace."
-  }
- ],
- "winter_dated": [
-  {
-   "date": "2027-01-01",
-   "slug": "emancipation-new-year-1863",
-   "title": "New Year's Day 1863: The Day the Emancipation Proclamation Took Effect",
-   "angle": "Lincoln signs on 1 Jan 1863; \"Watch Night\" services; Meanwhile 1863 elsewhere."
-  },
-  {
-   "date": "2027-01-06",
-   "slug": "orthodox-christmas-napoleon-1812",
-   "title": "The Christmas Napoleon Lost: Russia, January 1812–13",
-   "angle": "Orthodox Christmas (7 Jan) 1812 Alexander I declares the invasion over; Grande Armée remnants."
-  },
-  {
-   "date": "2027-01-17",
-   "slug": "mlk-march-washington-1963",
-   "title": "Martin Luther King Jr. Day: The Road to \"I Have a Dream\" (1963)",
-   "angle": "Montgomery 1955 → Birmingham → March on Washington; US gov / LOC photos with no known restrictions only."
-  },
-  {
-   "date": "2027-01-18",
-   "slug": "mlk-montgomery-1955",
-   "title": "MLK Day Special: 381 Days — The Montgomery Bus Boycott",
-   "angle": "Rosa Parks, boycott 1955–56, Supreme Court ruling."
-  },
-  {
-   "date": "2027-01-30",
-   "slug": "tet-lunar-new-year-1968",
-   "title": "Lunar New Year 1968: The Tet Offensive Surprise",
-   "angle": "neutral, factual; US Army photos (PD)."
-  },
-  {
-   "date": "2027-02-01",
-   "slug": "robert-smalls-1862",
-   "title": "Black History Month: Robert Smalls Steals a Confederate Ship (1862)",
-   "angle": "escape with the Planter; later Congressman."
-  },
-  {
-   "date": "2027-02-04",
-   "slug": "tubman-combahee-1863",
-   "title": "Black History Month: Harriet Tubman's Combahee River Raid (1863)",
-   "angle": "first woman to lead an armed raid in the Civil War; ~700 freed."
-  },
-  {
-   "date": "2027-02-07",
-   "slug": "tuskegee-airmen",
-   "title": "Black History Month: The Tuskegee Airmen",
-   "angle": "Red Tails; US gov photos (PD)."
-  },
-  {
-   "date": "2027-02-09",
-   "slug": "mardi-gras-history",
-   "title": "Mardi Gras History: How New Orleans Got Its Carnival",
-   "angle": "1857 Krewe of Comus, 1872 Rex; PD photos/LOC."
-  },
-  {
-   "date": "2027-02-11",
-   "slug": "buffalo-soldiers",
-   "title": "Black History Month: The Buffalo Soldiers",
-   "angle": "10th Cavalry, frontier and San Juan Hill 1898."
-  },
-  {
-   "date": "2027-02-12",
-   "slug": "lincoln-birthday-gettysburg",
-   "title": "Lincoln's Birthday: 272 Words at Gettysburg (1863)",
-   "angle": "Meanwhile 1863 elsewhere."
-  },
-  {
-   "date": "2027-02-14",
-   "slug": "saint-valentine-history",
-   "title": "Valentine's Day History: Who Was the Real Saint Valentine?",
-   "angle": "Roman martyrs, Chaucer 1382 first link to love, paper valentines."
-  },
-  {
-   "date": "2027-02-15",
-   "slug": "presidents-day-washington-power",
-   "title": "Presidents' Day: The General Who Gave Up Power — George Washington",
-   "angle": "Newburgh 1783, resigning commission, two terms. Meanwhile: George III's reaction."
-  },
-  {
-   "date": "2027-02-18",
-   "slug": "douglass-frederick",
-   "title": "Black History Month: Frederick Douglass — From Slavery to the White House",
-   "angle": "escape 1838, Narrative 1845, meetings with Lincoln."
-  },
-  {
-   "date": "2027-02-22",
-   "slug": "washington-birthday-trenton-princeton",
-   "title": "Washington's Birthday: The Ten Crucial Days That Saved America",
-   "angle": "Trenton–Princeton (link to the Christmas episodes)."
-  }
- ]
+  "rules": [
+    "One episode per day: 1 long + 3 Shorts. Follow tools/twm/README.md.",
+    "Facts only from opened sources; MEANWHILE events must be verified for the same year.",
+    "Images: public domain only. Never modern films/games.",
+    "CHRISTMAS (user decision 2026-12-05): on the dates in christmas_dated publish THAT episode instead of the next queue item; EVERY title (long and its 3 Shorts) must contain the word \"Christmas\". Playlist \"Christmas in History\".",
+    "SECOND CHRISTMAS VIDEO (user decision 2026-12-05 19:39: \"можно каждый день и даже по два в день\"): until 31.12 a second long video (6–8 min, no Shorts) is made by a chained task from the main chat, taken from christmas_pool (mark \"made\"), published 21:30 Europe/Berlin. \"Christmas\" in every title.",
+    "WINTER HOLIDAYS (user decision 2026-12-05 19:45): on dates in winter_dated make THAT episode (same as christmas_dated); the holiday name (New Year's Day / MLK Day / Black History Month / Valentine's Day / Presidents' Day / Lunar New Year / Mardi Gras) must be in the title. Playlist «American Holidays in History»."
+  ],
+  "next": [
+    {
+      "slug": "caesar-alesia",
+      "title": "Julius Caesar at Alesia, 52 BC",
+      "angle": "a siege inside a siege"
+    },
+    {
+      "slug": "thermopylae",
+      "title": "Leonidas and Xerxes at Thermopylae, 480 BC",
+      "angle": "300 Spartans and the real numbers"
+    },
+    {
+      "slug": "hastings",
+      "title": "William the Conqueror at Hastings, 1066",
+      "angle": "the day England changed hands"
+    },
+    {
+      "slug": "constantinople-1453",
+      "title": "Mehmed II and the Fall of Constantinople, 1453",
+      "angle": "the end of the Roman Empire"
+    },
+    {
+      "slug": "austerlitz",
+      "title": "Napoleon at Austerlitz, 1805",
+      "angle": "the Battle of the Three Emperors"
+    },
+    {
+      "slug": "genghis-khwarazm",
+      "title": "Genghis Khan destroys the Khwarazmian Empire, 1219–1221",
+      "angle": "an insult that cost an empire"
+    },
+    {
+      "slug": "hattin",
+      "title": "Saladin at Hattin, 1187",
+      "angle": "the battle that won Jerusalem"
+    },
+    {
+      "slug": "zama",
+      "title": "Scipio Africanus vs Hannibal at Zama, 202 BC",
+      "angle": "student beats master"
+    },
+    {
+      "slug": "cyrus-babylon",
+      "title": "Cyrus the Great takes Babylon, 539 BC",
+      "angle": "the empire before Darius"
+    },
+    {
+      "slug": "kadesh",
+      "title": "Ramesses II at Kadesh, c. 1274 BC",
+      "angle": "the first battle we can reconstruct"
+    },
+    {
+      "slug": "catalaunian-plains",
+      "title": "Attila at the Catalaunian Plains, 451",
+      "angle": "the Scourge of God stopped"
+    },
+    {
+      "slug": "orleans",
+      "title": "Joan of Arc at Orléans, 1429",
+      "angle": "a teenager lifts a siege"
+    },
+    {
+      "slug": "tenochtitlan",
+      "title": "Cortés and the fall of Tenochtitlan, 1521",
+      "angle": "an empire falls to a few hundred men and their allies"
+    },
+    {
+      "slug": "ankara-1402",
+      "title": "Tamerlane vs Bayezid at Ankara, 1402",
+      "angle": "two conquerors collide"
+    },
+    {
+      "slug": "arsuf",
+      "title": "Richard the Lionheart at Arsuf, 1191",
+      "angle": "the crusader king vs Saladin"
+    },
+    {
+      "slug": "waterloo",
+      "title": "Wellington and Napoleon at Waterloo, 1815",
+      "angle": "the last hundred days"
+    },
+    {
+      "slug": "hydaspes",
+      "title": "Alexander at the Hydaspes, 326 BC",
+      "angle": "elephants and the edge of the world"
+    },
+    {
+      "slug": "breitenfeld",
+      "title": "Gustavus Adolphus at Breitenfeld, 1631",
+      "angle": "the Lion of the North"
+    },
+    {
+      "slug": "leuthen",
+      "title": "Frederick the Great at Leuthen, 1757",
+      "angle": "the oblique order"
+    },
+    {
+      "slug": "suvorov-alps",
+      "title": "Suvorov crosses the Alps, 1799",
+      "angle": "an army over the Gotthard"
+    },
+    {
+      "slug": "agincourt",
+      "title": "Henry V at Agincourt, 1415",
+      "angle": "the longbow's greatest day"
+    },
+    {
+      "slug": "trajan-dacia",
+      "title": "Trajan conquers Dacia, 101–106",
+      "angle": "the war carved on a column"
+    },
+    {
+      "slug": "belisarius",
+      "title": "Belisarius retakes Rome, 536",
+      "angle": "the last Roman general"
+    },
+    {
+      "slug": "isandlwana",
+      "title": "Isandlwana, 1879",
+      "angle": "the Zulu victory that shocked an empire"
+    }
+  ],
+  "done": [
+    {
+      "slug": "gaugamela",
+      "title": "Alexander the Great at Gaugamela, 331 BC",
+      "date": "2026-12-02",
+      "note": "pilot; meanwhile: Rome poison trial (Livy 8.18), Agis III revolt",
+      "videos": {
+        "long": "xDt9arlQhNA",
+        "short_rome": "XSb6YhNeWr4",
+        "short_eclipse": "esx_0qClas8",
+        "short_chariots": "MEjHSgHmLlI"
+      },
+      "scheduled": "2026-12-02 14:00/15:30/17:00 shorts, 19:00 long (Berlin)"
+    },
+    {
+      "slug": "hannibal-cannae",
+      "title": "Hannibal at Cannae, 216 BC",
+      "angle": "the double envelopment that destroyed a Roman army",
+      "date": "2026-12-05",
+      "long": "bsz46OSKUKY",
+      "shorts": [
+        "ElJK2SAyQ_4",
+        "avBp_MXZj_Q",
+        "25NBFar_rHk"
+      ],
+      "note": "bookkeeping added from main chat: task had no push access; episode files only in Drive patch twm-hannibal-cannae-2026-12-05.patch"
+    },
+    {
+      "slug": "saint-nicholas",
+      "date": "2026-12-06",
+      "long": "-8sYA2JDegs",
+      "shorts": [
+        "Bjm8hKhBWSY",
+        "X2eNOZMeRXM",
+        "p7NBs6bASpU"
+      ],
+      "note": "bookkeeping from main chat; episode files in Drive patch twm-saint-nicholas-2026-12-06.patch"
+    }
+  ],
+  "christmas_dated": [
+    {
+      "date": "2026-12-06",
+      "slug": "saint-nicholas",
+      "title": "The Real Saint Nicholas: How a 4th-Century Bishop Became Santa | Christmas History",
+      "angle": "St Nicholas Day; bishop of Myra, legends, relics taken to Bari 1087, Sinterklaas → Santa Claus.",
+      "made": true
+    },
+    {
+      "date": "2026-12-07",
+      "slug": "churchill-christmas-1941",
+      "title": "Christmas 1941: Churchill's Secret Christmas at the White House",
+      "angle": "weeks after Pearl Harbor; tree-lighting speech with FDR 24 Dec 1941."
+    },
+    {
+      "date": "2026-12-08",
+      "slug": "paris-christmas-1870",
+      "title": "Christmas in Besieged Paris, 1870: When the Zoo Animals Were on the Menu",
+      "angle": "Prussian siege, famous Christmas menu, elephants Castor and Pollux."
+    },
+    {
+      "date": "2026-12-09",
+      "slug": "christmas-banned-1647",
+      "title": "The Year Christmas Was Banned: Puritan England 1647 and Boston 1659",
+      "angle": "Parliament ban, Canterbury plum-pudding riots, Massachusetts fine of five shillings."
+    },
+    {
+      "date": "2026-12-10",
+      "slug": "napoleon-christmas-eve-1800",
+      "title": "Christmas Eve 1800: The Bomb That Almost Killed Napoleon",
+      "angle": "plot of the rue Saint-Nicaise on the way to Haydn's Creation."
+    },
+    {
+      "date": "2026-12-11",
+      "slug": "becket-christmas-1170",
+      "title": "Christmas 1170: The Angry Words That Killed Thomas Becket",
+      "angle": "Henry II's Christmas court, murder in Canterbury 29 Dec."
+    },
+    {
+      "date": "2026-12-12",
+      "slug": "columbus-christmas-1492",
+      "title": "Christmas 1492: The Shipwreck That Built the First Spanish Fort in the Americas",
+      "angle": "Santa María runs aground on Christmas Eve night off Haiti; La Navidad built from her timbers. Meanwhile: same year elsewhere."
+    },
+    {
+      "date": "2026-12-13",
+      "slug": "greccio-christmas-1223",
+      "title": "Christmas 1223: How St Francis Created the First Nativity Scene",
+      "angle": "Greccio, live animals; PD paintings (Giotto)."
+    },
+    {
+      "date": "2026-12-14",
+      "slug": "charlemagne-christmas-800",
+      "title": "Christmas Day 800: The Crown That Made Charlemagne Emperor",
+      "angle": "coronation by Pope Leo III in St Peter's. Meanwhile: Harun al-Rashid in Baghdad, Tang China."
+    },
+    {
+      "date": "2026-12-15",
+      "slug": "silent-night-1818",
+      "title": "Christmas Eve 1818: The Broken Organ Story Behind \"Silent Night\"",
+      "angle": "Oberndorf, Mohr & Gruber, guitar; truth vs legend."
+    },
+    {
+      "date": "2026-12-16",
+      "slug": "william-christmas-1066",
+      "title": "Christmas Day 1066: William the Conqueror's Coronation in Flames",
+      "angle": "Westminster Abbey, guards mistake cheers for revolt and set houses on fire (Orderic Vitalis, William of Poitiers)."
+    },
+    {
+      "date": "2026-12-17",
+      "slug": "south-pole-christmas-1911",
+      "title": "Christmas 1911: The Race to the South Pole",
+      "angle": "Amundsen at the Pole 14 Dec, Scott's men celebrating Christmas on the plateau."
+    },
+    {
+      "date": "2026-12-18",
+      "slug": "ghent-new-orleans",
+      "title": "The Christmas Eve Peace Nobody Heard About: Treaty of Ghent & the Battle of New Orleans",
+      "angle": "peace signed 24 Dec 1814, battle fought 8 Jan 1815 because news crossed the ocean too slowly."
+    },
+    {
+      "date": "2026-12-19",
+      "slug": "lewis-clark-christmas-1805",
+      "title": "Christmas 1805: Lewis and Clark's Rainy Christmas at the Pacific",
+      "angle": "Fort Clatsop, journals (PD)."
+    },
+    {
+      "date": "2026-12-20",
+      "slug": "washington-delaware-1776",
+      "title": "Christmas Night 1776: Washington Crosses the Delaware",
+      "angle": "icy crossing, Trenton 26 Dec; Leutze painting (PD). Meanwhile: Europe 1776."
+    },
+    {
+      "date": "2026-12-21",
+      "slug": "cuxhaven-christmas-1914",
+      "title": "The Christmas Day Air Raid of 1914: Cuxhaven",
+      "angle": "first air strike launched from ships, near the German coast; same day as the Christmas Truce."
+    },
+    {
+      "date": "2026-12-22",
+      "slug": "sherman-savannah-1864",
+      "title": "A City for Christmas: Sherman's Gift to Lincoln (1864)",
+      "angle": "March to the Sea, telegram of 22 Dec 1864 offering Savannah as a Christmas present."
+    },
+    {
+      "date": "2026-12-23",
+      "slug": "bastogne-christmas-1944",
+      "title": "Christmas at Bastogne 1944: \"Nuts!\" and the Siege of the Bulge",
+      "angle": "McAuliffe's reply 22 Dec, Patton's weather prayer, relief 26 Dec; US Army photos (PD)."
+    },
+    {
+      "date": "2026-12-24",
+      "slug": "christmas-compilation",
+      "title": "Christmas Days That Changed History | 1 Hour of True Christmas Stories",
+      "angle": "COMPILATION 40-60 min re-cut from the Christmas episodes above (reuse rendered audio/video, new TTS only for short links between stories); calm, chapters."
+    },
+    {
+      "date": "2026-12-25",
+      "slug": "apollo8-christmas-1968",
+      "title": "Christmas Eve 1968: Apollo 8, Earthrise and the Broadcast From the Moon",
+      "angle": "first humans to orbit the Moon read Genesis on Christmas Eve; NASA images (PD)."
+    },
+    {
+      "date": "2026-12-26",
+      "slug": "hungnam-christmas-1950",
+      "title": "Christmas 1950: The Ship of Miracles at Hungnam",
+      "angle": "Meredith Victory carries ~14,000 refugees, arrives Christmas Day; US gov photos (PD)."
+    },
+    {
+      "date": "2026-12-27",
+      "slug": "valley-forge-christmas-1777",
+      "title": "Christmas at Valley Forge: The Winter That Made an Army",
+      "angle": "arrival 19 Dec 1777, hunger, Steuben drills; PD paintings."
+    },
+    {
+      "date": "2026-12-28",
+      "slug": "hong-kong-christmas-1941",
+      "title": "Black Christmas 1941: The Fall of Hong Kong",
+      "angle": "surrender on 25 Dec 1941 after 18 days."
+    },
+    {
+      "date": "2026-12-29",
+      "slug": "quebec-1775",
+      "title": "Christmas Week 1775: The Blizzard Assault on Quebec",
+      "angle": "New Year's Eve storm attack, Montgomery killed, Benedict Arnold wounded."
+    },
+    {
+      "date": "2026-12-30",
+      "slug": "halley-christmas-1758",
+      "title": "Christmas 1758: The Comet That Proved Halley Right (and Newton, Born on Christmas)",
+      "angle": "Palitzsch sights the comet 25 Dec 1758; Newton born 25 Dec 1642 (Julian)."
+    },
+    {
+      "date": "2026-12-31",
+      "slug": "bodenplatte-1945",
+      "title": "After Christmas 1944: The Luftwaffe's New Year's Day Gamble (Operation Bodenplatte)",
+      "angle": "1 Jan 1945 mass strike on Allied airfields; many German planes downed by their own flak."
+    }
+  ],
+  "christmas_pool": [
+    {
+      "date": "",
+      "slug": "prince-albert-tree-1848",
+      "title": "How One Royal Picture Gave America the Christmas Tree (1848)",
+      "angle": "Illustrated London News engraving of Victoria & Albert's tree, Godey's 1850 copy.",
+      "built": "2026-12-06",
+      "upload": "done 2026-12-08",
+      "made": "2026-12-08",
+      "id": "9cwhDwaQcVE",
+      "scheduled": "2026-12-08 21:30 Europe/Berlin"
+    },
+    {
+      "date": "",
+      "slug": "gemini-jingle-bells-1965",
+      "title": "Christmas in Space 1965: The Astronauts Who Played \"Jingle Bells\"",
+      "angle": "Gemini 6 prank 16 Dec 1965, harmonica & bells now in the Smithsonian; NASA PD."
+    },
+    {
+      "date": "",
+      "slug": "shackleton-christmas-1914",
+      "title": "Christmas 1914 in the Ice: Shackleton's Endurance",
+      "angle": "Christmas feast in the pack ice; Frank Hurley photos — check PD status before use."
+    },
+    {
+      "date": "",
+      "slug": "stones-river-christmas-1862",
+      "title": "The Christmas Week Battle of Stones River (1862)",
+      "angle": "31 Dec 1862 – 2 Jan 1863, the bands' battle of songs the night before."
+    },
+    {
+      "date": "",
+      "slug": "wake-island-christmas-1941",
+      "title": "Christmas 1941: The Last Stand on Wake Island",
+      "angle": "fell 23 Dec 1941."
+    },
+    {
+      "date": "",
+      "slug": "princeton-christmas-1777",
+      "title": "After Christmas 1776: Washington's Night March to Princeton",
+      "angle": "3 Jan 1777, ten crucial days."
+    },
+    {
+      "date": "",
+      "slug": "ceausescu-christmas-1989",
+      "title": "Christmas Day 1989: The Fall of Romania's Dictator",
+      "angle": "revolution, Christmas celebrated openly again; neutral, factual tone."
+    },
+    {
+      "date": "",
+      "slug": "henry2-dublin-christmas-1171",
+      "title": "Christmas 1171: The King Who Feasted With Irish Kings in Dublin",
+      "angle": "Henry II's Christmas court in a wicker palace."
+    }
+  ],
+  "winter_dated": [
+    {
+      "date": "2027-01-01",
+      "slug": "emancipation-new-year-1863",
+      "title": "New Year's Day 1863: The Day the Emancipation Proclamation Took Effect",
+      "angle": "Lincoln signs on 1 Jan 1863; \"Watch Night\" services; Meanwhile 1863 elsewhere."
+    },
+    {
+      "date": "2027-01-06",
+      "slug": "orthodox-christmas-napoleon-1812",
+      "title": "The Christmas Napoleon Lost: Russia, January 1812–13",
+      "angle": "Orthodox Christmas (7 Jan) 1812 Alexander I declares the invasion over; Grande Armée remnants."
+    },
+    {
+      "date": "2027-01-17",
+      "slug": "mlk-march-washington-1963",
+      "title": "Martin Luther King Jr. Day: The Road to \"I Have a Dream\" (1963)",
+      "angle": "Montgomery 1955 → Birmingham → March on Washington; US gov / LOC photos with no known restrictions only."
+    },
+    {
+      "date": "2027-01-18",
+      "slug": "mlk-montgomery-1955",
+      "title": "MLK Day Special: 381 Days — The Montgomery Bus Boycott",
+      "angle": "Rosa Parks, boycott 1955–56, Supreme Court ruling."
+    },
+    {
+      "date": "2027-01-30",
+      "slug": "tet-lunar-new-year-1968",
+      "title": "Lunar New Year 1968: The Tet Offensive Surprise",
+      "angle": "neutral, factual; US Army photos (PD)."
+    },
+    {
+      "date": "2027-02-01",
+      "slug": "robert-smalls-1862",
+      "title": "Black History Month: Robert Smalls Steals a Confederate Ship (1862)",
+      "angle": "escape with the Planter; later Congressman."
+    },
+    {
+      "date": "2027-02-04",
+      "slug": "tubman-combahee-1863",
+      "title": "Black History Month: Harriet Tubman's Combahee River Raid (1863)",
+      "angle": "first woman to lead an armed raid in the Civil War; ~700 freed."
+    },
+    {
+      "date": "2027-02-07",
+      "slug": "tuskegee-airmen",
+      "title": "Black History Month: The Tuskegee Airmen",
+      "angle": "Red Tails; US gov photos (PD)."
+    },
+    {
+      "date": "2027-02-09",
+      "slug": "mardi-gras-history",
+      "title": "Mardi Gras History: How New Orleans Got Its Carnival",
+      "angle": "1857 Krewe of Comus, 1872 Rex; PD photos/LOC."
+    },
+    {
+      "date": "2027-02-11",
+      "slug": "buffalo-soldiers",
+      "title": "Black History Month: The Buffalo Soldiers",
+      "angle": "10th Cavalry, frontier and San Juan Hill 1898."
+    },
+    {
+      "date": "2027-02-12",
+      "slug": "lincoln-birthday-gettysburg",
+      "title": "Lincoln's Birthday: 272 Words at Gettysburg (1863)",
+      "angle": "Meanwhile 1863 elsewhere."
+    },
+    {
+      "date": "2027-02-14",
+      "slug": "saint-valentine-history",
+      "title": "Valentine's Day History: Who Was the Real Saint Valentine?",
+      "angle": "Roman martyrs, Chaucer 1382 first link to love, paper valentines."
+    },
+    {
+      "date": "2027-02-15",
+      "slug": "presidents-day-washington-power",
+      "title": "Presidents' Day: The General Who Gave Up Power — George Washington",
+      "angle": "Newburgh 1783, resigning commission, two terms. Meanwhile: George III's reaction."
+    },
+    {
+      "date": "2027-02-18",
+      "slug": "douglass-frederick",
+      "title": "Black History Month: Frederick Douglass — From Slavery to the White House",
+      "angle": "escape 1838, Narrative 1845, meetings with Lincoln."
+    },
+    {
+      "date": "2027-02-22",
+      "slug": "washington-birthday-trenton-princeton",
+      "title": "Washington's Birthday: The Ten Crucial Days That Saved America",
+      "angle": "Trenton–Princeton (link to the Christmas episodes)."
+    }
+  ]
 }
