@@ -80,6 +80,17 @@
     "'Twas the Night Before Christmas (Moore 1823)"
    ],
    "minutes": 16.2
+  },
+  {
+   "ep": "christmas-2",
+   "date": "2026-12-08",
+   "publish": "2026-12-09 00:30",
+   "id": "6z1dbVhKMB0",
+   "stories": [
+    "The Life and Adventures of Santa Claus (Baum 1902), part 1: Burzee, Necile, Ak's journey, Laughing Valley, first toy for Weekum"
+   ],
+   "minutes": 18.25,
+   "next": "christmas-3: Baum part 2 (reindeer, Christmas Eve, chimney, stockings)"
   }
  ]
 }
