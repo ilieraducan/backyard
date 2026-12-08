@@ -1,9 +1,161 @@
-{"3412741593":{"first_seen":"2026-12-07","title":"Nachlassauflösung Möbel, Deko und Haushalt bei Verden (Aller)","ort":"Buxtehude","km":22},
- "3591915516":{"first_seen":"2026-12-07","title":"Flohmarkt, Haushaltsauflösung","ort":"Schenefeld","km":25},
- "3589969521":{"first_seen":"2026-12-07","title":"Wohnungsauflösung (zu verschenken: Einbauküche, Herd, Bad)","ort":"Hamburg Barmbek-Nord","km":37},
- "3565548028":{"first_seen":"2026-12-07","title":"Hausauflösung in Norderstedt","ort":"Norderstedt","km":37},
- "3590760989":{"first_seen":"2026-12-07","title":"Haushaltsauflösung ALLES MUSS RAUS! Viele Möbel","ort":"Hamburg Hamm","km":40},
- "3588992169":{"first_seen":"2026-12-07","title":"Wohnungsauflösung","ort":"Hamburg Billstedt","km":41},
- "3588991813":{"first_seen":"2026-12-07","title":"Wohnungsauflösung (zu verschenken)","ort":"Hamburg Billstedt","km":41},
- "3592993184":{"first_seen":"2026-12-07","title":"Wohnungsauflösung 11.12 ab 15 Uhr","ort":"Hamburg Volksdorf","km":47},
- "3589842666":{"first_seen":"2026-12-07","title":"!!! Wohnungsauflösung !!! Alles im Angebot","ort":"Hamburg 22149","km":47}}
+{
+ "3412741593": {
+  "first_seen": "2026-12-07",
+  "title": "Nachlassauflösung Möbel, Deko und Haushalt bei Verden (Aller)",
+  "ort": "Buxtehude",
+  "km": 22
+ },
+ "3591915516": {
+  "first_seen": "2026-12-07",
+  "title": "Flohmarkt, Haushaltsauflösung",
+  "ort": "Schenefeld",
+  "km": 25
+ },
+ "3589969521": {
+  "first_seen": "2026-12-07",
+  "title": "Wohnungsauflösung (zu verschenken: Einbauküche, Herd, Bad)",
+  "ort": "Hamburg Barmbek-Nord",
+  "km": 37
+ },
+ "3565548028": {
+  "first_seen": "2026-12-07",
+  "title": "Hausauflösung in Norderstedt",
+  "ort": "Norderstedt",
+  "km": 37
+ },
+ "3590760989": {
+  "first_seen": "2026-12-07",
+  "title": "Haushaltsauflösung ALLES MUSS RAUS! Viele Möbel",
+  "ort": "Hamburg Hamm",
+  "km": 40
+ },
+ "3588992169": {
+  "first_seen": "2026-12-07",
+  "title": "Wohnungsauflösung",
+  "ort": "Hamburg Billstedt",
+  "km": 41
+ },
+ "3588991813": {
+  "first_seen": "2026-12-07",
+  "title": "Wohnungsauflösung (zu verschenken)",
+  "ort": "Hamburg Billstedt",
+  "km": 41
+ },
+ "3592993184": {
+  "first_seen": "2026-12-07",
+  "title": "Wohnungsauflösung 11.12 ab 15 Uhr",
+  "ort": "Hamburg Volksdorf",
+  "km": 47
+ },
+ "3589842666": {
+  "first_seen": "2026-12-07",
+  "title": "!!! Wohnungsauflösung !!! Alles im Angebot",
+  "ort": "Hamburg 22149",
+  "km": 47
+ },
+ "3588204419": {
+  "first_seen": "2026-12-08",
+  "title": "Garagenflohmarkt",
+  "ort": "Elmshorn"
+ },
+ "3588565896": {
+  "first_seen": "2026-12-08",
+  "title": "Wohnungsauflösung",
+  "ort": "Winterhude"
+ },
+ "3588874641": {
+  "first_seen": "2026-12-08",
+  "title": "Haushaltsauflösung",
+  "ort": "Friedrichskoog"
+ },
+ "3589163419": {
+  "first_seen": "2026-12-08",
+  "title": "Haushaltsauflösung",
+  "ort": "Bremervörde"
+ },
+ "3589607749": {
+  "first_seen": "2026-12-08",
+  "title": "Suche Nachlass (Käufer)",
+  "ort": "Billstedt"
+ },
+ "3589704188": {
+  "first_seen": "2026-12-08",
+  "title": "Ladenauflösung Eiscafé",
+  "ort": "Marienthal"
+ },
+ "3590073691": {
+  "first_seen": "2026-12-08",
+  "title": "Haushaltsauflösung",
+  "ort": "Steilshoop"
+ },
+ "3590587272": {
+  "first_seen": "2026-12-08",
+  "title": "Golf Teile",
+  "ort": "Hollenstedt"
+ },
+ "3590637529": {
+  "first_seen": "2026-12-08",
+  "title": "Alles muss raus",
+  "ort": "Ritterhude"
+ },
+ "3590732502": {
+  "first_seen": "2026-12-08",
+  "title": "Tischlerei-Ausverkauf",
+  "ort": "Alsterdorf"
+ },
+ "3590811699": {
+  "first_seen": "2026-12-08",
+  "title": "Haushaltsauflösung verschenken",
+  "ort": "Tangstedt"
+ },
+ "3591192185": {
+  "first_seen": "2026-12-08",
+  "title": "Flohmarkt 6.12",
+  "ort": "Eimsbüttel"
+ },
+ "3591252813": {
+  "first_seen": "2026-12-08",
+  "title": "Wohnungsauflösung 12.12",
+  "ort": "Lurup"
+ },
+ "3591391465": {
+  "first_seen": "2026-12-08",
+  "title": "Tupperware",
+  "ort": "Sinstorf"
+ },
+ "3592064556": {
+  "first_seen": "2026-12-08",
+  "title": "Haushaltsauflösung",
+  "ort": "Burg Dithm."
+ },
+ "3592384882": {
+  "first_seen": "2026-12-08",
+  "title": "Garagenflohmarkt",
+  "ort": "Großsolt"
+ },
+ "3592545079": {
+  "first_seen": "2026-12-08",
+  "title": "Hausauflösung verschenken",
+  "ort": "Brake"
+ },
+ "3592859258": {
+  "first_seen": "2026-12-08",
+  "title": "Haushaltsauflösung",
+  "ort": "Burg Dithm."
+ },
+ "3592955707": {
+  "first_seen": "2026-12-08",
+  "title": "Haushaltsauflösung",
+  "ort": "Winterhude"
+ },
+ "3593245479": {
+  "first_seen": "2026-12-08",
+  "title": "Garagenflohmarkt 12–13.12",
+  "ort": "Delmenhorst"
+ },
+ "3593279522": {
+  "first_seen": "2026-12-08",
+  "title": "Haushaltsauflösung 12.12",
+  "ort": "Steilshoop"
+ }
+}
