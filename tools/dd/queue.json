@@ -2,10 +2,6 @@
  "rotation": "A (Tue), A (Thu), B (Sat)",
  "next": [
   {
-   "type": "B",
-   "topic": "Cold War Secrets to Fall Asleep To (MKUltra + Azorian + earlier chapters)"
-  },
-  {
    "type": "A",
    "topic": "Stargate: 20 years of CIA and Army psychic spies (Grill Flame, Remote Viewing)"
   },
@@ -75,6 +71,17 @@
    "status": "scheduled 2026-12-05 19:00 (Short 21:00)",
    "long": "https://youtu.be/a0G8U-SCIMA",
    "short": "https://youtu.be/Tk_hciqpI9M"
+  },
+  {
+   "type": "B",
+   "topic": "Cold War Secrets to Fall Asleep To (MKUltra + Azorian + earlier chapters)",
+   "title": "2 Hours of Declassified CIA Files to Fall Asleep To | Cold War Secrets",
+   "description_file": "tools/dd/specs/sleep1.desc.txt",
+   "duration": "2:05:26",
+   "date": "2026-12-08",
+   "status": "scheduled 2026-12-08 19:00",
+   "long": "https://youtu.be/h2aeXV6vcRE",
+   "note": "Parts: MKUltra + Azorian (texts from their specs, Piper 1.15) + new Coldfeet + Argo chapters. Static calm renderer sleep1_render_b.py. Uploaded via vidIQ-hosted URL (GitHub push blocked in this run)."
   }
  ]
 }

@@ -1,0 +1,4682 @@
+[
+{
+"id": "in00",
+"text": "Settle in. Dim the lights, pull the blanket a little higher, and let the old files do the talking for a while. Tonight we open four declassified stories from the Cold War, told slowly and quietly, from the documents themselves. First, Project M K Ultra, the C I A's long search for a way to control the human mind. Then Project Azorian, the secret attempt to lift a lost Soviet submarine from three miles beneath the Pacific. After that, a quieter tale from the top of the world: two men dropped onto an abandoned Soviet ice station, and plucked back into the sky. And finally, the night the C I A invented a Hollywood movie that was never meant to be made, to bring six Americans home from Tehran. There is nothing you need to remember. If you drift off along the way, the files will still be here tomorrow.",
+"shots": [
+{
+"card": "COLD WAR SECRETS",
+"sub": "declassified files to fall asleep to",
+"bg": {
+"img": "/home/claude/dd/b1/src/mk/p-001.png"
+}
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-02.png"
+},
+{
+"img": "/home/claude/dd/b1/src/az/hi/p-01.png"
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-01.png"
+}
+],
+"chapter": "Settle In",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "in01",
+"text": "The first file. Project M K Ultra.",
+"shots": [
+{
+"card": "FILE ONE",
+"sub": "PROJECT MKULTRA",
+"bg": {
+"img": "/home/claude/dd/b1/src/mk/p-001.png"
+}
+}
+],
+"chapter": "File One: Project MKUltra",
+"pause": 3.0,
+"part": "mk"
+},
+{
+"id": "mk00",
+"text": "November, nineteen fifty three. A cabin by a lake in the hills of Maryland. Ten scientists sit down after dinner, and someone pours a glass of Cointreau. Twenty minutes later, they are told that the liqueur was laced with L S D. Nine days later, one of those men falls from the tenth floor of a hotel in New York. For more than twenty years, his family would not be told why. This is the story of Project M K Ultra, the C I A's secret program to find a way to control the human mind. And we will tell it the only honest way: from the documents themselves.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p78-078.png",
+"box": [
+223,
+427,
+886,
+793
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p79-079.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p1-001.png"
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk01",
+"text": "The main document on your screen is the record of a United States Senate hearing, held on August third, nineteen seventy seven. Its title: Project M K Ultra, the C I A's Program of Research in Behavioral Modification. It is a joint hearing of the Senate Select Committee on Intelligence, and of the Subcommittee on Health and Scientific Research. The witness is the Director of Central Intelligence himself, Admiral Stansfield Turner. And bound into the back of the same volume is a second document: the chapter of the Church Committee's final report on the testing of drugs by American intelligence. Together, they are the closest thing we have to an official history of M K Ultra. Everything you will hear in this film comes from these pages, and from one more: the report of the Rockefeller Commission of nineteen seventy five. Where the documents are silent, we will say so.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p1-001.png"
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p5-005.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p69-069.png",
+"box": [
+223,
+122,
+886,
+489
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p69-069.png",
+"box": [
+223,
+428,
+886,
+794
+]
+}
+],
+"chapter": "The Files",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk02",
+"text": "To understand why the C I A went looking for a mind control drug, you have to go back to the late nineteen forties. The Cold War has just begun. In the Soviet bloc, accused men stand up in show trials and confess. Soon American soldiers will be fighting, and being captured, in Korea. In Washington, a question takes hold. Do the communists have a drug, or a technique, that can break a man's will? The Rockefeller Commission put it plainly. The C I A's interest, it wrote, was prompted by reports that the Soviet Union was experimenting with such drugs, and by speculation that the confessions introduced during trials in the Soviet bloc in the late nineteen forties might have been elicited by drugs or hypnosis. Great concern over Soviet and North Korean techniques in brainwashing, the Commission added, continued into the early nineteen fifties.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p69-069.png",
+"box": [
+223,
+428,
+886,
+794
+]
+}
+],
+"chapter": "Fear of Brainwashing",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk03",
+"text": "Inside the Agency, the fear was real, and it was written down. In nineteen fifty two, the Chief of the C I A's Medical Staff wrote a memorandum that the Church Committee later quoted in full. There is ample evidence, he wrote, in the reports of innumerable interrogations, that the communists were utilizing drugs, physical duress, electric shock, and possibly hypnosis against their enemies. With such evidence, it is difficult not to keep from becoming rabid about our apparent laxity. We are forced by this mounting evidence to assume a more aggressive role in the development of these techniques. And then a warning, which in hindsight reads like a prophecy. We must be cautious, he wrote, to maintain strict, inviolable control, because of the havoc that could be wrought by such techniques in unscrupulous hands.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p75-075.png",
+"box": [
+223,
+122,
+886,
+488
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p75-075.png",
+"box": [
+223,
+122,
+886,
+488
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk04",
+"text": "One drug in particular frightened them: L S D. The C I A, according to the Church Committee, had received reports that the Soviet Union was engaged in intensive efforts to produce L S D, and that the Soviets had tried to purchase the world's supply of the chemical. Years later, a C I A officer who had worked closely with the drug tried to explain the mood of those days to Senate investigators. It is awfully hard, he said, in this day and age, to reproduce how frightening all of this was to us at the time. We were literally terrified, because this was the one material that we had ever been able to locate that really had potential fantastic possibilities if used wrongly.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p74-074.png",
+"box": [
+223,
+734,
+886,
+1101
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p74-074.png",
+"box": [
+223,
+734,
+886,
+1101
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p75-075.png",
+"box": [
+223,
+122,
+886,
+488
+]
+}
+],
+"chapter": "The Terrifying Drug",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk05",
+"text": "M K Ultra did not appear out of nowhere. It had ancestors, and the Church Committee lists them one by one. The first was not even a C I A program. Project Chatter was run by the Navy, beginning in the fall of nineteen forty seven. Responding to reports of amazing results achieved by the Soviets with so called truth drugs, the Navy tested substances like scopolamine and mescaline on animals and on human subjects, to measure their speech inducing qualities. The project grew during the Korean War, and ended in nineteen fifty three. Then came the C I A's own program. Project Bluebird was approved by the Director in nineteen fifty. Its goals, as written in the file, were to condition personnel against having information extracted from them, to investigate the possibility of control of an individual by special interrogation techniques, to enhance memory, and to defend Agency people against hostile control.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p69-069.png",
+"box": [
+223,
+428,
+886,
+794
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p69-069.png",
+"box": [
+223,
+733,
+886,
+1100
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p69-069.png",
+"box": [
+223,
+733,
+886,
+1100
+]
+}
+],
+"chapter": "Chatter, Bluebird, Artichoke",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk06",
+"text": "In August nineteen fifty one, Bluebird got a new name: Artichoke. Artichoke ran in house experiments on interrogation, and it also carried out interrogations overseas, combining the drug sodium pentothal with hypnosis. Representatives of every Agency unit involved met almost monthly to discuss their progress, including the planning of overseas interrogations. And the language of the program began to change. The Church Committee found that chemical and biological agents were now to be studied in order to perfect techniques for the abstraction of information from individuals whether willing or not, and to develop means for the control of the activities and mental capacities of individuals, whether willing or not. The defensive orientation, the Committee concluded, soon became secondary.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p70-070.png",
+"box": [
+223,
+122,
+886,
+488
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p75-075.png",
+"box": [
+223,
+427,
+886,
+793
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p75-075.png",
+"box": [
+223,
+427,
+886,
+793
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk07",
+"text": "Now we come to the man whose name is on this program. In April nineteen fifty three, Richard Helms, then the Assistant Deputy Director for Plans, sent a proposal to the Director of Central Intelligence, Allen Dulles. He asked for a special funding mechanism, for highly sensitive research into the use of biological and chemical materials in altering human behavior. The proposal described it as research to develop a capability in the covert use of biological and chemical materials. Aside from the offensive potential, it said, such a capability gives us a thorough knowledge of the enemy's theoretical potential, thus enabling us to defend ourselves against a foe who might not be as restrained in the use of these techniques as we are. On April thirteenth, nineteen fifty three, Allen Dulles approved it. The program was given a cryptonym: M K Ultra.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p72-072.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p72-072.png",
+"box": [
+223,
+426,
+886,
+792
+]
+}
+],
+"chapter": "April 13, 1953",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk08",
+"text": "What exactly did Helms want to build? The Church Committee quotes another passage from his proposal, and it is one of the most chilling sentences in the entire file. We intend, Helms wrote, to investigate the development of a chemical material which causes a reversible, non toxic, aberrant mental state, the specific nature of which can be reasonably well predicted for each individual. This material could potentially aid in discrediting individuals, eliciting information, and implanting suggestions and other forms of mental control. Read that list again. Discrediting. Eliciting information. Implanting suggestions. This was not a plan to defend American soldiers against brainwashing. It was a plan to do it.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p80-080.png",
+"box": [
+223,
+428,
+886,
+795
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p80-080.png",
+"box": [
+223,
+428,
+886,
+795
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p72-072.png",
+"box": [
+223,
+121,
+886,
+487
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk09",
+"text": "M K Ultra was built to stay invisible, even inside the C I A. The Agency's normal administrative controls were waived for programs involving chemical and biological agents, to protect their security. The head of the C I A's own Audit Branch later said these waivers produced gross administrative failures. And when the Inspector General surveyed the program in nineteen sixty three, he listed the reasons it had to be kept so secret. Research in the manipulation of human behavior, he wrote, is considered by many authorities in medicine and related fields to be professionally unethical. Some M K Ultra activities raise questions of legality. A final phase of the testing places the rights and interests of U S citizens in jeopardy. And public disclosure could induce a serious adverse reaction in U S public opinion.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p72-072.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p72-072.png",
+"box": [
+223,
+426,
+886,
+792
+]
+}
+],
+"chapter": "Secret Even From the CIA",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk10",
+"text": "There is a striking contrast in the records between how this was supposed to work and how it did work. According to the Rockefeller Commission, when the testing of behavior influencing drugs on human subjects was first suggested in nineteen fifty three, it was also suggested that Agency trainees might be used as test subjects, and that any such testing was to be carefully supervised and conducted only in the presence of a qualified physician. But the Church Committee found that the program's compartmentation excluded the C I A's own Medical Staff from the principal research and testing program. Inside the Agency, the two sides disagreed openly. The Office of Medical Services took the position that L S D was medically dangerous, and should be given only after a medical examination, by or in the presence of a physician who had studied it. The Technical Services Division, which ran the operations, wrote the opposite: no physical examination of the subject is required, a physician need not be present, there is no danger medically in the use of this material as handled by trained personnel.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p68-068.png",
+"box": [
+223,
+425,
+886,
+791
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p82-082.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p82-082.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+}
+],
+"chapter": "Doctors Not Invited",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk11",
+"text": "So how do you pay for research that no one is allowed to know about? M K Ultra was an umbrella. Under it sat dozens of separate subprojects, each with its own number. The search for suitable materials was conducted through standing arrangements with specialists in universities, pharmaceutical houses, hospitals, state and federal institutions, and private research organizations. The annual grants to these specialists, the Church Committee found, were made under ostensible research foundation auspices, thereby concealing the C I A's interest from the specialist's own institution. Many scientists, in other words, did not know who was really paying for their work. Over its ten year life, the program's charter expanded to cover radiation, electroshock, various fields of psychology, psychiatry, sociology and anthropology, graphology, harassment substances, and paramilitary devices.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p72-072.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p73-073.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p72-072.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+}
+],
+"chapter": "A Secret Umbrella",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk12",
+"text": "The research moved in three phases. First, the search for materials. Second, laboratory testing on voluntary human subjects in various types of institutions. And third, what the documents call the application of M K Ultra materials in normal life settings. One of the first studies, the Church Committee wrote, was conducted at the Addiction Research Center in Lexington, Kentucky. It was then known as the Lexington Rehabilitation Center, and it was in fact a prison for drug addicts serving sentences for drug violations. The test subjects were volunteer prisoners who, after a brief physical examination and signing a general consent form, were given hallucinogenic drugs. And as a reward for taking part, the addicts were provided with the drug of their addiction. At the nineteen seventy seven hearing, Senator Edward Kennedy put it in one sentence: heroin addicts were enticed into participating in L S D experiments in order to get a reward, heroin.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p73-073.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p73-073.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p6-006.png",
+"box": [
+223,
+121,
+886,
+487
+]
+}
+],
+"chapter": "Lexington, Kentucky",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk13",
+"text": "The C I A was not alone. The Church Committee report opens its chapter on drug testing with a footnote about a man named Harold Blauer. On January eighth, nineteen fifty three, months before M K Ultra was even approved, Blauer died of circulatory collapse and heart failure after an intravenous injection of a synthetic mescaline derivative. He was a subject of tests run by the New York State Psychiatric Institute, under a contract with the U S Army Chemical Corps. An Army Inspector General report in nineteen seventy five concluded that his death was directly attributable to the drug. The Army ran its own L S D program in three phases. First, L S D was given to more than one thousand American soldiers who volunteered for chemical warfare experiments. Second, ninety five volunteers received it in clinical tests designed to evaluate intelligence uses. And third, in projects code named Third Chance and Derby Hat, sixteen unwitting, nonvolunteer subjects were interrogated after receiving L S D in operational field tests.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p68-068.png",
+"box": [
+223,
+730,
+886,
+1095
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p74-074.png",
+"box": [
+223,
+122,
+886,
+489
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p74-074.png",
+"box": [
+223,
+428,
+886,
+795
+]
+}
+],
+"chapter": "The Army's Own Experiments",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk14",
+"text": "Now we return to that cabin in Maryland. Frank Olson was a civilian employee of the Army, an expert in aerobiology, assigned to the Special Operations Division at Camp Detrick. That division did three things: it assessed the vulnerability of American installations to biological attack, it developed techniques for the offensive use of biological weapons, and it carried out biological research for the C I A. Olson's colleagues respected him. His superior, Colonel Vincent Ruwet, saw him almost daily, and said that before the experiment he noticed nothing that would make him believe Olson was of unsound mind. Doctor Robert Lashbrook of the C I A, who had met Olson monthly, said publicly that before Olson received L S D, as far as he knew, he was perfectly normal. That, the Church Committee noted, directly contradicts some C I A memoranda written after his death.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p76-076.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p77-077.png",
+"box": [
+223,
+121,
+886,
+486
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p77-077.png",
+"box": [
+223,
+121,
+886,
+486
+]
+}
+],
+"chapter": "The Cabin at Deep Creek Lake",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk15",
+"text": "On November eighteenth, nineteen fifty three, ten scientists from the C I A and Camp Detrick met for a semi annual review conference at a cabin at Deep Creek Lake, Maryland. Three of them were from the C I A's Technical Services Staff. Months earlier, in May, Richard Helms had told a staff meeting that the drug was dynamite, and that he should be advised at all times when it was intended to use it. The Deputy Director for Plans, Frank Wisner, had ordered that he must personally approve any use of L S D. But Sidney Gottlieb, the C I A chemist who ran the program, went ahead with only the approval of his immediate supervisor. On Thursday, November nineteenth, after dinner, a small dose of L S D was placed in a bottle of Cointreau by Robert Lashbrook. All but two of the Detrick participants received it. One did not drink. The other had a heart condition. About twenty minutes later, Gottlieb told them what they had swallowed.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p77-077.png",
+"box": [
+223,
+425,
+886,
+790
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p77-077.png",
+"box": [
+223,
+729,
+886,
+1094
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p78-078.png",
+"box": [
+223,
+122,
+886,
+488
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p78-078.png",
+"box": [
+223,
+122,
+886,
+488
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk16",
+"text": "Why would experienced scientists do this to their own colleagues? Gottlieb later testified that, given what they knew at the time, and based on a lot of their own self administration, they thought L S D was a fairly benign substance in terms of potential harm. The Church Committee did not accept that. It pointed out that this conflicted not only with Helms' warning that the drug was dynamite, but also with material already supplied to the Technical Services Staff. In one long memorandum on L S D research, a scientist named Henry Beecher described a conversation in Switzerland. When he asked whether there had been any accidents with L S D, he was first told: none. Later that evening, a psychiatrist in Zurich told him there was a case, a woman who had been subject to depression took L S D in an experiment, became severely depressed, and died three weeks later. Beecher drew a lesson: avoid subjects who are depressed. Gottlieb testified that he had no recollection of the report.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p78-078.png",
+"box": [
+223,
+732,
+886,
+1098
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p78-078.png",
+"box": [
+223,
+732,
+886,
+1098
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p78-078.png",
+"box": [
+223,
+427,
+886,
+793
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk17",
+"text": "According to Gottlieb, the drug had a definite effect on the group, to the point that they were boisterous and laughing, and could not continue the meeting or engage in sensible conversation. The meeting went on until about one in the morning. Olson, among others, complained of wakefulness during the night. The next Monday he was waiting for Colonel Ruwet at work at half past seven. For two days his friends and family tried to help him snap out of what looked like a serious depression. On Tuesday, after an hour long conversation, it was decided that he needed medical help. Lashbrook arranged it. But the doctor he chose in New York, Harold Abramson, was an allergist and immunologist. He held no degree in psychiatry. He was chosen, the report says, because he was the doctor closest to Washington who was experienced with L S D, and cleared by the C I A.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p78-078.png",
+"box": [
+223,
+427,
+886,
+793
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p78-078.png",
+"box": [
+223,
+732,
+886,
+1098
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p79-079.png",
+"box": [
+223,
+121,
+886,
+487
+]
+}
+],
+"chapter": "Nine Days",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk18",
+"text": "On Thursday, November twenty sixth, Thanksgiving Day, Olson flew back toward Washington to be with his family. On the way from the airport he told Ruwet that he was afraid to face them. So Olson and Lashbrook returned to New York, and it was agreed that he would be placed under regular psychiatric care at an institution closer to home. On Friday night they could not get a flight, so they checked into the Statler Hotel. According to Lashbrook, Olson was cheerful. Almost, he said, the Doctor Olson I knew prior to the experiment. At eleven, Olson suggested they go to bed, and left a wake up call with the hotel operator. At about two thirty in the morning on Saturday, November twenty eighth, Lashbrook was woken by a crash of glass. Olson, he reported, had crashed through the closed window blind and the closed window, and fell to his death from their room on the tenth floor.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p79-079.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p79-079.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p79-079.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk19",
+"text": "What happened next is, in its own way, as disturbing as the death itself. Lashbrook's first call was not to the police. It was to Sidney Gottlieb, at home. When officers arrived, Lashbrook told them he did not know why Olson had committed suicide, but that Olson suffered from ulcers. The C I A, the Church Committee found, made a substantial effort to make sure the family received death benefits, but did not tell the Olsons the circumstances of his death. It worked to prevent the death from being connected with the Agency, and gave Lashbrook complete cover. Inside the C I A, the General Counsel wrote that he was not happy with the very casual attitude of the people involved, and that failing to take prudent, reasonable measures when human life is at stake was culpable negligence.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p80-080.png",
+"box": [
+223,
+122,
+886,
+489
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p80-080.png",
+"box": [
+223,
+428,
+886,
+795
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p80-080.png",
+"box": [
+223,
+734,
+886,
+1101
+]
+}
+],
+"chapter": "The Cover-Up",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk20",
+"text": "Allen Dulles did respond. In February nineteen fifty four he sent personal letters criticizing the officials involved for poor judgment in authorizing the drug on such an unwitting basis and without proximate medical safeguards. But the letters were hand carried, to be read and returned. And a note from the Deputy Director to Helms told him to inform the men that these are not reprimands, and no personnel file notation is being made. The Rockefeller Commission would later call them reprimands. The Church Committee disagreed: they were explicitly not reprimands, and taking part in the events that led to Olson's death had no apparent effect on anyone's career. There is one more detail worth noticing. The Rockefeller report includes a footnote saying the few remaining records suggest Olson may have had a history of emotional instability. The Church Committee, as we heard, found his colleagues describing a perfectly normal man.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p80-080.png",
+"box": [
+223,
+734,
+886,
+1101
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p81-081.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p81-081.png",
+"box": [
+223,
+121,
+886,
+487
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk21",
+"text": "You might expect that after a man had died, the C I A would stop giving L S D to people without their knowledge. It did not. On February twelfth, nineteen fifty four, the very day Dulles signed those letters, the Inspector General reviewed a report on Subproject Number Three of M K Ultra. In it, the same officers who had just been criticized described one of its purposes: to observe the behavior of unwitting persons being questioned after having been given a drug. There is no evidence, the Church Committee wrote, that Subproject Three was ever stopped. It used methods that showed even less concern for safety than the Olson experiment. And the evidence indicates it continued until nineteen sixty three. The Rockefeller Commission dates the start of this testing on unsuspecting subjects to nineteen fifty five, first on the West Coast, and from nineteen sixty one on the East Coast as well.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p80-080.png",
+"box": [
+223,
+428,
+886,
+795
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p82-082.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p82-082.png",
+"box": [
+223,
+121,
+886,
+487
+]
+}
+],
+"chapter": "Subproject Number Three",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk22",
+"text": "How did it work? The Church Committee describes it in a few dry sentences. The individual conducting the test might make initial contact with a prospective subject selected at random in a bar. He would then invite the person to a safehouse, where the test drug was given in a drink or in food. C I A personnel might debrief the man running the test, or watch through a one way mirror, with a tape recorder in the next room. Prior consent was obviously not obtained. There was no medical screening. There were no doctors present, and no follow up on the people tested. The testing was carried out, the Committee found, by undercover officers of the Bureau of Narcotics acting for the C I A. And the Agency's own description of the program boasted that the drugs had been tested on individuals at all social levels, high and low, native American and foreign.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p82-082.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p82-082.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p73-073.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p73-073.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+}
+],
+"chapter": "The Safehouses",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk23",
+"text": "The men in charge were not blind to what this meant. During the discussions that eventually ended the unwitting testing, Richard Helms wrote to the Deputy Director of Central Intelligence. While I share your uneasiness and distaste for any program which tends to intrude upon an individual's private and legal prerogatives, he wrote, I believe it is necessary that the Agency maintain a central role in this activity, keep current on enemy capabilities in the manipulation of human behavior, and maintain an offensive capability. There was even an option on the table to stop the tests inside the United States and simply continue them abroad. Helms turned it down. Not for moral reasons, but for security: past efforts overseas, he wrote, had resulted in making an inordinate number of foreign nationals witting of our role. And the program was so tightly held that even John McCone, the Director of Central Intelligence, was not briefed on all the details of the testing until nineteen sixty three.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p76-076.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p76-076.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p76-076.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+}
+],
+"chapter": "Uneasiness and Distaste",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk24",
+"text": "In nineteen seventy seven, new financial records gave the safehouses a face. Admiral Turner confirmed to the Senate that there had been safehouses in San Francisco and New York City, and that three people, not one, were involved in running them. Senator Kennedy read from the receipts. Two way mirrors, installed in the bedroom. Decorations for the San Francisco apartment: pictures of French can can dancers, floral prints, drapery, three framed Toulouse Lautrec posters with black silk mats, red bedroom curtains, and recording equipment. A long run of cash payments, generally in the hundred dollar range, for undercover agents, operating expenses, drinks, and entertainment. And on one document, the signature of the principal agent, who referred to the operation as midnight, and climax. Kennedy asked the Admiral what conclusion he drew about what went on in those safehouses. Turner answered: No, sir. The room laughed. There is a light side to it, Kennedy said, but there is also an enormously serious side.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p51-051.png",
+"box": [
+223,
+427,
+886,
+793
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p51-051.png",
+"box": [
+223,
+732,
+886,
+1098
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p51-051.png",
+"box": [
+223,
+732,
+886,
+1098
+]
+}
+],
+"chapter": "Midnight Climax",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk25",
+"text": "The Inspector General himself saw the scientific problem. A significant limitation on the effectiveness of such testing, he wrote in nineteen sixty three, is the infeasibility of performing scientific observation of results. The people conducting the tests are not qualified scientific observers. Their subjects are seldom accessible beyond the first hours of the test. In a number of instances, the test subject has become ill for hours or days, including hospitalization in at least one case, and the agent could only follow up by guarded inquiry. The Rockefeller Commission could not even learn the details of that hospitalization, because the records had been destroyed and the witnesses were unavailable. And strangely, the Church Committee noted, greater care seems to have been taken with foreign prisoners abroad, who in several cases received medical examinations before L S D was used on them.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p82-082.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p82-082.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p83-083.png",
+"box": [
+223,
+122,
+886,
+488
+]
+}
+],
+"chapter": "Subjects Seldom Accessible",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk26",
+"text": "And the program did reach abroad. A special procedure called M K Delta governed the use of M K Ultra materials overseas. Because the records were destroyed, the Church Committee wrote, it is impossible to reconstruct the operational use of these materials, but it began by nineteen fifty three, and possibly as early as nineteen fifty. Drugs were used mainly as an aid to interrogations, but also for harassment, discrediting, or disabling. An Inspector General survey in nineteen fifty seven found that the C I A had developed six drugs for operational use, used in six different operations on a total of thirty three subjects. By nineteen sixty three, the number had increased substantially. In some interrogations abroad, local physicians were kept on call. They were not told that hallucinogens had been given. The documents explain why: a physician might diagnose a mental breakdown, which would be useful in discrediting the person the C I A was interested in.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p73-073.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p74-074.png",
+"box": [
+223,
+122,
+886,
+489
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p83-083.png",
+"box": [
+223,
+427,
+886,
+794
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p83-083.png",
+"box": [
+223,
+733,
+886,
+1099
+]
+}
+],
+"chapter": "MKDelta: Operations Abroad",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk27",
+"text": "The Inspector General's survey of nineteen fifty seven described those operational drugs in a single cold sentence. Six specific products, it said, have been developed and are available for operational use. Three of them are discrediting and disabling materials which can be administered unwittingly, and permit the exercise of a measure of control over the actions of the subject. A measure of control. That was, in the end, the goal written into the very first proposal, and here it is, four years later, listed as a product. At the nineteen seventy seven hearing, Senator Huddleston asked Admiral Turner whether the Agency had been looking for drugs not only to question people, but to debilitate an individual, or even kill. Turner answered that he had not seen evidence of a desire to kill in this set of documents, but that there certainly was an intention to develop drugs that could be of use.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p76-076.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p76-076.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p46-046.png",
+"box": [
+223,
+122,
+886,
+488
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk28",
+"text": "The C I A's appetite went well beyond drugs. Under a related project, M K Naomi, the Army's Special Operations Division at Fort Detrick helped the Agency develop and maintain biological agents and delivery systems. They made darts coated with biological agents, and pills that could stay potent for weeks or months. They built a special gun firing darts that could knock out a guard dog, so an agent could slip into an installation and wake the dog up again on the way out. They tried to make a similar incapacitant for humans, and failed. And when President Nixon ordered biological weapons and toxins destroyed in nineteen sixty nine and nineteen seventy, a C I A scientist quietly obtained about eleven grams of shellfish toxin from Fort Detrick. It sat in a little used C I A laboratory, undetected, for five years.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p70-070.png",
+"box": [
+223,
+427,
+886,
+794
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p71-071.png",
+"box": [
+223,
+122,
+886,
+488
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p71-071.png",
+"box": [
+223,
+427,
+886,
+793
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p71-071.png",
+"box": [
+223,
+732,
+886,
+1098
+]
+}
+],
+"chapter": "Darts, Pills and Shellfish Toxin",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk29",
+"text": "M K Naomi went further still. In a nineteen sixty seven memorandum, the C I A summarized its purposes: to stockpile severely incapacitating and lethal materials for the specific use of the Technical Services Division, and to keep special and unique items for spreading biological and chemical materials in operational readiness. The Agency even asked Fort Detrick to study biological agents against crops and animals. Three methods for a covert attack against crops, the memo said, had been developed and evaluated under field conditions, in anticipation of a requirement that was later developed, but was scrubbed just prior to putting into action. The documents do not say what that target was. And all of this happened with remarkably little coordination. Military testers withheld information from the C I A. The C I A withheld information from the military, and when it learned of the Army's overseas L S D testing, it tried to obtain the details secretly. It never told the Army about Frank Olson's death. That silence, the Committee wrote, may well have led to an unnecessary and potentially lethal Army program.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p70-070.png",
+"box": [
+223,
+427,
+886,
+794
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p71-071.png",
+"box": [
+223,
+427,
+886,
+793
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p69-069.png",
+"box": [
+223,
+122,
+886,
+489
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p70-070.png",
+"box": [
+223,
+122,
+886,
+488
+]
+}
+],
+"chapter": "Stockpiles and Secrets",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk30",
+"text": "Some of the strangest entries are in Admiral Turner's list of the one hundred forty nine subprojects found in nineteen seventy seven. Four of them dealt with aspects of magicians' art useful in covert operations. Senator Richard Schweiker asked the obvious question: how do magicians get into the spook business? Turner answered that he had interpreted it as how to slip the mickey into the finn. His aide, Al Brody, explained: surreptitious administration of material to someone, deceptive practices, how to distract someone's attention while you are doing something else. There was even a study of how magicians and their assistants might pass information to each other without anyone noticing. Other subprojects covered hypnosis, sleep research, polygraph research, electroshock, harassment techniques for offensive use, extrasensory perception, and the sabotage of crops and materials.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p45-045.png",
+"box": [
+223,
+427,
+886,
+794
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p45-045.png",
+"box": [
+223,
+733,
+886,
+1099
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p9-009.png",
+"box": [
+223,
+122,
+886,
+489
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p9-009.png",
+"box": [
+223,
+428,
+886,
+795
+]
+}
+],
+"chapter": "The Magician's Art",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk31",
+"text": "In the spring of nineteen sixty three, during a routine survey of the Technical Services Division, a member of the Inspector General's staff named John Vance learned about M K Ultra, and about the secret testing of L S D on unwitting Americans. It was not easy to stop. The Deputy Director for Plans told the Inspector General that he had briefed the Director, and that the Director indicated no disagreement, and therefore the testing would continue. Only after the Inspector General's report was the unwitting testing suspended. In December nineteen sixty three, Helms, now Deputy Director for Plans, argued to bring it back. The subjects, he wrote, must be unwitting, because the operational targets will certainly be unwitting. Otherwise the program would only be pro forma, with a false sense of accomplishment and readiness.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p74-074.png",
+"box": [
+223,
+122,
+886,
+489
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p83-083.png",
+"box": [
+223,
+427,
+886,
+794
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p83-083.png",
+"box": [
+223,
+733,
+886,
+1099
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p84-084.png",
+"box": [
+223,
+121,
+886,
+487
+]
+}
+],
+"chapter": "The Inspector General",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk32",
+"text": "Helms kept pressing. In June nineteen sixty four, the acting Director, General Carter, approved changes to M K Ultra, but added in his own handwriting that unwitting testing will be subject to a separate decision. That decision never came. In November nineteen sixty four Helms tried again, warning that the Agency's positive operational capability to use drugs was diminishing for lack of realistic testing. And then, in the same memo, he wrote a line that may be the most honest sentence in the entire file. He noted that no better covert situation had been devised than the one that had been used, and that, quote, we have no answer to the moral issue. Once again, no formal action was taken. According to the Rockefeller Commission, from nineteen sixty three some drug testing went on, but only on volunteers, mostly prison inmates, and in nineteen sixty seven all projects involving behavior influencing drugs were terminated.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p84-084.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p84-084.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p85-085.png",
+"box": [
+223,
+121,
+886,
+487
+]
+}
+],
+"chapter": "\u201cNo Answer to the Moral Issue\u201d",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk33",
+"text": "Now the question is: how do we know any of this? Because, by all rights, we should not. In January nineteen seventy three, M K Ultra records were destroyed by Technical Services Division personnel, acting on the verbal orders of Doctor Sidney Gottlieb. Gottlieb testified, and Helms confirmed, that in ordering the destruction Gottlieb was carrying out the verbal order of Helms, then the Director of Central Intelligence. The Rockefeller Commission counted what was lost: a total of one hundred fifty two separate files. And the Inspector General's report from nineteen sixty three had already noted a remarkable habit: present practice is to maintain no records of the planning and approval of test programs. When the investigators came in nineteen seventy five, almost everyone connected to the program had left the Agency. No one, Senator Kennedy said, could be found who remembered the details.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p72-072.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p8-008.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p5-005.png",
+"box": [
+223,
+426,
+886,
+792
+]
+}
+],
+"chapter": "January 1973: Shred Everything",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk34",
+"text": "The story might have ended there. It did not, because of one stubborn employee and the Freedom of Information Act. In his statement to the Senate, Admiral Turner explained what happened. Seven boxes of documents had been sent to the C I A's Retired Records Center outside Washington back in nineteen seventy, by the Budget and Fiscal Section, instead of with the program files. That departure from normal procedure is why they escaped destruction in nineteen seventy three, and why they were also missed in nineteen seventy five. An employee answering Freedom of Information requests about behavioral drugs reviewed every listing of material stored at the records center, including the financial ones, and found them. In Turner's words, he left no stone unturned. The Agency, Turner admitted, failed to uncover these documents in nineteen seventy three while trying to destroy them, and failed to locate them in nineteen seventy five for the Church Committee.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p7-007.png",
+"box": [
+223,
+729,
+886,
+1094
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p8-008.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p8-008.png",
+"box": [
+223,
+426,
+886,
+792
+]
+}
+],
+"chapter": "Seven Boxes",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk35",
+"text": "Who were the people named in those boxes? Turner refused to say in public. He told the Senate he had a moral obligation to protect researchers and institutions from unjustified embarrassment, and a legal obligation under the Privacy Act not to disclose the names of individual researchers without their consent. Most of the people and institutions involved, he said, were not aware of Agency sponsorship, and those who cooperated knowingly should be assumed to have acted in good faith, believing they were helping their government. He gave all the names to the committees on a classified basis. Senator Kennedy saw it differently. These institutions and individuals, he said, have a right to know who they are, and how and when they were used. Many distinguished researchers, some of the most outstanding members of the scientific community, now really do not know whether they were involved or not. Kennedy put the number of universities and institutions involved at eighty six.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p10-010.png",
+"box": [
+223,
+733,
+886,
+1099
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p11-011.png",
+"box": [
+223,
+121,
+886,
+486
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p6-006.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p6-006.png",
+"box": [
+223,
+426,
+886,
+792
+]
+}
+],
+"chapter": "Names on a Classified Basis",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk36",
+"text": "They were finance folders: approvals for advances of funds, vouchers, accountings. Not very informative, Turner said, about the nature of the activities. But money leaves a trail. The boxes covered one hundred forty nine M K Ultra subprojects. They named one hundred eighty five non government researchers and assistants, and eighty institutions: forty four colleges or universities, fifteen research foundations or chemical and pharmaceutical companies, twelve hospitals or clinics, and three penal institutions. Most of them, Turner said, were not aware of Agency sponsorship. The boxes also revealed that some unwitting testing was carried out on criminal sexual psychopaths confined at a state hospital, and that a knock out drug was researched in parallel with pain killers for cancer patients. And they showed a contribution of three hundred seventy five thousand dollars to the building fund of a private medical institution, routed through an intermediary so that it looked private, and then matched with federal funds.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p8-008.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p9-009.png",
+"box": [
+223,
+122,
+886,
+489
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p10-010.png",
+"box": [
+223,
+427,
+886,
+794
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p10-010.png",
+"box": [
+223,
+733,
+886,
+1099
+]
+}
+],
+"chapter": "149 Subprojects, 80 Institutions",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk37",
+"text": "Turner's staff sorted the one hundred forty nine subprojects into categories, and the list is a map of what the C I A thought might unlock the human mind. Research into behavioral drugs and alcohol: seventeen subprojects probably not involving human testing, fourteen definitely involving tests on human volunteers, nineteen probably involving volunteers, and six involving tests on unwitting subjects. Hypnosis: eight subprojects, two of them combining hypnosis and drugs. Acquisition of chemicals or drugs: seven. Studies of human behavior, sleep research, and behavioral changes during psychotherapy. Motivational studies, studies of defectors, assessment and training techniques: twenty four. Polygraph research. Research on drugs, toxins and biologicals in human tissue, including exotic pathogens and ways to deliver them. And a set of subprojects that simply moved money to the Army's Special Operations Division at Fort Detrick, for purposes that the surviving paperwork does not explain.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p9-009.png",
+"box": [
+223,
+122,
+886,
+489
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p9-009.png",
+"box": [
+223,
+428,
+886,
+795
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p9-009.png",
+"box": [
+223,
+734,
+886,
+1101
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p10-010.png",
+"box": [
+223,
+122,
+886,
+488
+]
+}
+],
+"chapter": "A Map of the Mind",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk38",
+"text": "On August third, nineteen seventy seven, Turner sat before the two committees, and he spoke of events twelve to twenty four years in the past. When Senator Walter Huddleston asked whether the program had also looked for drugs that could debilitate or even kill, Turner answered: I have not seen in this series of documentation evidence of desire to kill, but I think the project turned its character from a defensive to an offensive one as it went along. Asked about the records, he said he could not imagine anyone having the gall to think he could just blithely destroy records today. And he promised: the C I A is in no way engaged in either witting or unwitting testing of drugs today.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p46-046.png",
+"box": [
+223,
+122,
+886,
+488
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p46-046.png",
+"box": [
+223,
+122,
+886,
+488
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p11-011.png",
+"box": [
+223,
+121,
+886,
+486
+]
+}
+],
+"chapter": "The Admiral Testifies",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk39",
+"text": "Then the committee called two former employees. Philip Goldman had been listed in an Agency document as a monitor of the San Francisco program. Under questioning from Senator Kennedy, he said he knew of no safehouse in San Francisco, and that his job had been to disburse the money and make sure the receipts balanced. Kennedy pointed out that Goldman had signed a substantive review of the program in May nineteen sixty three, discussing covert and realistic field trials and the efficiency of delivery systems. Goldman said that if he could read it, he would certainly agree with whatever was written there. I am perfectly willing, he said, to tell you everything that I can remember. Kennedy replied: but you cannot remember anything. And about the man whose name appeared on almost every document, Kennedy said: Gottlieb knows.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p54-054.png",
+"box": [
+223,
+425,
+886,
+791
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p55-055.png",
+"box": [
+223,
+122,
+886,
+489
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p55-055.png",
+"box": [
+223,
+428,
+886,
+794
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p51-051.png",
+"box": [
+223,
+732,
+886,
+1098
+]
+}
+],
+"chapter": "\u201cYou Can't Remember Anything\u201d",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk40",
+"text": "Chairman Daniel Inouye closed the session on an unexpected note. The record should show, he said, that this hearing was held at the request of the Agency and the Admiral, not because the committee insisted on it. Turner had handed over, in a classified file, the names of all the institutions and researchers involved. The committee staff, like the Agency, was working through some eight thousand pages. And Inouye promised that one of the next witnesses would be Doctor Gottlieb. Then he spoke about oversight. The abuse that we have learned about this morning, he said, is one I hope will never happen again. But without constant oversight on the part of the Executive Office, on the part of the Congress, it could happen again. Senator Kennedy, for his part, reminded the room that he had introduced legislation to extend protections for human research subjects to all federally funded research, including the Defense Department and the C I A, and that it had passed the Senate unanimously.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p52-052.png",
+"box": [
+223,
+425,
+886,
+791
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p52-052.png",
+"box": [
+223,
+730,
+886,
+1095
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p7-007.png",
+"box": [
+223,
+121,
+886,
+486
+]
+}
+],
+"chapter": "It Could Happen Again",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk41",
+"text": "What did M K Ultra actually achieve? The documents do not record a single working mind control drug. What they record is cost. The Rockefeller Commission concluded flatly that it was clearly illegal to test potentially dangerous drugs on unsuspecting United States citizens. The Church Committee found that these programs resulted in substantial violations of the rights of individuals within the United States, and that there were no attempts to secure approval for the most controversial parts from the executive branch or Congress. It even found that a decision to start an Army L S D field program may have rested partly on the belief that the drug had no long term effects, because the C I A never told the Army about Olson's death. And then there is the sentence the Inspector General wrote in nineteen fifty seven, which explains the whole culture of secrecy: the knowledge that the Agency is engaging in unethical and illicit activities would have serious repercussions in political and diplomatic circles.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p76-076.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p76-076.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p70-070.png",
+"box": [
+223,
+122,
+886,
+488
+]
+}
+],
+"chapter": "What Was It All For?",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk42",
+"text": "Senator Kennedy closed his opening statement with the words that still sum up this story best. The intelligence community of this nation, he said, which requires a shroud of secrecy in order to operate, has a very sacred trust from the American people. The C I A's program of human experimentation in the fifties and sixties violated that trust. It was violated again on the day the bulk of the agency's records were destroyed in nineteen seventy three. It is violated each time a responsible official refuses to recollect the details. The best safeguard against abuses in the future is a complete public accounting of the abuses of the past. Most of the people who were drugged in those safehouses were never identified. Their names were never in the records. Turner promised only to try to find out whether there were enough clues to identify them.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p6-006.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p6-006.png",
+"box": [
+223,
+426,
+886,
+792
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p11-011.png",
+"box": [
+223,
+425,
+886,
+790
+]
+}
+],
+"chapter": "A Sacred Trust",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "mk43",
+"text": "Let us put the whole timeline together, as the documents tell it. Nineteen forty seven: the Navy's Project Chatter begins testing truth drugs. Nineteen fifty: the C I A approves Project Bluebird. Nineteen fifty one: Bluebird becomes Artichoke. January nineteen fifty three: Harold Blauer dies in an Army sponsored mescaline test. April thirteenth, nineteen fifty three: Allen Dulles approves M K Ultra. November nineteen fifty three: L S D in the Cointreau at Deep Creek Lake, and the death of Frank Olson. Nineteen fifty five, by the Rockefeller Commission's account: testing on unsuspecting people begins on the West Coast. Nineteen fifty seven: the Inspector General counts six operational drugs and thirty three subjects. Nineteen sixty one: testing spreads to the East Coast. Nineteen sixty three: John Vance of the Inspector General's staff finds the program, and the unwitting testing is suspended. Nineteen sixty four: M K Ultra ends, by Turner's account. Nineteen sixty seven: all projects with behavior influencing drugs are terminated. January nineteen seventy three: the files are destroyed. Nineteen seventy five: the Rockefeller Commission and the Church Committee. And nineteen seventy seven: seven forgotten boxes, and a Senate hearing.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p69-069.png",
+"box": [
+223,
+428,
+886,
+794
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p72-072.png",
+"box": [
+223,
+121,
+886,
+487
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p79-079.png",
+"box": [
+223,
+731,
+886,
+1097
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p83-083.png",
+"box": [
+223,
+122,
+886,
+488
+]
+},
+{
+"img": "/home/claude/dd/mk/src/hi/p7-007.png",
+"box": [
+223,
+729,
+886,
+1094
+]
+}
+],
+"chapter": "The Timeline",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "br12",
+"text": "That was the story of M K Ultra, as the surviving pages tell it. Take a slow breath. The second file takes us far from the laboratories of Maryland, out to the open Pacific Ocean, and down, more than three miles, into the dark. The second file. Project Azorian.",
+"shots": [
+{
+"img": "/home/claude/dd/mk/src/hi/p7-007.png",
+"box": [
+223,
+729,
+886,
+1094
+]
+},
+{
+"card": "FILE TWO",
+"sub": "PROJECT AZORIAN",
+"bg": {
+"img": "/home/claude/dd/b1/src/az/hi/p-01.png"
+}
+}
+],
+"chapter": "File Two: Project Azorian",
+"pause": 8.0,
+"part": "az"
+},
+{
+"id": "az00",
+"text": "July eighteenth, nineteen seventy four. The middle of the Pacific Ocean, more than fifteen hundred miles from Hawaii. A Soviet naval ship, the missile range instrumentation ship Chazhma, comes out of the fog and closes in on an American vessel. Its helicopter makes pass after pass, taking photographs from every angle. Then the Soviet ship sends a message. We are on our way home and heard your fog horn. What are you doing here? The Americans answer: we are conducting deep ocean mining tests. The Soviets sign off with: I wish you all the best. Three miles below them lies a Soviet submarine. And the American ship has come to steal it. This is the entire declassified story of Project Azorian.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-39.png",
+"box": [
+66,
+657,
+1038,
+1315
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-40.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az01",
+"text": "Almost everything you will hear in this film comes from three articles written inside the C I A, for its own classified journal, Studies in Intelligence. The first, the story of the Hughes Glomar Explorer, was written in nineteen seventy eight and stamped secret. The Agency approved it for release in two thousand and ten, with whole paragraphs still blacked out. Two more articles, on the engineering and on the security of the project, were released in two thousand and fourteen. The first page of the history opens with a warning to its own readers. Despite widespread media publicity in nineteen seventy five, almost all aspects of the project are still classified, and it is important that they remain so. Where the documents are silent, or redacted, we will say so.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-01.png"
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-01.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-01.png",
+"box": [
+62,
+109,
+971,
+519
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-01.png",
+"box": [
+66,
+114,
+1036,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-01.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": "The Files",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az02",
+"text": "The story begins with a submarine. The documents call her by her pennant number, seven twenty two. History knows her as K one twenty nine. She was a diesel powered Soviet ballistic missile submarine of the class NATO called Golf two. On about the first of March, nineteen sixty eight, she sailed from Petropavlovsk, on the Kamchatka peninsula, to take a patrol station northeast of Hawaii, where, in the words of the C I A history, she would be available for nuclear attack on U S targets in event of war.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-02.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-03.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": "Submarine 722",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az03",
+"text": "She never arrived. The submarine suffered an accident, cause unknown, and sank one thousand five hundred and sixty miles northwest of Hawaii, with all hands, sixteen thousand five hundred feet below the surface. That is more than three miles of water. With seven twenty two out of contact and overdue, the Soviets undertook a massive two month search, covering a broad area from Petropavlovsk to the patrol area. The Soviet search was fruitless. The next line of the document is blacked out. But the following sentence tells us that senior officials in the Department of Defense and the C I A now realized something. If they could recover important components of that submarine, extremely valuable information on Soviet strategic capabilities would be obtained.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-03.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-03.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-01.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az04",
+"text": "Talks between C I A and Pentagon engineers went on through the end of nineteen sixty eight. On the first of April, nineteen sixty nine, the Deputy Secretary of Defense, David Packard, wrote to the Director of Central Intelligence, Richard Helms. He asked for a study of what could be done in the next few years to recover significant components of the sunken submarine, and he asked the C I A to take the lead. Helms gave the job to Carl Duckett, the Agency's Deputy Director for Science and Technology. By July, a task force was at work. On the eighth of August, nineteen sixty nine, a high level Executive Committee, Packard as chairman, Helms, and the President's Science Adviser Lee DuBridge, approved the new organization. Henry Kissinger informed President Nixon. On the nineteenth of August the formal agreement was signed.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-03.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-04.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-04.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-05.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": "Packard's Letter",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az05",
+"text": "When the story finally broke in the newspapers, the project had a name: Jennifer. That name was wrong. The C I A history says so in its first pages: the Glomar project was code named Azorian, not Jennifer as stated in the press. Jennifer was the name of the security system, the compartment that protected every scrap of paper about the program. And because the word Jennifer was stamped on the cover of every Azorian document, people on the fringes of the program came to think it was the project itself. From the beginning, the history says, extraordinary security was imposed, and clearances were severely limited to those with an absolute need to know. The project had to be leak proof, so that the mission could be conducted without diplomatic or physical interference from the Soviets.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-02.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-05.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-01.png",
+"box": [
+66,
+657,
+1036,
+1315
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-05.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": "Code Name JENNIFER",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az06",
+"text": "To run it, the Agency created the Special Projects Staff, inside its Directorate of Science and Technology. Its chief was John Parangosky, a man who had already held key jobs in two of the C I A's most famous secret programs: the U two spy plane, and the A twelve Oxcart. The engineering group that would manage the whole system was astonishingly small. Its chief, whose name is still redacted, his deputy, and only seven more engineers. Needless to say, the engineering article adds, each of them was a rambling wreck and a helluva engineer.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-05.png",
+"box": [
+66,
+657,
+1038,
+1315
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-05.png",
+"box": [
+62,
+630,
+972,
+1260
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az07",
+"text": "Parangosky's engineers were shut in a big room every day that they called the think tank. Their problem had no precedent. As the history puts it, no country in the world had ever succeeded in raising an object of this size and weight from such a depth. They studied three families of ideas. The first was brute force: giant floating winches with wire ropes strong enough to lift the whole wreck. The second was trading ballast for buoyancy: carry buoyant material to the bottom, drop the ballast, and let the wreck float up. The third was generating buoyancy at depth, by making gas three miles down. They looked at electrolysis of sea water, at liquid hydrogen and nitrogen, at hydrazine, and at chemical reactions with sodium, lithium and lithium hydride.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-05.png",
+"box": [
+66,
+657,
+1038,
+1315
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-06.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-06.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": "The Think Tank",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az08",
+"text": "The first concept to be costed used pentane, a light liquid, in tanks for buoyancy, with special salvage barges, one barge lifting the wreck inside a larger one, and the submarine to be studied later in a safe harbor. Then came the tank tests. They showed that the two barges interacted in ways that were impossible to control, and that pentane lift was simply too dangerous. The buoyancy idea was abandoned. And one more idea was thrown out early: lifting the wreck on a string of drill pipe. The engineers believed the pipe could not even hold its own weight, let alone a submarine. They would soon change their minds.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-41.png",
+"box": [
+62,
+450,
+971,
+859
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-41.png",
+"box": [
+62,
+791,
+971,
+1228
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-06.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az09",
+"text": "By late July, nineteen seventy, the favorite was a heavy lift system after all: a huge surface ship, lowering a string of pipe three miles long, with a giant claw on the end. On the thirtieth of October, nineteen seventy, the plan went to the Executive Committee. It would lift an estimated one thousand seven hundred and fifty ton target from sixteen thousand five hundred feet, using a ship five hundred and sixty five feet long. At the same time, a cover story was taking shape to explain everything the ship would do at sea: deep ocean mining.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-11.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-11.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": "Ten Percent",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az10",
+"text": "How likely was it to work? The program manager, whose name is still blacked out, gave his estimate to the committee. The probability of success, at that time, was about ten percent. The history itself calls it a not very assuring number. That number would climb as design and testing went on, and just before the mission he would put it at about ninety percent. The President's Science Adviser, Edward David, asked what assurance there was that the material they wanted would even be in exploitable condition. Packard's answer was to go ahead. Helms said he was more confident about this project than about some others, because of the thorough work already done.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-11.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-12.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-12.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az11",
+"text": "The engineering article lists three questions that had to be answered. The first was whether a big ship could hold its position over one exact spot on the ocean floor. The answer came from a sister ship of the same company, Global Marine's drilling ship Glomar Challenger, working for the National Science Foundation. Early in nineteen seventy she drilled a hole in the deep ocean floor, pulled out the drill bit, and then found the same hole again and re entered it. To do that, she had to stay inside a circle with a radius of about fifteen feet. The pictures you are seeing now are of the Challenger, from a government film about her work.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-03.png",
+"box": [
+62,
+452,
+971,
+863
+]
+}
+],
+"chapter": "Three Questions",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az12",
+"text": "The other two questions were about the pipe. Could pipe that strong be made in large numbers? And what would happen to the ship if the pipe broke while carrying the full load? A controlled load of seventeen million pounds would suddenly become an uncontrolled one. When a Pentagon nuclear physicist was first told how much energy would be released, he said: that's the energy equivalent of setting off a nuclear explosive of eight kilotons. Needless to say, the article adds, such an analogy did not lessen the concerns of management.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-03.png",
+"box": [
+62,
+794,
+971,
+1233
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-03.png",
+"box": [
+62,
+452,
+971,
+863
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az13",
+"text": "In the fall of nineteen seventy, the managers made a decision that proved vital. They would not wait for answers. Design and construction would go on at the same time. In October nineteen seventy the engineers faced eleven major unknowns. Solving them one by one would have taken some sixty months. And there was the weather. The operation could only be done in a short summer window. A delay of two months in design meant a slip of twelve months at sea. To wait until every risk was resolved, the engineers wrote, would mean not only more dollars, but perhaps no mission at all.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-03.png",
+"box": [
+62,
+794,
+971,
+1233
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-05.png",
+"box": [
+62,
+109,
+972,
+520
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az14",
+"text": "Now the C I A needed a story big enough to hide a ship six hundred feet long. It chose one of the most famous and most mysterious men in America: the billionaire Howard Hughes. The cover was a commercial venture. Hughes, the public was told, was going to mine the deep ocean floor for manganese nodules, potato sized lumps of metal lying on the bottom. In April nineteen seventy one, the chairman of Global Marine announced that his company would build a six hundred foot mining ship for the Hughes Tool Company. Even the choice of contractors had to make sense as cover. It would be almost inconceivable, the engineers wrote, that a Hughes mining venture would not buy its drill pipe from Hughes Tool.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-19.png",
+"box": [
+66,
+657,
+1038,
+1315
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-30.png",
+"box": [
+62,
+792,
+971,
+1229
+]
+}
+],
+"chapter": "Howard Hughes' Mining Ship",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az15",
+"text": "The cover was so good that the press sometimes helped it without knowing. When the giant barge that would hide the claw first appeared in San Francisco Bay, a local newspaper ran the headline: The Claw is in the Bay. The Claw was a local nickname for Howard Hughes. What a surprise it must have been to the writers, the C I A article says, when they found out how close their headline actually was.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-24.png",
+"box": [
+62,
+109,
+972,
+519
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az16",
+"text": "Then the money started to run. On the fourth of August, nineteen seventy one, Packard opened the Executive Committee meeting by saying he considered it necessary to terminate Azorian, because of the risks, the escalating costs and the budget situation. In less than a year the estimate had jumped by more than fifty percent. The exact figures are still redacted. After a long discussion, Packard let the project go on for a few months, ordered a full cost review, and said that the keel of the ship must not be laid without further approval. It was the first of many times, the history says, that Azorian nearly foundered. Each time, the intelligence potential carried the day.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-13.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-13.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-14.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-42.png",
+"box": [
+62,
+450,
+971,
+859
+]
+}
+],
+"chapter": "The Crucial Meeting",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az17",
+"text": "Part of the cost growth came from the wreck itself. After a year long computer study of photographs of the target, the analysts concluded that the submarine was lying more nearly on its side than they had thought, which made it wider. The well in the middle of the ship had to grow from sixty nine to seventy four feet, and the ship's beam from one hundred and six to one hundred and sixteen feet. That one change meant the ship would never fit through the Panama Canal. On the first of October, nineteen seventy one, the committee decided to proceed. The keel was laid on the sixteenth of November.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-42.png",
+"box": [
+62,
+791,
+971,
+1228
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-08.png",
+"box": [
+62,
+791,
+971,
+1228
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az18",
+"text": "In nineteen seventy two, the fight moved higher. The Chief of Naval Operations, Admiral Elmo Zumwalt, the Pentagon's intelligence chief, and the director of the Defense Intelligence Agency all wrote memos. To varying degrees, all three judged that the intelligence value of the mission was less than estimated, pointed to the rising costs and political risks, and generally felt the program should be terminated. On the twenty eighth of August, the Chairman of the Joint Chiefs, Admiral Thomas Moorer, wrote that he could not support the mission. The submarine had been on the bottom since nineteen sixty eight, the costs kept rising, and the Soviets might react strongly if they suspected what was going on.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-16.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-17.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-17.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": "Admirals Against",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az19",
+"text": "Helms fought back. On the fourteenth of September he argued that the technical risks were acceptable, and that the political decision could only be made at mission time. Four days later, the new Deputy Secretary of Defense, Kenneth Rush, gave his own verdict. With negotiations under way with the Soviet Union, he believed it undesirable to carry out the mission as planned. He predicted that the Soviets would react strongly with physical force if they learned of it beforehand. And he put the chance of technical success at twenty to thirty percent. Rush set up a review panel. Its report called the program a bold engineering undertaking which staggered the imagination, and a high risk venture.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-17.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-17.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-18.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-18.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az20",
+"text": "The decision went all the way to the top. On the eleventh of December, nineteen seventy two, after what the history calls the most intensive, detailed and broad based examination to date, the final decision was made by the President: to continue the Azorian project. In a memo that day, Henry Kissinger wrote that the President was impressed by the project's creative and innovative approach to a complicated task. The engineering article adds that President Nixon wrote a letter praising the project. All debate on Azorian ended. Almost four years after the first talks, the program had its green light.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-19.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-19.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-43.png",
+"box": [
+62,
+109,
+971,
+519
+]
+}
+],
+"chapter": "The President Decides",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az21",
+"text": "The ship was built by Sun Shipbuilding and Drydock Company in Chester, Pennsylvania. Its designer was John Graham of Global Marine, a man the engineering article calls often frustrating to work with, but single minded in building a ship to do a salvage job heretofore believed impossible. The first look at the shipyard was taken from the window of a train rumbling past on the way to Philadelphia. On the fourth of November, nineteen seventy two, the Hughes Glomar Explorer was launched with the usual champagne christening and speeches. A press release told the world about Howard Hughes's new mining ship.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-43.png",
+"box": [
+62,
+109,
+971,
+519
+]
+}
+],
+"chapter": "Building the Explorer",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az22",
+"text": "Inside, it was like no other ship. In the middle was a well one hundred and ninety nine feet long and seventy four feet wide, with movable gates in the bottom, the largest ever built. Above it stood a towering derrick, two hundred and thirty six feet above the waterline, and a heavy lift system rated at eight thousand tons, the most powerful ever built. Huge gimbals and heave compensators, the largest in the offshore industry, were there to cancel out the roll and the up and down motion of the sea. One detail adds a touch of irony. Some of the giant cylinders for this secret anti Soviet machine were delivered by a Communist bloc freighter.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-18.png",
+"box": [
+62,
+109,
+972,
+519
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az23",
+"text": "The one piece of equipment that could not survive public scrutiny was the claw itself. Officially it was the capture vehicle. Its giant arms could serve only one purpose: encircling something huge. The engineers christened it Clementine. It was too big to be built inside the ship, and it could never be seen. So the C I A built the world's largest submersible, a covered barge called H M B one, the Hughes Mining Barge. Clementine would be assembled inside it, in secret, at Redwood City on San Francisco Bay. Then the barge would be towed to Catalina Island and sunk, and the Explorer would moor over it, and lift the claw up into its well, hidden under the water.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-23.png",
+"box": [
+62,
+792,
+972,
+1230
+]
+}
+],
+"chapter": "Clementine",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az24",
+"text": "There was one surprise nobody planned. While the barge was being built in San Diego, President Nixon was photographed in front of it, giving a speech about government support for American shipbuilding. The C I A had twenty four hours' notice of the visit. Fortunately, the article says, no undue attention resulted from the photograph and speech, which were featured in many newspapers.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-18.png",
+"box": [
+62,
+793,
+972,
+1231
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az25",
+"text": "To explain the task, the engineers offered an image. Imagine standing on top of the Empire State Building, holding a one inch steel rope with a grappling device on the end. Lower it to the street, snag a compact car full of gold, and pull it back up to the top, without anyone noticing. Clementine had eight grabbers, five on one side and three on the other, made of maraging steel, a high strength nickel steel. Four legs, twelve feet in diameter, would push the wreck out of the sticky bottom. Eleven television cameras and twenty two lights were its eyes, and a transponder system could place the whole machine within one foot, three miles down. When its first heavy frame ran into trouble, a team from Kelly Johnson's U two Skunk Works designed a new one, the world's largest single welded structure.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-24.png",
+"box": [
+62,
+792,
+972,
+1230
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az26",
+"text": "Everything depended on one thing: the pipe. If it failed, the engineers wrote, the mission would end abruptly, and the release of energy would create havoc on the drill floor. The nearest technology anyone knew was the making of sixteen inch gun barrels for battleships. So the Army sent over a metallurgist from its Watervliet Arsenal, on such short notice that he had no idea why, until two C I A officers picked him up at the Pentagon. Three steel companies forged five hundred and ninety pieces, each thirty feet long, of a vanadium alloy steel. The pipe was made in six diameters, from fifteen and a half inches down to twelve and a half, to save weight.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-30.png",
+"box": [
+62,
+792,
+971,
+1229
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-31.png",
+"box": [
+62,
+109,
+973,
+519
+]
+}
+],
+"chapter": "Hanging by a Thread",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az27",
+"text": "Every single piece was then pulled in a machine built just for the job, the largest tensile test machine ever made, designed by the Battelle Memorial Institute. The largest pieces were loaded to twenty one million four hundred and sixty thousand pounds. On the thirtieth of January, nineteen seventy two, with much trepidation, the design engineer started the first full load test. Neither the pipe nor the machine failed. Nor did they ever fail, the article says, even once, in the testing of all five hundred and eighty four finished pieces. They were screwed together into sixty foot doubles, about fifteen tons each, and sent to the ship by rail.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-32.png",
+"box": [
+62,
+451,
+973,
+861
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az28",
+"text": "In April nineteen seventy three, the Explorer went to sea for the first time, with two hundred and three people on board. Her derrick was so tall that, to pass under the Delaware Memorial Bridge, the top twenty eight feet had to be cut off and laid on deck, and then put back by a floating crane on the other side. Then came the long voyage to the Pacific. The ship was too wide for the Panama Canal, so she went the long way, around South America, through the Strait of Magellan. Twelve thousand seven hundred and forty five nautical miles, in fifty days, seven hours and thirty minutes.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-20.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-20.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+}
+],
+"chapter": "Around South America",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az29",
+"text": "On board was a senior U S government representative as commander, separate from the ship's captain. The government men used aliases. Most of the crew had no idea what the ship was really for. The galley, with three cooks and two bakers, produced what the history calls superb food. Two Chilean pilots took the ship through the Strait on the fifth and sixth of September. Right after she entered the Pacific, she ran into sixty knot winds and twenty five foot seas, and had to heave to. Throughout, the report says, the ship handled beautifully.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-22.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-23.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-23.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az30",
+"text": "The next stop was Valparaiso, in Chile, to pick up seven technicians and supplies. A Global Marine man, Tom Williams, had flown ahead with twenty eight boxes of parts. On the morning of the eleventh of September, nineteen seventy three, the Americans at the Hotel O'Higgins were woken by noise outside. Soldiers, tanks and armored cars were all over the city. It was the military coup against the government of Salvador Allende. The hotel was surrounded and the guests were confined for two or three days. The C I A's ship anchored in the harbor the next night, in the middle of a revolution.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-23.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-24.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-24.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": "A Coup in Valparaiso",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az31",
+"text": "Williams's trip report, the history says, reads like a Hollywood script. In spite of a curfew, no communications and general confusion, he got to the right people in the new government, and on the thirteenth of September all the men and supplies were allowed aboard and the ship left for Long Beach. The C I A historian felt the need to add a note. The presence of a covert U S intelligence ship in a Chilean port during the coup, he wrote, was a bizarre coincidence, quite unrelated to the rumors about C I A agents in Chile. The Explorer arrived at Long Beach on a Sunday evening, the thirtieth of September, and did not attract undue attention.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-24.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-24.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az32",
+"text": "At Long Beach, the ship changed color, at least on the inside. Until then she had been white: nothing on board hinted at intelligence work. Now she became black. Twenty four mission vans, eight by eight by twenty feet, were loaded under tight security. Their purposes are listed in the history: cleaning and preserving items recovered from the submarine. Decontamination rooms for people and materials with nuclear contamination. A facility for restoring the great volume of manuals and documents expected from the target. A drying room. A darkroom. Waste handling. Packing crates for shipment to laboratories in the United States. The crew for the mission was fixed at one hundred and seventy eight, limited by the capacity of the lifeboats.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-25.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-26.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-26.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-27.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": "White to Black",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az33",
+"text": "And the neighbors were Soviet. During the months at Pier E, Soviet merchant ships made routine calls at Long Beach, almost always at Berth ten, about four hundred yards across the channel. There is no evidence, the history says, that the Soviets learned anything. Meanwhile a maritime union, trying to organize Global Marine's crews, put up picket lines. On the twelfth of November about one hundred people, including what the documents call strong arm types, massed at the pier. Tires were slashed and nails were thrown on the road. The C I A had to stay neutral, while hoping the union would not ask what the ship was really for.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-28.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-27.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-06.png",
+"box": [
+66,
+471,
+1036,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-07.png",
+"box": [
+70,
+118,
+1106,
+564
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az34",
+"text": "The sea trials were a struggle. On the twenty third of January, nineteen seventy four, while the well was being flooded and the giant gates opened, heavy surges damaged the gate machinery, and the trials had to stop. One small seal leak was never fixed, and the Explorer lived with a small puddle in her starboard well. Then, during the deep pipe tests, some threaded joints froze solid. A retired Navy engineering officer designed what was probably the world's largest spanner wrench, able to deliver one million foot pounds. The cause turned out to be an accidental battery: the zinc coating on the threads and red lead in the lubricant, with sea water in between.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-30.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-36.png",
+"box": [
+62,
+794,
+971,
+1232
+]
+}
+],
+"chapter": "Trials and Squid",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az35",
+"text": "The strangest problem came at Catalina Island, where the Explorer lifted Clementine out of the sunken barge. When the well gates were shut and the pumps started, they clogged almost at once, with squid. It was the squid's mating season in Isthmus Cove. In the middle of the night, the ship moved to deeper water, opened the gates and hung lights over the side to lure the squid out. There had been, the engineers wrote, no textbook solution. There was also a tax problem. California taxed commercial vessels in its waters on the first of March. So that day, the secret ship made sure to be in international waters.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-37.png",
+"box": [
+62,
+790,
+972,
+1226
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-38.png",
+"box": [
+62,
+109,
+972,
+517
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-34.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az36",
+"text": "Time was running out. The recovery could only be done between July and mid September, when the weather in the North Pacific might hold long enough. If the ship could not leave by late June, the attempt would slip a whole year. In May the managers decided that tests at about two thousand four hundred feet were enough, and waived a deep test to twelve thousand feet. The system, they reasoned, was built for one operation only. More testing would add confidence, but also wear. And no test, short of the mission itself, could ever duplicate the target.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-28.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-35.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-35.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az37",
+"text": "In Washington, the U S Intelligence Board made one more assessment in May nineteen seventy four. Part of its memo is still redacted. What can be read is this. Acquisition of the nuclear warheads and the S S N five missile system, together with related documents, would provide a much improved baseline for estimates of the Soviet strategic threat. Recovered documents would give insights into Soviet command and control. The submarine would provide information which can be obtained from no other source. On the seventh of June, President Nixon approved the mission, with one condition: no recovery before he returned from his trip to the Soviet Union, from the twenty seventh of June to the third of July.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-36.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-36.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-36.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+}
+],
+"chapter": "Final Approval",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az38",
+"text": "On the twentieth of June the Explorer held a ceremony at sea, marking the acceptance of the ship by Hughes's Summa Corporation, duly photographed for cover purposes. The same day she set course for the northwest Pacific. One of the men on board later wrote: The sky was leaden, yet the crew had spirits that were as bright as polished silver. We would not arrive until the Fourth of July. Mission impossible? Nonsense! Impossible was not in our vocabulary. On the way, they ran drills for nuclear contamination, and an emergency drill for the destruction of classified documents and equipment.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-36.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-37.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-37.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az39",
+"text": "On the fourth of July, Independence Day, at one minute past one in the afternoon, the Explorer arrived over the target. President Nixon had left Moscow the day before. The crew laid a grid of six transponders on the bottom to fix the ship's position. Then the Pacific pushed back. Typhoon Gilda sent long swells through the area, with some waves as high as twenty two feet. On the fourteenth of July cracks were found in two of the docking leg structures, a serious problem that took seventy two hours of welding behind canvas screens. Then came tropical storm Harriet, and the well gates had to be closed again.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-37.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-38.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-38.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+}
+],
+"chapter": "On Station",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az40",
+"text": "In the middle of it all, a British freighter, the Bel Hudson, radioed for medical help: a crewman, they said, had had a heart attack. The planners had foreseen exactly this. A suspicious captain could fake a medical emergency to get men on board. After some soul searching, the ship's doctor went over, with a medical technician and the security officer. It was not a heart attack. The man was in shock from a minor fall. He was treated on the Explorer and sent back. And when the British ship asked, on the open radio, what the Explorer was doing, the answer was: deep ocean mining tests with a prototype mining machine. It was hoped, the history says, that the Soviets were listening.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-38.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-08.png",
+"box": [
+66,
+471,
+1036,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-08.png",
+"box": [
+66,
+829,
+1036,
+1287
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az41",
+"text": "On the seventeenth of July the ship was warned that a Soviet naval vessel was heading her way: the missile range instrumentation ship Chazhma, four hundred and fifty nine feet long, with a helicopter, based at Petropavlovsk. The Mission Director ordered piles of canvas covered crates stacked on the Explorer's helicopter deck, so that the Soviet helicopter could not land. On the eighteenth, the Chazhma closed to one mile. Soviet sailors took pictures with a binocular camera. Then the helicopter took off and made many approaches, photographing the ship from all angles. The Mission Director sent crew members to the bow, in case the helicopter tried to hover and lower men onto it.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-38.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-39.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-08.png",
+"box": [
+66,
+114,
+1036,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-39.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": "What Are You Doing Here?",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az42",
+"text": "On board, the fear was real. The ship was alone in the vast Pacific, miles from any friendly forces. The officer in charge was told to be ready to order the emergency destruction of sensitive material, if the Soviets tried to board. A team was named to defend the control room long enough to destroy it. Guns were not issued. Then, at six forty seven in the evening, the radio exchange. We are on our way home and heard your fog horn. What are you doing here? We are conducting ocean mining tests. What kind of vessel are you? A deep ocean mining vessel. How much time will you be here? We expect to finish testing in two to three weeks. I wish you all the best. That night the Chazhma sailed off to Petropavlovsk.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-39.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-39.png",
+"box": [
+66,
+657,
+1038,
+1315
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-40.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-40.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az43",
+"text": "Four days later another Soviet ship arrived, and this one stayed. The S B ten was a one hundred and fifty five foot seagoing salvage tug. She passed within two hundred feet and ran up and down both sides of the Explorer. The Americans counted forty three people on her deck, including one woman, dressed in fatigues, swim trunks and shorts, and about half a dozen Soviet sailors with cameras. At night, whenever the tug came uncomfortably close, the Explorer lit her up with a searchlight, and she backed off. In the morning the Soviets were seen measuring the height of the ship's structure with a sextant and an alidade.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-40.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-40.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-42.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az44",
+"text": "The security article adds a detail the history leaves out. At first, classified paper on board was hand torn into tiny pieces and dumped over the side at night, until one night the wind blew it all back onto the deck. And while the tug was watching, the Global Marine supply man threw some old invoices overboard. They were promptly collected by the inquisitive Soviet crew. After that, the security officer had a shredder, which turned classified paper into a powder like material that went over the side at night.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/sec/s-07.png",
+"box": [
+70,
+490,
+1106,
+936
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-07.png",
+"box": [
+70,
+861,
+1106,
+1337
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-08.png",
+"box": [
+66,
+114,
+1036,
+543
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az45",
+"text": "Under the eyes of the tug, the pipe went down, double after double. The machinery kept breaking. On the twenty fifth of July the Mission Director reported frequent shutdowns, mostly in the heavy lift sensors and controls. On the twenty sixth, sonar touched the ocean floor, with two hundred and thirty doubles, thirteen thousand eight hundred feet of pipe, deployed. On the twenty eighth, something failed, and there was a display of noise, fire, sparks and smoke, and the derrick shook. Many of the crew were nervous about the lift system, and unneeded men were kept away from it. The engineering article explains one failure like this: worn out wires in the devices that kept the two giant heave compensators in step.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-41.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-41.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-39.png",
+"box": [
+62,
+626,
+973,
+1253
+]
+}
+],
+"chapter": "Three Miles of Pipe",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az46",
+"text": "The fix, the engineers proudly recorded, was a yardstick. Yardsticks were fixed to the ship next to the moving cylinders, with a welding rod as the needle. One man with a headset telephone stood at each cylinder, reading out the positions, so the operators could keep the cylinders in step by hand. Three miles below, the target appeared. On one sweep of the sonar, an irregular hemispherical hump displaced the flat line on the screen. Then again, and again. It was the submarine. Within hours the television cameras showed a clear picture of the wreck, and the Mission Director let the crew file through, in small groups, to see it.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-41.png",
+"box": [
+62,
+109,
+971,
+518
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-42.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-42.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az47",
+"text": "On the first of August, nineteen seventy four, the history records in a single short line, between redactions, that the target was lifted from the bottom. By ten that night, recovery was under way. Then the lift began: two hundred and seventy four doubles, sixteen thousand four hundred and forty feet of pipe, had to come back up, one double at a time. At high pressure, the hydraulic pumps needed constant attention. Some of the fail safe circuits had to be bypassed, and the crew had to rely on the operators instead. And for cover, a message went out on the open commercial radio: the ship's nodule collector vehicle might have collided with a hard, silt covered outcrop on the sea floor.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-43.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-43.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-43.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-44.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": "Lift-off",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az48",
+"text": "The Soviet tug stayed through it all, sometimes as close as seventy five yards. The Explorer signaled her to keep clear, because she was maneuvering with difficulty. On the night of the sixth of August the tug came alongside once more, sounded three long blasts of her whistle, and went around the stern. Her crew were seen waving. Then she headed for Petropavlovsk. Her surveillance had lasted thirteen days and sixteen hours. The history notes the irony. As the tug left, the submarine was coming up below the Explorer, and two Soviet Navy ships had, in effect, witnessed the recovery of their own lost submarine.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-45.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-45.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-46.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az49",
+"text": "What exactly came up is still the most heavily redacted part of the story. But the documents do say some things. The first page of the history says that on the eighth of August, nineteen seventy four, the submarine was brought to the surface, and the rest of that sentence is blacked out. The engineering article says that during the recovery, three of Clementine's grabber arms failed. The nickel in their steel, it explains, made it less ductile than needed. And when the C I A planned a second mission, the target remaining on the bottom was smaller, less than half the original estimated weight of one thousand seven hundred and fifty tons.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-01.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-30.png",
+"box": [
+62,
+109,
+971,
+519
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-26.png",
+"box": [
+62,
+791,
+972,
+1227
+]
+}
+],
+"chapter": "What Came Up",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az50",
+"text": "Inside the well, the Explorer's crew faced danger. Radiation monitors read five times background, even from a distance. An inspection team found evidence of plutonium. The contamination came apparently from one or more nuclear torpedoes, whose high explosive had detonated without creating a nuclear explosion. The warheads were one point safe, and the plutonium was in a form that made airborne particles unlikely. One man remembered a strange sight: bobbing up in the well came a full jerry can of what the crew called torpedo juice. It had traveled three miles to the bottom and back without spilling a drop. The jumbled hulk, he wrote, was not going to reveal its secrets easily.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-46.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-47.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-47.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az51",
+"text": "On the ninth of August a commercial message to Summa headquarters reported that Event thirty six A was complete: the prearranged code for the end of the recovery phase. The ship sailed to Hawaii, and on the sixteenth of August anchored off Lahaina, on the island of Maui, where the mission crew was relieved by a special team to handle the intelligence material. The Honolulu Advertiser ran a front page story about the Hughes mining venture. The Mission Director later remembered what D C I William Colby had told him before he sailed: that the man at the scene usually knows more than headquarters, and that he should use his own judgment. He took that advice gratefully, and literally.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-46.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-48.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-48.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az52",
+"text": "The secret did not die at sea. It died in Los Angeles. In June nineteen seventy four, burglars broke into the Summa Corporation's offices on Romaine Street and made off with cash and papers. The C I A feared that among them was a memo from a senior Hughes official to Howard Hughes himself, describing the proposed attempt to recover a Soviet submarine. To get it back, the Agency had to call in the F B I, which enlisted the Los Angeles police. The document never came to light. But the search for it leaked. In February nineteen seventy five the Los Angeles Times combined, in one front page story, a robbery, Howard Hughes, the C I A, and a sunken Soviet submarine.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-02.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-08.png",
+"box": [
+66,
+829,
+1036,
+1287
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-09.png",
+"box": [
+68,
+116,
+1073,
+554
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-02.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": "The Break-in",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az53",
+"text": "The story was wrong in important facts. It even put the submarine in the Atlantic. But it focused every journalist's attention on the Glomar Explorer. D C I Colby personally appealed to the heads of the nation's news media, and for a while the line held. Then, in March nineteen seventy five, the columnist Jack Anderson broke the story on national television and radio. Long Beach became, in the words of the security article, a fortress besieged. Television helicopters hovered over the ship. Reporters worked the waterfront bars. Prostitutes were enlisted in attempts to buy crew lists. Contractor people were offered as much as fifteen hundred dollars for their stories. None of the ship's crew sold out.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/sec/s-09.png",
+"box": [
+68,
+481,
+1073,
+919
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-09.png",
+"box": [
+68,
+846,
+1073,
+1313
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-03.png",
+"box": [
+68,
+116,
+1065,
+552
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-02.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az54",
+"text": "There was one internal leak, and security found it through a pair of boots. A New York Times story in April nineteen seventy five mentioned, in passing, the issue of a pair of boots to a new crew member. The logistics records were searched, the receipt for the boots was found, and the leaker was identified: an office worker who had been on the program for four months, whose younger brother had been on the relief crew in Hawaii.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/sec/s-09.png",
+"box": [
+68,
+846,
+1073,
+1313
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-10.png",
+"box": [
+66,
+114,
+1036,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-10.png",
+"box": [
+66,
+471,
+1036,
+900
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az55",
+"text": "Even as the story broke, the C I A was preparing to go back. The second mission was code named Matador. Clementine got five new arms, made of a heavier but more forgiving steel, and new legs, because the first set had been left on the bottom. Cameras were moved to match the new target. Preparations continued for a start in early July nineteen seventy five. But the Soviets now knew. As proof that the U S S R had gotten the message, the history says, the Soviets assigned one of their ships to sit and monitor the site of their lost submarine. Clementine was ready for a new attempt, the engineers wrote, but the second chance was not to be.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-30.png",
+"box": [
+62,
+450,
+971,
+860
+]
+},
+{
+"img": "/home/claude/dd/az/src/sec/s-09.png",
+"box": [
+68,
+116,
+1073,
+554
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-49.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": "MATADOR",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az56",
+"text": "Officially, the government still said almost nothing. On the thirteenth of April, nineteen seventy six, in the Rose Garden, a reporter asked President Gerald Ford about the link between Howard Hughes and the C I A. Ford answered: The only link that I think I can comment on is the one that involved the Glomar, where one of his companies was involved in the construction of that ship and its operation. Other than that, I don't think it is appropriate for me to discuss a relationship that may or may not have existed.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-49.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": "Neither Confirm Nor Deny",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az57",
+"text": "Someone asked the C I A, under the Freedom of Information Act, for its records about its contacts with the media over the ship. The Agency answered that it could neither confirm nor deny that such records existed. In nineteen seventy six a federal appeals court upheld that answer, in the case Phillippi versus C I A. Ever since, a government reply that neither confirms nor denies has had a name. It is called a Glomar response. You can still find it today, in letters like this one from two thousand and nine. The ship is gone from the headlines, but its name became a part of American law.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-49.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az58",
+"text": "So was it worth it? The total cost is still redacted in every document. The engineering article mentions only that there was great pressure, in nineteen seventy two, to keep the total under two hundred million dollars, and it spends pages defending the project against charges of cost escalation. The history admits that applying the cost benefit principle to Azorian is one of the most difficult exercises there is. It quotes Packard's argument: if they waited until all the risks were eliminated, the project would never get under way. And it concludes that a government too timid to undertake calculable risks in pursuit of a proper objective would not be true to itself, or to the people it serves.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-43.png",
+"box": [
+62,
+109,
+971,
+519
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-44.png",
+"box": [
+62,
+109,
+971,
+519
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-49.png",
+"box": [
+66,
+471,
+1038,
+900
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-49.png",
+"box": [
+66,
+829,
+1038,
+1287
+]
+}
+],
+"chapter": "What Was It Worth?",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az59",
+"text": "The machines outlived the secret. The Explorer was reactivated as an honest to goodness mining ship, used by a consortium led by Lockheed to test a real mining machine. The National Science Foundation planned to turn her into a deep ocean drilling ship. The giant barge was used by the Department of Energy. And one of Clementine's arms, the engineers noted, ended up as part of a tensile test facility in Southern California. The biggest secret salvage operation in history had come full circle: the cover story had become real.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/eng/e-44.png",
+"box": [
+62,
+792,
+971,
+1229
+]
+},
+{
+"img": "/home/claude/dd/az/src/eng/e-45.png",
+"box": [
+62,
+109,
+973,
+520
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "az60",
+"text": "Let us put it all together. March nineteen sixty eight: submarine seven twenty two is lost with all hands. April nineteen sixty nine: Packard asks the C I A to find a way to raise her. October nineteen seventy: a ten percent chance of success. August nineteen seventy one: Packard wants to cancel. November nineteen seventy two: the Explorer is launched. December nineteen seventy two: President Nixon says go on. September nineteen seventy three: a coup in Valparaiso. July nineteen seventy four: the Chazhma asks what are you doing here. August nineteen seventy four: lift off. March nineteen seventy five: Jack Anderson breaks the story. And two thousand and ten: the C I A releases its own history, still full of black lines.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-01.png"
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-19.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-39.png",
+"box": [
+66,
+657,
+1038,
+1315
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-43.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"img": "/home/claude/dd/az/src/hi/p-50.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+}
+],
+"chapter": "The Timeline",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "br23",
+"text": "That was Project Azorian. The ship went home, the black lines stayed on the pages, and the ocean kept the rest of its secret. Now let us travel north, to the frozen Arctic Ocean, where the ice drifts slowly in great circles, and where, in the spring of nineteen sixty two, an empty Soviet camp was waiting. The third file. Project Coldfeet.",
+"shots": [
+{
+"img": "/home/claude/dd/az/src/hi/p-50.png",
+"box": [
+66,
+114,
+1038,
+543
+]
+},
+{
+"card": "FILE THREE",
+"sub": "PROJECT COLDFEET",
+"bg": {
+"img": "/home/claude/dd/b1/src/cold/c-01.png"
+}
+}
+],
+"chapter": "File Three: Project Coldfeet",
+"pause": 8.0,
+"part": "cf"
+},
+{
+"id": "cf00",
+"text": "This story comes from an article in Studies in Intelligence, the C I A's own journal, written by William Leary in nineteen ninety five. It begins with an old problem of the spy trade. During the Second World War, getting an agent into enemy territory was not so difficult. There were parachutes. Thousands of people dropped into occupied Europe through the so called Joe holes in the floors of British and American bombers. Getting someone out again was another matter. Usually it meant a long and dangerous walk across hostile country. Sometimes a light plane, like the British Lysander, could land at night on a makeshift strip. But there was no easy way to lift a person straight off the ground and carry them away.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-01.png"
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-01.png",
+"box": [
+53,
+85,
+1023,
+569
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-01.png",
+"box": [
+53,
+469,
+1023,
+954
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf01",
+"text": "One idea came from the mail. In the nineteen twenties, an inventor named Lytle Brown had designed a way for airplanes to pick up mail bags without landing. All American Aviation perfected it. Two steel poles stood fifty four feet apart, with a line strung between them. An airplane came in on a gentle glide, a mechanic let out a steel cable with a four fingered grapple on the end, the grapple caught the line, and the bag was winched aboard. In nineteen forty three, the Army Air Forces tested it for rescuing airmen. The first instruments recorded more than seventeen g's, far too much for a human body. After changes to the line and the harness, the force came down to about seven.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-01.png",
+"box": [
+53,
+469,
+1023,
+954
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-01.png",
+"box": [
+53,
+854,
+1023,
+1338
+]
+}
+],
+"chapter": "The Mail Hook",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf02",
+"text": "On the fifth of September, nineteen forty three, a paratrooper, Lieutenant Alex Doster, volunteered for the first human pickup. A Stinson airplane caught the line at about a hundred and twenty five miles an hour. Doster was jerked straight up off the ground, then flew out behind the aircraft. In less than three minutes he was inside. During the Korean War, the C I A became interested. In nineteen fifty two it was trying to build a resistance network in Manchuria, and it needed a way to bring people out. On the twenty ninth of November, nineteen fifty two, a C I A airplane flew in to pick up members of a team. The team had been betrayed by a double agent. The plane was shot down, and two C I A officers, John Downey and Richard Fecteau, were captured. Fecteau was not released until December nineteen seventy one. Downey was freed in March nineteen seventy three. The need for a better way out was very real.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-01.png",
+"box": [
+53,
+854,
+1023,
+1338
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/cf-1.png",
+"box": [
+30,
+60,
+1080,
+380
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf03",
+"text": "Enter a remarkable inventor. Robert Edison Fulton Junior was born in nineteen oh nine, in the New York area, where his father was president of the Mack Truck Company. He studied at Harvard, then architecture in Vienna. In nineteen thirty two he set off on a motorcycle journey of seventeen months, through thirty two countries, about forty thousand miles. He took photographs for Pan American Airways as it built its routes across the Pacific. During the Second World War he invented a gunnery trainer that used film to simulate air combat, and the Navy ordered five hundred of them. After the war, he spent years building a flying automobile, which he called the Airphibian. He built eight versions, and was about ninety percent finished when the money ran out.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-04.png",
+"box": [
+53,
+85,
+1022,
+568
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-04.png"
+}
+],
+"chapter": "A Remarkable Inventor",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf04",
+"text": "While he was testing his flying car, Fulton often wondered what would happen if he were forced down somewhere no one could reach. A helicopter had only a short range. The mail hook system, he thought, was not the answer. In nineteen fifty he began experimenting with a weather balloon, a nylon line, and weights of ten or fifteen pounds. When at last it worked, he had his son film it, and he took the film to an old acquaintance, Admiral Luis de Florez, who had become the first director of technical research at the C I A. De Florez thought the military should handle it, and put him in touch with the Office of Naval Research, which gave Fulton a contract.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-04.png",
+"box": [
+53,
+468,
+1022,
+952
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-04.png",
+"box": [
+53,
+852,
+1022,
+1335
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf05",
+"text": "For years, Fulton flew over the desert near El Centro, California, in a Navy patrol plane, picking up heavier and heavier loads until the line began to snap. A braided nylon line, with a strength of four thousand pounds, solved that. By nineteen fifty eight the system had its final shape. A package dropped from an airplane held everything the person on the ground would need: a harness, five hundred feet of nylon line, and a bottle of helium to fill a balloon shaped like a small airship. The balloon carried the line straight up. The pickup airplane wore two long steel horns on its nose, thirty feet long, spread in a V. The pilot flew into the line, aiming at a bright marker at the four hundred and twenty five foot level. The line slid into the V, a spring loaded lock caught it, the balloon floated free, and the crew winched in whatever hung below. It came to be called Skyhook.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-04.png",
+"box": [
+53,
+852,
+1022,
+1335
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-05.png",
+"box": [
+53,
+85,
+1020,
+569
+]
+}
+],
+"chapter": "Skyhook",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf06",
+"text": "Before trying it with a person, Fulton used instrumented dummies. Then he used a pig, because a pig's nervous system is close to a human's. The pig left the ground, began to spin as it flew through the air at a hundred and twenty five miles an hour, and arrived on board unharmed, but rather confused. Once it recovered, the article says, it attacked the crew. The first human pickup came on the twelfth of August, nineteen fifty eight. Staff Sergeant Levi Woods of the Marine Corps was lifted into the sky and winched aboard. The first jolt, one man said, was like a kick in the pants. Then the passenger rose gently to about a hundred feet, and streamed out behind the plane, arms and legs spread to keep steady, until he was pulled inside. It took about six minutes.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-05.png",
+"box": [
+53,
+85,
+1020,
+569
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-05.png",
+"box": [
+53,
+469,
+1020,
+954
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf07",
+"text": "In August nineteen sixty, the Navy took a Skyhook plane to Point Barrow, Alaska, at the top of the continent. With Fulton aboard, it picked up mail from a floating ice island, collected mastodon tusks from an archaeological camp on the tundra, and lifted geological samples from a lake camp. It even dropped a rescue package near an icebreaker. The ship's boat brought it on deck, the crew inflated the balloon, and the package was snatched away. Everything was ready for a real mission. It came from the ice.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-05.png",
+"box": [
+53,
+469,
+1020,
+954
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-05.png"
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf08",
+"text": "In May nineteen sixty one, a Navy aircraft surveying the Arctic Ocean spotted an abandoned Soviet drifting station. A few days later the Soviets announced that they had left Station North Pole Nine, because the ice runway that supplied it had cracked. The Office of Naval Research was very interested. The year before, it had placed a listening network on an American drift station to follow Soviet submarines under the ice. It assumed the Soviets were doing the same to track American submarines, but it had no direct proof. It also simply wanted to see how the Soviets lived and worked on the ice. The station was too deep in the pack for an icebreaker and too far for a helicopter. But not too far for Skyhook. Captain John Cadwalader, who would command the operation, called it a wonderful opportunity.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-05.png",
+"box": [
+53,
+854,
+1020,
+1338
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/cf-1.png",
+"box": [
+30,
+60,
+1080,
+380
+]
+}
+],
+"chapter": "North Pole Station",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf09",
+"text": "Two men were chosen to go. Major James Smith of the Air Force was an experienced paratrooper and a Russian linguist, who had already lived on American drift stations. Lieutenant Leonard LeSchack of the Navy reserve was a former Antarctic geophysicist, who had set up the American listening system on the ice island T three. He had never jumped from an airplane, so he went quickly through the parachute course at Lakehurst. Through the summer, the two men practiced with the Skyhook gear in Maryland. But at the top of the Navy, skeptics argued that the plan would never work, and would probably cost the two men their lives. Approval came only in late September. Then the equipment failed in the cold chamber, a support aircraft fell through, and all the while the station drifted farther and farther away. The winter dragged on without a solution, Cadwalader wrote.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-05.png",
+"box": [
+53,
+854,
+1020,
+1338
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-06.png",
+"box": [
+54,
+85,
+1028,
+570
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf10",
+"text": "In March nineteen sixty two came unexpected news. The Soviets had left another station, North Pole Eight, in a hurry, after a pressure ridge destroyed its ice runway. It was newer, and easier to reach. In mid April the team flew north to Resolute Bay, in Canada, and began to search. For days, a large transport plane flew patterns over the ice, ten miles apart, then five miles apart. It found an old abandoned American station. It did not find North Pole Eight. With flying time running out and the weather turning, the search was called off. Then, on the fourth of May, the monthly ice patrol flight spotted the station, far to the east of where it should have been. And the Navy's money for the project had run out.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-06.png",
+"box": [
+54,
+85,
+1028,
+570
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-06.png",
+"box": [
+54,
+470,
+1028,
+956
+]
+}
+],
+"chapter": "The Search",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf11",
+"text": "Here the C I A steps in. Since the fall of nineteen sixty one, Fulton had been working with the Agency. A C I A owned company in Arizona, Intermountain Aviation, had fitted an old B seventeen bomber with the Skyhook gear, and its pilots, Connie Seigrist and Douglas Price, had flown practice mission after practice mission. The head of the company, Garfield Thorsrud, liked the idea. The Defense Intelligence Agency found thirty thousand dollars, and Operation Coldfeet was alive again. On the twenty sixth of May, the B seventeen and a support plane reached Point Barrow, Alaska. The next day, with a veteran polar navigator aboard, the bomber went looking. They flew north for almost four hours, then searched low over the ice. Seigrist remembered a forbidding dusky grey, the most desolate and uninviting place he had ever seen. They came home after more than thirteen hours, with nothing.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-06.png",
+"box": [
+54,
+470,
+1028,
+956
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-06.png",
+"box": [
+54,
+856,
+1028,
+1341
+]
+}
+],
+"chapter": "Coldfeet",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf12",
+"text": "On the twenty eighth of May, with help from a Navy patrol plane, they found it. The B seventeen circled the empty station. Streamers were dropped to read the wind. Then Major Smith went out through the Joe hole in the floor, and LeSchack followed him. Supplies came down after them. Smith's voice came up over a small hand held radio. All was well. The bomber turned for home. The plan gave the two men seventy two hours to explore the Soviet base. Meanwhile, at Point Barrow, mechanics fitted the long horns to the nose of the B seventeen, and the pilots made a practice pickup in front of the Arctic Research Laboratory.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-06.png"
+},
+{
+"img": "/home/claude/dd/b1/src/cold/cf-1.png",
+"box": [
+30,
+60,
+1080,
+380
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf13",
+"text": "On the thirty first of May they went back for the men. The B seventeen carried its whole crew, a jumpmaster, a winch operator, a man in the nose and a man in the tail, and three observers: Cadwalader, Thorsrud, and Robert Fulton himself. But the weather had changed. Warmer air over the ice had raised a thick fog, and the station could not be found. On the first of June, another search, and again nothing. On the second of June, the Navy patrol plane took off two and a half hours ahead of the bomber. With its better navigation equipment it found the station quickly, and guided the B seventeen in by radio.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-09.png",
+"box": [
+54,
+85,
+1026,
+571
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-09.png"
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf14",
+"text": "Conditions were marginal. The ice was grey, and there was no clear horizon. The wind blew at thirty knots, near the limit of what Skyhook could handle. First went the cargo: about a hundred and fifty pounds of exposed film, documents, and equipment samples. The two men held on to the canvas bag so it would not blow away. As Seigrist lined up, the horizon vanished. He said later that it felt like flying in a void. But the orange marker on the line gave him just enough to keep his wings level. He flew into the line, made good contact, and the cargo came aboard.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-09.png",
+"box": [
+54,
+471,
+1026,
+957
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/cf-1.png",
+"box": [
+30,
+60,
+1080,
+380
+]
+}
+],
+"chapter": "Up, Up and Away",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf15",
+"text": "Then Price took the controls for LeSchack. The wind was stronger now. As the balloon rose, LeSchack was torn from Smith's grip, fell forward on his stomach, and was dragged across the ice for about three hundred feet, until a block of ice stopped him. He was still lying there catching his breath when Price hooked the line. Smith watched him rise slowly into the air and disappear into the overcast. He was flying backwards, but he managed to turn himself around before he was hauled aboard. Last was Smith himself. He held on to a tractor while his balloon filled, and still he was dragged, until he caught a crack in the ice with his heels. The line struck the far end of the left horn. It just hung there, Seigrist remembered, for what felt like an eternity. Then it slid slowly down into the catch. The crew clamped it, released it, secured it, and winched Smith in. He was welcomed by Fulton, Cadwalader and Thorsrud, and handed a drink of what the article calls medicinal Scotch.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-09.png",
+"box": [
+54,
+857,
+1026,
+1343
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-09.png",
+"box": [
+54,
+471,
+1026,
+957
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "cf16",
+"text": "What had they found? Cadwalader reported intelligence of very great value. The Soviet station had been built to run silently for long periods, which confirmed how much the Soviets cared about listening under the ice. The papers and equipment also showed that Soviet research in polar weather and oceanography was ahead of American work. The Chief of Naval Research wrote that the pickups had been made in stronger winds and lower visibility than ever tried before, without a hitch, and in the best time yet, six and a half minutes. Later, helicopters that could refuel in the air took over much of Skyhook's work. But the article ends by saying that Fulton's Skyhook probably found its way into other secret operations after Coldfeet, operations that remain, in its words, shrouded in secrecy.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-11.png",
+"box": [
+53,
+85,
+1021,
+569
+]
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-11.png"
+},
+{
+"img": "/home/claude/dd/b1/src/cold/cf-1.png",
+"box": [
+30,
+60,
+1080,
+380
+]
+}
+],
+"chapter": "Very Great Value",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "br34",
+"text": "That was Project Coldfeet. Somewhere in the Arctic, the empty Soviet huts drifted on, until the ice took them. Our last file is warmer, and stranger. It begins in a Hollywood office, with a script nobody was ever meant to film. The fourth file. The Canadian Caper.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/cold/c-09.png"
+},
+{
+"card": "FILE FOUR",
+"sub": "THE CANADIAN CAPER",
+"bg": {
+"img": "/home/claude/dd/b1/src/argo/a-02.png"
+}
+}
+],
+"chapter": "File Four: The Canadian Caper",
+"pause": 8.0,
+"part": "ar"
+},
+{
+"id": "ar00",
+"text": "This last story is told by the man who led it. Antonio Mendez was a C I A officer in the Office of Technical Service, the part of the Agency that makes disguises, false documents and cover stories. Years later he wrote it down for the C I A's journal, Studies in Intelligence. The copy we have was approved for release in twenty twenty. He writes that the operation stayed a closely held secret until nineteen ninety seven, when the C I A decided to reveal it as part of its fiftieth anniversary. In his trade, he says, readiness is everything. Sometimes people have to be brought out of a dangerous country at short notice, and someone has to make them believable.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-01.png"
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-02.png"
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar01",
+"text": "On the fourth of November, nineteen seventy nine, militants took over the United States Embassy in Tehran. The crisis would last until January nineteen eighty one, when fifty three hostages were finally released. But not everyone was captured. Six Americans from the embassy's consular section had slipped out a back door into the street while the militants broke in the front. They found shelter with the Canadians. Two stayed at the home of Ambassador Kenneth Taylor. Four stayed at the home of his deputy, John Sheardown. One of them, an agricultural attach\u00e9, Lee Schatz, first hid for a week in the Swedish Embassy. The Swedish flag, Mendez writes, was his blanket.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-03.png"
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-03.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+}
+],
+"chapter": "Six Houseguests",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar02",
+"text": "On the eleventh of December, nineteen seventy nine, Mendez moved to a new job, chief of the branch that handled disguise and false documents worldwide. On his very first day, the six houseguests were on his desk. He formed a small team. The problems were familiar, but these were six people with no training in intelligence. And a failure, he writes, would receive immediate worldwide attention. It would hurt the United States, the President, the C I A, and the hostages still inside the embassy. The Canadians had a lot to lose as well, including their embassy in Tehran. The team began with the airport. They had recently moved one agent out through Mehrabad, so they knew something of its controls, and they kept collecting information from officers traveling in and out of Iran.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-03.png",
+"box": [
+55,
+858,
+1054,
+1344
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-04.png"
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar03",
+"text": "The key detail was a form. On arrival, every traveler filled in a two sheet form. The white copy stayed with immigration. The yellow copy stayed with the traveler, to be handed in on the way out. In theory, the two sheets were matched. In practice, few countries ever check. Earlier in nineteen seventy nine, Mendez writes, controls at Mehrabad had been so unprofessional that the forms were not even collected unless the traveler offered them. Then there was the cover story. Which passports should the six carry? What would they claim to be? Should they leave together or one by one? The C I A and the State Department each had strong opinions. The Canadians would have to be asked, too.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-04.png",
+"box": [
+55,
+85,
+1054,
+572
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-04.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+}
+],
+"chapter": "The Yellow Form",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar04",
+"text": "Ordinary American passports would draw attention. Other foreign passports worried C I A managers, who feared that ordinary people could not hold up a foreign cover. The technical team favored Canadian passports. But no one was sure Canada would bend its own passport laws. Mendez and a documents specialist he calls Joe Missouri flew to Ottawa with passport photos and invented life stories for the six. There they learned that the Canadian Parliament had already approved the use of Canadian passports for non citizens, for humanitarian reasons. The Americans asked for six spares as well. They also asked for two more for the C I A escorts. To those two, Canada said no.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-05.png"
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-05.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+}
+],
+"chapter": "Ottawa",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar05",
+"text": "At the meeting, a Canadian official thought one of the proposed false names sounded wrong for a traveler in Iran. Mendez simply chose another name on the spot, and signed it, in a matching hand, beside a fresh set of passport photos. It was mostly showmanship, he admits, but it helped show the Canadians they were dealing with experts. Then came the question of a cover story. Usually, Mendez writes, a cover should be dull, so dull that no one bothers to look twice. This time he wanted the opposite: a cover so exotic that no one would ever imagine it was being used for an operation. The idea had come to him the night before, at home in Maryland, while he was packing.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-06.png",
+"box": [
+55,
+85,
+1054,
+572
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-06.png"
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar06",
+"text": "Mendez had worked for years with consultants from show business. One of them was an award winning makeup expert he calls Jerome Calloway. From his hotel in Ottawa, Mendez telephoned him and asked one question: how many people would go on an advance trip to scout a location for a film? About eight, came the answer. A production manager, a cameraman, an art director, a transportation manager, a script consultant, an associate producer, a business manager, and a director. Film crews, after all, really do travel the world looking for the right street or the right hillside. And they are made up of people from everywhere. A Canadian film crew would not surprise anyone.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-06.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-07.png"
+}
+],
+"chapter": "A Hollywood Idea",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar07",
+"text": "Two other cover ideas were on the table. The Canadians suggested a group of food economists touring the developing world. The State Department suggested unemployed teachers looking for work at international schools. Mendez was not very excited about that one. Back in Washington, the film idea was not dismissed. Mendez notes it might even help a later military rescue: a film crew building a set near Tehran could, in theory, bring in a team disguised as set builders and cameramen. Over the next week he commuted between Ottawa and Washington, every message flagged Flash, the C I A's highest priority.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-07.png",
+"box": [
+55,
+85,
+1054,
+572
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-07.png",
+"box": [
+55,
+858,
+1054,
+1344
+]
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar08",
+"text": "One weekend, he flew to California with ten thousand dollars in cash, the first of several deliveries to set up a film company. On the old Columbia studio lot in Hollywood, in offices that had just been used by Michael Douglas for the production of The China Syndrome, a new company was born in four days, a weekend included. It was called Studio Six Productions. Telephones that normally took weeks to install were working by the fourth day, down to the paper clips. Full page advertisements went into Variety and The Hollywood Reporter. Reporters started asking who was behind it. Hollywood, Mendez writes, was an ideal place to create and dismantle a major cover company overnight.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-07.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-08.png",
+"box": [
+55,
+85,
+1054,
+572
+]
+}
+],
+"chapter": "Studio Six",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar09",
+"text": "Now the company needed a film. Star Wars had been a huge success, and science fiction was everywhere. Sitting at Jerome's kitchen table, they decided they wanted something with science fiction, Middle Eastern settings and mythology. Jerome pulled out a script that had been sent to him, based on an award winning novel, with set concepts drawn by a famous comic strip artist. No uninitiated person, Mendez says, could follow its complicated story, which suited them perfectly. They needed a title. Jerome remembered an old joke whose punch line used the word Argo. It had become a private rallying cry for the disguise team, a way to break the tension on long nights. He looked it up. In mythology, the Argo was the ship that carried Jason and the Argonauts to rescue the Golden Fleece from a dragon in a sacred garden. Perfect, Mendez writes. It described the situation exactly.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-08.png"
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-09.png",
+"box": [
+55,
+85,
+1054,
+572
+]
+}
+],
+"chapter": "Argo",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar10",
+"text": "Mendez designed a logo. The advertisements announced: Studio Six Productions presents Argo, a cosmic conflagration, from a story by Teresa Harris. Teresa Harris did not exist. It was the false name of the script consultant, a role that would be played by one of the six waiting in Tehran. Back in Washington, the team built a portfolio for the production manager, and typed r\u00e9sum\u00e9s for every member of the film crew, which doubled as briefing papers each of the six could carry in plain sight. In the end there were twelve Canadian passports and twelve American ones, so that there would be spares of everything. There were maple leaf pins and maple leaf luggage stickers, and airline tickets for an around the world trip.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-09.png",
+"box": [
+55,
+858,
+1054,
+1344
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-10.png"
+}
+],
+"chapter": null,
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar11",
+"text": "The Canadian diplomatic bag turned out to be the size of a pillowcase. Some of the disguise materials had to be left behind. The Canadians were growing impatient. They had made every concession quickly, and Washington still had not given its final approval. Mendez sat down in Ottawa and wrote a long cable describing exactly how the operation should be done. He was scolded for it when he returned to Washington, then told it was a fine piece of work. Within two days the plan was approved and the materials were on their way to Tehran. There were worrying signs. A journalist in Washington had guessed that six Americans were still hiding, and agreed to keep quiet. And at Ambassador Taylor's home, an unknown caller asked for one of the houseguests by name.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-10.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-11.png"
+}
+],
+"chapter": "The Pillowcase",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar12",
+"text": "Mendez and a second officer, a specialist he calls Julio, who spoke Spanish, French and Arabic, would go in separately, a day apart, so that if one was stopped the other might still get through. Julio got his Iranian visa in Geneva. Mendez went to the Iranian Embassy in Bonn, in a light disguise and a green turtleneck sweater he would wear for the rest of the operation. He realized only inside that he had left the film portfolio in the car. He told the consular official that he had a business meeting at the Sheraton in Tehran, with associates arriving from Hong Kong. He had his visa in about fifteen minutes. Then a message came: wait, the President wants to give final approval. Half an hour later came the answer. The President has just approved the Finding. You may proceed on your mission to Tehran. Good luck.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-11.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-12.png"
+}
+],
+"chapter": "Green Light",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar13",
+"text": "They arrived at Mehrabad at five in the morning on the twenty fifth of January, nineteen eighty. The yellow forms were still in use. Customs officers were mostly interested in Iranians leaving with gold or Persian rugs. They checked into the Sheraton and went looking for the Canadian Embassy. Their map was wrong, and they found themselves at the Swedish Embassy instead, a short walk from the American compound where fifty three Americans were being held. A polite young Iranian wrote down the right address in Farsi and put them in a taxi. Ambassador Taylor was waiting upstairs, a tall, lean man in jeans, a plaid shirt and cowboy boots. Most of his staff had already quietly left. The rest planned to close the embassy and leave on Monday, right after the flight the houseguests would take.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-12.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-13.png"
+}
+],
+"chapter": "Tehran",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar14",
+"text": "That evening they met the six at Sheardown's house, a large home behind a high wall in a quiet suburb. Two young married couples, Joseph and Kathleen Stafford, and Mark and Cora Lijek. And two single men, Bob Anders, the head of the consular section, and Lee Schatz. They had spent nearly three months there, cooking gourmet dinners and, Mendez writes, becoming masters of Scrabble. He explained the three cover stories and the plan, then sent them into the dining room to decide. When he came in, they were still debating. He did a little sleight of hand with two sugar cubes, the trick he always used to show how deception overcomes obstacles. The six decided to leave together, as the film crew of Studio Six.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-13.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-14.png"
+}
+],
+"chapter": "Meeting the Six",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar15",
+"text": "Saturday, the holy day, was spent at a table in the Canadian Embassy filling in passports, with Iranian visas copied from a recent Canadian example. Their story had them arriving from Hong Kong on a real flight that had landed at the same hour as Mendez and Julio, so the entry stamps in the two officers' own passports were perfect models. The worst thing that can happen, Mendez writes, is to forge the signature of an immigration officer, and then find that same officer about to stamp you out. You have to know how these systems work. Somewhere in the building, a Canadian security officer nicknamed Sledge was smashing the embassy's code machines with a twelve pound hammer. On Sunday night the six appeared transformed. Bob Anders, distinguished and conservative, now wore a blow dried hairstyle, a silk shirt open at the chest, a gold medallion, and his coat over his shoulders like a cape.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-14.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-15.png"
+}
+],
+"chapter": "Amateur Actors",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar16",
+"text": "After a seven course dinner, a Canadian diplomat put on fatigues, boots and sunglasses and played a hostile interrogator, to test their stories under pressure. A cable came from Ottawa approving the plan. Its last line read: See you later, exfiltrator. Early on Monday, the twenty eighth of January, nineteen eighty, Mendez overslept. His watch alarm went off and he slept through it, until the telephone woke him at three. At Mehrabad, the airport was quiet, and the officials were still sleepy. That was why they had chosen the seven thirty Swissair flight to Zurich. The six arrived, with not quite enough luggage for a Hollywood crew on a world tour, but with maple leaf stickers everywhere.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-15.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-15.png",
+"box": [
+55,
+858,
+1054,
+1344
+]
+}
+],
+"chapter": "Day of Departure",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar17",
+"text": "At immigration, the officer could not have cared less. He stamped each of them out and collected the yellow forms. One of the forms floated off his counter onto the floor. When no one was looking, Mendez picked it up and slipped it among his papers. It was the form forged for Bob Anders. Then the loudspeaker announced that the Swissair flight was delayed by a mechanical problem. For an hour they waited, making small talk, while guards questioned other travelers at random. At last the flight was called. As they climbed the steps, Bob Anders punched Mendez in the arm and said, you arranged for everything, didn't you. He was pointing at the name painted on the nose of the airplane: Aargau, a region of Switzerland. It sounded just like Argo. They waited until the plane had left Iranian airspace. Then they ordered Bloody Marys.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-16.png"
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-16.png",
+"box": [
+55,
+471,
+1054,
+958
+]
+}
+],
+"chapter": "Argau",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "ar18",
+"text": "In Zurich, some of the six knelt and kissed the ground. Mendez lent one of them his topcoat because it was chilly, and never got it back. It was government property, and he was scolded for it when he did his accounts. Just another trip, he writes. All part of the job. A few days later the story broke in Montreal, as a Canadian rescue. Billboards across America said Thank You, Canada. Ambassador Taylor became a hero, and lived his cover, Mendez writes, all the way. By the time Studio Six closed, a few weeks later, it had received twenty six scripts, including one from Steven Spielberg. In March, Mendez showed President Carter some of the cover materials and told him the story of Argo and Aargau. Only in nineteen ninety seven did the public learn the C I A's part.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/argo/a-16.png",
+"box": [
+55,
+858,
+1054,
+1344
+]
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-02.png"
+}
+],
+"chapter": "Thank You, Canada",
+"pause": 0.0,
+"part": null
+},
+{
+"id": "out0",
+"text": "And that is where our files close for tonight. A mind control program buried in seven boxes. A submarine raised in secret from three miles down. Two men lifted from the Arctic ice by a balloon and a hook. And six people who walked out of Tehran pretending to make a film that never existed. Every one of these stories stayed secret for years, and every one came out, slowly, one released page at a time. If you are still awake, thank you for keeping me company. If you would like more quiet evenings with the files, you can subscribe to The Declassified Desk. And if you like, tell me in the comments which of tonight's four stories you would want to hear about in full. Rest well. The files will keep.",
+"shots": [
+{
+"img": "/home/claude/dd/b1/src/mk/p-001.png"
+},
+{
+"img": "/home/claude/dd/b1/src/az/hi/p-01.png"
+},
+{
+"img": "/home/claude/dd/b1/src/cold/c-01.png"
+},
+{
+"img": "/home/claude/dd/b1/src/argo/a-02.png"
+},
+{
+"card": "FILES CLOSED",
+"sub": "sleep well",
+"bg": {
+"img": "/home/claude/dd/b1/src/argo/a-02.png"
+}
+}
+],
+"chapter": "Files Closed",
+"pause": 8.0,
+"part": null
+}
+]
