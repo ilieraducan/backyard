@@ -33,6 +33,11 @@
    "id": "jahresende-nebenkosten",
    "date": "2026-12-08",
    "metricool_id": 459572265
+  },
+  {
+   "id": "jahresende-resturlaub",
+   "date": "2026-12-09",
+   "metricool_id": 461123672
   }
  ]
 }
