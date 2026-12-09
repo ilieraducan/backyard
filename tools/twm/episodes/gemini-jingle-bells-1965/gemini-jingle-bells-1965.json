@@ -1,0 +1,316 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/gemini_long.mp4",
+ "workdir": "/home/claude/backyard/tools/twm/work_gemini",
+ "title": "JINGLE BELLS IN ORBIT",
+ "subtitle": "Gemini 6 and Gemini 7 · December 1965",
+ "title_bg": "/home/claude/twm_work/gemini/img/s65-63220.jpg",
+ "title_after": 1,
+ "intro_chapter": "The first song in space",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-133349-andante.mp3",
+  "/home/claude/long/music/loc-jukebox-659763-memories-of-christmas.mp3"
+ ],
+ "endcard": "SUBSCRIBE · THE WORLD MEANWHILE",
+ "segments": [
+  {
+   "text": "On December sixteenth, nineteen sixty-five, two American astronauts were circling the Earth at more than seventeen thousand miles an hour. A few hours before coming home, one of them calmly told Mission Control that he could see an unknown object. It was flying from north to south, very low, and it looked as if it might come down soon. Then the radio filled with music. The first song ever played in space was Jingle Bells.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-63220.jpg",
+     "box": [
+      0,
+      420,
+      1920,
+      1500
+     ]
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/gem_globe_intro.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-64040.jpg",
+     "box": [
+      0,
+      420,
+      1920,
+      1500
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The astronauts were Wally Schirra, a Navy pilot, and Tom Stafford, an Air Force pilot. Their mission, Gemini Six, was supposed to do something no one had done before: find another object in orbit and fly right up to it. The target was an uncrewed Agena rocket. On October twenty-fifth, nineteen sixty-five, the two men sat strapped in their capsule while the Agena lifted off. Six minutes later it blew apart. The mission was cancelled before it began.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-19406.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-56161.jpg",
+     "box": [
+      0,
+      600,
+      1106,
+      1222
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-57964.jpg"
+    }
+   ],
+   "chapter": "Two crews, one target"
+  },
+  {
+   "text": "NASA found a bolder idea. Gemini Seven, with Frank Borman and Jim Lovell, was about to fly a fourteen-day endurance mission. What if Gemini Six chased Gemini Seven instead? Gemini Seven launched on December fourth. The plan was to send Schirra and Stafford up eleven days later, with only days to turn the launch pad around.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/gem_cards_plan.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-41825.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-61632.jpg"
+    }
+   ],
+   "chapter": "A new plan"
+  },
+  {
+   "text": "On Sunday morning, December twelfth, the Titan rocket's engines roared to life. Then, about a second later, they stopped. A plug had dropped out of the rocket too early, and the computer shut everything down. The rules said that if the engines stopped on the pad, the crew should eject. Schirra trusted his instincts. The rocket had not moved, so he did not pull the handle. That decision saved the spacecraft, and the mission. Three days later they tried again.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/gem_cards_abort.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-59967.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-61916.jpg",
+     "box": [
+      0,
+      500,
+      1273,
+      1216
+     ]
+    }
+   ],
+   "chapter": "One second on the pad"
+  },
+  {
+   "text": "On December fifteenth, Gemini Six-A finally lifted off. For the first time in history, four human beings were in space at the same moment. A few hours later, Schirra steered his capsule toward Gemini Seven. They closed in until the two ships were barely a foot apart. Both crews took pictures of each other against the black sky and the blue Earth. For more than five hours they flew side by side. It was the first rendezvous of two crewed spacecraft, and it proved that ships could meet in orbit. Without it, there would be no trip to the Moon.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-66744.jpg",
+     "box": [
+      0,
+      560,
+      1265,
+      1272
+     ]
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/gem_cards_meet.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-63198.jpg",
+     "box": [
+      0,
+      500,
+      1839,
+      1534
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-63189.jpg",
+     "box": [
+      0,
+      420,
+      1920,
+      1500
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-63898.jpg",
+     "box": [
+      0,
+      420,
+      1920,
+      1500
+     ]
+    }
+   ],
+   "chapter": "Four people in orbit"
+  },
+  {
+   "text": "Meanwhile, in that same season of nineteen sixty-five, two other journeys were beginning.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/gem_globe_baikonur.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile…"
+  },
+  {
+   "text": "On November sixteenth, the Soviet Union launched a probe called Venera Three from Baikonur, in Kazakhstan. Its target was Venus. Radio contact was lost before it arrived, but on March first, nineteen sixty-six, its capsule struck the planet. It became the first object made on Earth to reach the surface of another world.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/gem_cards_venera.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile in the Soviet Union"
+  },
+  {
+   "text": "And back home, on December ninth, CBS aired a cartoon that its own executives expected to fail. It had no laugh track, children's voices, and a jazz piano score. It was called A Charlie Brown Christmas. Around fifteen million households tuned in, and it became a Christmas tradition.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/gem_globe_tv.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/gem_cards_cb.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile on American TV"
+  },
+  {
+   "text": "Now back to orbit. On December sixteenth, the last morning of their flight, Tom Stafford came on the radio. He reported an object, looking like a satellite, travelling north to south in polar orbit. He said it was very low and might be about to re-enter. For a moment, the people in Mission Control took him seriously. Then Stafford added: it looks like he's trying to signal us.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-45280.jpg",
+     "box": [
+      600,
+      0,
+      3700,
+      1758
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-63784.jpg",
+     "box": [
+      0,
+      420,
+      1920,
+      1500
+     ]
+    }
+   ],
+   "chapter": "The object in polar orbit"
+  },
+  {
+   "text": "What followed was a tiny harmonica and a string of little sleigh bells. Wally Schirra played Jingle Bells, and Tom Stafford shook the bells. The crew of Gemini Seven answered with laughter. The joke had been planned weeks earlier, and the instruments had been smuggled on board. The harmonica was a Hohner Little Lady with just eight notes, about four centimeters long.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/gem_cards_instr.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-63220.jpg",
+     "box": [
+      0,
+      420,
+      1920,
+      1500
+     ]
+    }
+   ],
+   "chapter": "Jingle Bells"
+  },
+  {
+   "text": "A few hours later Gemini Six-A splashed into the Atlantic Ocean. Sailors on the aircraft carrier U S S Wasp hung a banner on the deck: Season's Greetings. Two days later Gemini Seven came home too, after almost two weeks in orbit. In nineteen sixty-seven Stafford gave the harmonica and the bells to the Smithsonian, and today they are on display at the National Air and Space Museum in Washington.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-61824.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-61886.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-59990.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-66728.jpg"
+    }
+   ],
+   "chapter": "Splashdown"
+  },
+  {
+   "chapter": "Two weeks in a tiny cabin",
+   "text": "Spare a thought for the other crew. Frank Borman and Jim Lovell spent almost fourteen days inside a cabin about the size of the front seat of a small car. They ate, slept and worked shoulder to shoulder, testing whether people could survive in weightlessness for as long as a trip to the Moon and back would take. When they splashed down on December eighteenth, they had set a new record for the longest human spaceflight, a record that would stand for almost five years.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-41825.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-63771.jpg",
+     "box": [
+      0,
+      420,
+      1920,
+      1500
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-63898.jpg",
+     "box": [
+      0,
+      420,
+      1920,
+      1500
+     ]
+    }
+   ]
+  },
+  {
+   "text": "The rendezvous was serious work. It showed that spacecraft could find each other and fly together, which was the key to landing on the Moon less than four years later. But the moment people still remember is a little song in the dark. In the middle of the space race, two pilots reminded everyone listening that it was almost Christmas.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-63171.jpg",
+     "box": [
+      0,
+      420,
+      1920,
+      1500
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-63220.jpg",
+     "box": [
+      200,
+      300,
+      1720,
+      1155
+     ]
+    }
+   ],
+   "chapter": "Our take"
+  },
+  {
+   "text": "If you enjoyed this Christmas story from space, subscribe to The World Meanwhile for a new piece of history every day. And tell us in the comments: what song would you play if you were the first person on Mars?",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/gemini/img/s65-64040.jpg",
+     "box": [
+      0,
+      420,
+      1920,
+      1500
+     ]
+    }
+   ],
+   "chapter": "Outro"
+  }
+ ],
+ "shorts": []
+}
