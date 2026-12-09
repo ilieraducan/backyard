@@ -26,7 +26,17 @@ def dur(path):
     return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
                                 capture_output=True, text=True, check=True).stdout.strip())
 
+TTS_CHARS = [0]
+
 def tts(text, out, v):
+    if v.get("reuse") and os.path.exists(out) and os.path.getsize(out) > 1000:
+        w = wave.open(out); return w.getnframes() / w.getframerate()
+    if v.get("engine") == "chirp":  # Google Cloud TTS Chirp 3 HD (key in ~/.secrets/gtts_key)
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "twm"))
+        from gtts import synth
+        TTS_CHARS[0] += len(text)
+        d = synth(text, v.get("name", "en-US-Chirp3-HD-Charon"), out, float(v.get("rate", 0.95)))
+        return d
     p = subprocess.run(["python3", "-m", "piper", "-m", v["model"], "-s", str(v.get("speaker", 6)),
                         "--length-scale", str(v.get("length_scale", 1.0)), "--sentence-silence", "0.35", "-f", out],
                        input=text, text=True, capture_output=True)
@@ -40,7 +50,7 @@ def mmss(x):
     x = int(x); return f"{x//60}:{x%60:02d}" if x < 3600 else f"{x//3600}:{x%3600//60:02d}:{x%60:02d}"
 
 VF_FRAME = ("[0:v]split[a][b];"
-            "[a]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=40:4,eq=brightness=-0.32[bg];"
+            "[a]scale=480:270:force_original_aspect_ratio=increase,crop=480:270,boxblur=10:2,eq=brightness=-0.32,scale=1920:1080[bg];"
             "[b]scale=-2:1080,eq=contrast=1.06[fg];[bg][fg]overlay=(W-w)/2:0,{extra}fps=30,format=yuv420p[v]")
 
 def main(spec_path):
@@ -76,9 +86,11 @@ def main(spec_path):
     # 3) the film itself
     film_len = (a1 - a0) / speed
     o = f"{W}/p_film.mp4"
-    run(["ffmpeg", "-v", "error", "-y", "-ss", str(a0), "-t", f"{a1 - a0:.3f}", "-i", S["src"],
+    if not (S.get("reuse_film") and os.path.exists(o)):
+      run(["ffmpeg", "-v", "error", "-y", "-ss", str(a0), "-t", f"{a1 - a0:.3f}", "-i", S["src"],
          "-filter_complex", VF_FRAME.format(extra=f"setpts={1/speed:.4f}*PTS,"), "-map", "[v]", "-an",
-         "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", o]); parts.append(o)
+         "-c:v", "libx264", "-preset", S.get("film_preset", "veryfast"), "-crf", "20", o])
+    parts.append(o)
     film_len = dur(o)
     film_start = intro_len + TITLE
 
@@ -148,7 +160,8 @@ def main(spec_path):
     open(f"{W}/caps.ass", "w").write("\n".join(ass) + "\n")
 
     run(["ffmpeg", "-v", "error", "-y", "-i", f"{W}/video.mp4", "-i", f"{W}/audio.wav",
-         "-vf", "ass=" + f"{W}/caps.ass", "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+         "-vf", "ass=" + f"{W}/caps.ass", "-c:v", "libx264", "-preset", S.get("final_preset", "medium"),
+         *(["-b:v", S["final_bitrate"], "-maxrate", S["final_bitrate"], "-bufsize", "4M"] if S.get("final_bitrate") else ["-crf", "21"]),
          "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", S["out"]])
 
     ch = [f"0:00 {S.get('intro_chapter', 'Intro')}", f"{mmss(intro_len)} {S.get('film_chapter', 'The film begins')}"]
@@ -158,7 +171,7 @@ def main(spec_path):
     ch.append(f"{mmss(film_start + film_len)} {S.get('outro_chapter', 'What happened next')}")
     open(S["out"] + ".chapters.txt", "w").write("\n".join(ch) + "\n")
     json.dump({"total": total, "intro": intro_len, "film_start": film_start, "cues": placed}, open(S["out"] + ".cues.json", "w"), indent=1)
-    print("OK", S["out"], "total", round(total, 1), "s")
+    print("OK", S["out"], "total", round(total, 1), "s", "tts_chars", TTS_CHARS[0])
 
 if __name__ == "__main__":
     main(sys.argv[1])

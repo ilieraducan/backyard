@@ -1,0 +1,242 @@
+{
+ "src": "/home/claude/long/snowwhite/src.mp4",
+ "src_note": "archive.org/details/silent-snow-white (George Eastman Museum 1998 restoration of the EYE Filmmuseum tinted nitrate print, English intertitles re-created; no soundtrack, no logos). Opening credit cards (0-32 s) trimmed; runs at transfer speed.",
+ "trim": [
+  32.0,
+  3772.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/snowwhite/snow_white_1916.mp4",
+ "workdir": "/home/claude/long/snowwhite/work",
+ "title": "SNOW WHITE",
+ "subtitle": "FAMOUS PLAYERS · CHRISTMAS DAY 1916 · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "The film that inspired Walt Disney",
+ "film_chapter": "A wish in the snow",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [
+   [
+    2000,
+    4
+   ],
+   [
+    1385,
+    4
+   ],
+   [
+    210,
+    4
+   ],
+   [
+    3300,
+    3
+   ],
+   [
+    2360,
+    3
+   ],
+   [
+    3629,
+    4
+   ],
+   [
+    3755,
+    5
+   ]
+  ],
+  "text": "In the winter of 1916, a fifteen year old boy in Kansas City sat in a huge hall with thousands of people and watched this film, projected on a screen with four sides. Twenty one years later, that boy, Walt Disney, made Snow White and the Seven Dwarfs. This film was released on Christmas Day, 1916. Then it was thought destroyed in a vault fire, until one tinted copy turned up in a Dutch film archive. This is Snow White, in full, with the hidden stories behind it."
+ },
+ "cues": [
+  {
+   "t": 40,
+   "chapter": "",
+   "text": "A queen sits sewing by a window in winter. This little prologue was made especially for the film's release on Christmas Day, 1916."
+  },
+  {
+   "t": 122,
+   "chapter": "",
+   "text": "She wishes for a daughter with skin as white as snow, lips red as blood, and hair as black as her ebony window frame. The wish comes straight from the Brothers Grimm. What follows does not."
+  },
+  {
+   "t": 166,
+   "chapter": "Witch Hex",
+   "text": "Meet Witch Hex. She is not in the Grimm tale at all. She comes from a Broadway play, Snow White and the Seven Dwarfs, which opened in New York in 1912. Its author, the producer Winthrop Ames, wrote it under a pen name: Jessie Braham White. The witch's price for her magic: one day, Snow White's heart."
+  },
+  {
+   "t": 270,
+   "chapter": "Years passed",
+   "text": "The old queen dies. Her rival, the vain Brangomar, becomes queen, and the princess grows up."
+  },
+  {
+   "t": 300,
+   "chapter": "",
+   "text": "So many title cards in this film? The filmmakers kept much of the stage dialogue, so it has far more cards than most films of 1916."
+  },
+  {
+   "t": 395,
+   "chapter": "A princess in the kitchen",
+   "text": "The jealous queen takes away Snow White's princess clothes and makes her sweep and dust like a kitchen maid."
+  },
+  {
+   "t": 440,
+   "chapter": "",
+   "text": "Snow White is played by Marguerite Clark, the star of that Broadway play. She was four feet ten inches tall, and here she plays a young girl, though she was born in 1883. She was about thirty three years old."
+  },
+  {
+   "t": 505,
+   "chapter": "The prince goes hunting",
+   "text": "Prince Florimond of the neighbouring kingdom of Calydon goes hunting, and meets a little kitchen maid who has no idea she is talking to a prince."
+  },
+  {
+   "t": 640,
+   "chapter": "",
+   "text": "Look at the trees. This is Spanish moss. The forest scenes were filmed in Georgia, in the American South."
+  },
+  {
+   "t": 700,
+   "chapter": "The huntsman's cottage",
+   "text": "This is the home of Berthold the huntsman and his children. Remember them. They will save the day."
+  },
+  {
+   "t": 860,
+   "chapter": "The palace ball",
+   "text": "The palace ball. In 1918, a fan magazine asked readers to vote for their favourite actress. Mary Pickford won with a hundred and fifty eight thousand votes. Marguerite Clark came second, with almost a hundred and thirty nine thousand. For a while, she was Pickford's great rival."
+  },
+  {
+   "t": 1180,
+   "chapter": "A royal letter",
+   "text": "A letter from the King of Calydon: the prince must marry his cousin, Princess Snow White. But the prince has already fallen for someone else: the little kitchen maid."
+  },
+  {
+   "t": 1250,
+   "chapter": "",
+   "text": "Of course, the kitchen maid and the princess are the same girl."
+  },
+  {
+   "t": 1355,
+   "chapter": "Mirror, mirror",
+   "text": "The magic mirror appears only twice in this film. Here the queen's real motive seems different: she wants the prince for herself."
+  },
+  {
+   "t": 1395,
+   "chapter": "",
+   "text": "Queen Brangomar is Dorothy Cumming. Twelve years later she was Lillian Gish's cruel enemy in the classic The Wind."
+  },
+  {
+   "t": 1445,
+   "chapter": "The queen's order",
+   "text": "The queen summons the huntsman. If he does not kill the princess, his own children will suffer."
+  },
+  {
+   "t": 1660,
+   "chapter": "Into the forest",
+   "text": "But Berthold cannot do it. He begs forgiveness and lets Snow White run away into the forest."
+  },
+  {
+   "t": 1765,
+   "chapter": "",
+   "text": "Alone in the dark woods. This is J. Searle Dawley's direction. Six years earlier, at Edison's studio, he made the first film of Frankenstein. That one is also on this channel."
+  },
+  {
+   "t": 1880,
+   "chapter": "The house in the woods",
+   "text": "A little house, a table set for seven, and an empty bed."
+  },
+  {
+   "t": 1950,
+   "chapter": "Seven small dwarfs",
+   "text": "The seven dwarfs. They are not Doc, Grumpy and Dopey yet. In the play their names were Blick, Flick, Glick, Snick, Plick, Whick and Quee."
+  },
+  {
+   "t": 2085,
+   "chapter": "",
+   "text": "Someone has been drinking from my cup. Someone has eaten my porridge. The dwarfs borrow a few lines from another fairy tale."
+  },
+  {
+   "t": 2250,
+   "chapter": "",
+   "text": "And poor Quee, the youngest, nearly ninety nine years old, has not been washed in fifty years."
+  },
+  {
+   "t": 2420,
+   "chapter": "The huntsman is caught",
+   "text": "The huntsman brings the queen a heart, but not Snow White's. He is thrown into a cell."
+  },
+  {
+   "t": 2630,
+   "chapter": "A daring rescue",
+   "text": "His children come to the rescue, and the whole family escapes to find the prince."
+  },
+  {
+   "t": 2850,
+   "chapter": "The witch's potion",
+   "text": "Witch Hex finally gets her heart, and brews a potion for beauty. Instead, it gives her pig tails. The huntsman has tricked them both."
+  },
+  {
+   "t": 2935,
+   "chapter": "",
+   "text": "Mirror, mirror, where does Snow White dwell? Now the queen knows the princess is alive."
+  },
+  {
+   "t": 3040,
+   "chapter": "The pedlar",
+   "text": "The queen disguises herself as a pedlar woman, selling ribbons, laces, and a poisoned comb."
+  },
+  {
+   "t": 3285,
+   "chapter": "The poisoned apple",
+   "text": "Then she returns as a pieman, with a poisoned apple. This young pieman was a brand new actor named Richard Barthelmess. Three years later he starred in Broken Blossoms. He was nominated at the very first Academy Awards, and he helped found the Academy itself."
+  },
+  {
+   "t": 3360,
+   "chapter": "",
+   "text": "The dwarfs find Snow White lying still. The huntsman's family brings help."
+  },
+  {
+   "t": 3440,
+   "chapter": "The prince arrives",
+   "text": "Prince Florimond rides into the forest, and finds his princess."
+  },
+  {
+   "t": 3560,
+   "chapter": "",
+   "text": "Why does this film still exist? For decades it was believed destroyed in a vault fire. Then one tinted nitrate print, with Dutch title cards, was found in Amsterdam. In 1998 the George Eastman Museum restored it, translating the Dutch titles back into English with the help of Ames's original script. Some scenes are still missing, like the stork delivering the baby princess."
+  },
+  {
+   "t": 3631,
+   "chapter": "Snow White lives",
+   "text": "A little piece of apple was stuck in her throat. Snow White lives!"
+  },
+  {
+   "t": 3662,
+   "chapter": "Long live the little queen",
+   "text": "The queen breaks the magic mirror and shows her true face, and the witch finally gets the hair she wanted. In this version, the wicked queen is even forgiven."
+  },
+  {
+   "t": 3725,
+   "chapter": "",
+   "text": "And the dwarfs? Snow White won't let them go. They must stay with her, always."
+  }
+ ],
+ "outro_frame": 3755,
+ "outro": {
+  "text": "Walt Disney later called this film a perfect story. In 1937 his animated Snow White and the Seven Dwarfs opened, twenty one years after that day in Kansas City. Marguerite Clark retired from films in 1921, after marrying a New Orleans businessman. Most of her films are lost. This one survived by a miracle. Subscribe for more lost Christmas films and the strange stories behind them. Which Snow White did you see first? Tell us in the comments."
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-762750-berceuse-lullaby.mp3",
+  "/home/claude/long/music/loc-jukebox-12444-humoresque.mp3",
+  "/home/claude/long/music/loc-jukebox-62396-ballet-music-dance-of-the-trojan-maidens-and-mirror-dance.mp3",
+  "/home/claude/long/music/loc-jukebox-130499-march-of-the-toys.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "reuse_film": true,
+ "final_preset": "veryfast",
+ "final_bitrate": "1500k",
+ "film_preset": "ultrafast"
+}
