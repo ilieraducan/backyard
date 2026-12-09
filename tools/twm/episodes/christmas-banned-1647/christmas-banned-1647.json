@@ -1,0 +1,401 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/xmasban_long.mp4",
+ "workdir": "/home/claude/backyard/tools/twm/work_xmasban",
+ "title": "THE YEAR CHRISTMAS WAS BANNED",
+ "subtitle": "Puritan England 1647 \u00b7 Boston 1659",
+ "title_bg": "/home/claude/twm_work/xmasban/img/wedding.jpg",
+ "title_after": 1,
+ "intro_chapter": "Christmas against the law",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-132080-yule-tide-a-christmas-fantasia.mp3",
+  "/home/claude/long/music/loc-jukebox-654944-christmas-melodies.mp3",
+  "/home/claude/long/music/loc-jukebox-647524-christmas-symphony.mp3",
+  "/home/claude/long/music/loc-jukebox-733638-medley-of-christmas-carols.mp3"
+ ],
+ "endcard": "SUBSCRIBE \u00b7 THE WORLD MEANWHILE",
+ "segments": [
+  {
+   "text": "On Christmas morning, sixteen forty-seven, the mayor of Canterbury walked through his city telling shopkeepers to open their doors. Christmas, he reminded them, was now against the law. By the end of the day, the mayor had been knocked down into the mud, and an English city was in open revolt. This is the true story of the years when Christmas was banned, first in England, and then in America.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/xmasban/img/feast.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/brawl.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_globe_intro.mp4",
+     "ss": 0
+    }
+   ]
+  },
+  {
+   "text": "To understand how anyone could ban Christmas, you have to meet the Puritans. They were strict Protestants who wanted to clean the Church of England of everything they saw as Catholic or pagan. And Christmas, to them, was the worst offender. The Bible, they pointed out, never gives a date for the birth of Jesus. Worse, the twelve days of Christmas had become a season of drinking, gambling, dancing and noisy street parties, led in many places by a mock ruler called the Lord of Misrule.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/xmasban/img/wedding.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/feast.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/dance.jpg"
+    }
+   ],
+   "chapter": "A holiday the Puritans hated"
+  },
+  {
+   "text": "In the sixteen forties, the Puritans got their chance. England was at war with itself. King Charles the First was fighting his own Parliament, and Parliament was dominated by Puritans. In sixteen forty-two, Parliament ordered a day of fasting and prayer on the last Wednesday of every month.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/xmasban/img/charles1.jpg",
+     "box": [
+      0,
+      300,
+      2779,
+      2500
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/westminster.jpg"
+    }
+   ],
+   "chapter": "A king against Parliament"
+  },
+  {
+   "text": "In sixteen forty-four, the twenty-fifth of December fell on exactly that Wednesday. Parliament did not move the fast. Instead, it told the nation to keep it, and to spend Christmas Day in sober, solemn repentance. No feasting. No mince pies. Then, on the eighth of June, sixteen forty-seven, Parliament went all the way. An ordinance abolished the feast of the Nativity of Christ, together with Easter, Whitsun and every other holy day.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_law.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/westminster.jpg",
+     "box": [
+      1000,
+      200,
+      2600,
+      1500
+     ]
+    }
+   ],
+   "chapter": "The fast that fell on Christmas",
+   "quote": "\"...the said Feast of the Nativity of Christ, Easter and Whitsuntide ... shall be no longer observed\" \u2014 Ordinance of 8 June 1647"
+  },
+  {
+   "text": "To soften the blow, Parliament offered a replacement: a day off for students, apprentices and servants on the second Tuesday of every month. Nobody was fooled. Christmas was the oldest party of the English year, and that December, people were ready to fight for it.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/xmasban/img/concert.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/winter.jpg",
+     "box": [
+      0,
+      400,
+      2380,
+      2700
+     ]
+    }
+   ],
+   "chapter": "A day off instead"
+  },
+  {
+   "text": "The protest started in print. Pamphlets defended Old Father Christmas as if he were a man on trial. The poet John Taylor, a former Thames boatman known as the Water Poet, complained that the merry lords of misrule had been suppressed by the mad lords of bad rule at Westminster. When Christmas came, the anger spilled into the streets. In Ipswich, one person was reportedly killed in the trouble. In London, a strong presence of troops prevented large riots, but many people simply ignored the ban behind closed doors.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/xmasban/img/novdec.jpg",
+     "box": [
+      0,
+      0,
+      900,
+      1169
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/lambeth.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/whitehall47.jpg"
+    }
+   ],
+   "chapter": "Lords of bad rule",
+   "quote": "\"...the merry lords of misrule suppressed by the mad lords of bad rule at Westminster.\" \u2014 John Taylor"
+  },
+  {
+   "text": "Nowhere was the fight fiercer than in Canterbury, the ancient cathedral city in Kent. On Christmas Day, sixteen forty-seven, the mayor, William Bridge, ordered the shops to open as on any working day. Only a handful obeyed. As the mayor walked the streets urging the others to open, a crowd gathered around him.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/xmasban/img/canterbury.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_map_kent.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Canterbury, Christmas Day 1647"
+  },
+  {
+   "text": "Goods were thrown out of the few open shops. The mayor called on his men with pikes, but the crowd only grew. Then they knocked the mayor down and rolled him in the mud. According to local accounts, the rioters even started a game of football in the streets, and their cry was: For God, King Charles and Kent!",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/xmasban/img/pikeman.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/brawl.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_cant.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "The mayor in the mud"
+  },
+  {
+   "text": "Parliament wanted the ringleaders punished. But when they were brought to trial, the grand jury of Kent refused to indict them. The quarrel over Christmas grew into a county-wide petition, and then into armed rebellion. On the first of June, sixteen forty-eight, the Kentish rebels were crushed by Parliament's army at the Battle of Maidstone. It was part of what historians call the Second English Civil War. Seven months later, on the thirtieth of January, sixteen forty-nine, King Charles the First was beheaded on a scaffold outside the Banqueting House in Whitehall, in London. England had no king, and it still had no Christmas.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_map_kent.mp4",
+     "ss": 5
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/marching.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_war.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "From a riot to a war"
+  },
+  {
+   "text": "But while England argued about Christmas, the rest of the world did not stand still. Let's spin the globe to sixteen forty-seven.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_globe_naples.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile\u2026"
+  },
+  {
+   "text": "In Naples, then one of the largest cities in Europe and ruled by Spain, the government needed money for its wars. So it put a new tax on fruit, the food of the poor. On the seventh of July, sixteen forty-seven, fruit sellers clashed with tax collectors at the market, and the customs house went up in flames. The leader who rose out of the crowd was a twenty-seven-year-old fisherman and fish seller named Tommaso Aniello, known as Masaniello. He knew the tax men well: he was a famous smuggler, who had spent years sneaking fish and flour past the customs posts. Within days he was ruling the city from a wooden platform outside his house, and on the thirteenth of July, the Spanish viceroy, the Duke of Arcos, signed an agreement granting the people's demands. A fisherman had beaten an empire, at least for a week. Then it all collapsed. On the sixteenth of July, just nine days after the revolt began, Masaniello was murdered. The rebellion went on without him, and Spain did not retake Naples until April sixteen forty-eight.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_globe_naples.mp4",
+     "ss": 3
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/naples.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_naples.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/naples2.jpg",
+     "box": [
+      0,
+      600,
+      2412,
+      2600
+     ]
+    }
+   ],
+   "chapter": "Meanwhile in Naples"
+  },
+  {
+   "text": "On the other side of the Atlantic, on the eleventh of May, sixteen forty-seven, a ship brought a new governor to the small Dutch town of New Amsterdam. His name was Peter Stuyvesant. He walked on one leg and one wooden one, the other leg lost to a cannonball while fighting the Spanish in sixteen forty-four. He was a strict, hard-handed governor, but under him the little town on Manhattan grew to more than a thousand people. Stuyvesant would rule the colony for seventeen years, until an English fleet arrived in sixteen sixty-four and New Amsterdam became New York.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_globe_nyc.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/ships.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_nyc.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile in New Amsterdam"
+  },
+  {
+   "text": "Back in England, Oliver Cromwell's government kept the ban for the rest of the sixteen fifties. Soldiers patrolled London to seize food and decorations meant for Christmas feasts, and town criers walked the streets calling: No Christmas! Shops and markets were expected to stay open as usual. In sixteen fifty-six, members of Parliament even proposed a new, tougher law against Christmas, but it never passed.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/xmasban/img/cromwell.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/guard.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_evelyn.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "No Christmas"
+  },
+  {
+   "text": "But Christmas did not die. It went indoors. On Christmas Day, sixteen fifty-seven, the writer John Evelyn went to a small chapel in London to celebrate in secret. Soldiers surrounded the chapel, and, as Evelyn wrote in his diary, they held their muskets against the worshippers as they went up to receive communion, as if they would shoot them at the altar. Evelyn was questioned and released. Across England, families quietly kept the day at home, and many local officials looked the other way.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_evelyn.mp4",
+     "ss": 4.5
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/whitehall.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/evergreens.jpg",
+     "box": [
+      0,
+      0,
+      3400,
+      2100
+     ]
+    }
+   ],
+   "chapter": "Christmas goes underground"
+  },
+  {
+   "text": "Here is the twist for Americans. The war on Christmas crossed the ocean with the Puritans. In Plymouth Colony, on Christmas Day, sixteen twenty-one, Governor William Bradford found newcomers playing games in the street instead of working. He took away their gear and told them they could keep the day at home, but there would be no gaming or revelling in the streets. Nothing of the kind, Bradford noted with satisfaction, was openly tried again.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_map_atlantic.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/ships.jpg",
+     "box": [
+      400,
+      200,
+      3000,
+      2000
+     ]
+    }
+   ],
+   "chapter": "The ban crosses the ocean",
+   "quote": "\"...ther should be no gameing or revelling in ye streets.\" \u2014 William Bradford, Of Plymouth Plantation"
+  },
+  {
+   "text": "Then, in sixteen fifty-nine, the Massachusetts Bay Colony made it law. Anyone found observing any such day as Christmas, whether by not working, by feasting, or in any other way, had to pay a fine of five shillings. Not feasting, not resting, not anything. The law stayed on the books for more than twenty years, and it was more than a symbol. It said that in Massachusetts, the twenty-fifth of December was to be an ordinary working day.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_boston.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/feast.jpg",
+     "box": [
+      0,
+      0,
+      1686,
+      1181
+     ]
+    }
+   ],
+   "chapter": "Boston, 1659: five shillings",
+   "quote": "\"...whosoever shall be found observing any such day as Christmas...\" \u2014 Massachusetts Bay General Court, 1659"
+  },
+  {
+   "text": "In England, the end came with the monarchy. In sixteen sixty, Charles the Second, the son of the executed king, returned to the throne, and Christmas came back with him. In England, the ban had lasted about thirteen years. The mince pies, the carols and the Christmas dinner all returned, and they never left again. Massachusetts held out longer. Only in sixteen eighty-one, under pressure from the government in London, did the colony repeal its Christmas law. And in sixteen eighty-six, a royal governor, Sir Edmund Andros, attended a Christmas service in Boston guarded by redcoats, in case of trouble.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/xmasban/img/charles2.jpg",
+     "box": [
+      0,
+      200,
+      2567,
+      2700
+     ]
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_return.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Christmas comes back"
+  },
+  {
+   "text": "Even then, many New Englanders kept ignoring the holiday for generations. Christmas did not become a public holiday in Massachusetts until eighteen fifty-six, more than two centuries after the Puritans first tried to abolish it.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_return.mp4",
+     "ss": 8.5
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/xtree.jpg"
+    }
+   ],
+   "chapter": "The long road to a holiday"
+  },
+  {
+   "text": "So the next time someone says Christmas is under attack, remember sixteen forty-seven: a law, a muddy mayor, a football game in the streets of Canterbury, and a fight that helped push England into war. History happens all at once. If you enjoyed this story, subscribe to The World Meanwhile, and tell me in the comments: which old Christmas tradition would you fight to keep?",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/xmasban/img/evergreens.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/xmasban/img/xtree.jpg",
+     "box": [
+      600,
+      0,
+      3000,
+      1600
+     ]
+    }
+   ],
+   "chapter": "Our take"
+  }
+ ],
+ "shorts": [
+  {
+   "out": "/home/claude/backyard/tools/twm/out/xmasban_short_riot.mp4",
+   "hook": "CHRISTMAS WAS ILLEGAL",
+   "segments": [
+    {
+     "text": "In sixteen forty-seven, Christmas was against the law in England. Parliament had abolished it, together with Easter, and shops were ordered to stay open on Christmas Day like any other day.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/xmasban/img/feast.jpg"
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_law.mp4",
+       "ss": 8
+      }
+     ]
+    },
+    {
+     "text": "In Canterbury, the mayor walked the streets telling shopkeepers to open. Goods were thrown out of the few open shops. Then the crowd knocked the mayor down and rolled him in the mud.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/xmasban/img/canterbury.jpg"
+      },
+      {
+       "img": "/home/claude/twm_work/xmasban/img/brawl.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Then they played football in the streets, shouting: For God, King Charles and Kent! A jury refused to punish them, and months later, all of Kent rose in armed rebellion. Follow for more.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/xb_cards_cant.mp4",
+       "ss": 8
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/xb_map_kent.mp4",
+       "ss": 6
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

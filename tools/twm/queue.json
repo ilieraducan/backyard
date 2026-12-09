@@ -171,6 +171,17 @@
    "note": "meanwhile 1087: William the Conqueror dies (Orderic Vitalis), Pisa/Genoa raid Mahdia; scheduled 14:00/15:30/17:00 shorts, 19:00 long (Berlin)"
   },
   {
+   "slug": "christmas-banned-1647",
+   "title": "The Year Christmas Was Banned: Puritan England 1647 and Boston 1659",
+   "date": "2026-12-09",
+   "long": "NWU7kQB8uag",
+   "shorts": [
+    "JXZ0jBfqzTA"
+   ],
+   "scheduled": "2026-12-09 Short 17:00, long 19:00 (Berlin); playlist Christmas in History",
+   "note": "1 Short per user decision 2026-12-07; meanwhile 1647: Masaniello's Naples revolt, Stuyvesant in New Amsterdam. Run had no push access — files in Drive patch twm-christmas-banned-1647-2026-12-09.patch"
+  },
+  {
    "slug": "napoleon-christmas-eve-1800",
    "title": "Christmas Eve 1800: The Bomb That Almost Killed Napoleon",
    "date": "2026-12-10",
@@ -205,7 +216,8 @@
    "date": "2026-12-09",
    "slug": "christmas-banned-1647",
    "title": "The Year Christmas Was Banned: Puritan England 1647 and Boston 1659",
-   "angle": "Parliament ban, Canterbury plum-pudding riots, Massachusetts fine of five shillings."
+   "angle": "Parliament ban, Canterbury plum-pudding riots, Massachusetts fine of five shillings.",
+   "made": true
   },
   {
    "date": "2026-12-10",
