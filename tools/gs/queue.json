@@ -91,6 +91,17 @@
    ],
    "minutes": 18.25,
    "next": "christmas-3: Baum part 2 (reindeer, Christmas Eve, chimney, stockings)"
+  },
+  {
+   "ep": "christmas-3",
+   "date": "2026-12-10",
+   "publish": "2026-12-11 00:30",
+   "id": "OtdkXwKWhf0",
+   "stories": [
+    "The Life and Adventures of Santa Claus (Baum 1902), part 2: toys, Knooks lend reindeer Glossie & Flossie, sleigh on Christmas Eve, chimneys, first stockings, night ride"
+   ],
+   "minutes": 17.6,
+   "next": "christmas-4: Nutcracker part 1 (folder xmas4)"
   }
  ]
 }
