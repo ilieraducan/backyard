@@ -1,0 +1,217 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/shackleton_long.mp4",
+ "workdir": "/home/claude/backyard/tools/twm/work_shackleton",
+ "title": "CHRISTMAS IN THE ICE",
+ "subtitle": "Shackleton's Endurance \u00b7 1914",
+ "title_bg": "/home/claude/twm_work/shackleton/img/001.jpg",
+ "title_after": 1,
+ "intro_chapter": "The last Christmas aboard",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-655458-andante-cantabile.mp3",
+  "/home/claude/long/music/loc-jukebox-762933-largo.mp3",
+  "/home/claude/long/music/loc-jukebox-659763-memories-of-christmas.mp3"
+ ],
+ "endcard": "SUBSCRIBE \u00b7 THE WORLD MEANWHILE",
+ "segments": [
+  {
+   "text": "On Christmas morning, nineteen fourteen, a small wooden ship was stuck among floating ice near the bottom of the world. Her crew ate turtle soup and Christmas pudding, sang songs, and toasted the people at home. Not one of them knew that this was the last Christmas they would spend on a ship for a very long time. The ship was called Endurance, and she was about to earn her name.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/shackleton/img/001.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sh_globe_intro.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/003.jpg"
+    }
+   ]
+  },
+  {
+   "text": "Her leader was Ernest Shackleton, an Irish-born explorer who had already been close to the South Pole. Now he wanted something bigger: the first walk across the whole Antarctic continent, from one sea to the other. The Endurance would carry twenty-eight men and close to seventy sled dogs to the coast of the Weddell Sea. The ship left Plymouth in August nineteen fourteen, just days after Britain went to war. Shackleton offered his ship to the navy. The answer was a one-word telegram: Proceed.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/shackleton/img/002.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sh_cards_plan.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/004.jpg"
+    }
+   ],
+   "chapter": "The plan"
+  },
+  {
+   "text": "In November they reached South Georgia, a whaling island in the South Atlantic. The whalers warned them that the ice was worse that year than anyone could remember. On December fifth, the Endurance sailed south anyway. Two days later she met the first pack ice. For weeks the ship rammed her way forward, backing up and charging again, through a maze of floating floes.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/shackleton/img/007.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/005.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/011.jpg"
+    }
+   ],
+   "chapter": "Last land for 497 days"
+  },
+  {
+   "text": "Christmas Day began with ice holding the ship still until six in the morning. At midnight grog was served on deck. One of the men decorated the wardroom with flags and gave every man a small present. Dinner was turtle soup, whitebait, jugged hare, Christmas pudding, mince pies, dates, figs and crystallised fruit, with rum and stout. In the evening everyone joined a sing-song. The ship's meteorologist, Leonard Hussey, played a home-made violin with a single string. That day they still made seventy-one miles. Since entering the pack, they had come four hundred and eighty.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sh_cards_menu.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/003.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/013.jpg"
+    }
+   ],
+   "chapter": "Christmas in the pack"
+  },
+  {
+   "text": "But the world they had left behind was having a very different Christmas.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sh_globe_truce.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile\u2026"
+  },
+  {
+   "text": "In Flanders, British and German soldiers faced each other from muddy trenches. On Christmas Eve and Christmas Day, along parts of the front, the shooting stopped. Men sang carols to each other across no man's land, then climbed out, shook hands, and swapped tobacco and buttons. It was never ordered and never repeated on that scale. Within days, the war went on.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sh_cards_truce.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile on the Western Front"
+  },
+  {
+   "text": "And just a few weeks earlier, the war had reached the Endurance's own ocean. On December eighth, nineteen fourteen, a German squadron under Admiral von Spee came to raid the Falkland Islands. British battlecruisers were already waiting there. By evening four German warships were sunk, and von Spee and both his sons were dead.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sh_globe_falk.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sh_cards_falk.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile in the South Atlantic"
+  },
+  {
+   "text": "On January eighteenth, nineteen fifteen, the ice closed around the Endurance. By the next morning, no open water could be seen from the deck. She was only about a day's sail from the coast. The men tried to cut her free with saws and picks. It was hopeless. The ship was locked in, and the whole Weddell Sea began to carry her slowly north. They lived aboard through the long polar night, playing football on the ice and racing the dogs.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/shackleton/img/019.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/016.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/017.jpg"
+    }
+   ],
+   "chapter": "Frozen in"
+  },
+  {
+   "text": "In October the pressure became unbearable. The ice squeezed the hull until the beams cracked. On October twenty-seventh, Shackleton ordered everyone onto the ice. The photographer, Frank Hurley, later went back into the flooded wreck to rescue his glass-plate negatives. On November twenty-first, nineteen fifteen, the Endurance slipped under. 'She's going, boys,' Shackleton said.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/shackleton/img/026.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/030.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/032.jpg"
+    }
+   ],
+   "chapter": "She's going, boys"
+  },
+  {
+   "text": "Their second Christmas came on a drifting floe. Shackleton decided to march toward land, dragging the lifeboats. So December twenty-second was kept as Christmas Day, and the men ate most of the luxuries they had left in one last feast before the march began. The going was brutal. Soon they gave up and camped again, waiting for the ice to break.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/shackleton/img/034.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/037.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/038.jpg"
+    }
+   ],
+   "chapter": "Christmas on the ice"
+  },
+  {
+   "text": "In April nineteen sixteen the floe broke up. The men took to three small boats and, after a terrible week at sea, landed on Elephant Island. It was the first time they had stood on solid ground in four hundred and ninety-seven days. No ship would ever look for them there. So Shackleton took five men and the lifeboat James Caird across some eight hundred miles of the stormiest ocean on Earth. They reached South Georgia, crossed its unmapped mountains on foot, and walked into a whaling station.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/shackleton/img/049.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sh_cards_caird.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/054.jpg"
+    }
+   ],
+   "chapter": "Elephant Island"
+  },
+  {
+   "text": "It took four attempts to get back through the ice. On August thirtieth, nineteen sixteen, the Chilean tug Yelcho appeared off Elephant Island. Shackleton shouted to ask if everyone was well. All twenty-two men left on the beach were alive.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/shackleton/img/067.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/075.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/076.jpg"
+    }
+   ],
+   "chapter": "All safe, all well"
+  },
+  {
+   "text": "The expedition failed at everything it set out to do. But not one man from the Endurance died. And in March twenty twenty-two, searchers found the ship herself, almost three thousand metres down, her name still readable on the stern.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sh_cards_end.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/shackleton/img/001.jpg"
+    }
+   ],
+   "chapter": "Our take"
+  },
+  {
+   "text": "If you enjoyed this Christmas story, subscribe to The World Meanwhile for more history at Christmas. And tell us in the comments: what would you have eaten at that last feast on the ice?",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/shackleton/img/076.jpg"
+    }
+   ],
+   "chapter": "Outro"
+  }
+ ],
+ "shorts": []
+}
