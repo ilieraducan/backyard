@@ -1,0 +1,5 @@
+A piston moves in a straight line. Wheels go round. The connection between them is the crank. The piston rod drives a crosshead sliding between guide bars, and from the crosshead a long connecting rod reaches back to a pin on the driving wheel. On Forney's example engine, that rod is seven feet long. Push and pull on the pin, and the wheel turns.
+
+But a single crank has a problem. Twice in every turn, the rod and the crank line up in a straight line. Push as hard as you like at that moment, and the wheel won't turn. These are called the dead points. A factory steam engine gets past them with a heavy flywheel. A locomotive can't carry one.
+
+So it uses two cylinders. The crank on the right side and the crank on the left side are set a quarter turn apart, at right angles. Whenever one side is stuck on a dead point, the other side is in the best position to push. That's why, Forney explains, every locomotive has two cylinders. With only one, if it stopped on a dead point, it might never start again.

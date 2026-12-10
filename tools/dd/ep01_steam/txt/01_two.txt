@@ -1,0 +1,5 @@
+In 1874, a mechanical engineer named Matthias Forney wrote a book called the Catechism of the Locomotive. It was written as questions and answers, for the men who actually ran these engines. And his very first description of a locomotive is surprisingly simple.
+
+A locomotive, he says, is a boiler for making steam, and a pair of high-pressure steam engines. All of it mounted on a frame and wheels, made to run on two rails.
+
+That's it. A boiler and two engines. Everything else on the machine exists to feed the boiler, to control the engines, or to keep the whole thing on the track. So let's start where the power starts. With the fire.

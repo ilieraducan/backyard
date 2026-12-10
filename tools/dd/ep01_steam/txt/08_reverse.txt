@@ -1,0 +1,3 @@
+A locomotive has to run backward as well as forward. To do it, each cylinder gets not one eccentric, but two. One is set to move the valve for running forward. The other is set for running backward.
+
+The ends of the two eccentric rods meet at a curved slotted bar called the link. Raise or lower the link, and you choose which eccentric drives the valve. The engineer does this with the reverse lever in the cab. Pull it one way, the engine runs forward. Push it the other way, and it runs in reverse. Hold it partway, and the valve moves a shorter distance, letting in steam for only part of the stroke and saving fuel once the train is rolling.

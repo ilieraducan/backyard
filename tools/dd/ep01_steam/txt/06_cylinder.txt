@@ -1,0 +1,7 @@
+Now the steam reaches the engines themselves. At the front of the locomotive, one on each side, are two cylinders. Inside each cylinder is a piston that fits tightly, so steam can't leak past it.
+
+Let steam into the back end of the cylinder, and it pushes the piston forward. When the piston reaches the front, let that steam out, and let fresh steam in at the front end. Now it pushes the piston back again. Steam in at one end, out at the other, over and over. The piston slides back and forth. Forney calls this the expansive force of steam, and it's the whole source of the locomotive's power.
+
+The job of letting steam in and out at exactly the right moment belongs to a slide valve. It sits in a box on top of the cylinder called the steam chest, which is full of live steam from the boiler. The valve slides over three narrow openings. Two lead to the two ends of the cylinder. The middle one leads out to the exhaust. As the valve slides one way, it uncovers the port at one end to let steam in, while the hollow underside of the valve connects the other end to the exhaust. Slide it back, and the roles swap.
+
+And what moves the valve? Not the engineer. The engine moves its own valve. On the driving axle is an eccentric, a round disc mounted off center. As the axle turns, the off-center disc rocks a rod back and forth, and that rod pushes the valve. So the wheels themselves keep the steam arriving at the right time, every turn.
