@@ -20,6 +20,11 @@
    "file": "DD sleep1 repo patch 2026-12-08 (git am).patch",
    "date": "2026-12-10",
    "note": "already in repo (e8a1335), recorded only"
+  },
+  {
+   "file": "twm-hannibal-cannae-2026-12-05.patch",
+   "date": "2026-12-10",
+   "note": "episode files only; queue bookkeeping already present"
   }
  ]
 }
