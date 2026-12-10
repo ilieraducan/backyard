@@ -58,4 +58,4 @@ thumbnail and Short from branch `uploads-dd`, the title/description from the fie
 Specs, chapters and descriptions live in tools/dd/specs/.
 
 ## 2026-12-10 rebrand
-Channel renamed to **Grandfather's Machines** (@GrandfathersMachines). Avatar/banner: tools/dd/brand/. New format: weekly explainers on old machines from Prelinger PD films. Plan doc: https://claude.ai/artifact/2dUxV8qp3JoRojZsz8xUcx. Old DD videos (38): still public, pending decision on unlisting.
+Channel renamed to **Grandfather's Machines** (@GrandfathersMachines). Avatar/banner: tools/dd/brand/. New format: weekly explainers on old machines from Prelinger PD films. Plan doc: https://claude.ai/artifact/2dUxV8qp3JoRojZsz8xUcx. Old videos (18 long + 30 Shorts) set to Unlisted on 2026-12-10 (user yes). Playlists "Full Declassified Documentaries" and "Declassified Files to Fall Asleep To" unlisted. Still public: "Season 1: Maple Hollow", "Pepper & Friends" (empty).
