@@ -1,6 +1,25 @@
 {
  "applied": [
-  {"file": "twm-napoleon-christmas-eve-1800-2026-12-10.patch", "date": "2026-12-10"},
-  {"file": "dd-stargate-2026-12-10.patch", "date": "2026-12-10"}
+  {
+   "file": "twm-napoleon-christmas-eve-1800-2026-12-10.patch",
+   "date": "2026-12-10"
+  },
+  {
+   "file": "dd-stargate-2026-12-10.patch",
+   "date": "2026-12-10"
+  },
+  {
+   "file": "twm-saint-nicholas-2026-12-06.patch",
+   "date": "2026-12-10"
+  },
+  {
+   "file": "twm-christmas-banned-1647-2026-12-09.patch",
+   "date": "2026-12-10"
+  },
+  {
+   "file": "DD sleep1 repo patch 2026-12-08 (git am).patch",
+   "date": "2026-12-10",
+   "note": "already in repo (e8a1335), recorded only"
+  }
  ]
 }
