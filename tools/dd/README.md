@@ -56,3 +56,6 @@ queue.json: move the item from next to done with date + youtu.be links. Commit s
 If `next[0]` has `"status": "built …, NOT uploaded"` (a run without Claude in Chrome), do NOT rebuild it: take the parts,
 thumbnail and Short from branch `uploads-dd`, the title/description from the fields of the item, and only upload + schedule.
 Specs, chapters and descriptions live in tools/dd/specs/.
+
+## 2026-12-10 rebrand
+Channel renamed to **Grandfather's Machines** (@GrandfathersMachines). Avatar/banner: tools/dd/brand/. New format: weekly explainers on old machines from Prelinger PD films. Plan doc: https://claude.ai/artifact/2dUxV8qp3JoRojZsz8xUcx. Old DD videos (38): still public, pending decision on unlisting.
