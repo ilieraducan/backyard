@@ -1,3 +1,5 @@
+> ❄️ **2026-12-10: The Declassified Desk is FROZEN (user decision).** Stats 12.11–09.12: 1.4k views, 5 subs; 40-min documentaries got 3–17 views. The regular task is switched off; nothing on the channel is deleted. Stargate (10.12) was the last upload.
+
 # The Declassified Desk — long-form format (from 2026-12-02)
 
 Channel: The Declassified Desk, @DeclassifiedDeskFiles, id UCmGm6vaielSHGwr3A8wueig. English, US audience.

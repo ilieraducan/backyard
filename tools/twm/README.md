@@ -1,5 +1,7 @@
 # The World Meanwhile — daily English history channel
 
+> 🩳 **User decision 2026-12-10 (OVERRIDES every older rule above and the task prompt): NO long videos any more — only Shorts.** Stats 12.11–09.12: long videos get 1–10 views, Shorts 100–250. Each daily run takes today's topic (christmas_dated → winter_dated → `next`, as before) and makes **2 Shorts** (30–50 s, strongest beat + a MEANWHILE beat), scheduled 14:00 and 17:00 Europe/Berlin, word "Christmas" (or the holiday) in the title, playlist «Christmas in History» in season. No long video, no thumbnail. TTS budget ≈1–1.5k chars/day. The separate «second Christmas long video» chain is stopped (10.12). Move the item to `done` with the two Short ids.
+
 > ✅ **2026-12-08: «Продвинутые функции» ВКЛЮЧЕНЫ** (проверено в Studio → Настройки → Канал → Доступность функций на Oddities, TWM и Архивных досье). Дневной лимит загрузок больше не мешает; внешние ссылки и «Видео по теме» у Shorts работают. Старые пометки про «канал не подтверждён / лимит» устарели.
 
 
