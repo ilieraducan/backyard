@@ -59,3 +59,7 @@ Specs, chapters and descriptions live in tools/dd/specs/.
 
 ## 2026-12-10 rebrand
 Channel renamed to **Grandfather's Machines** (@GrandfathersMachines). Avatar/banner: tools/dd/brand/. New format: weekly explainers on old machines from Prelinger PD films. Plan doc: https://claude.ai/artifact/2dUxV8qp3JoRojZsz8xUcx. Old videos (18 long + 30 Shorts) set to Unlisted on 2026-12-10 (user yes). Playlists "Full Declassified Documentaries" and "Declassified Files to Fall Asleep To" unlisted. Still public: "Season 1: Maple Hollow", "Pepper & Friends" (empty).
+
+## Episodes
+- ep01 "How a Steam Locomotive Actually Worked (Explained From an 1874 Manual)" — youtu.be/V53d4xj9pO8, 14:04, scheduled 2026-12-12 19:00 Berlin. Voice: gemini-2.5-pro-preview-tts Charon (separate daily quota from 3.8-flash). Files: tools/dd/ep01_steam, upload parts on branch uploads-gm. Next: ep02 telephone exchange (Sat 19.12).
+- Note: channel upload defaults still carry the old Declassified Desk description — override per upload (or user changes defaults).

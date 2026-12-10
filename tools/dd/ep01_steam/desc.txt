@@ -5,17 +5,17 @@ Everything here is explained from a real engineering textbook of the time and sh
 Chapters
 0:00 Why it goes chuff
 0:45 A boiler and two engines
-1:30 Fire wrapped in water
-3:08 How hungry it was
-3:49 Pressure and safety valves
-4:52 The throttle
-5:53 Cylinder and slide valve
-7:43 Cranks and dead points
-8:53 Forward and reverse
-9:42 The chuff explained
-11:17 How the wheels grip
-12:18 The tender and the injector
-13:06 The same ideas in 1942
+1:29 Fire wrapped in water
+3:06 How hungry it was
+3:46 Pressure and safety valves
+4:49 The throttle
+5:50 Cylinder and slide valve
+7:39 Cranks and dead points
+8:49 Forward and reverse
+9:37 The chuff explained
+11:11 How the wheels grip
+12:12 The tender and the injector
+13:01 The same ideas in 1942
 
 Sources (public domain)
 • Matthias N. Forney, "Catechism of the Locomotive" (1874), Project Gutenberg #76379: https://www.gutenberg.org/ebooks/76379
