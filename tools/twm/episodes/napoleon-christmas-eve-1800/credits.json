@@ -1,0 +1,18 @@
+{
+ "images": {
+  "machine1800.jpg": "La Machine infernale, engr. Jacques Bonnefoy, 1800 — LOC loc.gov/item/89710356/ (no known restrictions)",
+  "consul_revue.jpg": "Bonaparte, premier consul — revue du quintidi (Boilly/Levachez), 1800 — LOC loc.gov/item/2007685781/",
+  "consul1.jpg": "Bonaparte Premier Consul — LOC loc.gov/item/2003689333/",
+  "josephine_malmaison.jpg": "Château de la Malmaison, portrait de l'Impératrice Joséphine (postcard c.1900) — LOC loc.gov/item/2025706413/",
+  "haydn1915.jpg": "Joseph Haydn (photo of engraving, c.1915) — LOC loc.gov/item/2016816931/",
+  "adams1796.jpg": "John Adams, engr. C. Tiebout, 1796 — LOC loc.gov/item/2014645329/",
+  "plot_hennin.jpg": "Commons File:PlotRueSaint-Nicaise.jpg — BnF Hennin collection, 1800, PD",
+  "attentat_nd1132.jpg": "Commons: Attentat de la rue Saint-Nicaise ... ND1132.jpg — Musée Carnavalet, CC0",
+  "explosion_g33421.jpg": "Commons: Explosion d'une machine infernale ... G.33421.jpg — Musée Carnavalet, CC0",
+  "attentat_g33420.jpg": "Commons: Attentat de la rue Saint Nicaise. G.33420.jpg — Musée Carnavalet, CC0",
+  "fouche.jpg": "Commons: Portrait of Joseph Fouché.jpg — PD",
+  "ino.jpg": "Commons: Ino Tadataka.jpg — PD"
+ },
+ "music": ["loc-jukebox-13482-symphony-in-g-minor", "loc-jukebox-22219-fifth-symphony-third-movement-allegro-scherzo", "loc-jukebox-132888-jupiter-symphony"],
+ "notes": "Commons API/upload heavily rate-limited (429) on 2026-12-10; LOC tif masters via loc.gov JSON worked. Upload without git push: chunks <=3.6MB via Claude-in-Chrome file_upload into a helper <input> on studio.youtube.com, reassembled into a Blob (sha256 checked), then DataTransfer into ytcp-uploads-file-picker."
+}

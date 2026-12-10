@@ -166,6 +166,16 @@
     "p7NBs6bASpU"
    ],
    "note": "bookkeeping from main chat; episode files in Drive patch twm-saint-nicholas-2026-12-06.patch"
+  },
+  {
+   "slug": "napoleon-christmas-eve-1800",
+   "title": "Christmas Eve 1800: The Bomb That Almost Killed Napoleon",
+   "date": "2026-12-10",
+   "long": "zQfCi0uf4bQ",
+   "shorts": [
+    "TVaUZnGzf9k"
+   ],
+   "note": "christmas_dated; 1 Short per README (07.12 decision); meanwhile: Adams moves into the White House, Ino Tadataka surveys Ezo. Uploaded via chunked Chrome file_upload (no git push access in task); files in Drive patch twm-napoleon-christmas-eve-1800-2026-12-10.patch"
   }
  ],
  "christmas_dated": [
@@ -198,7 +208,13 @@
    "date": "2026-12-10",
    "slug": "napoleon-christmas-eve-1800",
    "title": "Christmas Eve 1800: The Bomb That Almost Killed Napoleon",
-   "angle": "plot of the rue Saint-Nicaise on the way to Haydn's Creation."
+   "angle": "plot of the rue Saint-Nicaise on the way to Haydn's Creation.",
+   "made": true,
+   "long": "zQfCi0uf4bQ",
+   "shorts": [
+    "TVaUZnGzf9k"
+   ],
+   "scheduled": "2026-12-10 Short 17:00, long 19:00 Europe/Berlin"
   },
   {
    "date": "2026-12-11",
