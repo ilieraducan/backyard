@@ -1,0 +1,182 @@
+{
+ "src": "/home/claude/long/kiss/src.mp4",
+ "src_note": "archive.org/details/silent-a-kiss-for-cinderella (plain B&W transfer, no soundtrack, no restoration logos). Trim 2-6167 removes the closing Paramount logo; runs at transfer speed (~25 fps).",
+ "trim": [
+  2.0,
+  6167.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/kiss/kiss_for_cinderella_1925.mp4",
+ "workdir": "/home/claude/long/kiss/work",
+ "title": "A KISS FOR CINDERELLA",
+ "subtitle": "J. M. BARRIE \u00b7 PARAMOUNT \u00b7 CHRISTMAS 1925 \u00b7 FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "Peter Pan's girl becomes Cinderella",
+ "film_chapter": "The film begins",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [
+   [
+    3548,
+    4
+   ],
+   [
+    4500,
+    4
+   ],
+   [
+    4120,
+    4
+   ],
+   [
+    1560,
+    3
+   ],
+   [
+    4880,
+    4
+   ],
+   [
+    2235,
+    3
+   ],
+   [
+    6150,
+    6
+   ]
+  ],
+  "text": "In 1925, the girl J. M. Barrie personally picked to play Peter Pan starred in his strangest fairy tale. Here Cinderella is a London maid in the First World War, the police suspect her of being a German spy, and her royal ball is served with sandwiches and ice cream cones. Released three days before Christmas, it flopped. This is A Kiss for Cinderella, in full, with the hidden stories behind it."
+ },
+ "cues": [
+  {
+   "t": 56,
+   "chapter": "London under the Zeppelins",
+   "text": "London, during the First World War. At night the whole city goes dark, because German Zeppelins drop their bombs on any light they can see. J. M. Barrie wrote this story in the middle of those raids, and it opened on the London stage in March 1916."
+  },
+  {
+   "t": 150,
+   "chapter": "A policeman calls",
+   "text": "A London policeman, played by Tom Moore, comes to see an artist, Mr. Bodie. He has questions about the artist's young cleaning girl."
+  },
+  {
+   "t": 300,
+   "chapter": "",
+   "text": "Why would a policeman worry about a maid? She collects wooden boards. She is obsessed with royalty. And she knows German words. In wartime London, that is enough to make her a suspected spy."
+  },
+  {
+   "t": 690,
+   "chapter": "Meet Cinderella",
+   "text": "Here she is. Betty Bronson as Jane, the little drudge. The artist calls her Cinderella, because she is always talking about the wonderful things that will one day happen to her."
+  },
+  {
+   "t": 790,
+   "chapter": "",
+   "text": "One year earlier, Betty Bronson played Peter Pan for the same director, Herbert Brenon. She was seventeen when J. M. Barrie interviewed her, and he chose her himself, over stars like Gloria Swanson and Mary Pickford, who both wanted the part."
+  },
+  {
+   "t": 1160,
+   "chapter": "Genteel or common clay?",
+   "text": "The policeman's test. Where does a real lady keep her treasures? Jane's honest answer, in her pocket, convinces him she is common clay, not a princess in hiding."
+  },
+  {
+   "t": 1290,
+   "chapter": "",
+   "text": "Still suspicious, he follows her home through the blacked out streets."
+  },
+  {
+   "t": 1560,
+   "chapter": "The Penny Friend",
+   "text": "Her secret is a tiny shop called The Penny Friend. For one penny, she will help her poor neighbours with almost anything."
+  },
+  {
+   "t": 2215,
+   "chapter": "Four war orphans",
+   "text": "And here is the real reason for the wooden boards. Jane is secretly caring for four war orphans, and she has built boxes on the wall for them to sleep in."
+  },
+  {
+   "t": 2345,
+   "chapter": "",
+   "text": "Read that card again. Gretchen is not exactly Swiss. The film hints that one of Jane's babies is German, the reason she knows German words. A bold joke for a play written in 1916."
+  },
+  {
+   "t": 2580,
+   "chapter": "Dreaming of the ball",
+   "text": "Jane has drawn her own picture of the royal ball. She is certain that tonight is the night."
+  },
+  {
+   "t": 2880,
+   "chapter": "Waiting in the snow",
+   "text": "So on a freezing night, she waits outside for her fairy godmother. The policeman begs her to come in. She will not move."
+  },
+  {
+   "t": 3370,
+   "chapter": "The Fairy Godmother",
+   "text": "Esther Ralston plays the fairy godmother. In Barrie's original play, the godmother was dressed as a Red Cross nurse, and she granted Jane three wishes: to go to the ball, to nurse the wounded, and to be loved."
+  },
+  {
+   "t": 3545,
+   "chapter": "",
+   "text": "The pumpkin, the coach, the whole palace. All of it was built at Paramount's studio in Astoria, Queens, in New York, and photographed by cameraman J. Roy Hunt."
+  },
+  {
+   "t": 3810,
+   "chapter": "A ball, Cockney style",
+   "text": "This is a palace imagined by a poor London maid. So every guest gets a paper bag with two sandwiches, a piece of cake, a hard boiled egg and an orange or a banana."
+  },
+  {
+   "t": 4110,
+   "chapter": "The test of the feet",
+   "text": "The bored prince judges the girls like horses at a fair. The final test is their feet. In Barrie's play, he only falls in love when Cinderella shows him hers."
+  },
+  {
+   "t": 4805,
+   "chapter": "A royal wedding",
+   "text": "A wedding at once. In the stage version, the bishop who marries them is a stuffed penguin."
+  },
+  {
+   "t": 5000,
+   "chapter": "",
+   "text": "And the dream's idea of luxury? An ice cream cone for everybody."
+  },
+  {
+   "t": 5040,
+   "chapter": "Midnight",
+   "text": "Then the clock strikes twelve, and the whole dream disappears."
+  },
+  {
+   "t": 5280,
+   "chapter": "The house by the sea",
+   "text": "Jane is found in the snow, close to death from the cold. She is taken to a nursing home by the sea, run by the artist's sister, a doctor. For the first time in her life, she has enough to eat."
+  },
+  {
+   "t": 5640,
+   "chapter": "The policeman returns",
+   "text": "And her policeman comes to visit, as nervous as a schoolboy."
+  },
+  {
+   "t": 6005,
+   "chapter": "Glass slippers, not a ring",
+   "text": "Instead of an engagement ring, he brings her a pair of glass slippers, made just for her."
+  }
+ ],
+ "outro_frame": 6152,
+ "outro": {
+  "text": "A Kiss for Cinderella was beautifully made, but it failed at the box office. Betty Bronson went on to play Mary in Ben Hur, and to star with Al Jolson in The Singing Fool. Prints of this film survive at the Museum of Modern Art, the George Eastman Museum, UCLA, and the Belgian film archive in Brussels. Subscribe for more lost Christmas films and the strange stories behind them. Would you rather get a glass slipper or a ring? Tell us in the comments."
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-762750-berceuse-lullaby.mp3",
+  "/home/claude/long/music/loc-jukebox-121020-les-patineurs-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-121332-hearts-and-flowers.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "reuse_film": true,
+ "final_preset": "veryfast",
+ "final_bitrate": "1500k",
+ "film_preset": "ultrafast"
+}
