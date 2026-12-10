@@ -2,10 +2,6 @@
  "rotation": "A (Tue), A (Thu), B (Sat)",
  "next": [
   {
-   "type": "A",
-   "topic": "Project Blue Book and the CIA's UFO files (1947-1997)"
-  },
-  {
    "type": "B",
    "topic": "UFO & Psychic Files to Fall Asleep To"
   },
@@ -40,6 +36,11 @@
   {
    "type": "A",
    "topic": "Acoustic Kitty, spy gadgets and the CIA's strangest experiments"
+  },
+  {
+   "type": "A",
+   "topic": "Project Blue Book and the CIA's UFO files (1947-1997)",
+   "note": "moved back 2026-12-10: overlaps the published \"The UFO Files\"; needs a different angle (e.g. Blue Book case files only) before making"
   }
  ],
  "done": [
