@@ -3,10 +3,6 @@
  "next": [
   {
    "type": "A",
-   "topic": "Stargate: 20 years of CIA and Army psychic spies (Grill Flame, Remote Viewing)"
-  },
-  {
-   "type": "A",
    "topic": "Project Blue Book and the CIA's UFO files (1947-1997)"
   },
   {
@@ -82,6 +78,19 @@
    "status": "scheduled 2026-12-08 19:00",
    "long": "https://youtu.be/h2aeXV6vcRE",
    "note": "Parts: MKUltra + Azorian (texts from their specs, Piper 1.15) + new Coldfeet + Argo chapters. Static calm renderer sleep1_render_b.py. Uploaded via vidIQ-hosted URL (GitHub push blocked in this run)."
+  },
+  {
+   "type": "A",
+   "topic": "Stargate: 20 years of CIA and Army psychic spies (Grill Flame, Remote Viewing)",
+   "title": "Project Stargate: The Entire Declassified Story | Full Documentary",
+   "short_title": "A CIA Psychic Drew a Secret Soviet Crane #shorts",
+   "description_file": "tools/dd/specs/stargate.desc.txt",
+   "duration": "43:33",
+   "date": "2026-12-10",
+   "status": "scheduled 2026-12-10 19:00 (Short 21:00)",
+   "long": "https://youtu.be/ZjHoFmELzFw",
+   "short": "https://youtu.be/CcU9zFOkdD8",
+   "note": "Spec tools/dd/specs/stargate_make_spec.py (OCR crop helper in /home/claude/dd/sg/lib.py, copied as stargate_lib.py). Fonts Anton/Roboto (Russo One/Oswald not downloadable this run). Uploaded via vidIQ-hosted URL: GitHub push blocked in this run (repo not authorized), so specs/queue are committed locally only."
   }
  ]
 }

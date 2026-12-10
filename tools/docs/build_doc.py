@@ -147,14 +147,15 @@ def build(segments, W, H, S, W_dir, tag, title=None, hook=None, endcard=None):
     # captions
     vert = H > W
     big = 92 if vert else 110
+    FT = S.get("font_title", "Russo One"); FB = S.get("font_text", "Oswald")  # spec override when fonts are missing
     ass = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 0", "", "[V4+ Styles]",
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-           f"Style: Title,Russo One,{big},&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,1,0,1,6,3,5,70,70,0,204",
-           f"Style: Sub,Oswald,{48 if not vert else 52},&H003030E0,&H003030E0,&H00000000,&H99000000,-1,0,0,0,100,100,1,0,1,4,2,5,70,70,0,204",
-           f"Style: Chap,Oswald,{40 if not vert else 46},&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA101010,-1,0,0,0,100,100,1,0,3,14,0,{7 if not vert else 8},70,70,{60 if not vert else 260},204",
-           f"Style: Quote,Oswald,{44 if not vert else 54},&H00D8F0FF,&H00D8F0FF,&H00000000,&HC0101010,0,0,0,0,100,100,0,0,3,18,0,2,{120 if not vert else 70},{120 if not vert else 70},{70 if not vert else 330},204",
-           f"Style: Cap,Oswald,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,380,204",
-           f"Style: Hook,Russo One,{86},&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,7,3,8,60,60,230,204",
+           f"Style: Title,{FT},{big},&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,1,0,1,6,3,5,70,70,0,204",
+           f"Style: Sub,{FB},{48 if not vert else 52},&H003030E0,&H003030E0,&H00000000,&H99000000,-1,0,0,0,100,100,1,0,1,4,2,5,70,70,0,204",
+           f"Style: Chap,{FB},{40 if not vert else 46},&H00FFFFFF,&H00FFFFFF,&H00000000,&HAA101010,-1,0,0,0,100,100,1,0,3,14,0,{7 if not vert else 8},70,70,{60 if not vert else 260},204",
+           f"Style: Quote,{FB},{44 if not vert else 54},&H00D8F0FF,&H00D8F0FF,&H00000000,&HC0101010,0,0,0,0,100,100,0,0,3,18,0,2,{120 if not vert else 70},{120 if not vert else 70},{70 if not vert else 330},204",
+           f"Style: Cap,{FB},78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,380,204",
+           f"Style: Hook,{FT},{86},&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,7,3,8,60,60,230,204",
            "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     pos_t = f"\\pos({W//2},{int(H*0.45)})"; pos_s = f"\\pos({W//2},{int(H*0.45)+ (110 if not vert else 150)})"
     for st, a, b, txt in ass_ev:
