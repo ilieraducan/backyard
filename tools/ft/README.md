@@ -5,4 +5,4 @@ Handle: @OnceUponADarkerTime. Brand: tools/ft/brand.
 
 ## Episodes
 - ep01 "The Original Cinderella Was Much Darker" — youtu.be/a1KZWAm9E… (see Studio), 11:47, scheduled 2026-12-12 20:00 Berlin, NOT made for kids. Voice: gemini-3.1-flash-tts-preview Charon, atempo 0.92 (2.5-pro TTS daily limit is 50). Parts on branch uploads-ft. Next: The Little Mermaid (Andersen 1837).
-- Channel audience setting: per video (checked 11.12). Old Grandpa kids videos still public.
+- Channel audience setting: per video (checked 11.12). Old Grandpa kids videos (23 long + 30 Shorts) and 3 playlists set to Unlisted on 11.12 (user yes).
