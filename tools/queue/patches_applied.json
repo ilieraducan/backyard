@@ -25,6 +25,11 @@
    "file": "twm-hannibal-cannae-2026-12-05.patch",
    "date": "2026-12-10",
    "note": "episode files only; queue bookkeeping already present"
+  },
+  {
+   "file": "twm-becket-christmas-1170-2026-12-11.patch",
+   "date": "2026-12-11",
+   "note": "tts_month conflict merged by hand"
   }
  ]
 }
