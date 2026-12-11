@@ -1,0 +1,175 @@
+{
+ "src": "/home/claude/long/teddy/src.mp4",
+ "src_note": "archive.org/details/the-teddy-bears-1907_202602 (plain B&W, Edison title card 'COPYRIGHTED 1907', no soundtrack, no restoration logos; 25 fps transfer, natural speed)",
+ "trim": [
+  0.0,
+  820.5
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/teddy/teddy_bears_1907.mp4",
+ "workdir": "/home/claude/long/teddy/work",
+ "title": "THE \"TEDDY\" BEARS",
+ "subtitle": "EDISON · 1907 · A WINTER FAIRY TALE · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "Goldilocks meets the President",
+ "film_chapter": "The three bears at home",
+ "outro_chapter": "What happened next",
+ "intro": {
+  "clips": [
+   [
+    232,
+    4
+   ],
+   [
+    262,
+    3
+   ],
+   [
+    640,
+    3
+   ],
+   [
+    725,
+    4
+   ],
+   [
+    40,
+    3
+   ],
+   [
+    130,
+    3
+   ],
+   [
+    560,
+    3
+   ]
+  ],
+  "text": "In the winter of 1907, Thomas Edison's studio filmed Goldilocks. There is porridge, a chase through real snow, and six toy bears that come to life, a scene that took a whole week to animate. And then a hunter walks in with a rifle, and he looks exactly like the President of the United States. This is The Teddy Bears, in full, with the hidden stories behind it."
+ },
+ "cues": [
+  {
+   "t": 12,
+   "chapter": "",
+   "text": "Edison's studio, early 1907. A family of bears, actors in heavy fur costumes, play outside their house in the snow."
+  },
+  {
+   "t": 40,
+   "chapter": "Where the teddy bear came from",
+   "text": "Why bears? In November 1902, President Theodore Roosevelt went bear hunting in Mississippi. His guides, led by a formerly enslaved man named Holt Collier, cornered a black bear and tied it to a willow tree. Roosevelt refused to shoot it. He called that unsportsmanlike."
+  },
+  {
+   "t": 72,
+   "chapter": "",
+   "text": "On the sixteenth of November, the cartoonist Clifford Berryman drew the scene for The Washington Post. In New York, a candy shop owner named Morris Michtom saw it, made a soft toy bear cub, and put it in his window with a sign: Teddy's bear."
+  },
+  {
+   "t": 98,
+   "chapter": "",
+   "text": "In Germany, the Steiff company had made a jointed toy bear of its own. At the Leipzig Toy Fair in March 1903, an American buyer ordered three thousand of them."
+  },
+  {
+   "t": 117,
+   "chapter": "Goldilocks breaks in",
+   "text": "The bears go out for a walk, and a little girl walks in. She tries the porridge."
+  },
+  {
+   "t": 134,
+   "chapter": "",
+   "text": "The oldest published version of this tale, by the poet Robert Southey in 1837, had no little girl at all. The intruder was a nasty old woman, and the three bears were all males. When they found her, she jumped out of the window and was never seen again."
+  },
+  {
+   "t": 178,
+   "chapter": "",
+   "text": "Up the stairs, and a peek through a hole in the wall."
+  },
+  {
+   "t": 209,
+   "chapter": "The dancing teddy bears",
+   "text": "This is the scene audiences came for. Six toy bears come to life. According to Moving Picture World, Edwin S. Porter spent a full week of eight hour days on this animation alone, at a time when a whole film was often made in a single day."
+  },
+  {
+   "t": 240,
+   "chapter": "",
+   "text": "It is stop motion. Move a bear a little, expose one frame, move it again. Stiff, jointed toy bears were perfect for it. Watch this one do acrobatics."
+  },
+  {
+   "t": 280,
+   "chapter": "",
+   "text": "Porter had played with animation before. In 1905 he made an animated title for a comedy called The Whole Dam Family and the Dam Dog."
+  },
+  {
+   "t": 330,
+   "chapter": "Asleep in the little bed",
+   "text": "Tired, the girl falls asleep in the little bear's bed."
+  },
+  {
+   "t": 382,
+   "chapter": "The bears come home",
+   "text": "And the bears come home."
+  },
+  {
+   "t": 405,
+   "chapter": "A film without words",
+   "text": "Somebody has been eating the porridge. Notice that there is not a single title card in this film. Eighteen shots, and no words at all. Everyone in the audience already knew the story."
+  },
+  {
+   "t": 488,
+   "chapter": "",
+   "text": "Up the stairs, following the trail."
+  },
+  {
+   "t": 542,
+   "chapter": "Found!",
+   "text": "Found. And she escapes, out of the house and into the snow."
+  },
+  {
+   "t": 600,
+   "chapter": "A chase in real snow",
+   "text": "Now the film leaves the studio. The chase was shot outdoors, in a real snowy forest, with small camera movements following the action."
+  },
+  {
+   "t": 640,
+   "chapter": "Edison's satire",
+   "text": "Edison's advertisement called the film a laughable satire on a popular craze. The craze was teddy bears. And Porter had mocked Roosevelt before. In February 1901 he made Terrible Teddy, the Grizzly King, in which a Roosevelt look alike shoots a house cat out of a tree, while his own photographer records the kill."
+  },
+  {
+   "t": 712,
+   "chapter": "Enter the President",
+   "text": "And here he is. A hunter who looks just like Theodore Roosevelt."
+  },
+  {
+   "t": 730,
+   "chapter": "",
+   "text": "He shoots the papa bear and the mama bear, and spares only the cub. The opposite of the gentle legend of 1902."
+  },
+  {
+   "t": 766,
+   "chapter": "The teddy bears go too",
+   "text": "Back at the house, the hunter and the girl take the little bear, and all the dancing teddy bears as well."
+  },
+  {
+   "t": 784,
+   "chapter": "",
+   "text": "Variety's critic, Sime Silverman, wrote that the killing spoiled the picture. But in Indianapolis, children came by the hundreds to the five cent screenings."
+  }
+ ],
+ "outro": {
+  "text": "The Teddy Bears was released on the second of March, 1907. The department store owner John Wanamaker used it in his holiday program, to help sell teddy bears. Porter reportedly counted it among his personal favourites. The same year, John Bratton composed the tune you may have heard in the background: The Teddy Bears' Picnic. Subscribe for more lost Christmas and winter films, and the strange stories behind them. Did you have a teddy bear as a child? What was its name? Tell us in the comments."
+ },
+ "outro_frame": 786,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-126673-teddy-bears-picnic.mp3",
+  "/home/claude/long/music/loc-jukebox-130499-march-of-the-toys.mp3",
+  "/home/claude/long/music/loc-jukebox-719211-merry-sleigh-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-713157-dance-of-the-goblins.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}

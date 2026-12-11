@@ -127,6 +127,18 @@
    "target": "2026-12-13 19:00 Berlin",
    "youtube": "https://youtu.be/U14N-a0czc4",
    "playlist": "none (playlist «Old Christmas Movies & Stories» not found on Oddities)"
+  },
+  {
+   "title": "The 'Teddy' Bears (1907)",
+   "who": "Edwin S. Porter & Wallace McCutcheon, Edison",
+   "season": "christmas",
+   "source": "archive.org/details/the-teddy-bears-1907_202602",
+   "spec": "specs/1907-teddy-bears.json",
+   "target": "2026-12-14 19:00 Berlin",
+   "published": "2026-12-14",
+   "youtube": "https://youtu.be/CCoIfDSPqI8",
+   "short": "https://youtube.com/shorts/G2d9QmBzknw",
+   "note": "2026-12-11: picked because the queue's first Christmas items (Scrooge 1913/1922, Christmas Burglars) still have no archive.org copy and the Starewicz/Laurel & Hardy items carry restoration risk; winter film + teddy-bear holiday craze (Wanamaker holiday program). Restoration check: only DVD releases (Kino 'Edison: The Invention of the Movies' 2005 DVD, NFPF Treasures) - same situation as Night Before Christmas 1905, no Blu-ray restoration found. Copy plain B&W, no soundtrack. Voice Chirp 3 HD Charon. First scheduled 13.12 19:00, but a parallel run scheduled the sleep video 'Forgotten Christmas Traditions' on 13.12 at the same moment -> moved to 14.12 19:00 (playlist Lost Films, not for kids; Studio restrictions: none). Film Short 'Edison's 1907 Goldilocks Ends With the PRESIDENT Holding a Rifle' -> first free Short day 16.12 16:00 (Studio check: no issues). IG Reel + TikTok clip_2026-12-13_a.mp4 (62 s) via Metricool 14.12 20:30."
   }
  ],
  "next": [
@@ -272,11 +284,6 @@
   {
    "title": "Life of an American Fireman (1903)",
    "who": "Edwin S. Porter, Edison"
-  },
-  {
-   "title": "The 'Teddy' Bears (1907)",
-   "who": "Edwin S. Porter, Edison",
-   "season": "christmas"
   },
   {
    "title": "Laughing Gas (1907)",
