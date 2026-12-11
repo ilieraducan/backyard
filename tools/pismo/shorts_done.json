@@ -43,6 +43,11 @@
    "id": "jahresende-freistellungsauftrag",
    "date": "2026-12-10",
    "metricool_id": 462682443
+  },
+  {
+   "id": "jahresende-handwerker",
+   "date": "2026-12-11",
+   "metricool_id": 464170543
   }
  ]
 }
