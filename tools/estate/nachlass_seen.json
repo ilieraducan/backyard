@@ -321,5 +321,53 @@
  },
  "3595137651": {
   "first_seen": "2026-12-10"
+ },
+ "3595245687": {
+  "first_seen": "2026-12-11",
+  "title": "Insolvenz-Restposten Gesamtpaket",
+  "ort": "Hamburg-Harburg",
+  "km": 35
+ },
+ "3595374523": {
+  "first_seen": "2026-12-11",
+  "title": "Wohnungsauflösung alles muss raus",
+  "ort": "Buxtehude",
+  "km": 12
+ },
+ "3595433682": {
+  "first_seen": "2026-12-11",
+  "title": "Haushaltszusammenschluss alles raus",
+  "ort": "Hamburg-Wandsbek",
+  "km": 45
+ },
+ "3595632500": {
+  "first_seen": "2026-12-11",
+  "title": "Haushaltsauflösung zu verschenken",
+  "ort": "Hamburg-Barmbek",
+  "km": 50
+ },
+ "3595716855": {
+  "first_seen": "2026-12-11",
+  "title": "alles muss raus Bett",
+  "ort": "Hamburg-Hamm",
+  "km": 45
+ },
+ "3595750425": {
+  "first_seen": "2026-12-11",
+  "title": "Alles muss raus Renovierung",
+  "ort": "Ritterhude",
+  "km": 75
+ },
+ "3595231760": {
+  "first_seen": "2026-12-11",
+  "title": "Haushaltsauflösung verkleinern",
+  "ort": "Burg (Dithm.)",
+  "km": 50
+ },
+ "3595973896": {
+  "first_seen": "2026-12-11",
+  "title": "(Wohnungssuche, kein Treffer)",
+  "ort": "Ritterhude",
+  "km": 75
  }
 }
