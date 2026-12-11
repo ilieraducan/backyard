@@ -1,0 +1,64 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/becket_short1.mp4",
+ "workdir": "/home/claude/backyard/tools/twm/work_becket1",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-132509-new-world-symphony-largo.mp3"
+ ],
+ "endcard": null,
+ "segments": [],
+ "shorts": [
+  {
+   "out": "/home/claude/backyard/tools/twm/out/becket_short1.mp4",
+   "hook": "MEANWHILE IN KOREA",
+   "segments": [
+    {
+     "text": "The same year four knights killed Thomas Becket, an insult brought down a king on the other side of the world. Korea, eleven seventy.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/bec_globe_korea.mp4",
+       "ss": 0
+      }
+     ]
+    },
+    {
+     "text": "King Uijong of Goryeo loves poetry, wine and his civil officials. His generals are treated like servants. On a royal outing, he orders his guards to fight bare-handed for his entertainment.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/bec_v_uijong.mp4",
+       "ss": 0
+      },
+      {
+       "img": "/home/claude/twm_work/becket/img/goryeo_coin.png"
+      }
+     ]
+    },
+    {
+     "text": "An old general, Yi So-eung, loses his bout and turns away. A young civil official, Han Roe, slaps him across the face, and the general falls down the steps.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/bec_v_slap.mp4",
+       "ss": 0
+      }
+     ]
+    },
+    {
+     "text": "That evening the generals strike. Han Roe and dozens of officials are killed. Uijong is exiled to an island, his brother takes the throne, and for the next hundred years Korea is ruled by its generals. Follow for more.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/bec_korea_exile.mp4",
+       "ss": 0
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/bec_v_100.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

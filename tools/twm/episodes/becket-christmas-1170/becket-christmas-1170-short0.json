@@ -1,0 +1,93 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/becket_short0.mp4",
+ "workdir": "/home/claude/backyard/tools/twm/work_becket0",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-134137-siegfried-s-funeral-march.mp3"
+ ],
+ "endcard": null,
+ "segments": [],
+ "shorts": [
+  {
+   "out": "/home/claude/backyard/tools/twm/out/becket_short0.mp4",
+   "hook": "A KING'S ANGRY WORDS",
+   "segments": [
+    {
+     "text": "Christmas, eleven seventy. King Henry the Second is holding his Christmas court in Normandy when news arrives: Thomas Becket, Archbishop of Canterbury and once his closest friend, has excommunicated the king's bishops.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/becket/img/henry_seal.jpg"
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/bec_route.mp4",
+       "ss": 0
+      }
+     ]
+    },
+    {
+     "text": "Henry explodes. According to Becket's biographer Edward Grim, he shouted: what miserable drones and traitors have I nourished in my household, who let their lord be treated with such shameful contempt by a low-born clerk? The famous \"turbulent priest\" line was probably never said.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/becket/img/dispute.jpg",
+       "box": [
+        0,
+        0,
+        560,
+        1165
+       ]
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/bec_v_grim.mp4",
+       "ss": 0
+      },
+      {
+       "img": "/home/claude/twm_work/becket/img/dispute.jpg"
+      }
+     ]
+    },
+    {
+     "text": "Four knights took it as an order. On the twenty-ninth of December, the fifth day of Christmas, they found Becket in Canterbury Cathedral.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/bec_route.mp4",
+       "ss": 0
+      },
+      {
+       "img": "/home/claude/twm_work/becket/img/murder.jpg",
+       "box": [
+        0,
+        1100,
+        1653,
+        2391
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Grim raised his arm to shield him, and a sword cut it to the bone. Becket fell on the stone floor. Within three years, he was a saint. Follow for more.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/becket/img/murder.jpg"
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/bec_v_saint.mp4",
+       "ss": 0
+      },
+      {
+       "img": "/home/claude/twm_work/becket/img/seals_becket.jpg",
+       "box": [
+        0,
+        0,
+        1000,
+        1241
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

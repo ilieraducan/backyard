@@ -1,0 +1,15 @@
+{
+ "images": [
+  {"file": "dispute.jpg", "what": "Henry II disputing with Thomas Becket, medieval manuscript miniature, as reproduced in L. F. Salzmann, Henry II (1914)", "source": "Project Gutenberg #77429", "license": "Public domain"},
+  {"file": "murder.jpg", "what": "The murder of Becket, medieval manuscript illumination, reproduced in Salzmann, Henry II (1914)", "source": "Project Gutenberg #77429", "license": "Public domain"},
+  {"file": "seals_becket.jpg", "what": "Seal of Thomas Becket, Archbishop of Canterbury (12th c.), Salzmann 1914", "source": "Project Gutenberg #77429", "license": "Public domain"},
+  {"file": "henry_seal.jpg", "what": "Great Seal of Henry II (12th c.), Salzmann 1914", "source": "Project Gutenberg #77429", "license": "Public domain"},
+  {"file": "tomb_fontevrault.jpg", "what": "Tomb of Henry II at Fontevraud, photograph published 1914 (Salzmann)", "source": "Project Gutenberg #77429", "license": "Public domain (published 1914)"},
+  {"file": "goryeo_coin.png", "what": "Coin of Korai (Goryeo), engraving from W. E. Griffis, Corea: The Hermit Nation (1882)", "source": "Project Gutenberg #67141", "license": "Public domain"}
+ ],
+ "music": [
+  {"file": "loc-jukebox-134137-siegfried-s-funeral-march", "what": "Siegfried's Funeral March (Wagner), Vessella's Italian Band, 1913", "source": "Library of Congress National Jukebox via archive.org", "license": "Public domain"},
+  {"file": "loc-jukebox-132509-new-world-symphony-largo", "what": "New World Symphony: Largo (Dvořák), Victor Concert Orchestra, 1912", "source": "Library of Congress National Jukebox via archive.org", "license": "Public domain"}
+ ],
+ "maps": "Natural Earth (public domain)"
+}

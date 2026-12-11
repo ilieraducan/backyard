@@ -190,6 +190,19 @@
     "TVaUZnGzf9k"
    ],
    "note": "christmas_dated; 1 Short per README (07.12 decision); meanwhile: Adams moves into the White House, Ino Tadataka surveys Ezo. Uploaded via chunked Chrome file_upload (no git push access in task); files in Drive patch twm-napoleon-christmas-eve-1800-2026-12-10.patch"
+  },
+  {
+   "slug": "becket-christmas-1170",
+   "title": "Christmas 1170: The Angry Words That Killed Thomas Becket",
+   "date": "2026-12-11",
+   "christmas_dated": true,
+   "shorts": [
+    "TiPWLHl7Ym0",
+    "cev35H02U9M"
+   ],
+   "playlist": "Christmas in History",
+   "scheduled": "2026-12-11 Short 1 14:00, Short 2 17:00 (Berlin); no long video per README decision 2026-12-10",
+   "note": "Shorts only (2). Short 2 = MEANWHILE: Goryeo military coup 1170 (Han Roe slaps Yi So-eung). Images from Gutenberg (Salzmann Henry II 1914; Griffis Corea 1882) because Commons answered 429. No push access in task — files in Drive patch twm-becket-christmas-1170-2026-12-11.patch"
   }
  ],
  "christmas_dated": [
@@ -235,7 +248,13 @@
    "date": "2026-12-11",
    "slug": "becket-christmas-1170",
    "title": "Christmas 1170: The Angry Words That Killed Thomas Becket",
-   "angle": "Henry II's Christmas court, murder in Canterbury 29 Dec."
+   "angle": "Henry II's Christmas court, murder in Canterbury 29 Dec.",
+   "made": true,
+   "shorts": [
+    "TiPWLHl7Ym0",
+    "cev35H02U9M"
+   ],
+   "scheduled": "2026-12-11 Shorts 14:00/17:00 Europe/Berlin"
   },
   {
    "date": "2026-12-12",
