@@ -30,6 +30,10 @@
    "file": "twm-becket-christmas-1170-2026-12-11.patch",
    "date": "2026-12-11",
    "note": "tts_month conflict merged by hand"
+  },
+  {
+   "file": "twm-columbus-christmas-1492-2026-12-12.patch",
+   "date": "2026-12-12"
   }
  ]
 }
