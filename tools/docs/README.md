@@ -1,3 +1,10 @@
+> 🔗 **User decision 2026-12-12 (OVERRIDES the Short time of 07.12 and the task prompt): Shorts get ~1,000 views but nobody goes to the long videos — fix the funnel.**
+> - **NEXT RUN FIRST (one-time catch-up):** advanced features are ON since 08.12, but «Видео по теме» was never set (06.12 catch-up was cancelled for lack of verification). In Studio open EVERY Short of the channel → «Видео по теме» → pick the long video of the same case (or the latest long case if it has none). Record `fixes_2026_12_12: "done, N Shorts linked"` in queue.json. Also make sure every Short's description starts with «▶ Полное дело: https://youtu.be/<id длинного>».
+> - **Daily Short now at 21:00** (after the 19:00 long video is public), not 16:00. Still exactly 1 long + 1 Short a day.
+> - **Every run, at the START:** link yesterday's Short (and any Short of the last 7 days without a link) to its long video — by now the long one is public.
+> - Short = trailer by the rules of 05.12: hook 2 s → 2–3 escalating facts → STOP before the outcome. Last line spoken + on screen: «Чем всё закончилось — в полном деле. Жмите на ссылку под видео». Title starts with the case name.
+> - In the report: «Shorts связаны: N из N». If YouTube refuses the link, say why in one line.
+
 > ✅ **2026-12-08: «Продвинутые функции» ВКЛЮЧЕНЫ** (проверено в Studio → Настройки → Канал → Доступность функций на Oddities, TWM и Архивных досье). Дневной лимит загрузок больше не мешает; внешние ссылки и «Видео по теме» у Shorts работают. Старые пометки про «канал не подтверждён / лимит» устарели.
 
 > 🔢🎄 **User decision 2026-12-07 19:07 (OVERRIDES every cadence rule below and the task prompt):** «каждый день одно длинное видео и один шорт, пока не наберём аудиторию»; «сначала про Рождество и Новый год — рассекреченные архивы на эту тему»; «Голицына оставь на потом».
