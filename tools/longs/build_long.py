@@ -28,7 +28,28 @@ def dur(path):
 
 TTS_CHARS = [0]
 
+_ONES = "zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+_TENS = "_ _ twenty thirty forty fifty sixty seventy eighty ninety".split()
+def _two(n):
+    if n < 20: return _ONES[n]
+    return _TENS[n // 10] + ("" if n % 10 == 0 else "-" + _ONES[n % 10])
+def say_years(text):
+    """User decision 12.12.2026: viewers complain the voice reads years badly. 1898 -> 'eighteen ninety-eight',
+    1905 -> 'nineteen oh-five', 1900 -> 'nineteen hundred', 1900s -> 'nineteen hundreds', 1920s -> 'nineteen twenties'."""
+    import re
+    def rep(m):
+        y, suf = int(m.group(1)), m.group(2) or ""
+        hi, lo = divmod(y, 100)
+        if suf in ("s", "'s"):
+            if lo == 0: return _two(hi) + " hundreds"
+            w = _two(lo); w = w[:-1] + "ies" if w.endswith("y") else w + "s"
+            return _two(hi) + " " + w
+        if lo == 0: return _two(hi) + " hundred"
+        return _two(hi) + " " + ("oh-" + _ONES[lo] if lo < 10 else _two(lo))
+    return re.sub(r"\b(1[0-9]{3})('?s)?\b(?![,.]?\d)", rep, text)
+
 def tts(text, out, v):
+    text = say_years(text)
     if v.get("reuse") and os.path.exists(out) and os.path.getsize(out) > 1000:
         w = wave.open(out); return w.getnframes() / w.getframerate()
     if v.get("engine") == "chirp":  # Google Cloud TTS Chirp 3 HD (key in ~/.secrets/gtts_key)
@@ -116,7 +137,9 @@ def main(spec_path):
     for i, c in enumerate(S["cues"]):
         t = film_start + (c["t"] - a0) / speed
         item = {"chapter": c.get("chapter", ""), "time": t}
-        if c.get("text"):
+        # User decision 12.12.2026: no voice over the running film by default ("quiet_film": true);
+        # set "quiet_film": false in the spec only if the user asks for the old style.
+        if c.get("text") and not S.get("quiet_film", True):
             f = f"{W}/n_cue{i}.wav"; d = tts(c["text"], f, v)
             start = max(t + 0.4, cursor + 0.6)
             if start + d > film_start + film_len + 0.5:
