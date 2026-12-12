@@ -1,0 +1,96 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/columbus_short0.mp4",
+ "workdir": "/home/claude/backyard/tools/twm/work_columbus0",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-135258-rienzi-overture.mp3"
+ ],
+ "endcard": null,
+ "segments": [],
+ "shorts": [
+  {
+   "out": "/home/claude/backyard/tools/twm/out/columbus_short0.mp4",
+   "hook": "CHRISTMAS SHIPWRECK",
+   "segments": [
+    {
+     "text": "Christmas Eve, fourteen ninety-two. Christopher Columbus's flagship, the Santa María, is creeping along the north coast of the island he calls Hispaniola, today's Haiti. The sea is dead calm. Columbus has barely slept in two days, so he goes to bed.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/columbus/img/santamaria.jpg"
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/col_route.mp4",
+       "ss": 0
+      }
+     ]
+    },
+    {
+     "text": "The helmsman hands the tiller to a ship's boy, something Columbus had strictly forbidden. Around midnight, the current carries the ship quietly onto a reef.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/col_v_midnight.mp4",
+       "ss": 0
+      },
+      {
+       "img": "/home/claude/twm_work/columbus/img/santamaria.jpg",
+       "box": [
+        300,
+        200,
+        1500,
+        1600
+       ]
+      }
+     ]
+    },
+    {
+     "text": "By Christmas morning the Santa María lies on her side, her hull split open. The local Taíno chief, Guacanagarí, sends his people in canoes to carry the cargo ashore, and Columbus wrote that nothing at all was stolen.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/columbus/img/landing.jpg",
+       "box": [
+        1000,
+        0,
+        1920,
+        1261
+       ]
+      },
+      {
+       "img": "/home/claude/twm_work/columbus/img/landing.jpg",
+       "box": [
+        0,
+        300,
+        1100,
+        1261
+       ]
+      }
+     ]
+    },
+    {
+     "text": "Columbus decided it was a sign. From the ship's timbers he built a fort and named it La Navidad, Christmas. He left thirty-nine men behind and sailed home. When he returned eleven months later, the fort was burned, and every one of them was dead. Follow for more.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/col_v_navidad.mp4",
+       "ss": 0
+      },
+      {
+       "img": "/home/claude/twm_work/columbus/img/columbus.jpg",
+       "box": [
+        200,
+        0,
+        1700,
+        1500
+       ]
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/col_v_39.mp4",
+       "ss": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

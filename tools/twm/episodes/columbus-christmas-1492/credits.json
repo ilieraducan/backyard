@@ -1,0 +1,13 @@
+{
+ "images": [
+  {"file": "columbus.jpg", "what": "Sebastiano del Piombo, Portrait of a Man, Said to Be Christopher Columbus (1519), Metropolitan Museum of Art", "source": "Wikimedia Commons", "license": "Public domain"},
+  {"file": "landing.jpg", "what": "John Vanderlyn, Landing of Columbus (1847)", "source": "Wikimedia Commons: Landing of Columbus (2).jpg", "license": "Public domain"},
+  {"file": "santamaria.jpg", "what": "Santa María (ship, 1892 replica), engraving in The Storied West Indies (1900)", "source": "Wikimedia Commons", "license": "No restrictions / public domain"},
+  {"file": "behaim_ocean.png", "what": "Atlantic Ocean on Martin Behaim's globe 1492, reproduction from Larousse (1898)", "source": "Wikimedia Commons: Martin Behaim 1492 Ocean Map.png", "license": "Public domain"}
+ ],
+ "music": [
+  {"file": "loc-jukebox-135258-rienzi-overture", "what": "Rienzi Overture (Wagner)", "source": "Library of Congress National Jukebox via archive.org", "license": "Public domain"},
+  {"file": "loc-jukebox-132509-new-world-symphony-largo", "what": "New World Symphony: Largo (Dvořák), Victor Concert Orchestra, 1912", "source": "Library of Congress National Jukebox via archive.org", "license": "Public domain"}
+ ],
+ "maps": "Natural Earth (public domain)"
+}

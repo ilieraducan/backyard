@@ -203,6 +203,19 @@
    "playlist": "Christmas in History",
    "scheduled": "2026-12-11 Short 1 14:00, Short 2 17:00 (Berlin); no long video per README decision 2026-12-10",
    "note": "Shorts only (2). Short 2 = MEANWHILE: Goryeo military coup 1170 (Han Roe slaps Yi So-eung). Images from Gutenberg (Salzmann Henry II 1914; Griffis Corea 1882) because Commons answered 429. No push access in task — files in Drive patch twm-becket-christmas-1170-2026-12-11.patch"
+  },
+  {
+   "slug": "columbus-christmas-1492",
+   "title": "Christmas 1492: The Shipwreck That Built the First Spanish Fort in the Americas",
+   "date": "2026-12-12",
+   "christmas_dated": true,
+   "shorts": [
+    "9Fy6_m1vNx8",
+    "mY57h_-20s8"
+   ],
+   "playlist": "Christmas in History",
+   "scheduled": "2026-12-12 Short 1 14:00, Short 2 17:00 (Berlin); no long video per README decision 2026-12-10",
+   "note": "Shorts only (2). Short 2 = MEANWHILE: Behaim's Erdapfel, Nuremberg 1492 (oldest surviving globe, no America). No push access in task - files in Drive patch twm-columbus-christmas-1492-2026-12-12.patch"
   }
  ],
  "christmas_dated": [
@@ -260,7 +273,13 @@
    "date": "2026-12-12",
    "slug": "columbus-christmas-1492",
    "title": "Christmas 1492: The Shipwreck That Built the First Spanish Fort in the Americas",
-   "angle": "Santa María runs aground on Christmas Eve night off Haiti; La Navidad built from her timbers. Meanwhile: same year elsewhere."
+   "angle": "Santa María runs aground on Christmas Eve night off Haiti; La Navidad built from her timbers. Meanwhile: same year elsewhere.",
+   "made": true,
+   "shorts": [
+    "9Fy6_m1vNx8",
+    "mY57h_-20s8"
+   ],
+   "scheduled": "2026-12-12 Shorts 14:00/17:00 Europe/Berlin"
   },
   {
    "date": "2026-12-13",

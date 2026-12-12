@@ -1,0 +1,81 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/columbus_short1.mp4",
+ "workdir": "/home/claude/backyard/tools/twm/work_columbus1",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-132509-new-world-symphony-largo.mp3"
+ ],
+ "endcard": null,
+ "segments": [],
+ "shorts": [
+  {
+   "out": "/home/claude/backyard/tools/twm/out/columbus_short1.mp4",
+   "hook": "MEANWHILE IN GERMANY",
+   "segments": [
+    {
+     "text": "The same year Columbus lost his flagship on Christmas night, a merchant in the German city of Nuremberg was finishing a globe.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/col_globe_nbg.mp4",
+       "ss": 0
+      }
+     ]
+    },
+    {
+     "text": "Martin Behaim had spent years in Portugal among sailors and navigators. The city council paid him to put the whole known world on one sphere. People called it the Erdapfel, the earth apple.",
+     "shots": [
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/col_v_apple.mp4",
+       "ss": 0
+      },
+      {
+       "img": "/home/claude/twm_work/columbus/img/behaim_ocean.png"
+      }
+     ]
+    },
+    {
+     "text": "Now look west of Europe. There is no America. Between Portugal and Asia lies only open ocean, dotted with islands, and Japan, called Cipangu.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/columbus/img/behaim_ocean.png",
+       "box": [
+        450,
+        250,
+        1550,
+        1500
+       ]
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/col_v_noamerica.mp4",
+       "ss": 0
+      }
+     ]
+    },
+    {
+     "text": "That is exactly the world Columbus thought he was sailing across. Behaim's globe is the oldest that survives anywhere, a portrait of the world on the eve of the voyage that changed it. You can still see it in Nuremberg today. Follow for more.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/columbus/img/columbus.jpg",
+       "box": [
+        200,
+        0,
+        1700,
+        1500
+       ]
+      },
+      {
+       "clip": "/home/claude/backyard/tools/twm/clips/col_v_oldest.mp4",
+       "ss": 0
+      },
+      {
+       "img": "/home/claude/twm_work/columbus/img/behaim_ocean.png"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
