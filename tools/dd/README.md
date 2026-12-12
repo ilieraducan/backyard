@@ -1,3 +1,5 @@
+> ⚙️ **User decision 2026-12-12 (OVERRIDES «weekly»): Grandfather's Machines — 2 long episodes a week + Shorts.** Long explainers (10–15 min, same quality as ep01: Prelinger/PD footage + PD manual engravings + simple mechanism animations, Gemini TTS Charon) publish **Tue and Sat 19:00 Berlin**. Each run also makes **1 teaser Short** (30–45 s, one mechanism moment, stop before the answer, end «Full explainer on our channel», description line 1 «▶ Full episode: https://youtu.be/<id>») published **20:00 the same day**; at the START of every run set «Видео по теме» on earlier Shorts that have none. Built by a chained task in the main chat: run Mon → Tue episode, run Thu → Sat episode. Order: ep02 telephone exchange (Tue 15.12), then next topics from the plan doc. Track in tools/dd/queue_gm.json (create: next/done).
+
 > ❄️ **2026-12-10: The Declassified Desk is FROZEN (user decision).** Stats 12.11–09.12: 1.4k views, 5 subs; 40-min documentaries got 3–17 views. The regular task is switched off; nothing on the channel is deleted. Stargate (10.12) was the last upload.
 
 # The Declassified Desk — long-form format (from 2026-12-02)
