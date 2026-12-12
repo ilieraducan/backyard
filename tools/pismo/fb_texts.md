@@ -1,3 +1,8 @@
+> 🔁 **User decision 2026-12-12 21:47 (OVERRIDES the group plan below and the daily "Pismo FB day N" task text): NO MORE POSTS IN FOREIGN FACEBOOK GROUPS.** 12 days, 0 live posts (admins delete ads / membership pending). Instead:
+> 1. Reels on our own Page «Pismo+ Немецкие письма простыми словами» (asset 1393345783871799) — they already go out daily via the Pismo short task + Metricool (≈210–290 views each). Keep that. The morning text posts on the Page get ~1 view — no new text posts.
+> 2. Each run of the daily Pismo FB task now ONLY does: open Meta Business Suite → Входящие → «Комментарии на Facebook» for asset 1393345783871799 (https://business.facebook.com/latest/inbox/facebook?asset_id=1393345783871799&mailbox_id=1393345783871799&thread_type=FB_COMMENT) and also check the «Комментарии» column in Контент → Публикации и видео Reels. **Reply to every new comment on our Page/Reels** (user approved 12.12: «проследи чтобы бот ответил на комментарии»), in the commenter's language (RU/UA/RO), 1–2 sentences: thank them, answer the general question briefly, suggest sending the letter photo to t.me/pismo_plus_bot; never legal advice on a specific case, no promises, no prices beyond "2 письма в месяц бесплатно". Spam/insults: don't answer (report to user). Messenger DMs: do NOT answer automatically — only list them for the user.
+> 3. Log each run here (date, N comments, N replies) and tell the user only if there were comments.
+
 # Pismo+ — тексты для групп Facebook (одобрены пользователем 01.12.2026)
 Публикует Claude от имени Ильи Радукана, 1 группа в день. Можно слегка менять формулировки, смысл тот же. Перед публикацией читать правила группы; если реклама запрещена — пропустить и сообщить.
 
