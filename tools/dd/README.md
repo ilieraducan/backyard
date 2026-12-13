@@ -65,3 +65,4 @@ Channel renamed to **Grandfather's Machines** (@GrandfathersMachines). Avatar/ba
 ## Episodes
 - ep01 "How a Steam Locomotive Actually Worked (Explained From an 1874 Manual)" — youtu.be/V53d4xj9pO8, 14:04, scheduled 2026-12-12 19:00 Berlin. Voice: gemini-2.5-pro-preview-tts Charon (separate daily quota from 3.8-flash). Files: tools/dd/ep01_steam, upload parts on branch uploads-gm. Next: ep02 telephone exchange (Sat 19.12).
 - Note: channel upload defaults still carry the old Declassified Desk description — override per upload (or user changes defaults).
+- ep01 Steam locomotive — long V53d4xj9pO8 (12.12 19:00); teaser Short VCUuozjPE7o «Why Does a Steam Locomotive Go "Chuff"?» (13.12 20:00, related → V53d4xj9pO8). Build: /home/claude/gm1/sh1/build.sh (6 film shots 4:3→vertical blur bg, title top, end card 3.5 s).
