@@ -1,0 +1,32 @@
+{
+ "next": "pressure",
+ "boards": {
+  "car": "624311635785038878",
+  "pressure": "624311635785039768",
+  "dog": null,
+  "house": null
+ },
+ "board_slugs": {
+  "car": "car-detailing-business-templates",
+  "pressure": "pressure-washing-business-tips",
+  "dog": "dog-grooming-business-templates",
+  "house": "house-cleaning-business-templates"
+ },
+ "pins": [
+  {
+   "date": "2026-12-13",
+   "niche": "car",
+   "pin_id": "624311567147450051",
+   "link": "https://sudsandsheets.gumroad.com/l/kocpi",
+   "title": "Free Car Detailing Client Intake Form (Fillable PDF)"
+  }
+ ],
+ "weekly": [
+  {
+   "week_end": "2026-12-13",
+   "gumroad_views_7d": 8,
+   "sales_7d": 0,
+   "views_30d": 65
+  }
+ ]
+}
