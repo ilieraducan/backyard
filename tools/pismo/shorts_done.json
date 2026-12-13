@@ -53,6 +53,18 @@
    "id": "jahresende-krankenkasse",
    "date": "2026-12-12",
    "metricool_id": 465353789
+  },
+  {
+   "id": "neu-2027",
+   "date": "2026-12-13",
+   "slot": "18:30",
+   "metricool_id": 466418336
+  },
+  {
+   "id": "jahresende-jobcenter",
+   "date": "2026-12-14",
+   "slot": "09:17",
+   "metricool_id": 466418367
   }
  ]
 }
