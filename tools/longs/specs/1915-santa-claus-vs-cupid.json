@@ -1,0 +1,183 @@
+{
+ "src": "/home/claude/long/cupid/src.mp4",
+ "src_note": "archive.org/details/silent-santa-claus-vs-cupid (plain B&W, Edison title card 'Copyright 1915 Thomas A. Edison Inc.', no soundtrack, no restoration logos; 18 fps transfer, natural speed)",
+ "trim": [
+  0.0,
+  966.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/cupid/santa_claus_vs_cupid_1915.mp4",
+ "workdir": "/home/claude/long/cupid/work",
+ "title": "SANTA CLAUS VS. CUPID",
+ "subtitle": "EDISON · 1915 · A CHRISTMAS STORY · FULL FILM + HIDDEN STORIES",
+ "intro_chapter": "Two Santas, one girl",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    20,
+    5
+   ],
+   [
+    672,
+    4
+   ],
+   [
+    400,
+    4
+   ],
+   [
+    560,
+    4
+   ],
+   [
+    442,
+    4
+   ],
+   [
+    918,
+    5
+   ],
+   [
+    690,
+    4
+   ],
+   [
+    770,
+    4
+   ],
+   [
+    880,
+    5
+   ],
+   [
+    944,
+    6
+   ],
+   [
+    300,
+    5
+   ],
+   [
+    64,
+    5
+   ],
+   [
+    100,
+    5
+   ],
+   [
+    280,
+    5
+   ],
+   [
+    855,
+    6
+   ],
+   [
+    600,
+    6
+   ],
+   [
+    500,
+    6
+   ],
+   [
+    950,
+    6
+   ]
+  ],
+  "text": "Christmas, 1915. Two young men are in love with the same girl. And through a chain of misunderstandings, both of them end up dressed as Santa Claus, at the same Christmas party, in front of the same girl. Two Santas, two fake beards, and one sweetheart who has to work out which one to kiss. Meanwhile, across town, a poor cab driver named Binks Mulligan has a sick wife, three children, and nothing at all for Christmas, until he finds their letter to Santa in his coat pocket. This little comedy was made at Thomas Edison's film studio in the Bronx, and it reached theaters on the eighteenth of December, 1915. The story was written by a twenty-one year old named Alan Crosland, who had started at the studio doing odd jobs. Twelve years later, Crosland would direct The Jazz Singer, the first feature film with spoken dialogue, the movie that ended the silent era. Here is Santa Claus versus Cupid, in full. No talking over the film, just music recorded in the same era. Stay to the end for the hidden stories behind it."
+ },
+ "cues": [
+  {
+   "t": 18,
+   "chapter": "Two rivals and a mirror"
+  },
+  {
+   "t": 30,
+   "chapter": "No Christmas for Binks Mulligan"
+  },
+  {
+   "t": 100,
+   "chapter": "A letter for Helen"
+  },
+  {
+   "t": 200,
+   "chapter": "At Helen Bower's house"
+  },
+  {
+   "t": 320,
+   "chapter": "The bouquet"
+  },
+  {
+   "t": 398,
+   "chapter": "The Santa Claus outfit"
+  },
+  {
+   "t": 418,
+   "chapter": "The Christmas party"
+  },
+  {
+   "t": 450,
+   "chapter": "Treat the chauffeurs"
+  },
+  {
+   "t": 490,
+   "chapter": "Three strokes on the gong"
+  },
+  {
+   "t": 540,
+   "chapter": "A letter in a coat pocket"
+  },
+  {
+   "t": 628,
+   "chapter": "Santa number one"
+  },
+  {
+   "t": 700,
+   "chapter": "Santa number two"
+  },
+  {
+   "t": 760,
+   "chapter": "Two Santas meet"
+  },
+  {
+   "t": 818,
+   "chapter": "Santa at the party"
+  },
+  {
+   "t": 838,
+   "chapter": "Christmas for the Mulligans"
+  },
+  {
+   "t": 866,
+   "chapter": "Under the beard"
+  },
+  {
+   "t": 889,
+   "chapter": "The future Mrs. Santa Claus"
+  }
+ ],
+ "outro": {
+  "text": "So, what happened next? Start with that letter. Please bring us an aeroplane, a little horse and a doll, and, Santy dear, also please bring mother a medicine for her health. Signed Mary, Jammy and Fred. Letters like that were piling up in post offices. In 1912, three years before this film, Postmaster General Frank Hitchcock allowed local postmasters to open letters addressed to Santa Claus, so that postal workers could read them and answer them. That program still runs today, as Operation Santa. The film itself came out of a company in trouble. Edison's studio had been built in 1907, on Decatur Avenue in the Bedford Park part of the Bronx. Its films were sold through the General Film Company, the distributor of the so called Edison Trust. In October 1915, just two months before this Christmas comedy reached theaters, a federal court found the Trust and General Film guilty of breaking antitrust law. With the Trust broken up, and the First World War closing European markets, Edison's film business struggled. On the thirtieth of March, 1918, he sold the whole film business, studio included. Now the people. Jack, the first Santa, was Raymond McKee, born in Keokuk, Iowa. He made around one hundred and seventy films. In the late nineteen twenties he starred in twenty nine Mack Sennett comedies as Jimmy Smith, the series that launched the career of Carole Lombard. In 1923 he married the actress Marguerite Courtot, and they stayed married for nearly sixty years, until he died in 1984, at the age of ninety one. And the writer, Alan Crosland, became one of the top directors of the nineteen twenties. In 1926 he made Don Juan with John Barrymore, the first feature film with a synchronized Vitaphone soundtrack of music and sound effects, but no spoken words. A year later came The Jazz Singer, with Al Jolson. Crosland died in 1936, after a car accident on Sunset Boulevard. He was only forty one. A print of Santa Claus versus Cupid survived in the Paul Killiam collection, and because it was released in 1915, it belongs to everyone. Subscribe for more lost Christmas films and the strange stories behind them. And tell us in the comments: did you ever write a letter to Santa? What did you ask for?"
+ },
+ "outro_frame": 950,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-647668-a-jolly-sleigh-ride-party.mp3",
+  "/home/claude/long/music/loc-jukebox-121332-hearts-and-flowers.mp3",
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-733638-medley-of-christmas-carols.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
