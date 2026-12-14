@@ -1,5 +1,5 @@
 {
- "next": "pressure",
+ "next": "dog",
  "boards": {
   "car": "624311635785038878",
   "pressure": "624311635785039768",
@@ -19,6 +19,13 @@
    "pin_id": "624311567147450051",
    "link": "https://sudsandsheets.gumroad.com/l/kocpi",
    "title": "Free Car Detailing Client Intake Form (Fillable PDF)"
+  },
+  {
+   "date": "2026-12-14",
+   "niche": "pressure",
+   "pin_id": "624311567147468618",
+   "link": "https://sudsandsheets.gumroad.com/l/lvqsdx",
+   "title": "Free Pressure Washing Client Intake Form (Fillable PDF)"
   }
  ],
  "weekly": [
