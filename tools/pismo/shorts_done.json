@@ -65,6 +65,18 @@
    "date": "2026-12-14",
    "slot": "09:17",
    "metricool_id": 466418367
+  },
+  {
+   "id": "januar-lohnsteuerbescheinigung",
+   "date": "2026-12-14",
+   "slot": "18:30",
+   "metricool_id": 468023458
+  },
+  {
+   "id": "silvester-feuerwerk",
+   "date": "2026-12-15",
+   "slot": "09:17",
+   "metricool_id": 468023506
   }
  ]
 }
