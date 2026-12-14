@@ -1,0 +1,73 @@
+{
+ "src": "/home/claude/long/nbc/src.mp4",
+ "trim": [
+  0.5,
+  513.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/nbc/night_before_christmas_1905_music_only.mp4",
+ "workdir": "/home/claude/long/nbc/work",
+ "title": "THE NIGHT BEFORE CHRISTMAS",
+ "subtitle": "Edison Studio  \u00b7  Edwin S. Porter  \u00b7  1905",
+ "title_frame": 20,
+ "title_chapter": "Title",
+ "end_frame": 509,
+ "endline": "More lost Christmas films on Yesterday's Oddities",
+ "music": [
+  "/home/claude/long/music/loc-jukebox-719212-merry-sleigh-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-11978-silent-night-holy-night.mp3",
+  "/home/claude/long/music/loc-jukebox-647668-a-jolly-sleigh-ride-party.mp3",
+  "/home/claude/long/music/loc-jukebox-422532-silver-sleigh-bells-march.mp3"
+ ],
+ "archive": "https://archive.org/details/silent-the-night-before-christmas",
+ "chapters": [
+  [
+   0.5,
+   "The original 1905 title card"
+  ],
+  [
+   5,
+   "Santa feeds his reindeer"
+  ],
+  [
+   44,
+   "Santa's workshop"
+  ],
+  [
+   88,
+   "Hanging the stockings"
+  ],
+  [
+   175,
+   "All snug in their beds"
+  ],
+  [
+   251,
+   "Santa checks his book"
+  ],
+  [
+   295,
+   "The sleigh takes off"
+  ],
+  [
+   318,
+   "Flying over the hills"
+  ],
+  [
+   371,
+   "Up to the house-top"
+  ],
+  [
+   393,
+   "Down the chimney"
+  ],
+  [
+   437,
+   "Christmas morning"
+  ],
+  [
+   505,
+   "Merry Christmas from Santa"
+  ]
+ ]
+}

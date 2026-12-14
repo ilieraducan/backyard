@@ -151,6 +151,20 @@
    "youtube": "https://youtu.be/sZDbSe9CP2s",
    "short": "https://youtu.be/EBTkAogdkQY",
    "note": "Studio copyright check: no issues (13.12). Kino 'Christmas Past' DVD also contains it, like the other Christmas films already published without claims. Short's 'Related video' could not be set (picker empty while long is scheduled) — link only in description."
+  },
+  {
+   "title": "The Night Before Christmas (1905) — Restored, No Narration, Music Only",
+   "kind": "music-only special (user decision 07.12: 16.12 slot)",
+   "who": "Edwin S. Porter, Edison Manufacturing Co.",
+   "season": "christmas",
+   "source": "archive.org/details/silent-the-night-before-christmas",
+   "spec": "specs/1905-night-before-christmas-music-only.json",
+   "builder": "build_music_only.py",
+   "target": "2026-12-16 19:00 Berlin (121st anniversary of the 16.12.1905 release)",
+   "published": "2026-12-16",
+   "youtube": "https://youtu.be/bEn0TWpRho8",
+   "short": "https://youtube.com/shorts/DM9zIjB_yp0",
+   "note": "2026-12-14 run. Copy: archive.org silent-the-night-before-christmas (528x400, no soundtrack); trimmed 0.5-513 s to cut the Kino 'THE END'/KINO logo at the end. Denoise+deflicker+1080p upscale, title card only, LOC jukebox music (Merry Sleigh Bells 1904, Silent Night 1914, Jolly Sleigh-Ride Party 1912, Silver Sleigh-Bells March 1907), no voice. Playlist Lost Films, not for kids. Short 'Santa's Sleigh FLEW in 1905' -> 18.12 16:00 (16.12/17.12 Short slots taken), Related video not set (link in description). IG Reel + TikTok clip_2026-12-14_a.mp4 (66 s, captions) via Metricool 15.12 20:30. Next: 18.12 = A Christmas Carol (1910) music-only special with build_music_only.py."
   }
  ],
  "next": [
