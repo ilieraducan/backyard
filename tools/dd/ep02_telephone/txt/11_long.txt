@@ -1,0 +1,5 @@
+Local calls were one thing. A long distance call was a relay race. In a Bell System film from 1950, the narrator explains how it used to go. Your operator called another operator, who connected her to an operator in some city along the way, who connected to another city. If all the lines were busy, they started over by a different route.
+
+By 1949 that was changing. The new method was called operator toll dialing. The operator wrote both numbers on a paper ticket, looked up the route, and plugged into a trunk. Then she pressed a row of keys. Each key sent a musical tone. A machine called the sender listened to the tones and remembered them. Then it called on another machine, the marker, which telephone people nicknamed the brain. The marker found a clear path across the country. If there was no line through one city, it went around through another, and rang the distant telephone by itself.
+
+The operator still watched her lamps. A slow flash, about once a second, meant the line was busy. A fast flash meant try again. An irregular flash meant every circuit was full.

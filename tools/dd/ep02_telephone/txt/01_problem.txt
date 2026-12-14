@@ -1,0 +1,5 @@
+Alexander Graham Bell's first telephone lines were as simple as a clothesline. One wire, with one telephone at each end. If you owned that pair, you could talk to exactly one other person. There were no operators, no switchboards, and no exchanges at all.
+
+That worked for about five minutes. Then everybody wanted to talk to everybody. And here was the real problem. How do you link three telephones, or three hundred, or three thousand, so that any two of them can be joined at a moment's notice?
+
+The answer was to run every wire in town to one room, and let a person join them together by hand. That room was called the central office, or simply, Central.

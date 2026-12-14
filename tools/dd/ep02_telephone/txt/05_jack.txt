@@ -1,0 +1,5 @@
+Under each drop was a jack. That's the little round hole. Behind the hole, the textbook describes a metal sleeve, sometimes called the thimble, and a spring that rests on a contact called the anvil.
+
+The operator held a cord with a plug on the end. When she pushed the plug into the jack, the tip of the plug lifted the spring off its anvil. That one small movement did two jobs at once. It connected her cord to your line. And it disconnected your line from the signal, so the drop would not keep calling while you were already being served.
+
+That's the trick at the heart of the whole switchboard. Pushing in the plug doesn't just make a connection. It also changes the circuit around it.

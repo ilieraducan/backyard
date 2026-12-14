@@ -1,0 +1,5 @@
+Plugs came in pairs. Each pair of cords was one connection. The front plug was the answering plug, and the back plug was the calling plug. In front of each pair sat a couple of small levers, called keys.
+
+Here's the full cycle, exactly as the 1919 textbook describes it, for the later common battery boards, where the power came from Central and the crank disappeared. You lift your receiver. That alone is the signal. A relay at Central pulls in, and a small lamp lights in front of the operator. She pushes the answering plug into your jack and throws her listening key. Now her headset is on your line. "Number, please."
+
+You tell her the number. She takes the calling plug and pushes it into the jack of the person you want. Then she presses the ringing key, and a bell rings in that other house.

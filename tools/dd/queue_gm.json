@@ -1,6 +1,8 @@
 {
  "next": [
-  "ep02 telephone exchange (Tue 15.12 19:00)"
+  "ep03 manual typewriter (Sat 19.12 19:00) — film «Basic Typing, Part I: Methods» (1944) + old patents",
+  "ep04 steam car / Besler (Tue 22.12)",
+  "ep05 car differential «Around the Corner» 1937 (check PD)"
  ],
  "done": [
   {
@@ -11,6 +13,18 @@
    "short_title": "Why Does a Steam Locomotive Go \"Chuff\"? #shorts",
    "short_pub": "2026-12-13 20:00",
    "related": "V53d4xj9pO8"
+  },
+  {
+   "ep": "ep02 telephone exchange",
+   "long": "riHal4XH-zI",
+   "long_title": "How the Telephone Operator Connected Your Call (Explained From a 1919 Textbook)",
+   "long_pub": "2026-12-15 19:00",
+   "length": "12:22",
+   "short": "SqUpY8_XXgI",
+   "short_title": "How Did the Operator Know Your Line Was Busy? #shorts",
+   "short_pub": "2026-12-15 20:00",
+   "related": null,
+   "todo": "set related video of SqUpY8_XXgI to riHal4XH-zI after 15.12 19:00 (scheduled videos cannot be picked)"
   }
  ]
 }

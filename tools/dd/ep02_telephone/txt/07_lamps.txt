@@ -1,0 +1,5 @@
+Now comes the clever part. Next to each cord were two more lamps, called supervisory lamps, one for each side of the call. The operator never had to ask whether people were still talking. The lamps told her.
+
+When she plugged into the other person's line and rang, that side's lamp stayed lit, because his receiver was still on the hook. The moment he picked up, his current flowed, a relay pulled in, and the lamp went dark. Two dark lamps meant two people talking.
+
+When one person hung up, his lamp came back on. When both lamps were lit, the conversation was over, and she pulled both plugs. The textbook puts it neatly. The operator starts the signal by plugging in. After that, the signal belongs to the subscriber. It lights only when his receiver is on its hook.

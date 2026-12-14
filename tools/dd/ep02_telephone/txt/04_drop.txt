@@ -1,0 +1,3 @@
+So let's look at the machine they worked. On the earliest switchboards, the customer had a little hand crank on the side of the telephone. That crank turned a small generator called a magneto. Turning it sent a burst of current down the wire to Central.
+
+At the switchboard, every line ended in a small electromagnet with a hinged metal flap in front of it. The textbook calls it a drop, or an annunciator. Normally a latch held the flap up. When your current arrived, the magnet pulled the latch, and the flap fell down, showing the operator which line was calling. That falling shutter was your call for attention. You literally knocked on her door.

@@ -1,0 +1,5 @@
+But that creates a new problem. If your line has a jack in front of forty different operators, how does operator number thirty know that operator number twelve is already using it?
+
+Inventors tried all sorts of ideas. One proposal was a little door that would close over every other jack of a busy line. Another was a bell or a buzzer. Somebody even suggested giving the operator an electric shock whenever she touched a busy line.
+
+The idea that won was much gentler. Before plugging in, the operator touched the tip of her plug to the rim of the jack. If the line was already in use somewhere else, the voltage on that rim was different, a little current flowed, and she heard a click in her headset. A click meant busy. Silence meant go ahead. One touch, and she knew the state of a line that might be connected at the far end of the room.

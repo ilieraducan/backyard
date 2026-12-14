@@ -1,0 +1,5 @@
+That works well for a few hundred lines. But what about a big city, with ten thousand telephones? No operator can reach ten thousand holes.
+
+The answer was called the multiple switchboard. The board was built in sections, each about five and a half to six feet wide, just wide enough for three operators sitting side by side to reach every part of it. And here's the idea. Every line in the city got a jack on every section. Your line didn't end in one hole. It ended in dozens of holes, one within reach of every operator in the room.
+
+The man who developed this was Charles Scribner of Western Electric. The boards were enormously expensive. Casson says some cost a third of a million dollars. But they saved about ten seconds on every call, and by 1887 twenty one of them were in use.
