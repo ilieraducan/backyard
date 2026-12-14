@@ -1,0 +1,413 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/cha_long.mp4",
+ "workdir": "/home/claude/backyard/tools/twm/work_cha",
+ "title": "CHRISTMAS DAY 800",
+ "subtitle": "The crown that made Charlemagne emperor",
+ "title_bg": "/home/claude/twm_work/charlemagne/img/fouquet_coron.jpg",
+ "title_after": 1,
+ "intro_chapter": "A crown in Saint Peter's",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-194845-coronation-march.mp3",
+  "/home/claude/long/music/loc-jukebox-68425-festival-overture.mp3",
+  "/home/claude/long/music/loc-jukebox-35784-adeste-fideles.mp3",
+  "/home/claude/long/music/loc-jukebox-715531-grand-march-from-tannh-user.mp3"
+ ],
+ "endcard": "SUBSCRIBE · THE WORLD MEANWHILE",
+ "segments": [
+  {
+   "text": "Christmas morning, eight hundred. Rome. In the old basilica of Saint Peter, the most powerful man in Western Europe is kneeling in prayer before the tomb of the apostle. When he rises, the Pope steps forward and places a crown on his head. The church erupts in acclamation: to Charles, crowned by God, the great and peaceful emperor of the Romans, life and victory! For the first time in more than three centuries, the West had an emperor again. And he would later claim he never saw it coming.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/fouquet_coron.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/fouquet_coron.jpg",
+     "box": [
+      230,
+      320,
+      620,
+      660
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/raph_coron_det.jpg",
+     "box": [
+      450,
+      355,
+      900,
+      850
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/oldstpeter_nave.jpg"
+    }
+   ]
+  },
+  {
+   "text": "His name was Charles, and history remembers him as Charles the Great: Charlemagne. He was born around seven forty-seven, the son of Pepin, the first Carolingian king of the Franks. In seven sixty-eight he inherited half of his father's kingdom, and within three years, after his brother's sudden death, he ruled it all. His biographer Einhard, who knew him personally, describes a tall, broad man with a short thick neck, bright lively eyes and a clear voice that was thinner than you would expect from such a big man. Modern scientists who measured his bones agree that he was unusually tall for his time, about six feet. He loved hunting, swimming and roast meat, and his doctors' advice to eat boiled meat instead, he simply ignored.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/durer.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/nine_heroes.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/chartres_dream.jpg"
+    }
+   ],
+   "chapter": "King of the Franks"
+  },
+  {
+   "text": "For three decades, Charlemagne was almost always at war. In seven seventy-four he conquered the kingdom of the Lombards in Italy and took their crown. He fought the pagan Saxons for more than thirty years, in a brutal struggle of rebellions, forced baptisms and mass deportations. He crossed the Pyrenees into Spain, and on the way back, in seven seventy-eight, his rearguard was wiped out at Roncevaux, the defeat that became the famous Song of Roland. In the seven nineties his armies broke the Avars on the Danube and carried home their legendary treasure, cartloads of gold and silver. By the year eight hundred, his realm stretched from the North Sea to central Italy and from the Pyrenees to the Elbe.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_route_wars.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/chartres_battle.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/raph_coron_det.jpg",
+     "box": [
+      0,
+      330,
+      420,
+      820
+     ]
+    }
+   ],
+   "chapter": "Thirty years of war"
+  },
+  {
+   "text": "The road to the crown began with a crime. On the twenty-fifth of April, seven ninety-nine, Pope Leo the Third was riding through Rome in a solemn procession. Suddenly armed men burst out and dragged him from his horse. The leaders were officials of the papal court, relatives of the previous pope, Hadrian. The sources say they tried to gouge out his eyes and cut out his tongue, and left him bleeding in the street. They locked him in a monastery. But Leo's friends helped him escape over a wall at night, and the Frankish duke of Spoleto took him in. Leo's enemies accused him of adultery and perjury. And the wounded Pope did the only thing he could do: he went north, across the Alps, to the one man who could protect him.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_cards_799.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_route_leo.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/oldstpeter_apse.jpg"
+    }
+   ],
+   "chapter": "The attack on the Pope"
+  },
+  {
+   "text": "In the summer of seven ninety-nine, Charlemagne received Leo with great honor in his camp at Paderborn, in the land of the Saxons. A Frankish poem written at the time describes the meeting in glowing terms. Charlemagne sent the Pope back to Rome with an escort and sent his own envoys to investigate the charges. Then he waited. And in the late autumn of eight hundred, he came to Rome himself. On the twenty-third of November, Leo rode out twelve miles from the city to greet him, an honor normally reserved for an emperor. The next day, the Pope welcomed him on the steps of Saint Peter's.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_route_rome.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/durer.jpg",
+     "box": [
+      0,
+      0,
+      580,
+      700
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/oldstpeter_apse.jpg"
+    }
+   ],
+   "chapter": "Paderborn"
+  },
+  {
+   "text": "On the first of December, Charlemagne opened a great assembly in Saint Peter's to judge the accusations against the Pope. But the bishops declared that no one had the right to judge the Pope. So on the twenty-third of December, Leo climbed into the pulpit with the Gospels in his hands and swore a solemn oath that he was innocent. That very same day, a priest named Zacharias arrived in Rome from Jerusalem. With him came two monks sent by the Patriarch of Jerusalem, and they carried an extraordinary gift for Charlemagne: the keys of the Holy Sepulchre and of Calvary, and a banner. The holiest places in Christendom were symbolically placed in his hands. Two days later came Christmas.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/oldstpeter_nave.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_cards_dec.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/oldstpeter_apse.jpg"
+    }
+   ],
+   "chapter": "The oath"
+  },
+  {
+   "text": "On Christmas morning, Charlemagne came to Saint Peter's for Mass. As he rose from prayer before the tomb of the apostle, Leo placed a crown on his head. The Royal Frankish Annals record what the Roman people shouted: to Charles Augustus, crowned by God, the great and peaceful emperor of the Romans, life and victory. The papal chronicle adds that they cried it out three times. Then, the Annals say, the Pope bowed down before him in the manner of the ancient emperors. On the same day, according to the papal chronicle, Leo anointed Charlemagne's eldest son, also named Charles, as king. The title of emperor of the Romans had been dead in the West since four seventy-six, when the last emperor in Italy was deposed. Now it was back.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/fouquet_coron.jpg",
+     "box": [
+      230,
+      320,
+      620,
+      660
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/raph_coron.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/raph_coron_det.jpg",
+     "box": [
+      450,
+      355,
+      900,
+      850
+     ]
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_cards_xmas.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Christmas Day, 800",
+   "quote": "\"To Charles Augustus, crowned by God, the great and peaceful emperor of the Romans, life and victory!\" — Royal Frankish Annals, year 801 [i.e. Christmas 800]"
+  },
+  {
+   "text": "Here is the great mystery. Einhard writes that Charlemagne at first disliked the title so much that he said he would not have entered the church that day, even though it was a great feast, if he had known the Pope's plan. Did he really not know? Most historians are skeptical. The ceremony had been carefully staged, and the Frankish court had been thinking about empire for years. Perhaps what annoyed him was the way it happened: that the Pope, not the king, seemed to give the crown. Thirteen years later, when he made his own son Louis co-emperor, Charlemagne did it himself, in Aachen, with no pope at all.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_cards_einhard.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/durer.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/aachen_chapel.jpg"
+    }
+   ],
+   "chapter": "Did he know?",
+   "quote": "\"He would not have set foot in the church that day, although it was a great feast-day, if he could have foreseen the Pope's design.\" — Einhard, Life of Charles the Great, ch. 28"
+  },
+  {
+   "text": "So while Rome was crowning a new emperor, what else was happening in the world in the year eight hundred? Let's spin the globe.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_globe_intro.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile…"
+  },
+  {
+   "text": "Nearly two thousand miles to the east lay a city far larger and richer than Rome: Baghdad, the round city of the Abbasid caliphs. Its ruler was Harun al-Rashid, the caliph of the Thousand and One Nights. In his time, Baghdad had paper mills, scholars translating Greek science into Arabic, and markets that traded with China and India. In July of eight hundred, Harun made a decision that would shape North Africa for a century. He recognized his general Ibrahim ibn al-Aghlab as emir of Ifriqiya, roughly today's Tunisia, in return for forty thousand dinars a year. The Aghlabid dynasty was born. And Harun knew exactly who Charlemagne was. Three years earlier, Charlemagne had sent him an embassy of three men. Two of them died on the long journey. The third, a Jewish envoy named Isaac, was coming back with the caliph's gift: a living elephant. Its name was Abul-Abbas. It landed in Italy in October eight hundred one, and on the twentieth of July, eight hundred two, the elephant walked into Aachen.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_globe_baghdad.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/baghdad_physicians.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/baghdad_bowl.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_cards_baghdad.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_route_elephant.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/akbar_elephants.jpg",
+     "box": [
+      300,
+      1050,
+      1475,
+      1700
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/schongauer_eleph.jpg"
+    }
+   ],
+   "chapter": "Meanwhile in Baghdad"
+  },
+  {
+   "text": "And at the other end of Asia, Japan had a brand-new capital. Six years earlier, Emperor Kammu had moved his court to Heian-kyo, the city we now call Kyoto. In the spring of eight hundred, the sacred mountain itself woke up. Mount Fuji erupted. A Japanese chronicle says the eruption went on for more than a month: by day the smoke darkened the sky, by night the fire lit up the heavens, the noise was like thunder and the ash fell like rain. Soon ash and gravel buried the main road past the mountain, and in eight hundred two the government had to open a new route over the Hakone pass. So in the same year that Europe crowned an emperor, Japan's holiest mountain was burning.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_globe_japan.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/fuji_red.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_route_fuji.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/fuji_ushibori.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_cards_fuji.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile in Japan"
+  },
+  {
+   "text": "Back in Europe, there was a problem. There already was an emperor of the Romans, in Constantinople. Or rather, an empress. Irene had seized sole power in seven ninety-seven, after having her own son blinded. A Frankish chronicle argues that because the Greeks were ruled by a woman, the imperial title was considered vacant, so the Pope and the assembly gave it to Charles. Constantinople saw it as usurpation. It took twelve years of tension and war before a Byzantine emperor finally recognized Charlemagne as an emperor, though never as emperor of the Romans.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_cards_two.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/theodora.jpg",
+     "box": [
+      0,
+      0,
+      1100,
+      360
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/nine_heroes.jpg"
+    }
+   ],
+   "chapter": "Two emperors"
+  },
+  {
+   "text": "Charlemagne spent his last years mostly at Aachen, in his new palace with its octagonal chapel, which still stands today. He gathered scholars from all over Europe, like Alcuin of York, and his court gave us the clear, rounded handwriting that later became the model for our lowercase letters. He tried to learn to write himself, Einhard says, and kept tablets under his pillow, but he started too late. He died at Aachen on the twenty-eighth of January, eight hundred fourteen, at about sixty-six years old.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/aachen_chapel.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/aachen_gospels.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_cards_end.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "The last years"
+  },
+  {
+   "text": "His empire did not survive his grandsons. In eight forty-three it was split into three parts, the rough outlines of France and Germany. But the idea he was crowned with on Christmas Day lasted a thousand years. The Holy Roman Empire, which saw itself as his heir, ended only in eighteen hundred six. And in eighteen hundred four, another conqueror crowned himself emperor in Paris. Soon after, he wrote to a cardinal: for the Pope, I am Charlemagne.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/cha_cards_legacy.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/david_napoleon.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/durer.jpg"
+    }
+   ],
+   "chapter": "A thousand-year crown"
+  },
+  {
+   "text": "That is the story of the Christmas crown that made Charlemagne emperor, and changed the map of Europe for a thousand years. If you enjoyed it, subscribe to The World Meanwhile for a new story from history every day this Christmas season. And tell us in the comments: do you think Charlemagne really was surprised that morning in Saint Peter's?",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/fouquet_coron.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/charlemagne/img/raph_coron_det.jpg",
+     "box": [
+      450,
+      355,
+      900,
+      850
+     ]
+    }
+   ],
+   "chapter": "Why it matters"
+  }
+ ],
+ "shorts": [
+  {
+   "out": "/home/claude/backyard/tools/twm/out/cha_short.mp4",
+   "hook": "A SURPRISE CROWN?",
+   "segments": [
+    {
+     "text": "Christmas morning, eight hundred. In Saint Peter's in Rome, the king of the Franks is kneeling in prayer before the apostle's tomb.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/charlemagne/img/fouquet_coron.jpg",
+       "box": [
+        0,
+        0,
+        781,
+        430
+       ]
+      },
+      {
+       "img": "/home/claude/twm_work/charlemagne/img/fouquet_coron.jpg",
+       "box": [
+        230,
+        320,
+        620,
+        660
+       ]
+      }
+     ]
+    },
+    {
+     "text": "As he rises, the Pope places a crown on his head, and the whole church shouts: life and victory to the emperor of the Romans! For the first time in three hundred years, the West has an emperor again.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/charlemagne/img/raph_coron_det.jpg",
+       "box": [
+        450,
+        355,
+        900,
+        850
+       ]
+      },
+      {
+       "img": "/home/claude/twm_work/charlemagne/img/durer.jpg"
+      }
+     ]
+    },
+    {
+     "text": "But his own biographer claims Charlemagne hated it, and said he would never have set foot in the church if he had known. So was it really a surprise?",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/charlemagne/img/durer.jpg",
+       "box": [
+        0,
+        0,
+        580,
+        700
+       ]
+      },
+      {
+       "img": "/home/claude/twm_work/charlemagne/img/raph_coron_det.jpg",
+       "box": [
+        0,
+        330,
+        420,
+        820
+       ]
+      }
+     ]
+    },
+    {
+     "text": "The full story is on our channel.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/charlemagne/img/fouquet_coron.jpg"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -229,6 +229,19 @@
    "playlist": "Christmas in History",
    "scheduled": "2026-12-13 long 19:00, teaser Short 20:00 (Berlin) per README decision 2026-12-12",
    "note": "1 long (9:10) + 1 teaser Short. Meanwhile 1223: Kalka River (Mongols vs Rus'), Dogen meets the old cook at Ningbo. Images: Web Gallery of Art (Giotto, PD) + Cleveland Museum of Art CC0, because Commons answered 429. Uploaded via chunked Chrome file_upload. No push access in task - files in Drive patch twm-greccio-christmas-1223-2026-12-13.patch"
+  },
+  {
+   "slug": "charlemagne-christmas-800",
+   "title": "Christmas Day 800: The Crown That Made Charlemagne Emperor",
+   "date": "2026-12-14",
+   "christmas_dated": true,
+   "long": "XlWJXeX0zsc",
+   "shorts": [
+    "tsGjfV57Log"
+   ],
+   "playlist": "Christmas in History",
+   "scheduled": "2026-12-14 long 19:00, teaser Short 20:00 (Berlin)",
+   "note": "1 long + 1 teaser Short per README 12.12; meanwhile 800: Harun al-Rashid / Aghlabids (Ifriqiya, July 800) + elephant Abul-Abbas, Mount Fuji Enryaku eruption. Related video of 13.12 Short set to the Greccio long. No push access in task — files in Drive patch twm-charlemagne-christmas-800-2026-12-14.patch"
   }
  ],
  "christmas_dated": [
@@ -310,7 +323,13 @@
    "date": "2026-12-14",
    "slug": "charlemagne-christmas-800",
    "title": "Christmas Day 800: The Crown That Made Charlemagne Emperor",
-   "angle": "coronation by Pope Leo III in St Peter's. Meanwhile: Harun al-Rashid in Baghdad, Tang China."
+   "angle": "coronation by Pope Leo III in St Peter's. Meanwhile: Harun al-Rashid in Baghdad, Tang China.",
+   "made": true,
+   "long": "XlWJXeX0zsc",
+   "shorts": [
+    "tsGjfV57Log"
+   ],
+   "scheduled": "2026-12-14 long 19:00, teaser Short 20:00 Europe/Berlin"
   },
   {
    "date": "2026-12-15",
