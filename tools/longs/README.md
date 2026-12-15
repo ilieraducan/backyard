@@ -1,3 +1,9 @@
+> 🎅 **User decision 2026-12-15 (until 31.12.2026, OVERRIDES other title rules): SANTA big in every long-video title**, like the top performers ("The Night Before Christmas (1905) | Santa's First Movie…" 33k, "Santa Claus (1898) + 2 Lost Christmas Films…" 8.5k).
+> - Put "Santa" / "Santa Claus" at the very start of the title (first 3 words) and big on the thumbnail ("SANTA …").
+> - Only true: pick films where Santa / Father Christmas really appears (check the film or a source). If today's queue item has no Santa, take the next Santa film instead (research pre-1929 PD Santa films first: e.g. archive.org / LOC / Wikipedia "List of Christmas films" silent era). Never write Santa into a title of a film without him.
+> - Shorts: Santa in the title only when the story is about Santa (NORAD 1955, Yes Virginia 1897, Santa letters, etc.).
+> - Already scheduled videos were renamed 15.12 where Santa really appears.
+
 > 🔇 **User decision 2026-12-12 (OVERRIDES older narration rules; viewers' #1 complaint, ~9 comments + "play it without the AI narrator" with 19 likes): NO VOICE OVER THE RUNNING FILM.**
 > - Structure of every long film video: spoken INTRO before the film (hook + context, 60–120 s), then the film plays uninterrupted with music only (chapters stay in the description; optional short on-screen text cards between scenes, no voice), then spoken OUTRO "Hidden stories" after the film (2–4 min — move the facts that used to be cue narration here).
 > - `build_long.py` now skips cue narration by default (`"quiet_film": true`); cues are still needed for chapters. Do NOT set `"quiet_film": false` unless the user asks.
