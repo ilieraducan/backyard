@@ -165,6 +165,15 @@
    "youtube": "https://youtu.be/bEn0TWpRho8",
    "short": "https://youtube.com/shorts/DM9zIjB_yp0",
    "note": "2026-12-14 run. Copy: archive.org silent-the-night-before-christmas (528x400, no soundtrack); trimmed 0.5-513 s to cut the Kino 'THE END'/KINO logo at the end. Denoise+deflicker+1080p upscale, title card only, LOC jukebox music (Merry Sleigh Bells 1904, Silent Night 1914, Jolly Sleigh-Ride Party 1912, Silver Sleigh-Bells March 1907), no voice. Playlist Lost Films, not for kids. Short 'Santa's Sleigh FLEW in 1905' -> 18.12 16:00 (16.12/17.12 Short slots taken), Related video not set (link in description). IG Reel + TikTok clip_2026-12-14_a.mp4 (66 s, captions) via Metricool 15.12 20:30. Next: 18.12 = A Christmas Carol (1910) music-only special with build_music_only.py."
+  },
+  {
+   "title": "Scrooge (1901) + 2 Forgotten Christmas Films (Méliès 1900, Booth/Paul 1901, Starewicz 1913)",
+   "season": "christmas",
+   "source": "archive.org: le-reve-de-noel-1900; scrooge-or-marleys-ghost-1901-directed-by-walter-r.-booth; silent-rozhdestvo-obitateley-lesa-aka-the-insects-christmas",
+   "spec": "specs/1900-three-forgotten-christmas-films.json",
+   "target": "2026-12-17 19:00 Berlin (no Short: 17.12 Short slot already taken by Cupid Short)",
+   "youtube": "https://youtu.be/bFmcltYVxgg",
+   "note": "Made manually 15.12 because the device-bound daily-film task failed (ACCESS_DENIED). Copyright check still running at upload — recheck. Starewicz (d. 1965) is US public domain (1913) but not EU — watch for claims."
   }
  ],
  "next": [
