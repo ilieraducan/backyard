@@ -1,10 +1,10 @@
 {
- "next": "dog",
+ "next": "house",
  "boards": {
   "car": "624311635785038878",
   "pressure": "624311635785039768",
-  "dog": null,
-  "house": null
+  "dog": "624311635785038881",
+  "house": "624311635785039355"
  },
  "board_slugs": {
   "car": "car-detailing-business-templates",
@@ -26,6 +26,13 @@
    "pin_id": "624311567147468618",
    "link": "https://sudsandsheets.gumroad.com/l/lvqsdx",
    "title": "Free Pressure Washing Client Intake Form (Fillable PDF)"
+  },
+  {
+   "date": "2026-12-15",
+   "niche": "dog",
+   "pin_id": "624311567147484902",
+   "link": "https://sudsandsheets.gumroad.com/l/wdkka",
+   "title": "Free Dog Grooming Client & Pet Intake Form (Fillable PDF)"
   }
  ],
  "weekly": [
