@@ -1,3 +1,5 @@
+> ✅ **2026-12-15 (user: «все применяй»): before TTS every script goes through tools/SCRIPT_QA.md + `python3 tools/script_lint.py <txt dir> --lang <en|ru|de> --wps <voice speed>` (hook by 2/3/5 s, no AI-slop phrases, ≤3 names per 15 s, hostile-editor second pass, weekly batch read). On upload: honest «синтетический контент» tick where AI people/voices look real; German audio track on new long videos (ft, dd) — see SCRIPT_QA.md §2.**
+
 > 🎅 **User decision 2026-12-15 (until 31.12.2026, OVERRIDES other title rules): SANTA big in every long-video title**, like the top performers ("The Night Before Christmas (1905) | Santa's First Movie…" 33k, "Santa Claus (1898) + 2 Lost Christmas Films…" 8.5k).
 > - Put "Santa" / "Santa Claus" at the very start of the title (first 3 words) and big on the thumbnail ("SANTA …").
 > - Only true: pick films where Santa / Father Christmas really appears (check the film or a source). If today's queue item has no Santa, take the next Santa film instead (research pre-1929 PD Santa films first: e.g. archive.org / LOC / Wikipedia "List of Christmas films" silent era). Never write Santa into a title of a film without him.

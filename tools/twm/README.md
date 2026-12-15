@@ -1,3 +1,5 @@
+> ✅ **2026-12-15 (user: «все применяй»): before TTS every script goes through tools/SCRIPT_QA.md + `python3 tools/script_lint.py <txt dir> --lang <en|ru|de> --wps <voice speed>` (hook by 2/3/5 s, no AI-slop phrases, ≤3 names per 15 s, hostile-editor second pass, weekly batch read). On upload: honest «синтетический контент» tick where AI people/voices look real; German audio track on new long videos (ft, dd) — see SCRIPT_QA.md §2.**
+
 # The World Meanwhile — daily English history channel
 
 > 🎯 **User decision 2026-12-12 (OVERRIDES the 10.12 «only Shorts» rule, the 07.12 rule and the task prompt): every day 1 LONG video + 1 SHORT.** The long video earns watch hours (needed for monetization), the Short exists to send viewers to it.
