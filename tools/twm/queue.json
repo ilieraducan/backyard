@@ -242,6 +242,19 @@
    "playlist": "Christmas in History",
    "scheduled": "2026-12-14 long 19:00, teaser Short 20:00 (Berlin)",
    "note": "1 long + 1 teaser Short per README 12.12; meanwhile 800: Harun al-Rashid / Aghlabids (Ifriqiya, July 800) + elephant Abul-Abbas, Mount Fuji Enryaku eruption. Related video of 13.12 Short set to the Greccio long. No push access in task — files in Drive patch twm-charlemagne-christmas-800-2026-12-14.patch"
+  },
+  {
+   "slug": "silent-night-1818",
+   "title": "Christmas Eve 1818: The Broken Organ Story Behind \"Silent Night\"",
+   "date": "2026-12-15",
+   "christmas_dated": true,
+   "long": "RQ_stpgO_Xs",
+   "shorts": [
+    "7Pr5xNVy8eY"
+   ],
+   "playlist": "Christmas in History",
+   "scheduled": "2026-12-15 long 19:00, teaser Short 20:00 (Berlin)",
+   "note": "Built by cloud run (no Chrome), rebuilt and uploaded from the main chat 15.12. Trinity Church image missing (LOC id unknown). Related video for 14.12 Short not set."
   }
  ],
  "christmas_dated": [
