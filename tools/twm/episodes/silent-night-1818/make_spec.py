@@ -7,7 +7,7 @@ def ok(f):
     except Exception: return False
 def img(f, box=None): return [{'img': I + f, **({'box': box} if box else {})}] if ok(f) else []
 def clip(n, ss=0): return [{'clip': C + 'sn_' + n + '.mp4', 'ss': ss}]
-NY = [380, 250, 2420, 1060]          # harbor watercolour without mount
+NY = None
 WINTER = 'f_friedric_2_202fried.jpg'; NATIV = 'h_honthors_1_08adorsh.jpg'
 plan = [
  img(WINTER) + img('salzach_left.jpg') + img('g_geertgen_nativity.jpg') + img('cma_98675.jpg', [300, 200, 1824, 3200]) + img(NATIV),       # hook
