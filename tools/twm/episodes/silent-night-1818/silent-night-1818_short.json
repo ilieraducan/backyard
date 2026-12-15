@@ -1,0 +1,365 @@
+{
+ "out": "/home/claude/backyard/tools/twm/out/sn_long.mp4",
+ "workdir": "/home/claude/backyard/tools/twm/work_sn",
+ "title": "CHRISTMAS EVE 1818",
+ "subtitle": "The true story behind \"Silent Night\"",
+ "title_bg": "/home/claude/twm_work/silent/img/f_friedric_2_202fried.jpg",
+ "title_after": 1,
+ "intro_chapter": "A poem and a guitar",
+ "voice": {
+  "gtts": "en-US-Chirp3-HD-Charon",
+  "rate": 1.0
+ },
+ "music": [
+  "/home/claude/long/music/loc-jukebox-11978-silent-night-holy-night.mp3",
+  "/home/claude/long/music/loc-jukebox-133386-largo.mp3",
+  "/home/claude/long/music/loc-jukebox-132080-yule-tide-a-christmas-fantasia.mp3",
+  "/home/claude/long/music/loc-jukebox-132509-new-world-symphony-largo.mp3",
+  "/home/claude/long/music/loc-jukebox-35784-adeste-fideles.mp3"
+ ],
+ "endcard": "FULL STORY ▶ ON OUR CHANNEL",
+ "segments": [
+  {
+   "text": "Christmas Eve, eighteen eighteen. A tiny church on the bank of the Salzach river, in Oberndorf near Salzburg. A young priest walks a few miles through the winter countryside to the village schoolteacher with a poem in his pocket and a strange request: set this to music, for two voices and a guitar, and do it by tonight. That evening, the two men sing the song for the first time to a church full of boatmen and their families. Today it is sung in about three hundred languages. You know it as \"Silent Night.\" And almost everything you have heard about how it was born is a legend.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/silent/img/f_friedric_2_202fried.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/salzach_left.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/g_geertgen_nativity.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/cma_98675.jpg",
+     "box": [
+      300,
+      200,
+      1824,
+      3200
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/h_honthors_1_08adorsh.jpg"
+    }
+   ]
+  },
+  {
+   "text": "To understand the song, you have to understand the place. For centuries, Salzburg had been a small independent state ruled by its archbishops, rich from salt. Then came Napoleon. In barely ten years, Salzburg changed hands again and again, between Austria, France and Bavaria. On the first of May, eighteen sixteen, it finally became Austrian for good. But the new border ran straight down the Salzach river. The old town of Laufen, on the west bank, went to Bavaria. Its suburb Oberndorf, on the east bank, went to Austria, cut off overnight from its town center, its school and its cemetery. The boatmen who had carried salt down the river for generations were losing their trade. And eighteen sixteen was also the year without a summer: after a giant volcanic eruption in Indonesia, the harvests failed across Europe. People were hungry, tired of war and afraid of what came next.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_cards_1816.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_route_border.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/o_olivier_viewsalz.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/r_richtera_crossing.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/w_waldmull_soupkitc.jpg"
+    }
+   ],
+   "chapter": "A town torn in two"
+  },
+  {
+   "text": "That same year, in the mountain village of Mariapfarr, a young assistant priest wrote a poem about a silent, holy night. His name was Joseph Mohr. He was born in Salzburg in seventeen ninety-two, the son of an unmarried embroiderer and a soldier who deserted before his son was born. His godfather was the city's executioner. Because of his birth, Mohr needed a special dispensation from the Pope to become a priest. In eighteen seventeen he was sent to Saint Nicholas in Oberndorf, the boatmen's church. There he met the organist, Franz Xaver Gruber, the son of a linen weaver, five years older, who taught school in the nearby village of Arnsdorf. The two became lifelong friends.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/silent/img/o_olivier_sunday.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_route_mohr.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/k_kersting_sewing.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_cards_two.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/cma_155297.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/r_richtera_watzman.jpg"
+    }
+   ],
+   "chapter": "The priest and the teacher"
+  },
+  {
+   "text": "On the twenty-fourth of December, eighteen eighteen, Mohr went to see Gruber in Arnsdorf. Years later, Gruber wrote down exactly what happened. Mohr handed him a poem and asked him to write a suitable melody for two solo voices, with a choir, and with guitar accompaniment. Gruber wrote it that same day in the schoolhouse and gave it to Mohr. That evening, at the Christmas Eve Mass in Saint Nicholas, the two men sang it together. Mohr sang tenor and played the guitar. Gruber sang bass. The church choir repeated the last two lines of every verse. According to Gruber, the song was received with general approval by everyone. The audience was mostly boatmen, shipbuilders and their families. Nobody wrote it down as a historic moment. It was just a new carol in a poor parish.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_route_walk.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/f_friedric_2_204fried.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/b_bruegel_pieter_e_04_07census.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_cards_xmas.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/h_honthors_1_08adorsh.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/cma_98641.jpg",
+     "box": [
+      200,
+      250,
+      2271,
+      3200
+     ]
+    }
+   ],
+   "chapter": "Christmas Eve, 1818",
+   "quote": "\"…to write a suitable melody for two solo voices with choir and a guitar accompaniment.\" — Franz Xaver Gruber, Authentic Account, 1854 (translated)"
+  },
+  {
+   "text": "So where does the famous story come from? You may have heard that mice had chewed through the bellows of the church organ, so on Christmas Eve there was no music, and the priest improvised a song for the guitar to save Christmas. It is a lovely story. But there is no evidence for it. Gruber's own account never says why they chose the guitar. What we do know is that the organ was in poor condition, and in the following years an organ builder from the Tyrol, Karl Mauracher, came to Oberndorf to work on it. Perhaps the organ really was unreliable that winter. Or perhaps Mohr simply loved the guitar. His guitar still exists. It hangs today in the Silent Night museum in Hallein.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_cards_organ.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/f_friedric_4_402fried.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/v_vermeer_04_34guita.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/cma_98675.jpg",
+     "box": [
+      300,
+      200,
+      1824,
+      3200
+     ]
+    }
+   ],
+   "chapter": "The broken organ"
+  },
+  {
+   "text": "So while two friends were singing a quiet carol in a frozen Alpine village, what else was happening in the world in eighteen eighteen? Let's spin the globe.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_globe_intro.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile…"
+  },
+  {
+   "text": "On the other side of the planet, it was summer, and a war for freedom was being decided. On the twelfth of February, eighteen eighteen, exactly one year after the victory at Chacabuco, Chile formally proclaimed its independence from Spain, under its Supreme Director, Bernardo O'Higgins. But Spain was not finished. In March, a royalist army surprised the patriots in a night attack at Cancha Rayada and scattered them. O'Higgins himself was wounded. Just over two weeks later, on the fifth of April, General José de San Martín met the royalists again on the plain of Maipú, outside Santiago, and crushed them. The wounded O'Higgins rode to the battlefield, and the two leaders embraced on horseback. That embrace became one of the most famous images in Chilean history. Chile's independence was secure.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_globe_chile.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_route_chile.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_cards_chile.mp4",
+     "ss": 0
+    }
+   ],
+   "chapter": "Meanwhile in Chile"
+  },
+  {
+   "text": "And in India, an empire was quietly changing hands. For a century, the Maratha Confederacy had been the greatest power in the subcontinent. Its leader was the Peshwa in the city of Pune. In late eighteen seventeen, Peshwa Baji Rao the Second rose against the British East India Company. He lost Pune, and for months he was hunted across India, fighting and fleeing. On the first of January, eighteen eighteen, a small Company force held off his army at Koregaon. In February he was beaten again at Ashti. Finally, on the third of June, eighteen eighteen, Baji Rao surrendered to the British general John Malcolm. He was given a large pension and sent into exile at Bithur, on the Ganges. The office of Peshwa was abolished. The East India Company was now master of most of India.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_globe_india.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_route_india.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/cma_165315.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/cma_112281.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_cards_india.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/cma_151226.jpg"
+    }
+   ],
+   "chapter": "Meanwhile in India"
+  },
+  {
+   "text": "Back in Austria, the little carol should have been forgotten. Instead, it began to travel. According to Gruber, it was the organ builder Karl Mauracher who took it home to the Zillertal valley in the Tyrol. There it was picked up by families of travelling folk singers, who sang Tyrolean songs at fairs and courts all over Europe. The Rainer family sang it in eighteen twenty-two before Emperor Francis the First of Austria and Tsar Alexander the First of Russia. The Strasser children sang it at the Christmas market in Leipzig. By the eighteen thirties it was printed in Leipzig as a genuine Tyrolean folk song, with no names attached. And when the Rainer family toured America, they brought it to New York. The Silent Night Society says they sang it there on Christmas Day, eighteen thirty-nine, beside the Alexander Hamilton monument in the churchyard of Trinity Church.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_route_spread.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/r_richtera_processi.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/a_amerling_franz_1.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/k_kruger_parade.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_cards_spread.mp4",
+     "ss": 0
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_globe_ny.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/loc_nyharbor1840.jpg",
+     "box": [
+      380,
+      250,
+      2420,
+      1060
+     ]
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/loc_trinity.jpg"
+    }
+   ],
+   "chapter": "A song that walked out of the mountains"
+  },
+  {
+   "text": "The song was famous, but its authors had vanished. People said it was by Michael Haydn, the brother of the great composer, or even by Mozart. In eighteen fifty-four, the royal court orchestra of Prussia wrote to Saint Peter's Abbey in Salzburg, asking for Michael Haydn's original. The question finally reached Gruber, and on the thirtieth of December, eighteen fifty-four, he wrote his Authentic Account of the Origin of the Christmas Carol. By then, Joseph Mohr was dead. He had died in the mountain village of Wagrain in eighteen forty-eight, a poor man, because he had given most of his income to the poor and to schooling for village children. Then, in nineteen ninety-five, a manuscript turned up in Salzburg written in Mohr's own hand. At the top it says: text by Joseph Mohr, 1816, and melody by Franz Xaver Gruber. The question was settled at last.",
+   "shots": [
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_cards_authors.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/k_kruger_parade.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/w_waldmull_grandmot.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/f_friedric_2_203fried.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/o_olivier_meadow.jpg"
+    }
+   ],
+   "chapter": "Who wrote it?",
+   "quote": "\"Text by Joseph Mohr, 1816 … Melody by Franz Xaver Gruber\" — Mohr's own manuscript, c. 1820–25 (translated)"
+  },
+  {
+   "text": "In eighteen fifty-nine, John Freeman Young, an Episcopal priest at Trinity Church in New York, published the English words most people sing today, translating three of Mohr's six verses. On Christmas Eve, nineteen fourteen, during the first winter of the First World War, many soldiers' letters describe German troops singing \"Stille Nacht\" across no man's land, and British soldiers answering with their own carols. In Oberndorf, floods damaged the old church of Saint Nicholas again and again, until it was torn down. In nineteen thirty-seven a small memorial chapel was consecrated on the same spot. There is even a replica of it in Frankenmuth, Michigan. In twenty eleven, Austria added \"Silent Night\" to its national list of intangible cultural heritage under UNESCO.",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/silent/img/cma_121356.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/cma_156135.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/cma_106238.jpg"
+    },
+    {
+     "clip": "/home/claude/backyard/tools/twm/clips/sn_cards_world.mp4",
+     "ss": 0
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/loc_chapel_mi2.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/loc_chapel_mi1.jpg"
+    }
+   ],
+   "chapter": "Silent Night around the world"
+  },
+  {
+   "text": "That is the true story of \"Silent Night\": a poem from a hungry year, a melody written in a single day, and a song that walked out of the Alps and around the world. If you enjoyed it, subscribe to The World Meanwhile for a new story from history every day this Christmas season. And tell us in the comments: which language did you first sing \"Silent Night\" in?",
+   "shots": [
+    {
+     "img": "/home/claude/twm_work/silent/img/f_friedric_2_202fried.jpg"
+    },
+    {
+     "img": "/home/claude/twm_work/silent/img/g_geertgen_nativity.jpg"
+    }
+   ],
+   "chapter": "A song for the world"
+  }
+ ],
+ "shorts": [
+  {
+   "out": "/home/claude/backyard/tools/twm/out/sn_short.mp4",
+   "hook": "THE ORGAN WAS BROKEN?",
+   "segments": [
+    {
+     "text": "Christmas Eve, eighteen eighteen. A village church near Salzburg. The story goes that mice had chewed through the organ, and the Christmas Mass would have no music.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/silent/img/f_friedric_2_202fried.jpg"
+      },
+      {
+       "img": "/home/claude/twm_work/silent/img/b_bruegel_pieter_e_04_07census.jpg"
+      }
+     ]
+    },
+    {
+     "text": "So a young priest brought a poem to the schoolteacher, and that same day they had a new song for two voices and a guitar. Silent Night.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/silent/img/cma_98675.jpg",
+       "box": [
+        300,
+        200,
+        1824,
+        3200
+       ]
+      },
+      {
+       "img": "/home/claude/twm_work/silent/img/h_honthors_1_08adorsh.jpg"
+      }
+     ]
+    },
+    {
+     "text": "But the composer's own account never mentions a broken organ. So why the guitar?",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/silent/img/f_friedric_4_402fried.jpg"
+      },
+      {
+       "img": "/home/claude/twm_work/silent/img/g_geertgen_nativity.jpg"
+      }
+     ]
+    },
+    {
+     "text": "The full story is on our channel.",
+     "shots": [
+      {
+       "img": "/home/claude/twm_work/silent/img/f_friedric_2_202fried.jpg"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
