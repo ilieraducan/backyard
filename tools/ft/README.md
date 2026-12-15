@@ -8,4 +8,6 @@ Handle: @OnceUponADarkerTime. Brand: tools/ft/brand.
 
 ## Episodes
 - ep01 "The Original Cinderella Was Much Darker" — youtu.be/a1KZWAm9E6A, 11:47, scheduled 2026-12-12 20:00 Berlin, NOT made for kids. Voice: gemini-3.1-flash-tts-preview Charon, atempo 0.92 (2.5-pro TTS daily limit is 50). Parts on branch uploads-ft. Next: The Little Mermaid (Andersen 1837).
+- ep02 "The Original Little Mermaid Was Much Darker | Andersen's 1837 Tale Before Disney" — youtu.be/agZn79Awfl8, 10:07, scheduled 2026-12-16 19:00 Berlin, NOT made for kids. Dulac 1911 + Heath Robinson 1913 (archive.org). Teasers: «The Real Little Mermaid Ends With a Knife at Dawn» youtube.com/shorts/zrT47n3lIvc (16.12 20:00) and «In the Original Little Mermaid, the Sea Witch Cuts Off Her Tongue» youtube.com/shorts/603N0qKmXuc (18.12 20:00). Files on branch uploads-ft/ep02. TODO next run: set «Видео по теме» on both teasers (agZn79Awfl8 must be public first) and retry on the ep01 teasers (15.12: picker set it but Studio kept Save disabled and it did not persist). Next: Snow White.
+- Note: the channel's default upload description is still the old Grandpa's Sketchbook text — always overwrite it (or ask the user to change the default in Studio settings).
 - Channel audience setting: per video (checked 11.12). Old Grandpa kids videos (23 long + 30 Shorts) and 3 playlists set to Unlisted on 11.12 (user yes).
