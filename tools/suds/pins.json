@@ -1,5 +1,5 @@
 {
- "next": "house",
+ "next": "car",
  "boards": {
   "car": "624311635785038878",
   "pressure": "624311635785039768",
@@ -33,6 +33,13 @@
    "pin_id": "624311567147484902",
    "link": "https://sudsandsheets.gumroad.com/l/wdkka",
    "title": "Free Dog Grooming Client & Pet Intake Form (Fillable PDF)"
+  },
+  {
+   "date": "2026-12-16",
+   "niche": "house",
+   "pin_id": "624311567147501531",
+   "link": "https://sudsandsheets.gumroad.com/l/macxy",
+   "title": "Free House Cleaning Client Intake Form (Fillable PDF)"
   }
  ],
  "weekly": [
