@@ -83,6 +83,18 @@
    "date": "2026-12-16",
    "slot": "09:17",
    "metricool_id": 469755728
+  },
+  {
+   "id": "kuendigung-wohnung",
+   "date": "2026-12-16",
+   "slot": "18:30",
+   "metricool_id": 471448879
+  },
+  {
+   "id": "aufenthalt",
+   "date": "2026-12-17",
+   "slot": "09:17",
+   "metricool_id": 471448936
   }
  ]
 }
