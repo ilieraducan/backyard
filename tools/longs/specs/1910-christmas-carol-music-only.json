@@ -1,0 +1,77 @@
+{
+ "src": "/home/claude/long/carol/src.mp4",
+ "trim": [
+  4.0,
+  625.6
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/carol/christmas_carol_1910_music_only.mp4",
+ "workdir": "/home/claude/long/carol/work",
+ "title": "A CHRISTMAS CAROL",
+ "subtitle": "Edison Studio  \u00b7  Charles Dickens  \u00b7  1910",
+ "title_frame": 230,
+ "title_chapter": "Title + the original 1910 Edison title card",
+ "end_frame": 610,
+ "endline": "More lost Christmas films on Yesterday's Oddities",
+ "music": [
+  "/home/claude/long/music/loc-jukebox-733638-medley-of-christmas-carols.mp3",
+  "/home/claude/long/music/loc-jukebox-132080-yule-tide-a-christmas-fantasia.mp3",
+  "/home/claude/long/music/loc-jukebox-647545-christmas-fantasy.mp3",
+  "/home/claude/long/music/loc-jukebox-659763-memories-of-christmas.mp3"
+ ],
+ "archive": "https://archive.org/details/silent-a-christmas-carol",
+ "chapters": [
+  [
+   11,
+   "Scrooge turns away the charity collectors"
+  ],
+  [
+   58,
+   "His nephew wishes him a Merry Christmas"
+  ],
+  [
+   104,
+   "Marley's ghostly face"
+  ],
+  [
+   120,
+   "Marley's ghost warns him"
+  ],
+  [
+   168,
+   "Visions of his youth"
+  ],
+  [
+   261,
+   "Visions of the present"
+  ],
+  [
+   281,
+   "Christmas dinner at Bob Cratchit's"
+  ],
+  [
+   324,
+   "His nephew rejected for want of money"
+  ],
+  [
+   360,
+   "Want and Misery"
+  ],
+  [
+   400,
+   "Visions of the future: a miser's death"
+  ],
+  [
+   451,
+   "Christmas morning: Peace on Earth"
+  ],
+  [
+   495,
+   "The Spirit of Christmas at work"
+  ],
+  [
+   572,
+   "The Cratchits' Christmas dinner"
+  ]
+ ]
+}
