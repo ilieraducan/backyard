@@ -177,6 +177,20 @@
    "uploaded": "2026-12-15",
    "files": "branch uploads-docs: ro_part_00..02, ro_sA.mp4, ro_thumb.jpg, ro_descs.json",
    "notes": "sources: CIA Reading Room (archive.org) NID C06826786..C06826862, CIA-RDP86T00608R000300060030-1, CIA-RDP09T00367R000300410001-0, CIA-RDP84B00049R000601440027-3; NARA Pacepa review 7283266, Nixon 1969 statement 567806610; Wilson Center 111575 (retold). Photos NARA: Carter WHPO 12.04.1978 contact sheets (cropped frames), Ford Bucharest 02.08.1975 (12007119), Nixon 04.12.1973 (194559/194560), US Embassy Bucharest 1962. NARA proxy search works WITHOUT 'limit' param (with it returns HTML). Copyright check: no claims. End screen = 'как в последнем видео' (video + subscribe); playlists both. Short 'Видео по теме' not set (long private until 16.12 19:00) — link next run. Wikipedia raw (en.wikipedia.org/w/index.php?action=raw) reachable from sandbox via curl."
+  },
+  {
+   "case": "Рождество 1968: «Аполлон-8» и тайная лунная гонка — что ЦРУ знало о советской ракете (NIE 11-1-67/69, фоторазведка NPIC комплекса J, отчёты о Зондах и взрыве Н-1)",
+   "published": "2026-12-17",
+   "length": "14:56",
+   "spec": "specs/apollo1968.json",
+   "youtube": "https://youtu.be/u4lFsL9GzMU",
+   "shorts": [
+    "https://youtube.com/shorts/KvBZN2VTD3w"
+   ],
+   "schedule": "long 2026-12-17 19:00; Short 2026-12-17 21:00 (Europe/Berlin)",
+   "uploaded": "2026-12-16",
+   "files": "branch uploads-docs: a8_part_00..01, a8_sA.mp4, a8_thumb.jpg, a8_descs.json",
+   "notes": "sources: CIA Reading Room (archive.org) 0000722565, 0000722553, 0000283812, 0000722557, 0000283814, 0000722556, 0000722581; NPIC CIA-RDP78T05929A002900080004-8, CIA-RDP02T06408R000400010022-2, CIA-RDP78T05929A002400110002-1, CIA-RDP78T05929A003900080002-9, CIA-RDP79-00849A001100010001-0; Teague briefing CIA-RDP70B00338R000200130019-2. NASA images via images-api.nasa.gov (works from sandbox, ~large.jpg), film ARC-45016 'Debrief: Apollo 8' (archive.org). OCR positions: tesseract tsv on 150dpi pages. Playlists both; end screen 'как в последнем видео'. Short 'Видео по теме' not set (long private until 17.12 19:00) — link next run. Uploads-docs pushed without full fetch: git fetch --depth=1 --filter=blob:none + read-tree + commit-tree."
   }
  ],
  "next": [
@@ -247,7 +261,7 @@
  ],
  "format_2026_12_02": "long 40-60 min Tue/Thu/Sat 19:00, 3 Shorts daily linked to long, Sunday 2-3h compilation; see README",
  "tts_month": {
-  "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked; +0.5k chars (Short D, 2026-12-05 run); +30.2k chars (Golitsyn long 28.6k + 3 Shorts 1.6k, 2026-12-06 run); +5.0k chars (TWM second video, Christmas tree 1848, 2026-12-06); +13.5k chars (Afghanistan 1979 long 13.0k + Short 0.5k, 2026-12-07 evening); +0 chars (2026-12-08 run: upload only); +11.7k chars (Grandpa Christmas bedtime ep2, 2026-12-08); +13.4k chars (Poland 1981/Kuklinski long 12.5k + 2 Shorts 0.9k, 2026-12-09 run); +6.5k chars (Oddities long Snow White 1916, Chirp, 2026-12-09); +5.1k chars (TWM second video, Gemini Jingle Bells 1965, 2026-12-09); +5.2k chars (Oddities long A Kiss for Cinderella 1925 4.0k + Short 0.3k + IG clips 0.9k, Chirp, 2026-12-10); +14.3k chars (Family Jewels 1974 long 13.2k + 2 Shorts 1.0k, 2026-12-10 run); +4.9k chars (TWM second video, Shackleton Christmas 1914, 2026-12-10); +8.5k chars (TWM Napoleon Christmas Eve 1800 long 8.1k + Short 0.4k, 2026-12-10); +24.9k chars (Grandpa Christmas bedtime ep3, 12.4k voiced twice after adding the night-ride chapter, 2026-12-10); +0 Chirp chars / Gemini TTS (gemini-3.8-flash-tts, separate free quota, ≈$0.80/h if paid) 37.0k chars (Oddities sleep video «Forgotten Christmas Traditions», 2026-12-11); +4.7k chars (Oddities long The Teddy Bears 1907 3.8k + Short 0.4k + IG clip 0.5k, Chirp, 2026-12-11); +1.5k chars (TWM Becket Christmas 1170, 2 Shorts, 2026-12-11); +12.0k chars (Pueblo 1968 long 11.0k + 2 Shorts 1.0k, 2026-12-11 run); +1.6k chars (TWM Columbus Christmas 1492, 2 Shorts, 2026-12-12); +12.0k chars (Rendlesham 1980 long 11.0k + 2 Shorts 1.0k, 2026-12-12 run); +3.6k chars (Oddities long Santa Claus vs. Cupid 1915 3.4k + Short 0.2k, Chirp, 2026-12-13); +12.5k chars (Cuba/Batista New Year 1959 long 12.0k + 1 Short 0.5k, 2026-12-13 run); +0 Chirp / Gemini TTS Charon 0.45k chars (GM ep01 teaser Short, 2026-12-13); +4.2k chars (Pismo+ 2 Shorts neu-2027 + jahresende-jobcenter, built twice, 2026-12-13); +0.6k chars (Oddities NBC 1905 music-only: Short 0.24k + IG clip 0.32k, Chirp, 2026-12-14); +12.2k chars (USSR Christmas 1991 long 11.8k + 1 Short 0.5k, 2026-12-14 run); +0 Chirp / Gemini 2.5-pro TTS Charon 11.5k chars (GM ep02 telephone long 11.1k + Short 0.4k, 2026-12-14); +7.5k chars (Pismo+ 2 Shorts januar-lohnsteuerbescheinigung + silvester-feuerwerk, rebuilt 3x after layout fixes, 2026-12-14); +2.4k chars (Oddities long Three Forgotten Christmas Films intro+outro, Chirp, 2026-12-15); +9.4k chars (TWM Greccio Christmas 1223 long 8.9k + Short 0.5k, 2026-12-13); +9.4k chars (TWM Charlemagne Christmas 800 long 9.0k + teaser Short 0.4k, 2026-12-14); +8.5k chars (TWM Silent Night 1818 long 8.2k + teaser Short 0.3k, 2026-12-15; not uploaded — no Chrome in run); +12.6k chars (Romania/Ceaușescu Christmas 1989 long 12.1k + 1 Short 0.4k, 2026-12-15 run); +2.5k chars (Pismo+ Short inkasso, built twice after ffmpeg path error; slot 18:30 skipped — already had a Reel, 2026-12-15)"
+  "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked; +0.5k chars (Short D, 2026-12-05 run); +30.2k chars (Golitsyn long 28.6k + 3 Shorts 1.6k, 2026-12-06 run); +5.0k chars (TWM second video, Christmas tree 1848, 2026-12-06); +13.5k chars (Afghanistan 1979 long 13.0k + Short 0.5k, 2026-12-07 evening); +0 chars (2026-12-08 run: upload only); +11.7k chars (Grandpa Christmas bedtime ep2, 2026-12-08); +13.4k chars (Poland 1981/Kuklinski long 12.5k + 2 Shorts 0.9k, 2026-12-09 run); +6.5k chars (Oddities long Snow White 1916, Chirp, 2026-12-09); +5.1k chars (TWM second video, Gemini Jingle Bells 1965, 2026-12-09); +5.2k chars (Oddities long A Kiss for Cinderella 1925 4.0k + Short 0.3k + IG clips 0.9k, Chirp, 2026-12-10); +14.3k chars (Family Jewels 1974 long 13.2k + 2 Shorts 1.0k, 2026-12-10 run); +4.9k chars (TWM second video, Shackleton Christmas 1914, 2026-12-10); +8.5k chars (TWM Napoleon Christmas Eve 1800 long 8.1k + Short 0.4k, 2026-12-10); +24.9k chars (Grandpa Christmas bedtime ep3, 12.4k voiced twice after adding the night-ride chapter, 2026-12-10); +0 Chirp chars / Gemini TTS (gemini-3.8-flash-tts, separate free quota, ≈$0.80/h if paid) 37.0k chars (Oddities sleep video «Forgotten Christmas Traditions», 2026-12-11); +4.7k chars (Oddities long The Teddy Bears 1907 3.8k + Short 0.4k + IG clip 0.5k, Chirp, 2026-12-11); +1.5k chars (TWM Becket Christmas 1170, 2 Shorts, 2026-12-11); +12.0k chars (Pueblo 1968 long 11.0k + 2 Shorts 1.0k, 2026-12-11 run); +1.6k chars (TWM Columbus Christmas 1492, 2 Shorts, 2026-12-12); +12.0k chars (Rendlesham 1980 long 11.0k + 2 Shorts 1.0k, 2026-12-12 run); +3.6k chars (Oddities long Santa Claus vs. Cupid 1915 3.4k + Short 0.2k, Chirp, 2026-12-13); +12.5k chars (Cuba/Batista New Year 1959 long 12.0k + 1 Short 0.5k, 2026-12-13 run); +0 Chirp / Gemini TTS Charon 0.45k chars (GM ep01 teaser Short, 2026-12-13); +4.2k chars (Pismo+ 2 Shorts neu-2027 + jahresende-jobcenter, built twice, 2026-12-13); +0.6k chars (Oddities NBC 1905 music-only: Short 0.24k + IG clip 0.32k, Chirp, 2026-12-14); +12.2k chars (USSR Christmas 1991 long 11.8k + 1 Short 0.5k, 2026-12-14 run); +0 Chirp / Gemini 2.5-pro TTS Charon 11.5k chars (GM ep02 telephone long 11.1k + Short 0.4k, 2026-12-14); +7.5k chars (Pismo+ 2 Shorts januar-lohnsteuerbescheinigung + silvester-feuerwerk, rebuilt 3x after layout fixes, 2026-12-14); +2.4k chars (Oddities long Three Forgotten Christmas Films intro+outro, Chirp, 2026-12-15); +9.4k chars (TWM Greccio Christmas 1223 long 8.9k + Short 0.5k, 2026-12-13); +9.4k chars (TWM Charlemagne Christmas 800 long 9.0k + teaser Short 0.4k, 2026-12-14); +8.5k chars (TWM Silent Night 1818 long 8.2k + teaser Short 0.3k, 2026-12-15; not uploaded — no Chrome in run); +12.6k chars (Romania/Ceaușescu Christmas 1989 long 12.1k + 1 Short 0.4k, 2026-12-15 run); +2.5k chars (Pismo+ Short inkasso, built twice after ffmpeg path error; slot 18:30 skipped — already had a Reel, 2026-12-15); +11.8k chars (Apollo 8 Christmas 1968 long 11.4k + 1 Short 0.4k, 2026-12-16 run)"
  },
  "notes_2026_12_03": "Novocherkassk/Chernobyl/Kyshtym skipped for now: not enough public-domain visuals for a 40-min film (only document text; Commons blocked from the sandbox). Shorts cannot be linked to the long ('Видео по теме') until the channel passes one-time verification in Studio; long link put into Shorts descriptions instead.",
  "pending_upload": [
@@ -335,6 +349,11 @@
    "date": "2026-12-31",
    "title": "НОВОГОДНИЕ ТАЙНЫ КГБ И ЦРУ | сборник для спокойного просмотра (2–3 ч)",
    "angle": "сборник из выпусков месяца, без новой озвучки, кроме связок"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "РОЖДЕСТВО 1968: «Аполлон-8» и тайная лунная гонка — что ЦРУ знало о ракете СССР",
+   "status": "UPLOADED 2026-12-16, public 2026-12-17 19:00 — https://youtu.be/u4lFsL9GzMU"
   }
  ],
  "rules": [],
@@ -342,15 +361,15 @@
  "cadence_2026_12_07": {
   "rule": "1 long 19:00 + 1 Short 16:00 every day until audience grows; Christmas/New Year cases first until 06.01; Golitsyn postponed (user 07.12 19:07)"
  },
- "fixes_2026_12_12": "done 2026-12-13, 21 Shorts linked («Видео по теме» + description first line «▶ Полное дело: https://youtu.be/<id>»); Rendlesham Shorts 1d-d7MjJ8e8, mkjTqYfLsr8 and Cuba Short wePIFw_yckg still to link (their longs were private) — link next run; 2026-12-15: Cuba Short wePIFw_yckg linked to e88Rf5eVaNc",
+ "fixes_2026_12_12": "done 2026-12-13, 21 Shorts linked («Видео по теме» + description first line «▶ Полное дело: https://youtu.be/<id>»); Rendlesham Shorts 1d-d7MjJ8e8, mkjTqYfLsr8 and Cuba Short wePIFw_yckg still to link (their longs were private) — link next run; 2026-12-15: Cuba Short wePIFw_yckg linked to e88Rf5eVaNc; 2026-12-16: USSR Short Nq6Sfh-pq6w linked to G3sHXHR5sH4",
  "shorts_to_link": [
-  {
-   "short": "Nq6Sfh-pq6w",
-   "long": "G3sHXHR5sH4"
-  },
   {
    "short": "6uWxCX5DHsc",
    "long": "D9l4YinSbVg"
+  },
+  {
+   "short": "KvBZN2VTD3w",
+   "long": "u4lFsL9GzMU"
   }
  ]
 }
