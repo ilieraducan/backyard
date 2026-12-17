@@ -1,0 +1,9 @@
+So the carriage creeps left, one letter at a time. What happens at the end of a line?
+
+First, a bell. On the Remington, the bell rings a few spaces before the right margin. On the Underwood portable of 1919, the bell is carried on the margin stop itself, so it always rings the same distance before the end of the line, wherever you set the margin.
+
+If you keep typing anyway, the machine stops you. The keys lock. The manual calls it the letter spacing lock, and says it gives the operator warning and prevents further writing on the sheet. A release button lets you squeeze in a few more letters to finish a word.
+
+Then you reach for the carriage lever. One sweep of the hand does two jobs. It turns the roller one notch, to move the paper up a line, and it throws the carriage back to the right, winding up the spring again for the next line.
+
+Every line of every letter typed in those years ended with that sound. The bell, and then the long slide back.

@@ -1,0 +1,11 @@
+Now, the capital letters.
+
+Look closely at a type bar, and you will see that it does not carry one letter. It carries two, one above the other. A small letter and a capital, on the same bar.
+
+The 1906 manual explains how the machine chooses between them. The roller, which the manual calls the cylinder, can sit in two positions. When it is forward, toward the typist, the bars print the small letters. When it is moved back, away from the typist, the same bars hit a little lower on their tips, and print capitals.
+
+That movement is what the shift key does. Press it, and the cylinder is thrown back. Let go, and it comes forward again.
+
+The manual even explains the old names. Following the custom of printers, the capitals were called the upper case, and the small letters the lower case. In a print shop, the capital letters were kept in the upper of two type cases.
+
+On later machines like the Underwood portable, the shift key moved the carriage instead, but the idea was the same. Two letters on every bar, and a way to choose.

@@ -1,0 +1,5 @@
+Tap one key on an old typewriter, and four things happen in the time it takes to tap it. A steel arm swings up out of the dark and hits the paper. An inked ribbon is waiting in its path. The whole carriage steps one letter to the left, exactly one letter, never two. And the ribbon creeps along, so the next letter gets fresh ink.
+
+There is no motor in there. No electricity. Just a spring, a set of levers and wires, and one small wheel with teeth.
+
+In 1944, the United States Navy made a training film about typing. It opens with a parade of old machines borrowed from the Smithsonian, and then a champion typist shows how to sit, where to put your fingers, and how to strike a key. We are going to use that film, an owner's manual from 1906, and a history of the typewriter printed in 1909, to open the machine up and see how it really worked.

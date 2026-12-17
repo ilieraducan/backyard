@@ -1,0 +1,7 @@
+Between the type and the paper there is a strip of inked cloth. The ribbon.
+
+The 1906 Remington manual explains how it moves. Every time the carriage steps to the left, the ribbon is pulled a little way across, unwinding from one spool and winding onto the other. That way each letter is printed through a fresh piece of ribbon, and the whole surface wears out evenly.
+
+And here is the clever part. The ribbon is not moved by your fingers. It is moved by the same main spring that moves the carriage, through a long shaft and small bevel gears.
+
+When one spool is empty, a little lever drops by its own weight, pushes a pin into the gears, and slides the shaft over. Now the gears turn the other spool, and the ribbon starts winding back the other way. Nobody has to touch it until the ribbon is worn out.

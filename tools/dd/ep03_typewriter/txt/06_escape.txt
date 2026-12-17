@@ -1,0 +1,11 @@
+Now the heart of the machine. How does the paper move exactly one letter, every time?
+
+The carriage, the part that holds the paper, is pulled to the left all the time by a coiled spring inside a drum, through a thin metal strap. The Remington manual says a pull of about one pound is enough. If nothing held it back, the carriage would simply run all the way to the left.
+
+What holds it back is a small toothed wheel, the escapement wheel, connected to the carriage. And two little catches called dogs. The manual calls them the rigid dog and the loose dog.
+
+Here is the sequence. At rest, the loose dog sits in a notch and holds the wheel still. Press a key, and a rocking arm brings the rigid dog into the teeth. Now the rigid dog is holding the wheel, and the loose dog, free for a moment, springs forward until it stands opposite the next notch.
+
+Let go of the key, and the rocker swings back. The rigid dog lets go. The loose dog drops into that next notch, and the spring pulls the carriage along, carrying the loose dog with it, until it bumps against the rocker arm and stops. Exactly one letter from where it began.
+
+The 1909 history calls this the bedrock of the science of typewriter construction. Everything else, it says, is only a difference in detail.

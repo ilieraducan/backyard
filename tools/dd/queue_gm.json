@@ -1,6 +1,5 @@
 {
  "next": [
-  "ep03 manual typewriter (Sat 19.12 19:00) — film «Basic Typing, Part I: Methods» (1944) + old patents",
   "ep04 steam car / Besler (Tue 22.12)",
   "ep05 car differential «Around the Corner» 1937 (check PD)"
  ],
@@ -26,6 +25,18 @@
    "related": null,
    "todo": "set related video of SqUpY8_XXgI to riHal4XH-zI after 15.12 19:00 (scheduled videos cannot be picked)",
    "related_set": "2026-12-15 SqUpY8_XXgI -> riHal4XH-zI"
+  },
+  {
+   "ep": "ep03 manual typewriter",
+   "long": "PG5Zy2B1rg4",
+   "long_title": "How a Manual Typewriter Actually Worked (Explained From a 1906 Manual)",
+   "long_pub": "2026-12-19 19:00",
+   "length": "13:57",
+   "short": "cADt9gw5NFw",
+   "short_title": "Why Does a Typewriter Move Exactly One Letter? #shorts",
+   "short_pub": "2026-12-19 20:00",
+   "related": null,
+   "todo": "set related video of cADt9gw5NFw to PG5Zy2B1rg4 after 19.12 19:00; German audio track pending"
   }
  ]
 }

@@ -1,0 +1,5 @@
+Why does an old typewriter move the paper exactly one letter, every single time? Never two letters. Never half a letter.
+
+There's no motor inside. Just a spring that is always pulling the carriage to the left, as hard as it can.
+
+So what stops it? A small toothed wheel, and two little catches that take turns holding it. Here's how they do it.
