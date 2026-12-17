@@ -95,6 +95,18 @@
    "date": "2026-12-17",
    "slot": "09:17",
    "metricool_id": 471448936
+  },
+  {
+   "id": "krankenkasse",
+   "date": "2026-12-17",
+   "slot": "18:30",
+   "metricool_id": 473132630
+  },
+  {
+   "id": "wohngeld",
+   "date": "2026-12-18",
+   "slot": "09:17",
+   "metricool_id": 473132675
   }
  ]
 }
