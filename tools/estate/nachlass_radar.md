@@ -5,11 +5,11 @@
 Только поиск и чтение: никому не писать, ничего не покупать, не резервировать, не принимать cookie-баннеры.
 
 ## Где искать
-1. Kleinanzeigen через Claude in Chrome (сайт закрыт для WebFetch). Открыть https://www.kleinanzeigen.de/s-21682/haushaltsaufloesung/k0l2827r50
+1. Kleinanzeigen через Claude in Chrome (сайт закрыт для WebFetch). Открыть https://www.kleinanzeigen.de/s-21682/haushaltsaufloesung/k0l2827r100
    и со страницы через fetch() + DOMParser пройти запросы (стр. 1–2):
    haushaltsaufloesung, wohnungsaufloesung, hausaufloesung, nachlass, nachlassaufloesung, alles-muss-raus,
    raeumungsverkauf, garagenflohmarkt, hofflohmarkt, zu-verschenken-wohnungsaufloesung
-   URL-шаблон: /s-21682/[seite:2/]<запрос>/k0l2827r50 (l2827 = Stade, r50 = 50 км). Объявления: article[data-href].
+   URL-шаблон: /s-21682/[seite:2/]<запрос>/k0l2827r100 (l2827 = Stade, r100 = 100 км (с 17.12 по просьбе пользователя; раньше 50)). Объявления: article[data-href].
    Детали объявления: #viewad-price, #viewad-locality, #viewad-description-text.
 2. WebSearch: «Haushaltsauflösung <город> Termin», «Nachlassverkauf Stade», «Hausflohmarkt Buxtehude» и т.п.
 
