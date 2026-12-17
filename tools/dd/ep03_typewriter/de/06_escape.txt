@@ -1,0 +1,11 @@
+Jetzt zum Herzen der Maschine. Wie bewegt sich das Papier jedes Mal um genau einen Buchstaben?
+
+Der Wagen, also der Teil, der das Papier hält, wird die ganze Zeit nach links gezogen, von einer aufgewickelten Feder in einer Trommel, über ein dünnes Metallband. Die Remington-Anleitung sagt, dass ein Zug von etwa einem Pfund genügt. Hielte ihn nichts zurück, würde der Wagen einfach ganz nach links laufen.
+
+Was ihn zurückhält, ist ein kleines Zahnrad, das Hemmungsrad, verbunden mit dem Wagen. Und zwei kleine Sperrklinken. Die Anleitung nennt sie die feste Klinke und die lose Klinke.
+
+Hier ist der Ablauf. In Ruhe sitzt die lose Klinke in einer Kerbe und hält das Rad fest. Drückt man eine Taste, bringt ein Schwinghebel die feste Klinke in die Zähne. Jetzt hält die feste Klinke das Rad, und die lose Klinke, für einen Moment frei, springt nach vorne, bis sie vor der nächsten Kerbe steht.
+
+Lässt man die Taste los, schwingt der Schwinghebel zurück. Die feste Klinke gibt frei. Die lose Klinke fällt in die nächste Kerbe, und die Feder zieht den Wagen weiter und nimmt die lose Klinke mit, bis sie gegen den Schwinghebel stößt und stehen bleibt. Genau einen Buchstaben weiter, als sie begonnen hat.
+
+Die Geschichte von 1909 nennt das das Fundament der ganzen Wissenschaft vom Schreibmaschinenbau. Alles andere, heißt es dort, sei nur ein Unterschied im Detail.

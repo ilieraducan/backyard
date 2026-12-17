@@ -1,0 +1,11 @@
+Und nun die Großbuchstaben.
+
+Schauen Sie sich einen Typenhebel genau an, und Sie sehen, dass er nicht einen Buchstaben trägt. Er trägt zwei, übereinander. Einen kleinen Buchstaben und einen großen, auf demselben Hebel.
+
+Die Anleitung von 1906 erklärt, wie die Maschine zwischen ihnen wählt. Die Walze, die die Anleitung den Zylinder nennt, kann in zwei Stellungen stehen. Steht sie vorne, zur schreibenden Person hin, drucken die Hebel die kleinen Buchstaben. Wird sie nach hinten geschoben, weg von der schreibenden Person, ist es der andere Buchstabe an der Spitze, der das Papier trifft, und es entstehen Großbuchstaben.
+
+Genau diese Bewegung macht die Umschalttaste. Drückt man sie, wird der Zylinder nach hinten geworfen. Lässt man los, kommt er wieder nach vorne.
+
+Die Anleitung erklärt sogar die alten Namen. Nach dem Brauch der Drucker hießen die Großbuchstaben im Englischen upper case, also oberer Kasten, und die Kleinbuchstaben lower case, unterer Kasten. In einer Druckerei lagen die Großbuchstaben im oberen von zwei Setzkästen.
+
+Bei späteren Maschinen wie der tragbaren Underwood bewegte die Umschalttaste stattdessen den Wagen, aber die Idee war dieselbe. Zwei Buchstaben auf jedem Hebel, und eine Möglichkeit, zu wählen.
