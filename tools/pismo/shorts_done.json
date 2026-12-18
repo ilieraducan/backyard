@@ -107,6 +107,18 @@
    "date": "2026-12-18",
    "slot": "09:17",
    "metricool_id": 473132675
+  },
+  {
+   "id": "kooperationsplan",
+   "date": "2026-12-18",
+   "slot": "18:30",
+   "metricool_id": 474751709
+  },
+  {
+   "id": "kita",
+   "date": "2026-12-19",
+   "slot": "09:17",
+   "metricool_id": 474751766
   }
  ]
 }
