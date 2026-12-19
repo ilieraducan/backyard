@@ -1,0 +1,199 @@
+{
+ "src": "/home/claude/long/xmas1920/src.mp4",
+ "src_note": "archive.org/details/fc-fc-328 (CHRISTMAS THOUGHTS, 1920, Ford Motor Company / National Archives catalog id 91005; 1080p scan cropped to 4:3, 8.5-471.5 s: archive 'FC.FC.328' leader slate and 'End of Recording' card cut; an 8-frame '4' countdown leader at 381.2 s removed) + 5 s bonus card + archive.org/details/silent-a-winter-straw-ride (A Winter Straw Ride, Edison 1906, 0-394 s, no soundtrack). Combined 960x720 24 fps.",
+ "trim": [
+  0.0,
+  861.7
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/xmas1920/santa_1920.mp4",
+ "workdir": "/home/claude/long/xmas1920/work",
+ "title": "SANTA CLAUS SENT ME, 1920",
+ "subtitle": "CHRISTMAS THOUGHTS \u00b7 FORD MOTOR COMPANY",
+ "intro_chapter": "Rich bachelors play Santa",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories: the real Goodfellows",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    72,
+    5
+   ],
+   [
+    80,
+    5
+   ],
+   [
+    184,
+    5
+   ],
+   [
+    200,
+    5
+   ],
+   [
+    152,
+    5
+   ],
+   [
+    232,
+    5
+   ],
+   [
+    244,
+    5
+   ],
+   [
+    312,
+    4
+   ],
+   [
+    320,
+    5
+   ],
+   [
+    336,
+    5
+   ],
+   [
+    296,
+    4
+   ],
+   [
+    369,
+    5
+   ],
+   [
+    374,
+    5
+   ],
+   [
+    388,
+    5
+   ],
+   [
+    392,
+    4
+   ],
+   [
+    475,
+    5
+   ],
+   [
+    593,
+    5
+   ],
+   [
+    740,
+    5
+   ],
+   [
+    800,
+    5
+   ]
+  ],
+  "text": "A group of rich bachelors decide to play Santa Claus for poor families, and one of them gets a basket, a goose, and an address on the wrong side of town. This is Christmas Thoughts, a Christmas film made in 1920 by the Ford Motor Company. Ford did not make it for cinemas in the usual way. Your local Ford dealer lent it out, and that dealer's showroom was the collecting point for a real charity, the Christmas Goodfellows. Watch for a sick father who cannot afford a single present, a letter to Santa Claus in a child's own words, and, near the end, Santa's sleigh crossing the moon before he climbs onto the roof. After it, a bonus from Thomas Edison's studio: A Winter Straw Ride, from 1906, where a sleigh full of young women meets a gang of boys with snowballs. No talking over the films, just music recorded in the same years. The hidden stories come at the end."
+ },
+ "cues": [
+  {
+   "t": 1,
+   "chapter": "Lent by your local Ford dealer"
+  },
+  {
+   "t": 30,
+   "chapter": "Merry Christmas"
+  },
+  {
+   "t": 56,
+   "chapter": "The bachelors' club"
+  },
+  {
+   "t": 72,
+   "chapter": "Let's play Santa Claus"
+  },
+  {
+   "t": 120,
+   "chapter": "Out of the Land of Nod"
+  },
+  {
+   "t": 150,
+   "chapter": "Poor children at the toy window"
+  },
+  {
+   "t": 176,
+   "chapter": "Goodfellows headquarters"
+  },
+  {
+   "t": 224,
+   "chapter": "A sick father, an empty pocketbook"
+  },
+  {
+   "t": 244,
+   "chapter": "Dear Santa Claus"
+  },
+  {
+   "t": 280,
+   "chapter": "Our Christmas won't be much"
+  },
+  {
+   "t": 296,
+   "chapter": "A car at the door"
+  },
+  {
+   "t": 312,
+   "chapter": "Santa Claus sent me"
+  },
+  {
+   "t": 360,
+   "chapter": "Santa's sleigh crosses the moon"
+  },
+  {
+   "t": 373,
+   "chapter": "Santa on the roof"
+  },
+  {
+   "t": 381,
+   "chapter": "Filling the stockings"
+  },
+  {
+   "t": 400,
+   "chapter": "Christmas morning"
+  },
+  {
+   "t": 463,
+   "chapter": "Bonus: A Winter Straw Ride (Edison, 1906)"
+  },
+  {
+   "t": 586,
+   "chapter": "The sleigh tips over"
+  },
+  {
+   "t": 715,
+   "chapter": "Over the fence"
+  },
+  {
+   "t": 795,
+   "chapter": "The great snowball battle"
+  }
+ ],
+ "outro": {
+  "text": "The Goodfellows in this film were real. In 1914 a Detroit tax collector named James J. Brady, who had sold newspapers on the street as a poor boy, had an idea. On one set day before Christmas, grown men who used to be newsboys would buy the papers from the boy on each corner and sell them again, for whatever people would pay. Brady's goal was four hundred dollars. He took that much out of his own savings, just in case. He did not need it. Seventy-five old newsboys raised two thousand, two hundred and seventy-five dollars, enough for toys for three thousand, three hundred and seventy-nine children. Their motto was No Kiddie Without a Christmas. The Board of Education helped find the families, and firemen and Boy Scouts carried the packages to the doors. That is the scene you just watched: men at a desk, handing out the addresses of poor families. Newspapers in other cities copied the idea, and Goodfellow clubs spread, each one run its own way. In Detroit, the Old Newsboys still sell papers on the street every December, more than a hundred years later. Brady did not live to see most of it. He died at forty-seven, and in 1928 Detroit unveiled a memorial to him on Belle Isle. So why did a car company make a Christmas film? In April 1914, the same year as the first Goodfellow sale, Henry Ford started his own motion picture department. By the end of 1919, the Ford Educational Weekly was showing on more than five thousand two hundred screens every week. In its best years, about one in seven American moviegoers saw a Ford film. Then Ford began charging theaters a dollar a week, and by the summer of 1920, the year of this film, only about thirteen hundred theaters were still taking them. A Christmas film lent by your friendly dealer was a good way back in. In 1962, Ford gave its surviving films, about one and a half million feet, to the National Archives. That is where this copy comes from, and why it belongs to everyone. The bonus film is fourteen years older. Edison's company copyrighted A Winter Straw Ride in April 1906, and one of its two directors was Edwin S. Porter, who made The Great Train Robbery. The whole film is about five hundred feet long, and the copy that survives comes from a film historian's private collection. Nobody acts out a plot. A sleigh tips over, the boys attack, and the young women win. Subscribe for more forgotten Christmas films and the true stories behind them. And tell us in the comments: did your town have Goodfellows, or someone who played Santa Claus for the families who had nothing?"
+ },
+ "outro_frame": 392,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-733638-medley-of-christmas-carols.mp3",
+  "/home/claude/long/music/loc-jukebox-121332-hearts-and-flowers.mp3",
+  "/home/claude/long/music/loc-jukebox-11978-silent-night-holy-night.mp3",
+  "/home/claude/long/music/loc-jukebox-647668-a-jolly-sleigh-ride-party.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
