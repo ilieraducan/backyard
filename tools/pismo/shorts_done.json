@@ -119,6 +119,18 @@
    "date": "2026-12-19",
    "slot": "09:17",
    "metricool_id": 474751766
+  },
+  {
+   "id": "kinderzuschlag",
+   "date": "2026-12-19",
+   "slot": "18:30",
+   "metricool_id": 476048657
+  },
+  {
+   "id": "zahlungserinnerung",
+   "date": "2026-12-20",
+   "slot": "09:17",
+   "metricool_id": 476048697
   }
  ]
 }

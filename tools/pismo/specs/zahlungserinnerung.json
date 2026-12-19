@@ -1,0 +1,46 @@
+{
+  "id": "zahlungserinnerung",
+  "hook": "Erinnerung, Mahnung,\nMahnbescheid?",
+  "hook_say": "«Цалунгсэриннерунг», «манунг» или «манбешайд» — три похожих слова, но разная степень серьёзности. Разбираем за минуту.",
+  "letter": {
+    "sender": "Amtsgericht Musterstadt",
+    "subject": "Mahnbescheid",
+    "date": "08.01.2027",
+    "body": [
+      "Antragsgegner: Herr Max Muster",
+      "Der Antragsteller macht folgende Forderung geltend.",
+      "Das Gericht hat nicht geprüft, ob der Anspruch besteht.",
+      "Widerspruch innerhalb von zwei Wochen",
+      "ab Zustellung möglich."
+    ],
+    "highlight": [
+      "Mahnbescheid",
+      "nicht geprüft",
+      "Widerspruch",
+      "zwei Wochen"
+    ]
+  },
+  "letter_say": "Так может выглядеть «манбешайд» из суда. «Нихт геприфт» — суд не проверял, правда ли вы должны. «Видершпрух» — возражение, срок две недели.",
+  "scenes": [
+    {
+      "title": "Zahlungserinnerung",
+      "text": "Вежливое напоминание. Оплатите или объясните, почему не согласны",
+      "say": "«Цалунгсэриннерунг» — вежливое напоминание. Оплатите или письменно объясните, почему не согласны."
+    },
+    {
+      "title": "Mahnung",
+      "text": "Требование оплаты. Могут добавить расходы. Не игнорируйте",
+      "say": "«Манунг» — уже требование оплаты, к сумме могут добавить расходы. Игнорировать нельзя."
+    },
+    {
+      "title": "Mahnbescheid",
+      "text": "Из суда, в жёлтом конверте. Возражение (Widerspruch) — 2 недели",
+      "say": "«Манбешайд» приходит из суда в жёлтом конверте. Не согласны — отправьте «видершпрух» в течение двух недель. Бланк лежит внутри."
+    },
+    {
+      "title": "Промолчать?",
+      "text": "Дальше — Vollstreckungsbescheid и возможная Pfändung",
+      "say": "Если промолчать, кредитор может получить «фольштрекунгсбешайд», а потом взыскание — например, с зарплаты."
+    }
+  ]
+}
