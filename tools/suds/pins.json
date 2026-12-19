@@ -1,5 +1,5 @@
 {
- "next": "dog",
+ "next": "house",
  "boards": {
   "car": "624311635785038878",
   "pressure": "624311635785039768",
@@ -54,6 +54,13 @@
    "pin_id": "624311567147537358",
    "link": "https://sudsandsheets.gumroad.com/l/lvqsdx",
    "title": "Pressure Washing Quote Checklist: Free Client Intake Form"
+  },
+  {
+   "date": "2026-12-19",
+   "niche": "dog",
+   "pin_id": "624311567147555198",
+   "link": "https://sudsandsheets.gumroad.com/l/wdkka",
+   "title": "Dog Grooming Check-In Checklist: Free Pet Intake Form"
   }
  ],
  "weekly": [
