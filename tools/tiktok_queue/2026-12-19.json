@@ -1,0 +1,35 @@
+[
+ {
+  "id": "c20261219-1",
+  "theme": "rust",
+  "product": "canning tool kit (jar prep before filling)",
+  "link_section": "gear/#canning",
+  "hook": "You're prepping canning jars wrong. Here's why",
+  "hook_sub": "Per the USDA home canning guide",
+  "slides": [
+   {
+    "h": "Check every rim",
+    "t": "Run a finger around each rim. A nick or crack keeps the lid from sealing, so set that jar aside."
+   },
+   {
+    "h": "Wash, then keep them hot",
+    "t": "Wash jars in hot soapy water and rinse well. Keep them hot until filling, or hot food can crack them."
+   },
+   {
+    "h": "Sterilize only if needed",
+    "t": "Jars processed 10 minutes or longer don't need it. For shorter times, boil the empty jars 10 minutes first, longer at high altitude."
+   },
+   {
+    "h": "Funnel in, rim wiped",
+    "t": "A canning funnel keeps food off the rim. Wipe each rim with a clean, damp cloth before the lid goes on."
+   },
+   {
+    "h": "Lids and bands",
+    "t": "Prepare new lids the way the box says and never reuse a flat lid. Turn bands just fingertip tight."
+   }
+  ],
+  "cta": "Popular canning tool kits",
+  "url": "ilieraducan.github.io/backyard/gear",
+  "caption": "Canning jar prep: check rims for nicks, keep washed jars hot, and sterilize only when processing is under 10 minutes (USDA guide). My list of popular picks: ilieraducan.github.io/backyard/gear (affiliate links). #canning #homecanning #waterbathcanning #foodpreservation #homestead"
+ }
+]
