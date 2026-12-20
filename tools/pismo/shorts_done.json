@@ -131,6 +131,18 @@
    "date": "2026-12-20",
    "slot": "09:17",
    "metricool_id": 476048697
+  },
+  {
+   "id": "stromabrechnung",
+   "date": "2026-12-20",
+   "slot": "18:30",
+   "metricool_id": 477193604
+  },
+  {
+   "id": "elterngeld",
+   "date": "2026-12-21",
+   "slot": "09:17",
+   "metricool_id": 477193636
   }
  ]
 }
