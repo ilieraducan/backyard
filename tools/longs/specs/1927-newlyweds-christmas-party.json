@@ -1,0 +1,191 @@
+{
+ "src": "/home/claude/long/newlyweds/src.mp4",
+ "src_note": "archive.org/details/BillSpragueCollectionNewlywedsChristmas (Bill Sprague Collection, 16mm print, 352x470 anamorphic, 9:00). Rescaled to 960x720 (SAR fix), light hqdn3d, original audio dropped. Trim 4.6-535.6 s: digitizer's on-screen 'play' icon at the start and the 'The End' card with a 'pause' icon at the end cut.",
+ "trim": [
+  4.6,
+  535.6
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/newlyweds/newlyweds_1927.mp4",
+ "workdir": "/home/claude/long/newlyweds/work",
+ "title": "SANTA CLAUS COMES TO SNOOKUMS",
+ "subtitle": "THE NEWLYWEDS' CHRISTMAS PARTY · 1927",
+ "intro_chapter": "A baby invites the whole street",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories: what happened to Snookums",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    352,
+    5
+   ],
+   [
+    356,
+    5
+   ],
+   [
+    424,
+    5
+   ],
+   [
+    430,
+    4
+   ],
+   [
+    273,
+    4
+   ],
+   [
+    279,
+    4
+   ],
+   [
+    342,
+    4
+   ],
+   [
+    336,
+    4
+   ],
+   [
+    406,
+    5
+   ],
+   [
+    412,
+    5
+   ],
+   [
+    174,
+    3
+   ],
+   [
+    180,
+    4
+   ],
+   [
+    297,
+    3
+   ],
+   [
+    312,
+    4
+   ],
+   [
+    439,
+    4
+   ],
+   [
+    478,
+    4
+   ],
+   [
+    487,
+    5
+   ],
+   [
+    520,
+    4
+   ],
+   [
+    526,
+    5
+   ],
+   [
+    60,
+    5
+   ],
+   [
+    80,
+    5
+   ]
+  ],
+  "text": "One of the street kids in this little Christmas film grew up to dance with Duke Ellington at the Cotton Club. In 1927 he was a fourteen-year-old boy named Ananias Berry, and he got into a rich family's Christmas party because a baby invited him. The baby is Snookums, star of a Universal comedy series based on one of the oldest family comic strips in America, The Newlyweds. On Christmas Eve, Snookums dictates a very long list for Santa: a boat, a drum, a train, a tricycle. His mother tells him to think of the poor children who won't have any Christmas. So in the middle of the night he puts on his snowsuit, toddles to the toy store window, and invites every kid on the street to his party. Then Santa Claus opens his sack. This is The Newlyweds' Christmas Party, released on December the fifth, 1927. Like many comedies of its time, it has a couple of racial gags that were common back then. We show the film complete, as it was made. No talking over the film, just music recorded in the same years. The hidden stories, including what happened to the baby, come at the end."
+ },
+ "cues": [
+  {
+   "t": 5,
+   "chapter": "Stern Brothers present: The Newlyweds"
+  },
+  {
+   "t": 40,
+   "chapter": "Snookums versus the dog"
+  },
+  {
+   "t": 114,
+   "chapter": "Watching Snookums 24 hours a day"
+  },
+  {
+   "t": 130,
+   "chapter": "Christmas is tomorrow"
+  },
+  {
+   "t": 177,
+   "chapter": "Santa Claus will fill your stocking"
+  },
+  {
+   "t": 213,
+   "chapter": "Off to bed"
+  },
+  {
+   "t": 270,
+   "chapter": "Please Santa, bring Snookums..."
+  },
+  {
+   "t": 297,
+   "chapter": "Think of the poor children"
+  },
+  {
+   "t": 324,
+   "chapter": "Snookums sneaks out"
+  },
+  {
+   "t": 342,
+   "chapter": "The toy store window"
+  },
+  {
+   "t": 351,
+   "chapter": "Wanna come to my party?"
+  },
+  {
+   "t": 372,
+   "chapter": "What Snookums brought home"
+  },
+  {
+   "t": 404,
+   "chapter": "The Christmas party"
+  },
+  {
+   "t": 424,
+   "chapter": "Santa Claus opens his sack"
+  },
+  {
+   "t": 487,
+   "chapter": "Presents for Mom and Dad"
+  },
+  {
+   "t": 526,
+   "chapter": "Merry Christmas to all"
+  }
+ ],
+ "outro": {
+  "text": "The baby's real name was Lawrence McKeen, and everyone called him Sunny. He started in pictures at eighteen months old, in 1926, and in about three years he played Snookums in thirty-nine silent Newlyweds comedies. In 1927, the year of this film, Sunny toured America to promote the series, and he posed with President Calvin Coolidge. He made eleven more short films with sound. By the age of six, his career was over. In April 1933 he died of blood poisoning. He was eight years old. Among the street kids, the cast list names a boy called Bubbles, played by Ananias Berry, born in New Orleans in 1913. Two years after this film, he and his brother James formed a dance act, the Berry Brothers. They danced with Duke Ellington at the Cotton Club. In 1938, at the Cotton Club, they faced the Nicholas Brothers in a dance battle people still talk about. Nyas Berry, as he was known, died in 1951. The man behind the camera took a strange road too. Gus Meins was born in Frankfurt, Germany, in 1893, and started out as a newspaper cartoonist. Seven years after this film, he was directing Our Gang, and Laurel and Hardy in Babes in Toyland. And the comic strip came first of all. George McManus started The Newlyweds in 1904, at the New York World: a young couple and their baby. It is often described as the first American family comic strip. When Snookums arrived, it became The Newlyweds and Their Baby. In 1913 McManus started a new strip, Bringing Up Father, and he drew it until he died in 1954. This film survives because someone made a small sixteen-millimetre copy for home projectors, a Kodascope print. In the United States its copyright ran out in 2023, so now it belongs to everyone. Subscribe for more forgotten Christmas films and the true stories behind them. And tell us in the comments: what was the one present you begged Santa for as a kid?"
+ },
+ "outro_frame": 529,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-130499-march-of-the-toys.mp3",
+  "/home/claude/long/music/loc-jukebox-647668-a-jolly-sleigh-ride-party.mp3",
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-733638-medley-of-christmas-carols.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}

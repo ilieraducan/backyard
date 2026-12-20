@@ -212,6 +212,18 @@
    "youtube": "https://youtu.be/74VsssZadIc",
    "short": "https://youtube.com/shorts/b2AYITDtAZI",
    "note": "2026-12-19 run. 20.12 long slot already filled ('Santa Claus in 1926 | Henry Ford's Santa + Santa on the Radio') -> 21.12. Santa rule: no unused pre-1929 Santa film left on archive.org — Scrooge/Christmas Burglars still no copy; 'There Ain't No Santa Claus' (Charley Chase 1926) skipped: Sprocket Vault/CineMuseum restoration; 'Merry Christmas Sant Claus' (ca2_3) = mash-up with CBS/video-archive logos; Christmas Day in the Workhouse (BFI), Christmas Angel 1904 (Gaumont/Kino), Starewicz Night Before Christmas 1913 (Milestone) skipped. Christmas Thoughts has a real Santa (sleigh across the moon, roof, chimney, stockings). Ford leader slate, 'End of Recording' card and an 8-frame '4' countdown leader cut. Voice Chirp 3 HD Charon (3.5k chars + Short 0.2k). Synthetic-content box ticked (AI voice). Studio copyright check: no issues for the long video. No German audio track, no IG/TikTok clip in this run."
+  },
+  {
+   "title": "The Newlyweds' Christmas Party (1927)",
+   "who": "Gus Meins (dir.), Stern Brothers / Century Film Corp., Universal; Sunny McKeen as Snookums; with Ananias Berry",
+   "season": "christmas",
+   "published": "2026-12-22",
+   "source": "archive.org/details/BillSpragueCollectionNewlywedsChristmas",
+   "spec": "specs/1927-newlyweds-christmas-party.json",
+   "target": "2026-12-22 19:00 Berlin (Short 23.12 16:00 — 22.12 Short slot taken by Christmas Thoughts Short)",
+   "youtube": "https://youtu.be/toSXbfvLFKU",
+   "short": "https://youtube.com/shorts/EiKXhy_MAq4",
+   "note": "2026-12-20 run. Picked by the Santa-in-title rule: queue Scrooge/Christmas Burglars still no copy; new find on archive.org (Bill Sprague 16mm print, 9:00, SAR-fixed to 960x720, digitizer play/pause icons trimmed). Santa Claus really appears (gift sack at the fireplace). 1927 copyright notice -> US PD since 2023; no DVD/Blu-ray restoration found. Contains period racial gags (boy gets a live chicken, 'Free-Gin' character) -> one-line context note in intro and description. Film-part music was -28 LUFS -> loudnorm'd segment separately (fix.wav). Voice Chirp 3 HD Charon (3.1k + Short 0.2k). Synthetic-content box ticked. Short 'A Baby Snuck Out on Christmas Eve...' related video not set (link in description). No German track, no IG/TikTok clip in this run."
   }
  ],
  "next": [
