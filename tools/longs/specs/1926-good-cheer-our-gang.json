@@ -1,0 +1,193 @@
+{
+ "src": "/home/claude/long/good-cheer/src.mp4",
+ "src_note": "archive.org/details/good-cheer-1926-tmdb189593 (640x480, 16mm-sourced print, 19:40). Original audio (added score) dropped. Trim 0-1168 s: Pathécomedy end logo + rooster tail cut. Plain B&W, no restoration logos.",
+ "trim": [
+  0.0,
+  1168.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/good-cheer/good_cheer_1926.mp4",
+ "workdir": "/home/claude/long/good-cheer/work",
+ "title": "SANTA CLAUS IS A FAKE?",
+ "subtitle": "OUR GANG · GOOD CHEER · 1926",
+ "intro_chapter": "The kids who caught the fake Santas",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories: what happened to the Gang",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    104,
+    5
+   ],
+   [
+    72,
+    4
+   ],
+   [
+    392,
+    3
+   ],
+   [
+    20,
+    4
+   ],
+   [
+    24,
+    4
+   ],
+   [
+    300,
+    4
+   ],
+   [
+    316,
+    4
+   ],
+   [
+    445,
+    4
+   ],
+   [
+    552,
+    4
+   ],
+   [
+    672,
+    4
+   ],
+   [
+    745,
+    4
+   ],
+   [
+    816,
+    5
+   ],
+   [
+    1061,
+    3
+   ],
+   [
+    1068,
+    4
+   ],
+   [
+    1073,
+    4
+   ],
+   [
+    1089,
+    5
+   ],
+   [
+    1132,
+    5
+   ],
+   [
+    1150,
+    5
+   ],
+   [
+    1160,
+    5
+   ]
+  ],
+  "text": "In this Christmas comedy from 1926, a gang of kids presses their noses to a toy shop window, because Santa Claus himself is inside. Then one of them looks closer. It's Murphy the janitor, with cotton whiskers. There ain't no real Santa Claus, the kids decide. That same Christmas Eve, a whole gang of Santas turns up in the neighbourhood, and these ones are crooks, running a bootlegging racket in Santa suits. The police are after them, and the only way out is down a chimney, straight into the kids' house. This is Good Cheer, an Our Gang comedy from the Hal Roach studio, released on January the tenth, 1926. It is often called the only Christmas film the Gang ever made. Like many comedies of its time, it has dialect title cards and racial gags that were common back then. We show the film complete, as it was made. No talking over the film, just music recorded in the same years. The hidden stories, including what happened to these children when they grew up, come at the end."
+ },
+ "cues": [
+  {
+   "t": 0,
+   "chapter": "Hal Roach presents his Rascals"
+  },
+  {
+   "t": 18,
+   "chapter": "A snowstorm in the city"
+  },
+  {
+   "t": 70,
+   "chapter": "Santa in the toy shop window"
+  },
+  {
+   "t": 160,
+   "chapter": "Out in the cold"
+  },
+  {
+   "t": 228,
+   "chapter": "Are you Mister Santa Claus, Mister?"
+  },
+  {
+   "t": 268,
+   "chapter": "Ten bucks to clean that car"
+  },
+  {
+   "t": 298,
+   "chapter": "A car frozen in icicles"
+  },
+  {
+   "t": 405,
+   "chapter": "That's Murphy the janitor! There ain't no real Santa"
+  },
+  {
+   "t": 428,
+   "chapter": "The old shoemaker everyone calls Dad"
+  },
+  {
+   "t": 468,
+   "chapter": "Just keep saying I wish"
+  },
+  {
+   "t": 538,
+   "chapter": "Hot bricks for sale"
+  },
+  {
+   "t": 656,
+   "chapter": "Where the money went"
+  },
+  {
+   "t": 698,
+   "chapter": "I wish, I wish"
+  },
+  {
+   "t": 816,
+   "chapter": "Crooks disguised as Santa Claus"
+  },
+  {
+   "t": 850,
+   "chapter": "A Santa in the bedroom"
+  },
+  {
+   "t": 1030,
+   "chapter": "Only escape: down the chimney"
+  },
+  {
+   "t": 1061,
+   "chapter": "Santas on the run"
+  },
+  {
+   "t": 1120,
+   "chapter": "He's a good guy after all"
+  }
+ ],
+ "outro": {
+  "text": "Our Gang started with an argument over sticks. In 1921 the producer Hal Roach watched a group of children quarrel over pieces of wood in a lumberyard, and he thought: films about kids just being kids could work. The first Our Gang short reached cinemas in September 1922. By the time of Good Cheer, the series had made forty-five films, and this was number forty-six. The director liked the children to behave naturally, and he often gave them their directions through a megaphone just before each take. One film database even credits some of the gags to a young Stan Laurel. The freckled boy is Mickey Daniels. He had been in the Gang since the very first film, and the cast list of Good Cheer includes Richard Daniels, the name of his real-life father. Good Cheer came out in January 1926, and later that year Mickey left the series, at twelve years old. He worked in construction, and in his last years he drove a taxi in San Diego. He died in 1970, aged fifty-five. The little boy with the pigtails is Allen Hoskins, known to millions as Farina. He played in a hundred and five Our Gang films, and he is often called the first Black child star. The costume and the dialect title cards came from old racist stereotypes, and today they are hard to watch. His little sister Jannie joined the series in 1926, the same year as this film. When Hollywood work dried up, Allen Hoskins became a psychiatric technician, and later he ran workshops for people with disabilities in California. In 1975 he was inducted into the Black Filmmakers Hall of Fame. He died in 1980. The Gang itself kept going until 1944: two hundred and twenty films in all. When the sound films went on television, they got a new name, The Little Rascals. Good Cheer, meanwhile, survives only because of small sixteen-millimetre copies kept by private collectors. In the United States, it is now in the public domain. Subscribe for more forgotten Christmas films and the true stories behind them. And tell us in the comments: when did you find out the truth about Santa Claus?"
+ },
+ "outro_frame": 105,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-130499-march-of-the-toys.mp3",
+  "/home/claude/long/music/loc-jukebox-649131-around-the-christmas-tree.mp3",
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-647668-a-jolly-sleigh-ride-party.mp3",
+  "/home/claude/long/music/loc-jukebox-649144-christmas-joy.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
