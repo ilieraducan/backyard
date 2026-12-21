@@ -1,0 +1,46 @@
+{
+  "id": "kfz-steuer",
+  "hook": "Налог на машину:\nписьмо не из Finanzamt",
+  "hook_say": "Письмо про налог на машину пришло не из «финанцамт», а из таможни? Всё нормально. Разбираем за минуту.",
+  "letter": {
+    "sender": "Hauptzollamt Musterstadt",
+    "subject": "Kraftfahrzeugsteuerbescheid",
+    "date": "08.01.2027",
+    "body": [
+      "Sehr geehrte Frau Muster,",
+      "für das Fahrzeug MS-AB 123",
+      "wird die Kraftfahrzeugsteuer festgesetzt.",
+      "Die Steuer wird jährlich im Voraus",
+      "per SEPA-Lastschrift eingezogen."
+    ],
+    "highlight": [
+      "Hauptzollamt",
+      "Kraftfahrzeugsteuer",
+      "jährlich im Voraus",
+      "SEPA-Lastschrift"
+    ]
+  },
+  "letter_say": "Так может выглядеть решение о налоге. «Хауптцолламт» — главная таможня. «Йерлих им форраус» — за год вперёд. «Зепа-ластшрифт» — автосписание со счёта.",
+  "scenes": [
+    {
+      "title": "Кто присылает",
+      "text": "Kfz-Steuer — это Zoll (Hauptzollamt), не Finanzamt",
+      "say": "Налог на машину собирает таможня, «хауптцолламт». Это не ошибка и не мошенники."
+    },
+    {
+      "title": "Как платится",
+      "text": "Обычно раз в год вперёд — автосписание со счёта",
+      "say": "Обычно налог платят раз в год вперёд, и он сам списывается с вашего счёта."
+    },
+    {
+      "title": "Нет денег на счёте",
+      "text": "Придёт Mahnung с доплатой, а потом могут снять машину с учёта",
+      "say": "Если списание не прошло, придёт «манунг» с доплатой. Если не платить дальше — машину могут снять с учёта."
+    },
+    {
+      "title": "Новый счёт",
+      "text": "Сменили банк — сообщите в Zoll новый SEPA-мандат",
+      "say": "Сменили банк? Сообщите таможне новый счёт. А после снятия машины с учёта налог прекращается сам."
+    }
+  ]
+}
