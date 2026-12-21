@@ -1,0 +1,9 @@
+All of this made people ask a simple question. Why keep a big drum of water at all?
+
+In 1889, a Frenchman named Léon Serpollet built what Homans calls the instantaneous generator. It was a coil of steel tubing, flattened until the bore inside was almost as thin as a hair. The tube was heated by the fire, and water was pumped in. It turned into steam almost the moment it entered.
+
+This was the flash boiler. There was very little water inside it, so there was very little to go wrong. The usual working pressure was three hundred pounds. The fast-moving water also scrubbed the tube clean of scale.
+
+And to stop the engine, you just stopped the water pump. No water, no steam.
+
+In America, the White Sewing Machine Company built cars with a flash generator. Homans describes twelve flat coils of quarter-inch steel tubing, one above another. The water entered at the top coil and wound its way down through all twelve. Somewhere on the way it became steam, and by the bottom it was superheated, to about eight hundred degrees. Working pressure was two hundred pounds, and the safety valve was set at five hundred.

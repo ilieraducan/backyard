@@ -1,0 +1,13 @@
+Steam now goes to the engine.
+
+The Locomobile engine had two cylinders, each about two and a half inches wide, with a four-inch stroke. It made four to five horsepower, at three to four hundred turns a minute.
+
+Inside each cylinder a piston is pushed back and forth. Steam enters on one side, then on the other. A sliding valve, moved by an eccentric on the crankshaft, decides which side gets the steam and which side lets it out.
+
+The two cranks were set at ninety degrees to each other. So one piston is always partway through its push. The engine can start from any position. No crank handle. You just open the throttle.
+
+A sprocket in the middle of the crankshaft drove a chain to the rear axle. And that was the whole drive. No clutch. No gearbox. More steam, more speed.
+
+What about reverse? The engine used the same trick as a locomotive, a shifting link. Two eccentrics, one set for forward, one for backward. Move a lever, the link slides, and the valve takes its motion from the other eccentric. The engine simply runs the other way.
+
+The Stanley company, in its catalogue for 1911, says its ten horsepower runabout was geared so that the engine made only seven hundred and thirty-nine turns for every mile.

@@ -1,7 +1,6 @@
 {
  "next": [
-  "ep04 steam car / Besler (Tue 22.12)",
-  "ep05 car differential «Around the Corner» 1937 (check PD)"
+  "ep05 car differential «Around the Corner» 1937 (check PD) — Sat 26.12"
  ],
  "done": [
   {
@@ -35,9 +34,21 @@
    "short": "cADt9gw5NFw",
    "short_title": "Why Does a Typewriter Move Exactly One Letter? #shorts",
    "short_pub": "2026-12-19 20:00",
+   "related": "PG5Zy2B1rg4",
+   "de_audio": "2026-12-17 published (Gemini flash TTS Charon, fitted 837.3 s)",
+   "related_set": "2026-12-21 cADt9gw5NFw -> PG5Zy2B1rg4"
+  },
+  {
+   "ep": "ep04 steam car",
+   "long": "rnJgBy789LA",
+   "long_title": "How a Steam Car Actually Worked (Explained From a 1906 Manual)",
+   "long_pub": "2026-12-22 19:00",
+   "length": "12:32",
+   "short": "SyiX4NQGRus",
+   "short_title": "How Could a Steam Car Go Backward With One Lever? #shorts",
+   "short_pub": "2026-12-22 20:00",
    "related": null,
-   "todo": "set related video of cADt9gw5NFw to PG5Zy2B1rg4 after 19.12 19:00",
-   "de_audio": "2026-12-17 published (Gemini flash TTS Charon, fitted 837.3 s)"
+   "todo": "set related video of SyiX4NQGRus to rnJgBy789LA after 22.12 19:00"
   }
  ]
 }
