@@ -1,3 +1,5 @@
+> ✅ **User decision 2026-12-22 («да» на пятничный разбор 18.12):** до 25.12 ещё 2–3 рождественских немых фильма, меняя одну вещь (другой год/студия; сборник «Lost Christmas films»; тот же формат + Short-тизер). После 25.12 — эксперимент: Shorts «странный факт» вместо обычных (как Emu War / Radium water).
+
 > ✅ **2026-12-15 (user: «все применяй»): before TTS every script goes through tools/SCRIPT_QA.md + `python3 tools/script_lint.py <txt dir> --lang <en|ru|de> --wps <voice speed>` (hook by 2/3/5 s, no AI-slop phrases, ≤3 names per 15 s, hostile-editor second pass, weekly batch read). On upload: honest «синтетический контент» tick where AI people/voices look real; German audio track on new long videos (ft, dd) — see SCRIPT_QA.md §2.**
 
 > 🎅 **User decision 2026-12-15 (until 31.12.2026, OVERRIDES other title rules): SANTA big in every long-video title**, like the top performers ("The Night Before Christmas (1905) | Santa's First Movie…" 33k, "Santa Claus (1898) + 2 Lost Christmas Films…" 8.5k).
