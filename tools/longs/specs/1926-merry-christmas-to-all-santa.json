@@ -1,0 +1,163 @@
+{
+ "src": "/home/claude/long/merry1926/src.mp4",
+ "src_note": "archive.org/details/AMerryChristmasToAllCirca1926 (A Merry Christmas to All, Ford Motor Company c.1926, National Archives Ford collection, local id FC-FC-4033; 640x480 29.97 fps, original audio dropped). Trim 1.0-800.0 s: NARA '200.FC.4033 & 200.FC.4034' slate cut.",
+ "trim": [
+  1.0,
+  800.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/merry1926/merry_1926.mp4",
+ "workdir": "/home/claude/long/merry1926/work",
+ "title": "SANTA'S WORKSHOP, 1926",
+ "subtitle": "A MERRY CHRISTMAS TO ALL \u00b7 FORD MOTOR COMPANY",
+ "intro_chapter": "Santa with one reindeer",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories: the poem and the car company",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    262,
+    5
+   ],
+   [
+    292,
+    5
+   ],
+   [
+    318,
+    5
+   ],
+   [
+    398,
+    5
+   ],
+   [
+    408,
+    4
+   ],
+   [
+    502,
+    5
+   ],
+   [
+    558,
+    5
+   ],
+   [
+    598,
+    4
+   ],
+   [
+    42,
+    4
+   ],
+   [
+    162,
+    4
+   ],
+   [
+    442,
+    4
+   ],
+   [
+    742,
+    4
+   ],
+   [
+    762,
+    5
+   ],
+   [
+    792,
+    5
+   ]
+  ],
+  "text": "Santa Claus chops his own firewood, turns toys on a lathe, and leaves on Christmas Eve with just one reindeer. This is A Merry Christmas to All, a silent Christmas film made around 1926 by the Ford Motor Company. Yes, the car company. Ford ran one of the largest film studios in America outside Hollywood, and nearly everything it filmed was about cars and tractors. This is one of only a handful of Ford films that tell a story instead. Children and three grown-ups walk through deep snow to a little log cabin in the woods, and Santa Claus opens the door. Most of the title cards are lines from the poem that gave us the modern Santa: A Visit from Saint Nicholas, better known as The Night Before Christmas. Some raw footage from this shoot appeared in one of our earlier videos. This is the finished film, with all of its original title cards. No talking over the film, just Christmas music recorded in the same years. The hidden stories come at the end."
+ },
+ "cues": [
+  {
+   "t": 0,
+   "chapter": "Welcome, dear Santa Claus"
+  },
+  {
+   "t": 19,
+   "chapter": "Through the snowy woods"
+  },
+  {
+   "t": 159,
+   "chapter": "The log cabin"
+  },
+  {
+   "t": 239,
+   "chapter": "Fine wood for a fire's cheery glow"
+  },
+  {
+   "t": 279,
+   "chapter": "Santa at his door"
+  },
+  {
+   "t": 339,
+   "chapter": "The 'Good Child' list"
+  },
+  {
+   "t": 379,
+   "chapter": "Santa's lathe"
+  },
+  {
+   "t": 419,
+   "chapter": "The workshop at night"
+  },
+  {
+   "t": 499,
+   "chapter": "Filling the sack"
+  },
+  {
+   "t": 519,
+   "chapter": "Dasher and Dancer"
+  },
+  {
+   "t": 539,
+   "chapter": "Just one reindeer"
+  },
+  {
+   "t": 579,
+   "chapter": "Dolls and gay trumpets"
+  },
+  {
+   "t": 619,
+   "chapter": "The moon on the new-fallen snow"
+  },
+  {
+   "t": 659,
+   "chapter": "Down the chimney"
+  },
+  {
+   "t": 719,
+   "chapter": "Restless feet: Christmas morning"
+  },
+  {
+   "t": 779,
+   "chapter": "Good night"
+  }
+ ],
+ "outro": {
+  "text": "Two hundred and three years ago, on the twenty-third of December 1823, a small newspaper in upstate New York printed a poem with no name on it. The Troy Sentinel called it Account of a Visit from Saint Nicholas. A friend of Clement Clarke Moore had sent it in. His name did not appear with it in print until 1837, and Moore only claimed the poem in his own book of poems in 1844. Some scholars still argue that the real author was a man named Henry Livingston, and others have answered them. Nobody has settled it. Whoever wrote it, the poem fixed the Santa you just watched: the sleigh, the reindeer, the trip down the chimney, and a visit on Christmas Eve. The reindeer names changed along the way. In 1823, the last two were Dunder and Blixem, close to the Dutch words for thunder and lightning. Later printings turned them into Donder and Blitzen, which is how this film spells them. The National Archives notes that a few of the cards come from two other, less famous Christmas poems. Now, the car company. In April 1914, Henry Ford told one of his men to set up a moving picture department. From 1915 to the mid nineteen twenties, about one in seven American moviegoers saw a Ford film each week, and the title cards were translated into eleven languages. By the mid nineteen twenties, Ford films played in dealers' showrooms and in schools, and sometimes outdoors on the side of a building. Ford counted about two and a half million viewers a month. That is where a Christmas film like this one would have been shown. The department closed during the Depression, after the sales collapse of 1932. Thirty years later, on the twenty-eighth of November 1962, Ford gave its surviving films to the National Archives: about one and a half million feet, two thousand four hundred and twenty-five titles. Almost all of them are about engines and farm work. This one is catalogued as F C, F C, four thousand and thirty-three, and it has Santa Claus in it. That is why it belongs to everyone today. Subscribe for more forgotten Christmas films and the true stories behind them. And tell us in the comments: which line of The Night Before Christmas can you still say by heart?"
+ },
+ "outro_frame": 793,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-733583-christmas-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-647668-a-jolly-sleigh-ride-party.mp3",
+  "/home/claude/long/music/loc-jukebox-130499-march-of-the-toys.mp3",
+  "/home/claude/long/music/loc-jukebox-11978-silent-night-holy-night.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
