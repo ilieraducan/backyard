@@ -155,6 +155,18 @@
    "date": "2026-12-22",
    "slot": "09:17",
    "metricool_id": 478868575
+  },
+  {
+   "id": "geld-kindergeld",
+   "date": "2026-12-22",
+   "slot": "18:30",
+   "metricool_id": 480805402
+  },
+  {
+   "id": "geld-steuer-2023",
+   "date": "2026-12-23",
+   "slot": "09:17",
+   "metricool_id": 480805460
   }
  ]
 }
