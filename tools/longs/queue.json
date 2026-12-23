@@ -248,6 +248,18 @@
    "youtube": "https://youtu.be/6RR4M7YZPco",
    "short": "https://youtube.com/shorts/GhVNDMmfyf0",
    "note": "2026-12-22 run. Santa-in-title rule: queue Scrooge/Christmas Burglars still no copy; new find — Ford's finished Santa film (Santa chops wood, lathe, one reindeer; cards quote 'A Visit from St. Nicholas'). Raw footage of the same shoot (fc-fc-2337 [Santa Claus] 1926) was used earlier as bonus -> noted in intro + description. Restoration check: no DVD/Blu-ray found. NARA slate cut (trim 1.0-800.0). Film-part music +8.5 dB then loudnorm. Voice Chirp 3 HD Charon (3.3k + Short 0.2k). Synthetic-content box ticked. Title 'Santa Claus Builds the Toys | A Merry Christmas to All (1926) | Full Film + Hidden Stories'. Studio check long: no issues. Playlist Lost Films (first), not for kids. Short related video not set (link in description). No German track, no IG/TikTok clip in this run."
+  },
+  {
+   "title": "Empty Socks (1927)",
+   "who": "Walt Disney & Ub Iwerks (dir.), animation Hugh Harman & Rollin Hamilton; Winkler Pictures / Universal; Oswald the Lucky Rabbit as Santa",
+   "season": "christmas",
+   "published": "2026-12-25",
+   "source": "archive.org/details/empty-socks-1927",
+   "spec": "specs/1927-empty-socks-oswald-santa.json",
+   "target": "2026-12-25 19:00 Berlin (Short 26.12 16:00 — 25.12 Short slot taken by Merry Christmas to All Short)",
+   "youtube": "https://youtu.be/hS8G33Wsi1U",
+   "short": "https://youtube.com/shorts/Kp1RN2uqVXI",
+   "note": "2026-12-23 run. Santa-in-title rule: queue Scrooge/Christmas Burglars still no copy; no unused PD Santa live-action film left on archive.org. Disney's first Christmas cartoon (Oswald dressed as Santa), print found 2014 by National Library of Norway; all archive copies carry a burned-in time code (removed with delogo). Incomplete (~30 s missing) so title says 'Lost Christmas Cartoon', not 'Full Film'. Video 7:53. Studio copyright check at upload: no claims (Disney restoration risk — re-check). Short 'Related video' could not be set (long not public yet) — set after 25.12 19:00."
   }
  ],
  "next": [
@@ -535,6 +547,12 @@
    "who": "Charley Chase, Hal Roach / Pathé",
    "season": "christmas",
    "reason": "copyright risk: Sprocket Vault 'Charley Chase at Hal Roach' Blu-ray set with CineMuseum restorations (rule 2026-12-01); also Santa only as a costume gag"
+  },
+  {
+   "title": "Christmas 1926 Bamberger's (Newark store Santa film)",
+   "who": "Newark Public Library, archive.org Schinder001",
+   "season": "christmas",
+   "reason": "licence CC BY-NC 4.0 + 'commercial use subject to service fees' (2026-12-23)"
   }
  ]
 }

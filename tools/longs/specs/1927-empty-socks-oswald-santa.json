@@ -1,0 +1,187 @@
+{
+ "src": "/home/claude/long/empty-socks/src.mp4",
+ "src_note": "archive.org/details/empty-socks-1927 (Empty Socks, Disney/Winkler/Universal 1927, incomplete print found 2014 by the National Library of Norway; 480x360, burned-in time code removed with ffmpeg delogo x=148 y=308 w=188 h=38, upscaled to 640x480, original audio dropped). Same reference copy as oswald-collection #12.",
+ "trim": [
+  0.0,
+  266.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/empty-socks/empty_socks_1927.mp4",
+ "workdir": "/home/claude/long/empty-socks/work",
+ "title": "SANTA OSWALD, 1927",
+ "subtitle": "EMPTY SOCKS \u00b7 WALT DISNEY'S LOST CHRISTMAS CARTOON",
+ "intro_chapter": "Santa Claus and the exploding orphanage",
+ "film_chapter": "The cartoon begins",
+ "outro_chapter": "Hidden stories: found in Norway, the rabbit Disney lost",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    251,
+    4
+   ],
+   [
+    44,
+    4
+   ],
+   [
+    144,
+    4
+   ],
+   [
+    20,
+    4
+   ],
+   [
+    28,
+    5
+   ],
+   [
+    62,
+    5
+   ],
+   [
+    96,
+    5
+   ],
+   [
+    112,
+    5
+   ],
+   [
+    166,
+    4
+   ],
+   [
+    186,
+    4
+   ],
+   [
+    220,
+    4
+   ],
+   [
+    230,
+    4
+   ],
+   [
+    240,
+    4
+   ],
+   [
+    256,
+    4
+   ],
+   [
+    33,
+    5
+   ],
+   [
+    151,
+    5
+   ],
+   [
+    2,
+    5
+   ]
+  ],
+  "text": "On Christmas Eve, Walt Disney's Santa Claus sneaks into an orphanage full of kittens, and by the end of the night the whole house has blown sky high. This is Empty Socks, from 1927, the first Christmas cartoon Walt Disney ever made. For eighty-seven years, almost nobody could watch it. Only about twenty-five seconds were known to survive, at the Museum of Modern Art in New York. Then, in December 2014, archivists in Norway found a nearly complete print in two unlabeled reels, in a vault near the Arctic Circle. The star is not Mickey Mouse. Mickey did not exist yet. It is Oswald the Lucky Rabbit, the character Disney lost a few months later, and the reason Mickey was born. Oswald dresses up as Santa to bring presents to the orphans. What could possibly go wrong? Half a minute of the cartoon is still missing, and every surviving copy carries a time code, which we have cleaned up as well as we could. No talking over the film, just Christmas records from the same years. The hidden stories come at the end. Merry Christmas."
+ },
+ "cues": [
+  {
+   "t": 0,
+   "chapter": "Universal presents Oswald"
+  },
+  {
+   "t": 15,
+   "chapter": "Santa Oswald's sleigh"
+  },
+  {
+   "t": 19,
+   "chapter": "St. Vitus Orphanage"
+  },
+  {
+   "t": 27,
+   "chapter": "'The Night Before Christmas' for the kittens"
+  },
+  {
+   "t": 33,
+   "chapter": "Santa at the door"
+  },
+  {
+   "t": 43,
+   "chapter": "Antlers for the horse"
+  },
+  {
+   "t": 47,
+   "chapter": "The kitten who can't sleep"
+  },
+  {
+   "t": 62,
+   "chapter": "A horse on a ladder"
+  },
+  {
+   "t": 86,
+   "chapter": "Up on the roof"
+  },
+  {
+   "t": 94,
+   "chapter": "Down the chimney"
+  },
+  {
+   "t": 111,
+   "chapter": "Stockings by the fireplace"
+  },
+  {
+   "t": 122,
+   "chapter": "The kittens attack Santa"
+  },
+  {
+   "t": 150,
+   "chapter": "The Christmas tree"
+  },
+  {
+   "t": 154,
+   "chapter": "Playing fireman"
+  },
+  {
+   "t": 166,
+   "chapter": "The toy fire engine"
+  },
+  {
+   "t": 186,
+   "chapter": "The real fire"
+  },
+  {
+   "t": 238,
+   "chapter": "Gasoline"
+  },
+  {
+   "t": 252,
+   "chapter": "The explosion"
+  },
+  {
+   "t": 263,
+   "chapter": "The End"
+  }
+ ],
+ "outro": {
+  "text": "That was Empty Socks, released by Universal on the twelfth of December 1927. Walt Disney and Ub Iwerks directed it, and Hugh Harman and Rollin Hamilton did the animation. For most of a century it was a lost film. Then the National Library of Norway went through its film vault in Mo i Rana and found two reels that were not clearly labeled. They had been catalogued as two different films. An archivist had even written a plot summary without knowing what she was describing. The Disney historian David Gerstein, who had asked the library to look out for lost Oswald cartoons, read that summary and recognized it. The library checked old Norwegian censorship cards, which mention the film in 1929, and newspapers from the period. On the seventeenth of December 2014, it showed the cartoon in public for the first time in decades, and sent a digital copy to the Walt Disney Company. Now, why is this a Disney film without Mickey? In February 1928, Walt Disney went to New York to renew his Oswald contract with the producer Charles Mintz. Mintz offered him less money. Disney refused. He then learned that most of his animators had agreed to work for Mintz, and that Universal, not Disney, owned Oswald. On the train ride home, Disney thought up a new character that he would own himself. That character became Mickey Mouse, and in the autumn of 1928 Steamboat Willie made Mickey a star. Oswald went on without his creator, later drawn by Walter Lantz. Three years after Empty Socks, Disney told almost the same story again. In Mickey's Orphans, from 1931, Mickey and Minnie bring Christmas to a house full of orphan kittens, and the kittens wreck everything. And Oswald? In February 2006, Disney finally got its rabbit back from NBC Universal. In return, NBC got the sports broadcaster Al Michaels from ABC and ESPN. A cartoon rabbit, traded for a sportscaster. Today, Empty Socks is in the public domain in the United States, which is why we can show it to you on Christmas Day. Subscribe for more lost Christmas films and the true stories behind them. And tell us in the comments: could a cartoon where Santa blows up an orphanage still be made today?"
+ },
+ "outro_frame": 152,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-719212-merry-sleigh-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-130499-march-of-the-toys.mp3",
+  "/home/claude/long/music/loc-jukebox-238724-circus-galop.mp3",
+  "/home/claude/long/music/loc-jukebox-11978-silent-night-holy-night.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
