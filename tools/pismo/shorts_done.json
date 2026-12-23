@@ -167,6 +167,18 @@
    "date": "2026-12-23",
    "slot": "09:17",
    "metricool_id": 480805460
+  },
+  {
+   "id": "geld-rundfunk-erstattung",
+   "date": "2026-12-23",
+   "slot": "18:30",
+   "metricool_id": 482717760
+  },
+  {
+   "id": "schufa",
+   "date": "2026-12-24",
+   "slot": "09:17",
+   "metricool_id": 482717834
   }
  ]
 }
