@@ -1,0 +1,35 @@
+[
+ {
+  "id": "c20261223-1",
+  "theme": "brown",
+  "product": "home canning recipe book (safe and unsafe recipe changes)",
+  "link_section": "gear/#canning",
+  "hook": "Never add these 3 things to a canning recipe",
+  "hook_sub": "Per the USDA home canning guide",
+  "slides": [
+   {
+    "h": "Extra onions or peppers",
+    "t": "More low-acid vegetables change the acidity a salsa was tested at. Stick to the amounts listed."
+   },
+   {
+    "h": "Flour or cornstarch",
+    "t": "Thickeners slow the heat getting to the center of the jar. Can it thin and thicken it when you serve."
+   },
+   {
+    "h": "Water to cut the vinegar",
+    "t": "The acid keeps a tested pickle or salsa safe. Measure the vinegar or lemon juice exactly and don't dilute it."
+   },
+   {
+    "h": "What you can change",
+    "t": "Salt in canned vegetables is only for flavor, so you can leave it out. Dried herbs and spices can be adjusted too."
+   },
+   {
+    "h": "Follow it to the letter",
+    "t": "Use a recipe tested by the USDA or an extension service, with its jar size and processing time."
+   }
+  ],
+  "cta": "Popular canning recipe books",
+  "url": "ilieraducan.github.io/backyard/gear",
+  "caption": "3 things never to add to a tested canning recipe: extra onions or peppers, flour or cornstarch, and water to cut the vinegar. Salt in canned vegetables is optional (USDA guide). My list of popular picks: ilieraducan.github.io/backyard/gear (affiliate links). #canning #homecanning #canningrecipes #foodpreservation #homestead"
+ }
+]
