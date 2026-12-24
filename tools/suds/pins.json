@@ -1,5 +1,5 @@
 {
- "next": "house",
+ "next": "car",
  "boards": {
   "car": "624311635785038878",
   "pressure": "624311635785039768",
@@ -89,6 +89,13 @@
    "pin_id": "624311567147622785",
    "link": "https://sudsandsheets.gumroad.com/l/wdkka",
    "title": "Mobile Dog Grooming New Client Form: Free Printable Pet Intake Sheet"
+  },
+  {
+   "date": "2026-12-24",
+   "niche": "house",
+   "pin_id": "624311567147638711",
+   "link": "https://sudsandsheets.gumroad.com/l/macxy",
+   "title": "New House Cleaning Client Checklist: Free Printable for the First Visit"
   }
  ],
  "weekly": [
