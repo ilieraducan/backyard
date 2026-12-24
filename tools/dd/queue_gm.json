@@ -1,6 +1,6 @@
 {
  "next": [
-  "ep05 car differential «Around the Corner» 1937 (check PD) — Sat 26.12"
+  "ep06 — pick next machine (Tue 29.12)"
  ],
  "done": [
   {
@@ -47,8 +47,21 @@
    "short": "SyiX4NQGRus",
    "short_title": "How Could a Steam Car Go Backward With One Lever? #shorts",
    "short_pub": "2026-12-22 20:00",
+   "related": "rnJgBy789LA",
+   "related_set": "2026-12-24 SyiX4NQGRus -> rnJgBy789LA"
+  },
+  {
+   "ep": "ep05 car differential",
+   "long": "AHpguCQDjPU",
+   "long_title": "How a Differential Works: Two Wheels, Two Speeds (1937 Film Explained)",
+   "long_pub": "2026-12-26 19:00",
+   "length": "10:32",
+   "short": "imK3cklZ9mY",
+   "short_title": "Why Your Car Wheels Turn at Different Speeds #shorts",
+   "short_pub": "2026-12-26 20:00",
    "related": null,
-   "todo": "set related video of SyiX4NQGRus to rnJgBy789LA after 22.12 19:00"
+   "todo": "set related video of imK3cklZ9mY to AHpguCQDjPU after 26.12 19:00",
+   "source": "Prelinger Aroundth1937 (Around the Corner, 1937)"
   }
  ]
 }

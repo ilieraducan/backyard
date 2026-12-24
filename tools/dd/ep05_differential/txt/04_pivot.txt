@@ -1,0 +1,7 @@
+Here is the clever step. Put the cross bar on a pivot, so it can swing like a see-saw.
+
+Now turn the support again. As long as both wheels roll freely, they resist equally, the bar stays level, and both wheels turn at the same speed, just as before.
+
+But hold one wheel still, and watch the bar. It tips on its pivot. One end stays against the stopped spoke, and the other end keeps pushing the free spoke around. The free wheel now turns faster than the support itself. Whatever one wheel loses, the other gains.
+
+That is the whole secret of the differential. The drive does not care how the work is shared between the two wheels. It only pushes on their average. The pivoting bar lets them split the difference, automatically, on every curve.

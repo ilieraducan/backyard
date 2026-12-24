@@ -1,0 +1,3 @@
+It is easy to forget how much this little gearbox does. Every time you turn a corner, every time a road bends, the differential quietly sorts out the difference between your wheels, on every turn of the wheels, without a single adjustment from the driver.
+
+And the principle is so general that it turns up far from cars. Old mechanical calculators and naval fire-control computers used differentials to add and subtract numbers, by combining two motions into one. A pair of wheels, a see-saw, and a case that turns between them. It is one of the most useful ideas in all of mechanics.

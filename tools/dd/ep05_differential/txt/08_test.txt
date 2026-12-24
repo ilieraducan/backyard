@@ -1,0 +1,5 @@
+At the end of the film, the new car is driven around tight test curves, again and again, and the rear axle is put through punishing trials. Built, as the narrator says, to take far greater strains than it will ever meet on the straightaway or around the corner.
+
+But the simple differential has a weakness the film does not mention. Because it always shares the work equally, it sends the same twisting force to both wheels. If one wheel sits on ice, mud or air, it needs almost no force to spin. So it spins, fast, and the wheel with good grip gets only that same tiny force. The car goes nowhere.
+
+That is why you can see a stuck car with one rear wheel whirling uselessly while the other stands still. The see-saw has tipped all the way. Later engineers added locking and limited-slip differentials to fight exactly this, but the open differential from the film is still the starting point for all of them.

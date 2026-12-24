@@ -1,0 +1,5 @@
+There is one problem left. A single bar on a single spoke can only tip so far before it slides off the end, and then it pushes nothing. So the film adds a second cross bar, and more spokes on each axle, so that there is always a bar in contact with a spoke.
+
+Add more spokes, and the push becomes smoother. Fill in the gaps between them, change their shape so they mesh firmly, make them thick and strong, and the spokes have quietly turned into gear teeth. The pivoting bars have become small gears of their own.
+
+So a real differential has two side gears, one fixed to the end of each half axle, and between them a set of small pinion gears, often called spider gears, mounted on a cross pin in a rotating case. Driving straight, the spider gears do not spin on their pin at all. They are carried around as a solid lump, locking the two side gears together. Go into a turn, and the spider gears begin to rotate, letting one side gear run ahead while the other falls behind.

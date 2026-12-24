@@ -1,0 +1,7 @@
+Inside its housing, the differential looks like a tangle of gears. But the film builds it from nothing, one piece at a time, and the idea turns out to be wonderfully simple.
+
+Start with two wheels on two separate half axles, held in a frame so that each one can spin freely. On the inner end of each axle, fasten a single spoke. Now, by pushing on a spoke, you can turn its wheel.
+
+Next, take a straight bar and lay it across both spokes. Hold that bar in a little support that can rotate around the axles, but is not fixed to either one. Turn the support, the bar pushes both spokes, and both wheels roll forward together, at the same speed.
+
+On a straight road, that is perfect. But now go around the corner. The bar is rigid. It can only push both spokes the same amount. If one wheel needs to slow down, it cannot. And if you hold one wheel still, the other one will not move at all. We have built a solid axle again, just in a more complicated way.

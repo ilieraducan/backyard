@@ -1,0 +1,5 @@
+For the horse and wagon, there was no problem at all. A wagon wheel simply sits loose on its axle. Each wheel can spin at whatever speed the road asks for, because nothing is pushing it. The horse pulls the whole wagon, and the wheels just follow along.
+
+The trouble begins when the wheels themselves have to do the pushing. The very first motor cars tried the simplest answer. They let the rear wheels turn freely, like a wagon, and connected only one of them to the engine.
+
+It worked, after a fashion. But one wheel had to do all the work. On mud, gravel or a wet road, a single driven wheel could not get enough grip, and it spun. One-wheel drive was soon out of date. Engineers wanted both rear wheels driven by the engine, and both free to turn at their own speed. That sounds like a contradiction. The device that solves it sits in the middle of the rear axle, and because it lets the wheels turn at different speeds, it is called the differential.

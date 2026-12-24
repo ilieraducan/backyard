@@ -1,0 +1,5 @@
+The 1937 film had one more thing to show off. The drive shaft has to reach the rear axle somewhere, and where it meets the axle decides how high the floor of the car has to be.
+
+If the pinion meets the ring gear at its center, the drive shaft runs high, and the floor has to sit above it, or have a large hump down the middle. That makes the car taller, or the inside more cramped.
+
+The answer the film proudly demonstrates is to move the pinion down, below the center of the ring gear. The drive shaft drops lower, and so can the floor of the car. To keep the gears meshing smoothly at that offset, the teeth are cut in a special spiral shape, and that shape also gives a longer, quieter contact between the teeth. Automotive engineers call this hypoid gearing, and in one form or another it is still under most rear-wheel-drive cars today.

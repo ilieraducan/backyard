@@ -1,0 +1,5 @@
+How does the engine turn that case? A large ring gear is bolted to it, and a small pinion gear on the end of the drive shaft meshes with the ring. The drive shaft spins along the length of the car. The pinion and ring turn that motion through a right angle, toward the wheels, and slow it down at the same time, multiplying the turning force.
+
+So power comes in through one shaft at the front, and leaves through two half axles to the sides, through the ring gear, the case, the spider gears and the side gears. Every revolution of the case is shared between the two wheels. If both turn at the same speed, each one makes one turn. If the outer wheel needs to make a little more, the inner wheel makes exactly that much less.
+
+Mechanics like to put it simply. Add the speeds of the two wheels together and divide by two, and you always get the speed of the ring gear.
