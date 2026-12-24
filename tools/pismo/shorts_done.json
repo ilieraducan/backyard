@@ -179,6 +179,18 @@
    "date": "2026-12-24",
    "slot": "09:17",
    "metricool_id": 482717834
+  },
+  {
+   "id": "deutschlandticket",
+   "date": "2026-12-24",
+   "slot": "18:30",
+   "metricool_id": 484460708
+  },
+  {
+   "id": "termin-absagen",
+   "date": "2026-12-25",
+   "slot": "09:17",
+   "metricool_id": 484460753
   }
  ]
 }
