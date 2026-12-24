@@ -1,0 +1,219 @@
+{
+ "src": "/home/claude/long/winter1923/src.mp4",
+ "src_note": "archive.org/details/33-159 (KING SNOW HOLDS COURT, 1923, USDA Forest Service, National Archives NAID 7137, local id 33.159; 5.95-609.2 s, NARA slate and 'End of Recording' cut) + 5 s bonus card + archive.org/details/fc-fc-540 (5.7-137.2 s) + archive.org/details/fc-fc-541 (5.5-93.7 s, [NIAGARA FALLS IN WINTER] 1925, Ford Motor Company collection, NARA; slates, 'End of Recording' and the unrelated 'Shenandoahians' card cut). 720x480 -> 960x720, 24 fps.",
+ "trim": [
+  0.0,
+  827.9
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/winter1923/king_snow_1923.mp4",
+ "workdir": "/home/claude/long/winter1923/work",
+ "title": "KING SNOW HOLDS COURT, 1923",
+ "subtitle": "U.S. FOREST SERVICE \u00b7 WHITE MOUNTAINS",
+ "intro_chapter": "A winter rescue by dog sled",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories: Norway's skiers and Niagara's ice bridge",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    42,
+    4
+   ],
+   [
+    75,
+    4
+   ],
+   [
+    95,
+    4
+   ],
+   [
+    105,
+    4
+   ],
+   [
+    165,
+    4
+   ],
+   [
+    320,
+    4
+   ],
+   [
+    386,
+    4
+   ],
+   [
+    402,
+    3
+   ],
+   [
+    418,
+    3
+   ],
+   [
+    430,
+    4
+   ],
+   [
+    456,
+    3
+   ],
+   [
+    478,
+    4
+   ],
+   [
+    488,
+    3
+   ],
+   [
+    512,
+    4
+   ],
+   [
+    618,
+    4
+   ],
+   [
+    630,
+    4
+   ],
+   [
+    660,
+    4
+   ],
+   [
+    700,
+    4
+   ],
+   [
+    800,
+    4
+   ]
+  ],
+  "text": "A couple from a steam-heated city apartment is lost in a New Hampshire blizzard, and the only man who can save them is a backwoods dog driver with a team of huskies. This is King Snow Holds Court, a silent film made in 1923 not by Hollywood, but by the United States Forest Service. It was filmed in a national forest that was only five years old, to show city people what winter in the woods could be. Watch for the rescue by dog sled, a winter carnival in the mountains, horses pulling skiers through town, and ski jumpers who, as one title card puts it, hurtle into space at express train speed. After it, a bonus from the Ford Motor Company's film department: Niagara Falls in the winter of 1925, wrapped in ice. No talking over the films, just music recorded between 1904 and 1912. The hidden stories come at the end."
+ },
+ "cues": [
+  {
+   "t": 1,
+   "chapter": "The Forest Service presents"
+  },
+  {
+   "t": 22,
+   "chapter": "The Northland calls"
+  },
+  {
+   "t": 34,
+   "chapter": "Huskies from Peary's team?"
+  },
+  {
+   "t": 50,
+   "chapter": "A hapless couple from the city"
+  },
+  {
+   "t": 70,
+   "chapter": "'She's back there in the snow'"
+  },
+  {
+   "t": 90,
+   "chapter": "The dog-sled rescue"
+  },
+  {
+   "t": 202,
+   "chapter": "News of a winter carnival"
+  },
+  {
+   "t": 234,
+   "chapter": "'Some real winter fun!'"
+  },
+  {
+   "t": 266,
+   "chapter": "Silk and cotton have no place"
+  },
+  {
+   "t": 282,
+   "chapter": "Zero, Frigid and Bleak"
+  },
+  {
+   "t": 306,
+   "chapter": "Merry throngs arrive"
+  },
+  {
+   "t": 318,
+   "chapter": "The carnival parade"
+  },
+  {
+   "t": 384,
+   "chapter": "Fancy skating"
+  },
+  {
+   "t": 402,
+   "chapter": "The obstacle race"
+  },
+  {
+   "t": 418,
+   "chapter": "Ice hockey"
+  },
+  {
+   "t": 426,
+   "chapter": "Skijoring: no brakes"
+  },
+  {
+   "t": 456,
+   "chapter": "The ski jumpers"
+  },
+  {
+   "t": 498,
+   "chapter": "Into space at express-train speed"
+  },
+  {
+   "t": 512,
+   "chapter": "The Telemark landing"
+  },
+  {
+   "t": 556,
+   "chapter": "Uller, Norse god of winter"
+  },
+  {
+   "t": 578,
+   "chapter": "Recharging human batteries"
+  },
+  {
+   "t": 603.5,
+   "chapter": "Bonus: Niagara Falls in winter (1925)"
+  },
+  {
+   "t": 624,
+   "chapter": "Climbing the hills of ice"
+  },
+  {
+   "t": 700,
+   "chapter": "Trees made of ice"
+  },
+  {
+   "t": 796,
+   "chapter": "Mist over the frozen river"
+  }
+ ],
+ "outro": {
+  "text": "The hidden stories. King Snow Holds Court was directed by a Forest Service man, F. A. Gardner. The original 35 millimetre reel is kept by the National Archives, which is why you can still watch it. The film had a job to do. The White Mountain National Forest was created in May 1918, under the Weeks Act of 1911, the law that let the federal government buy worn-out private land in the East and turn it into national forest. Getting people to come and play in its snow helped sell the idea. Did you notice the flag at the ski jump? It was Norway's. Skiing in northern New Hampshire began as a Norwegian story. In 1872, Norwegian immigrants working in the mills of Berlin, New Hampshire, started a ski club. In the early 1920s, right around the time of this film, it took a new name: the Nansen Ski Club, after the polar explorer Fridtjof Nansen. Nansen himself came to Berlin in 1929, and the town gave him a parade. Later the club built the Big Nansen, at the time the tallest ski jump in the country. The film does not name its carnival town, so we can't promise this is Berlin. But the jumpers flew under that flag. One title card also claims the huskies descend from Polaris, a dog that ran with Robert Peary's team in the dash for the North Pole. We could not confirm that, so treat it as a good 1923 story. And Niagara. In a hard winter, the ice of Lake Erie pours over the falls and pack together below them, until a solid mass can reach from the Canadian shore to the American one. For decades visitors walked across this ice bridge, and shanties on the ice sold souvenirs, hot drinks, and sometimes illegal liquor. On February the fourth, 1912, about thirty-five people were out on it when the ice groaned and began to break. Most reached the shore. Eldridge and Clara Stanton from Toronto did not. Neither did Burrell Hecock, a seventeen-year-old from Cleveland, who had turned back to help them. All three were carried into the rapids. After that day, walking on the ice bridge was made illegal. Thirteen winters later, the Ford cameraman filmed the frozen falls from the snowy banks. Subscribe for more lost films from a hundred years ago. And tell us: would you have walked out onto the ice at Niagara?"
+ },
+ "outro_frame": 640,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-422532-silver-sleigh-bells-march.mp3",
+  "/home/claude/long/music/loc-jukebox-128290-skaters-waltz-los-patinadores-vals.mp3",
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-719211-merry-sleigh-bells.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
