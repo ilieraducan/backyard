@@ -566,5 +566,41 @@
    "season": "christmas",
    "reason": "licence CC BY-NC 4.0 + 'commercial use subject to service fees' (2026-12-23)"
   }
+ ],
+ "shorts_batches": [
+  {
+   "date": "2026-12-24",
+   "by": "user request 24.12 ('Да, про новый год и санта надо делать')",
+   "tool": "tools/longs/mk_short.py + specs/shorts-ny2027/*.json",
+   "scheduled": [
+    {
+     "slot": "2026-12-28 16:00",
+     "title": "Coca-Cola Did NOT Make Santa Red",
+     "url": "https://youtube.com/shorts/Zaye-FQhmxY"
+    },
+    {
+     "slot": "2026-12-30 16:00",
+     "title": "Every New Year, Philadelphia Men Dress Like This",
+     "url": "https://youtube.com/shorts/gKblE3mPLdI"
+    },
+    {
+     "slot": "2027-01-02 16:00",
+     "title": "A Broke Town Built a CASTLE of Ice (1896)",
+     "url": "https://youtube.com/shorts/SvuB36xjLa8"
+    },
+    {
+     "slot": "2027-01-03 16:00",
+     "title": "In 1913 Americans MAILED Their Babies",
+     "url": "https://youtube.com/shorts/CSbtAmdXj2I"
+    },
+    {
+     "slot": "2027-01-04 16:00",
+     "title": "400 Dead in ONE Blizzard (1888)",
+     "url": "https://youtube.com/shorts/s2hxZA4mN6g"
+    }
+   ],
+   "free": "05.01 and 06.01 16:00 still free",
+   "note": "LOC public-domain images, Chirp Charon, all Studio checks clean; no playlist set (no Christmas playlist exists)"
+  }
  ]
 }

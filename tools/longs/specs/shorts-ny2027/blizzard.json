@@ -1,0 +1,6 @@
+{"workdir":"/home/claude/shorts26/blizzard/w","out":"/home/claude/shorts26/blizzard/blizzard_short.mp4",
+"items":[{"img":"3a43911.jpg","t":6,"crop":[0.2,0.0,0.65,1.0]},{"img":"3a21839.jpg","t":5,"crop":[0.25,0.0,0.65,1.0],"zoom":"out"},{"img":"09199.jpg","t":5},{"img":"3a43912.jpg","t":5,"crop":[0.15,0.0,0.65,1.0]},{"img":"3a21840.jpg","t":5,"crop":[0.3,0.0,0.65,1.0],"zoom":"out"},{"img":"3b25203.jpg","t":6},{"img":"3b25203.jpg","t":4,"crop":[0.0,0.0,1.0,0.2],"zoom":"out"},{"img":"3c09361.jpg","t":5,"crop":[0.25,0.05,0.55,0.9]},{"img":"3a43911.jpg","t":4,"zoom":"out"}],
+"hook":["400 DEAD","IN ONE","BLIZZARD (1888)"],"hook_sizes":[150,130,120],
+"sub":"The Great Blizzard of 1888 (Library of Congress)",
+"narration":"In March eighteen eighty-eight, a blizzard buried the American Northeast. Snow drifts reached fifty-two feet in Brooklyn, telegraph lines went down, and about four hundred people died. One New York weekly even printed the word blizzard across its front page. After the storm, the city began moving its wires underground, and it helped push Boston and New York toward building subways.",
+"music":"/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3","music_vol":0.16}
