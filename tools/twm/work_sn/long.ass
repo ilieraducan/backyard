@@ -1,0 +1,33 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Cinzel,110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,1,0,1,6,3,5,70,70,0,0
+Style: Sub,Cormorant Garamond,56,&H0096D4F0,&H0096D4F0,&H00000000,&H99000000,-1,0,0,0,100,100,1,0,1,4,2,5,70,70,0,0
+Style: Chap,Cinzel,40,&H0096D4F0,&H0096D4F0,&H00000000,&HCC260E0E,-1,0,0,0,100,100,1,0,3,14,0,7,70,70,60,0
+Style: Quote,Cormorant Garamond,44,&H00D8F0FF,&H00D8F0FF,&H00000000,&HC0101010,0,0,0,0,100,100,0,0,3,18,0,2,120,120,70,0
+Style: Cap,Cormorant Garamond,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,380,0
+Style: Hook,Cinzel,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,7,3,8,60,60,230,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:33.30,0:00:37.40,Title,,0,0,0,,{\fad(400,400)\pos(960,486)}CHRISTMAS EVE 1818
+Dialogue: 0,0:00:33.30,0:00:37.40,Sub,,0,0,0,,{\fad(400,400)\pos(960,596)}The true story behind "Silent Night"
+Dialogue: 0,0:00:37.90,0:00:42.60,Chap,,0,0,0,,{\fad(300,300)}A TOWN TORN IN TWO
+Dialogue: 0,0:01:35.04,0:01:39.74,Chap,,0,0,0,,{\fad(300,300)}THE PRIEST AND THE TEACHER
+Dialogue: 0,0:02:19.42,0:02:24.12,Chap,,0,0,0,,{\fad(300,300)}CHRISTMAS EVE, 1818
+Dialogue: 0,0:02:19.72,0:03:07.12,Quote,,0,0,0,,{\fad(300,300)}"…to write a suitable melody for two solo voices with choir and a guitar accompaniment." — Franz Xaver Gruber, Authentic Account, 1854 (translated)
+Dialogue: 0,0:03:07.72,0:03:12.42,Chap,,0,0,0,,{\fad(300,300)}THE BROKEN ORGAN
+Dialogue: 0,0:03:51.22,0:03:55.92,Chap,,0,0,0,,{\fad(300,300)}MEANWHILE…
+Dialogue: 0,0:03:59.16,0:04:03.86,Chap,,0,0,0,,{\fad(300,300)}MEANWHILE IN CHILE
+Dialogue: 0,0:04:47.26,0:04:51.96,Chap,,0,0,0,,{\fad(300,300)}MEANWHILE IN INDIA
+Dialogue: 0,0:05:33.56,0:05:38.26,Chap,,0,0,0,,{\fad(300,300)}A SONG THAT WALKED OUT OF THE MOUNTAINS
+Dialogue: 0,0:06:22.66,0:06:27.36,Chap,,0,0,0,,{\fad(300,300)}WHO WROTE IT?
+Dialogue: 0,0:06:22.96,0:07:13.48,Quote,,0,0,0,,{\fad(300,300)}"Text by Joseph Mohr, 1816 … Melody by Franz Xaver Gruber" — Mohr's own manuscript, c. 1820–25 (translated)
+Dialogue: 0,0:07:14.08,0:07:18.78,Chap,,0,0,0,,{\fad(300,300)}SILENT NIGHT AROUND THE WORLD
+Dialogue: 0,0:08:00.62,0:08:05.32,Chap,,0,0,0,,{\fad(300,300)}A SONG FOR THE WORLD
+Dialogue: 1,0:08:16.98,0:08:22.98,Hook,,0,0,0,,{\fad(300,0)}SUBSCRIBE · THE WORLD MEANWHILE

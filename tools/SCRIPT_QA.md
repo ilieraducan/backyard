@@ -13,7 +13,7 @@ Run `python3 tools/script_lint.py <script files or folder> --lang en|ru|de --wps
 
 ## 2. Upload
 - Tick «Изменённый или синтетический контент» = Yes when the video contains realistic AI-generated people/voices (androids podcast, AI narration over real footage counts as AI voice — say it in the description too). Honest labelling is allowed and safe; low-effort mass uploads are what YouTube cuts.
-- **German audio track** on every new long video of Once Upon a Darker Time and Grandfather's Machines (and Oddities when it has narration): translate the script (quotes from German PD originals where they exist, e.g. Grimm 1857), Gemini TTS Charon, fit each chapter to the English chapter length with atempo (0.85–1.25), loudnorm −14, upload in Studio → Языки → Добавить перевод → Немецкий → Аудио + German title/description. Pilot: ft ep01 Cinderella, 2026-12-15 (workspace /home/claude/ft/ep1_de). Test result decides whether to extend.
+- **German audio track** on every new long video of Once Upon a Darker Time and Grandfather's Machines (and Oddities when it has narration): translate the script (quotes from German PD originals where they exist, e.g. Grimm 1857), Gemini TTS Charon, fit each chapter to the English chapter length with atempo (0.85–1.25), loudnorm −14, upload in Studio → Языки → Добавить перевод → Немецкий → Аудио + German title/description. Pilot: ft ep01 Cinderella, 2026-12-15 (workspace /home/claude/ft/ep1_de). Test result decides whether to extend. **25.12 RESULT: no effect (19 views/28 days) — user decided: stop German tracks on all channels.**
 
 ## 3. Numbers — every Friday (task «YouTube: пятничный разбор»)
 Per channel, for videos 7+ days old and new ones at the same age:

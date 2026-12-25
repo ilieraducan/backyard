@@ -1,0 +1,35 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Cinzel,110,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,1,0,1,6,3,5,70,70,0,0
+Style: Sub,Cormorant Garamond,56,&H0096D4F0,&H0096D4F0,&H00000000,&H99000000,-1,0,0,0,100,100,1,0,1,4,2,5,70,70,0,0
+Style: Chap,Cinzel,40,&H0096D4F0,&H0096D4F0,&H00000000,&HCC260E0E,-1,0,0,0,100,100,1,0,3,14,0,7,70,70,60,0
+Style: Quote,Cormorant Garamond,44,&H00D8F0FF,&H00D8F0FF,&H00000000,&HC0101010,0,0,0,0,100,100,0,0,3,18,0,2,120,120,70,0
+Style: Cap,Cormorant Garamond,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,380,0
+Style: Hook,Cinzel,86,&H00FFFFFF,&H00FFFFFF,&H00000000,&H99000000,0,0,0,0,100,100,0,0,1,7,3,8,60,60,230,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:25.94,0:00:30.04,Title,,0,0,0,,{\fad(400,400)\pos(960,486)}THE CHRISTMAS TREE
+Dialogue: 0,0:00:25.94,0:00:30.04,Sub,,0,0,0,,{\fad(400,400)\pos(960,596)}The royal picture that crossed the ocean · 1848
+Dialogue: 0,0:00:30.54,0:00:35.24,Chap,,0,0,0,,{\fad(300,300)}A GERMAN CUSTOM
+Dialogue: 0,0:00:52.32,0:00:57.02,Chap,,0,0,0,,{\fad(300,300)}A PRINCESS AND TWO TREES
+Dialogue: 0,0:01:09.42,0:01:14.12,Chap,,0,0,0,,{\fad(300,300)}ALBERT OF COBURG
+Dialogue: 0,0:01:33.48,0:01:38.18,Chap,,0,0,0,,{\fad(300,300)}THE PICTURE
+Dialogue: 0,0:01:33.78,0:01:58.38,Quote,,0,0,0,,{\fad(300,300)}"Christmas Tree at Windsor Castle" — The Illustrated London News, Christmas Supplement, 1848
+Dialogue: 0,0:01:58.98,0:02:03.68,Chap,,0,0,0,,{\fad(300,300)}WHO DREW IT
+Dialogue: 0,0:02:21.68,0:02:26.38,Chap,,0,0,0,,{\fad(300,300)}CHRISTMAS GOES PUBLIC
+Dialogue: 0,0:02:38.50,0:02:43.20,Chap,,0,0,0,,{\fad(300,300)}DICKENS AND THE TREE
+Dialogue: 0,0:02:38.80,0:03:01.60,Quote,,0,0,0,,{\fad(300,300)}"…covered by such numberless gifts, really too much, too magnificent." — Queen Victoria's journal, Christmas Eve 1850
+Dialogue: 0,0:03:02.20,0:03:06.90,Chap,,0,0,0,,{\fad(300,300)}MEANWHILE…
+Dialogue: 0,0:03:08.26,0:03:12.96,Chap,,0,0,0,,{\fad(300,300)}MEANWHILE IN AMERICA
+Dialogue: 0,0:03:31.76,0:03:36.46,Chap,,0,0,0,,{\fad(300,300)}MEANWHILE IN FRANCE
+Dialogue: 0,0:03:51.58,0:03:56.28,Chap,,0,0,0,,{\fad(300,300)}PHILADELPHIA, 1850
+Dialogue: 0,0:04:13.92,0:04:18.62,Chap,,0,0,0,,{\fad(300,300)}HOW A PICTURE BECAME A HABIT
+Dialogue: 0,0:04:38.58,0:04:43.28,Chap,,0,0,0,,{\fad(300,300)}OUR TAKE
+Dialogue: 1,0:05:01.14,0:05:07.14,Hook,,0,0,0,,{\fad(300,0)}SUBSCRIBE · THE WORLD MEANWHILE
