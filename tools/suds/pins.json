@@ -1,5 +1,5 @@
 {
- "next": "car",
+ "next": "pressure",
  "boards": {
   "car": "624311635785038878",
   "pressure": "624311635785039768",
@@ -96,6 +96,13 @@
    "pin_id": "624311567147638711",
    "link": "https://sudsandsheets.gumroad.com/l/macxy",
    "title": "New House Cleaning Client Checklist: Free Printable for the First Visit"
+  },
+  {
+   "date": "2026-12-25",
+   "niche": "car",
+   "pin_id": "624311567147652933",
+   "link": "https://sudsandsheets.gumroad.com/l/kocpi",
+   "title": "Car Detailing Customer Info Sheet: Free Printable for New Clients"
   }
  ],
  "weekly": [
