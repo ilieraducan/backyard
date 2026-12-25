@@ -1,0 +1,232 @@
+{
+ "src": "/home/claude/long/fortbrady/src.mp4",
+ "src_note": "archive.org/details/111-m-583 (A WINTER DAY AT FORT BRADY, MICHIGAN; title card 'Winter Sports at Fort Brady, Sault Ste. Marie, Michigan, January 24th and 25th, 1926'; National Archives catalog says produced 1925, NAID 35686; Signal Corps Official Film No. 583, RG 111; 22.0-627.8 s, NARA slate, 'Pictorial History Files' card and 'End of Recording' cut) + 5 s bonus card + archive.org/details/33-184 (WINTER LOGGING IN THE WHITE MOUNTAINS, 1921, USDA Forest Service, NARA RG 33; 7.0-616.0 s, slate and 'End of Recording' cut). 655x480/720x480 -> 960x720, 24 fps, source audio dropped.",
+ "trim": [
+  0.0,
+  1219.8
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/fortbrady/fort_brady_1926.mp4",
+ "workdir": "/home/claude/long/fortbrady/work",
+ "title": "A WINTER DAY AT FORT BRADY, 1926",
+ "subtitle": "U.S. ARMY SIGNAL CORPS · SAULT STE. MARIE",
+ "intro_chapter": "The Army's ski race behind mules",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories: the fort that guarded the Soo Locks",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    250,
+    4
+   ],
+   [
+    256,
+    4
+   ],
+   [
+    372,
+    4
+   ],
+   [
+    382,
+    3
+   ],
+   [
+    398,
+    4
+   ],
+   [
+    490,
+    4
+   ],
+   [
+    505,
+    3
+   ],
+   [
+    330,
+    4
+   ],
+   [
+    321,
+    3
+   ],
+   [
+    580,
+    4
+   ],
+   [
+    590,
+    3
+   ],
+   [
+    40,
+    3
+   ],
+   [
+    424,
+    4
+   ],
+   [
+    460,
+    3
+   ],
+   [
+    540,
+    4
+   ],
+   [
+    844,
+    4
+   ],
+   [
+    1000,
+    4
+   ]
+  ],
+  "text": "In January 1926, on the frozen edge of Lake Superior, the United States Army held a ski race. The skiers were soldiers, and they were pulled across the snow by mules. This is a forgotten silent film made by the Army's own Signal Corps at Fort Brady, Michigan, a post built to guard the locks between Lake Superior and Lake Huron. For two days, the infantry put its winter training on camera, and then it simply played. Watch for a bayonet battle fought on snowshoes, a motor car on skis, little children driving a three-dog team, a snowball war between rival companies, a hockey game against the town, and soldiers going downhill on one ski. After it, a bonus from the Forest Service crew behind our King Snow film: Winter Logging in the White Mountains, from 1921, with horse teams, sleds and the cook who woke the camp before dawn. No talking over the films, just music recorded more than a hundred years ago. The hidden stories come at the end."
+ },
+ "cues": [
+  {
+   "t": 1,
+   "chapter": "Winter sports at Fort Brady, January 1926"
+  },
+  {
+   "t": 13,
+   "chapter": "The 2nd Infantry and the town"
+  },
+  {
+   "t": 33,
+   "chapter": "Mass calisthenics in the snow"
+  },
+  {
+   "t": 80,
+   "chapter": "Drilling on skis"
+  },
+  {
+   "t": 125,
+   "chapter": "The skirmish line"
+  },
+  {
+   "t": 136,
+   "chapter": "Drilling on snowshoes"
+  },
+  {
+   "t": 178,
+   "chapter": "A bayonet battle on snowshoes"
+  },
+  {
+   "t": 213,
+   "chapter": "Machine gun drill"
+  },
+  {
+   "t": 232,
+   "chapter": "The enlisted men's ski race"
+  },
+  {
+   "t": 247,
+   "chapter": "A ski race behind mules"
+  },
+  {
+   "t": 265,
+   "chapter": "Cracking the whip"
+  },
+  {
+   "t": 299,
+   "chapter": "First aid in the snow"
+  },
+  {
+   "t": 317,
+   "chapter": "Motor vehicles on skis"
+  },
+  {
+   "t": 327,
+   "chapter": "Children with a three-dog team"
+  },
+  {
+   "t": 339,
+   "chapter": "A handspring on snowshoes"
+  },
+  {
+   "t": 358,
+   "chapter": "Snowball war between rival companies"
+  },
+  {
+   "t": 393,
+   "chapter": "Hockey: soldiers vs. the town"
+  },
+  {
+   "t": 417,
+   "chapter": "The 51-year-old backward skater"
+  },
+  {
+   "t": 435,
+   "chapter": "Skiing downhill in extended order"
+  },
+  {
+   "t": 451,
+   "chapter": "Soldiers going downhill on one ski"
+  },
+  {
+   "t": 478,
+   "chapter": "Soldiers ski jumping"
+  },
+  {
+   "t": 536,
+   "chapter": "Free for all"
+  },
+  {
+   "t": 574,
+   "chapter": "Tobogganing"
+  },
+  {
+   "t": 610.9,
+   "chapter": "Bonus: Winter Logging in the White Mountains (1921)"
+  },
+  {
+   "t": 683,
+   "chapter": "Berlin, New Hampshire: the paper mill town"
+  },
+  {
+   "t": 763,
+   "chapter": "Back in the mountains: the logging camp"
+  },
+  {
+   "t": 803,
+   "chapter": "When the cookee calls breakfast"
+  },
+  {
+   "t": 883,
+   "chapter": "Measuring the timber"
+  },
+  {
+   "t": 1003,
+   "chapter": "Horses, sleds and log piles"
+  },
+  {
+   "t": 1163,
+   "chapter": "A summer's supply for a single mill"
+  }
+ ],
+ "outro": {
+  "text": "The hidden stories. The soldiers in this film belonged to the 2nd Infantry Regiment, and that is a story in itself. In July 1822, Colonel Hugh Brady arrived at Sault Sainte Marie with companies of that same regiment and built a small fort on the river. It was named after him. So when the cameras rolled in 1926, it was more than a hundred years since that same regiment first came to this cold corner of Michigan. The fort you see on screen is not the first one. In the 1880s, the Army chose higher ground above the town, and a new Fort Brady was built there between 1886 and 1893. Its job was to guard the Soo Locks, the gates that let ships climb from Lake Huron up to Lake Superior. Iron ore for America's steel mills came down through them, and still does: today about ninety percent of the country's iron ore passes the locks. Every winter the lake freezes and the locks close, which is why a garrison here had months of snow and very little shipping to watch. That explains the skis, the snowshoes and the hockey. In the Second World War, thousands of troops were stationed at Fort Brady to protect the locks. Then, in 1944, the Army declared the fort surplus, and the last troops left in 1945. In 1946 the state of Michigan turned it into a college. Today it is the campus of Lake Superior State University, and the old barracks and officers' houses are still there, full of students. One title card makes a big claim: the backward skater, Mister J. W. Troyer, fifty-one years old, once held the world's record as champion backward skater, a record that, the card says, has never been broken. We could not find any record of him, so treat it as a proud local legend from 1926. And the bonus film? It was made by the same Forest Service crew as King Snow Holds Court: the same director, F. A. Gardner, and the same cameraman. Its title cards boast that Berlin, New Hampshire had the largest pulp and paper mills in the world. Its big paper company began with a sawmill at Berlin Falls in 1852. Its Berlin paper mills finally closed in 2006. Subscribe for more lost films from a hundred years ago. And tell us: which would you rather do, a ski race behind a mule, or a snowball war against the whole company?"
+ },
+ "outro_frame": 470,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-422532-silver-sleigh-bells-march.mp3",
+  "/home/claude/long/music/loc-jukebox-238724-circus-galop.mp3",
+  "/home/claude/long/music/loc-jukebox-128290-skaters-waltz-los-patinadores-vals.mp3",
+  "/home/claude/long/music/loc-jukebox-721765-chariot-race-march.mp3",
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
