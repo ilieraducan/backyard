@@ -191,6 +191,18 @@
    "date": "2026-12-25",
    "slot": "09:17",
    "metricool_id": 484460753
+  },
+  {
+   "id": "foto-tipps",
+   "date": "2026-12-25",
+   "slot": "18:30",
+   "metricool_id": 485715431
+  },
+  {
+   "id": "steuer-id",
+   "date": "2026-12-26",
+   "slot": "09:17",
+   "metricool_id": 485715470
   }
  ]
 }
