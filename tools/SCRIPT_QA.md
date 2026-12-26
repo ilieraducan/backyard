@@ -9,6 +9,7 @@ Run `python3 tools/script_lint.py <script files or folder> --lang en|ru|de --wps
 - **One-listen check.** Max 2–3 new proper names per 15 seconds; every «he/she/they» must be unambiguous; dates and numbers one at a time. Read it as a listener eating dinner, not as an editor.
 - **Two-pass writing.** Write the draft, then do a separate review pass as a hostile editor: list clichés, weak lines, unclear pronouns, facts without a source — then rewrite.
 - **Weekly batch read.** Once a week read ALL scripts of the channel for that week together: the same joke/opening/ending repeated across videos = rewrite.
+- **Mini-quests in every chapter (user decision 2026-12-26, Danny Why video).** A long video is not one promise paid off at the end. Every chapter (every ~1.5–3 min) opens its own small question/problem and pays it off inside that chapter, while the big question of the video stays open until the finale. Before TTS, list the chapters as «question → payoff» pairs; a chapter with no question of its own = rewrite. Shorts: one question, paid off in the last 2 s. The intro is a short "tutorial": by second 15 the viewer knows why to stay.
 - **Plan the visual for each claim** (e.g. a tape measure comparing truck lengths), not just narration over pictures.
 
 ## 2. Upload
