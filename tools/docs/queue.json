@@ -515,5 +515,16 @@
    "short": "vbH4aRj3c4U",
    "long": "AkFVrchMenM"
   }
- ]
+ ],
+ "cadence_2026_12_26": {
+  "long": "Tue+Sat 19:00, 20-30 min",
+  "short": "daily 21:00",
+  "titles": "intrigue phrase, no year first",
+  "thumbs": "thumb_ru2.py",
+  "baseline": {
+   "ctr": "1.6%",
+   "avg_view": "1:17",
+   "impressions_7d": 1600
+  }
+ }
 }
