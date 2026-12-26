@@ -1,0 +1,184 @@
+{
+ "src": "/home/claude/long/strawride/src.mp4",
+ "src_note": "archive.org/details/silent-a-winter-straw-ride (A Winter Straw Ride, Edison 1906, 1.2-385.3 s, modern 'THE END' card cut) + bonus cards + LOC Paper Print films via archive.org hessel-digital-library: loc-film-00694381 Sleighing scene (1898), loc-film-00694380 Skating on lake, Central Park (Biograph, shot 1900), loc-film-00694223 Hockey match on the ice (1898), loc-film-00564559 / 00564558 / 00564563 Groton ice harvest (1902); LOC logo + title card (0-13.1 s) cut from each. 'The first sleigh-ride' (1897) left out: on Kino's Edison DVD set. 960x720, 24 fps, no source audio.",
+ "trim": [
+  0.0,
+  855.2
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/strawride/winter_straw_ride_1906.mp4",
+ "workdir": "/home/claude/long/strawride/work",
+ "title": "A WINTER STRAW RIDE, 1906",
+ "subtitle": "THOMAS A. EDISON · EDWIN S. PORTER",
+ "intro_chapter": "Edison's snowball ambush",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories: Glove Town and the ice kings",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    205,
+    4
+   ],
+   [
+    64,
+    4
+   ],
+   [
+    70,
+    3
+   ],
+   [
+    120,
+    4
+   ],
+   [
+    126,
+    3
+   ],
+   [
+    300,
+    4
+   ],
+   [
+    340,
+    4
+   ],
+   [
+    352,
+    3
+   ],
+   [
+    10,
+    3
+   ],
+   [
+    400,
+    3
+   ],
+   [
+    460,
+    3
+   ],
+   [
+    500,
+    3
+   ],
+   [
+    530,
+    4
+   ],
+   [
+    620,
+    3
+   ],
+   [
+    700,
+    3
+   ],
+   [
+    255,
+    4
+   ],
+   [
+    370,
+    4
+   ]
+  ],
+  "text": "In 1906, a sleigh full of young women was ambushed with snowballs, and Thomas Edison's camera caught every throw. What starts as a quiet winter ride turns into a war: the sleigh tips over, the riders climb out of the snow, and they fight back. This is A Winter Straw Ride, a forgotten Edison comedy from the team behind The Great Train Robbery. After it, a bonus: four winters from the eighteen nineties and nineteen hundreds, preserved by the Library of Congress. Sleighs racing through Central Park in 1898. Skaters on the frozen lake. A hockey game filmed in 1898, one of the oldest on film. And a job that has vanished completely: men cutting a whole frozen lake into blocks of ice, to keep America's food cold all summer. No talking over the films, just music recorded more than a hundred years ago. The hidden stories come at the end."
+ },
+ "cues": [
+  {
+   "t": 1,
+   "chapter": "A Winter Straw Ride (Edison, 1906)"
+  },
+  {
+   "t": 8,
+   "chapter": "Loading the sleighs"
+  },
+  {
+   "t": 40,
+   "chapter": "Off through the snow"
+  },
+  {
+   "t": 62,
+   "chapter": "The snowball ambush"
+  },
+  {
+   "t": 84,
+   "chapter": "Over the bridge"
+  },
+  {
+   "t": 115,
+   "chapter": "The sleigh tips over"
+  },
+  {
+   "t": 165,
+   "chapter": "The chase down the road"
+  },
+  {
+   "t": 200,
+   "chapter": "Snow war at close range"
+  },
+  {
+   "t": 245,
+   "chapter": "Over the fence"
+  },
+  {
+   "t": 280,
+   "chapter": "Into the snowbank"
+  },
+  {
+   "t": 335,
+   "chapter": "The final battle"
+  },
+  {
+   "t": 384.5,
+   "chapter": "Bonus: winter films 1898-1902"
+  },
+  {
+   "t": 389.2,
+   "chapter": "Sleighing in Central Park (1898)"
+  },
+  {
+   "t": 440.2,
+   "chapter": "Skating on the lake, Central Park (1900)"
+  },
+  {
+   "t": 492.8,
+   "chapter": "Hockey match on the ice (1898)"
+  },
+  {
+   "t": 514,
+   "chapter": "The ice harvest: cutting the lake (1902)"
+  },
+  {
+   "t": 610,
+   "chapter": "Housing the ice"
+  },
+  {
+   "t": 657.6,
+   "chapter": "Ice trains across the mountains"
+  }
+ ],
+ "outro": {
+  "text": "The hidden stories. First, what is a straw ride? Before cars, a winter party meant a big farm sleigh with its box filled with straw, so the riders could sink into it and stay warm under blankets. That is the sleigh you saw at the start. Edison's company copyrighted A Winter Straw Ride on April 7, 1906. According to the film database IMDb, it was shot in Gloversville, New York, and that town has a story of its own. It was called Stump City until its post office opened in 1828. Between 1890 and 1950, about nine out of every ten gloves sold in the United States were made there, and at its peak the town had more than two hundred glove companies. So the mittens in this snowball war may well have been local. In 2001 the film was put on a home video collection of early Christmas films, and that is why it still turns up every December. Now the bonus films. The sleighs were filmed on November 28 and 29, 1898, on the West Side Drive of Central Park. Edison's catalog simply promised a steady stream of well-kept sleighs. The skaters were filmed on February 5, 1900, on the lake near 72nd Street, by F. S. Armitage, a cameraman for Biograph, Edison's great rival. The hockey match was filmed for Edison early in 1898, most likely on Crystal Lake in West Orange, New Jersey, the town of Edison's laboratory. It is often called the oldest surviving film of ice hockey, although a rival film from Quebec followed only weeks later. And then the ice harvest. Before refrigerators, ice was a crop. In deep winter, men scraped the snow off a frozen lake, cut a grid with horse-drawn plows, sawed the ice into rafts, floated them down a channel and lifted the blocks into tall ice houses, where they lasted through the summer. Edison filmed it in 1902, probably at Groton, Massachusetts. The trade had begun with a Boston merchant, Frederic Tudor, who sent a cargo of ice to the Caribbean island of Martinique in 1806. In 1833 his ice crossed the world to Calcutta. By the end of the century, the American ice trade employed about ninety thousand people and twenty-five thousand horses. Then came the machines. In 1914, American factories made more ice than was cut from lakes, and by the nineteen thirties home refrigerators had replaced the ice man. The men you just watched were doing a job that would be gone within one generation. Subscribe for more lost films and the hidden stories behind them. And tell us in the comments: when was your last real snowball fight, and who won?"
+ },
+ "outro_frame": 330,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-647400-on-a-good-old-time-straw-ride.mp3",
+  "/home/claude/long/music/loc-jukebox-238724-circus-galop.mp3",
+  "/home/claude/long/music/loc-jukebox-5442-the-sleighing-party.mp3",
+  "/home/claude/long/music/loc-jukebox-128290-skaters-waltz-los-patinadores-vals.mp3",
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-422532-silver-sleigh-bells-march.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k"
+}
