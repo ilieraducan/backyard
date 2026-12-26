@@ -15,6 +15,13 @@ Run `python3 tools/script_lint.py <script files or folder> --lang en|ru|de --wps
 - Tick «Изменённый или синтетический контент» = Yes when the video contains realistic AI-generated people/voices (androids podcast, AI narration over real footage counts as AI voice — say it in the description too). Honest labelling is allowed and safe; low-effort mass uploads are what YouTube cuts.
 - **German audio track** on every new long video of Once Upon a Darker Time and Grandfather's Machines (and Oddities when it has narration): translate the script (quotes from German PD originals where they exist, e.g. Grimm 1857), Gemini TTS Charon, fit each chapter to the English chapter length with atempo (0.85–1.25), loudnorm −14, upload in Studio → Языки → Добавить перевод → Немецкий → Аудио + German title/description. Pilot: ft ep01 Cinderella, 2026-12-15 (workspace /home/claude/ft/ep1_de). Test result decides whether to extend. **25.12 RESULT: no effect (19 views/28 days) — user decided: stop German tracks on all channels.**
 
+## 2b. Publishing time and safety check (user decision 2026-12-26, from Shukur Nabiev video — applies to ALL English/US channels: Oddities, Once Upon, Human vs Bugs, Grandfather's Machines, If I Were Human)
+- **US evening.** Do not publish when the US is asleep or at work. Schedule every long video and Short for **01:00–03:00 Europe/Berlin** (= 19:00–21:00 US Eastern, 16:00–18:00 Pacific). Longs at 01:00, Shorts at 02:00/03:00. Even when a task says «publish now»/«публикуй сразу» — upload and SCHEDULE for the next 01:00–03:00 slot instead (that also covers the next point). Russian channel «Архивные досье» keeps its own times (19:00/21:00 Berlin).
+- **Check before public.** A scheduled (or unlisted) upload is not public, and YouTube runs its copyright/restriction checks meanwhile. Before the publish time open Studio → «Ограничения»/Checks; if a claim or restriction appears — fix or replace the video before it goes public, and report it.
+- **Auto-dubbing** is switched on in each channel's upload defaults (Studio → Настройки → Загрузка видео → Расширенные настройки → «Разрешить автоматический дубляж»), done 26.12 — leave it on, no manual German tracks.
+- **Topic research** (weekly task «YouTube: поиск тем»): vidIQ outliers — channels ≤ 5k subs, outlier ≥ 50, views ≥ 50k, US/UK/EU topics (not low-RPM countries) → table on Drive; pick episode topics from that table.
+- Judge a new channel only after 15–20 videos.
+
 ## 3. Numbers — every Friday (task «YouTube: пятничный разбор»)
 Per channel, for videos 7+ days old and new ones at the same age:
 impressions → (Shorts) swiped-away % → retention curve drop point → shares and subs per 1 000 engaged views → cost (credits/tokens/minutes).
