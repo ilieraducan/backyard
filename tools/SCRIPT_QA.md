@@ -22,6 +22,11 @@ Run `python3 tools/script_lint.py <script files or folder> --lang en|ru|de --wps
 - **Topic research** (weekly task «YouTube: поиск тем»): vidIQ outliers — channels ≤ 5k subs, outlier ≥ 50, views ≥ 50k, US/UK/EU topics (not low-RPM countries) → table on Drive; pick episode topics from that table.
 - Judge a new channel only after 15–20 videos.
 
+## 2c. After publishing (user decision 2026-12-26, Volgin video — ALL channels incl. «Архивные досье»)
+- **48-hour rule.** Never change a video's title, thumbnail, description keywords or tags in the first 48 hours after it goes public. Early numbers are YouTube still testing the video on different viewers; panic edits remove what new viewers might like. Packaging tests only after 48 h, with a reason (CTR well below the channel baseline at the same age).
+- **End = one specific video.** The last 15–20 s of every long video send the viewer to ONE named video of the same channel ("Watch next: <title> — it's on screen now"), not "like and comment". In Studio add an end screen (Конечные заставки) with that one video (or "best for viewer" if no fit) + subscribe. Shorts: first description line links the full video (already done).
+- **Pinned question.** Under every new long video post one comment from the channel with a simple question about the story (in the video's language) and pin it. The nightly comments task answers replies by its rules.
+
 ## 3. Numbers — every Friday (task «YouTube: пятничный разбор»)
 Per channel, for videos 7+ days old and new ones at the same age:
 impressions → (Shorts) swiped-away % → retention curve drop point → shares and subs per 1 000 engaged views → cost (credits/tokens/minutes).
