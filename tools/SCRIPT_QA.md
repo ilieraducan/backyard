@@ -27,6 +27,11 @@ Run `python3 tools/script_lint.py <script files or folder> --lang en|ru|de --wps
 - **End = one specific video.** The last 15–20 s of every long video send the viewer to ONE named video of the same channel ("Watch next: <title> — it's on screen now"), not "like and comment". In Studio add an end screen (Конечные заставки) with that one video (or "best for viewer" if no fit) + subscribe. Shorts: first description line links the full video (already done).
 - **Pinned question.** Under every new long video post one comment from the channel with a simple question about the story (in the video's language) and pin it. The nightly comments task answers replies by its rules.
 
+## 2d. One-click subscribe link (user decision 2026-12-26)
+Every new video description (long and Short) ends with a line "Subscribe: https://www.youtube.com/@<handle>?sub_confirmation=1" (RU channels: "Подписаться: …"), and the pinned question comment (§2c) ends with the same link. The link is also in each channel's profile links (Studio → Настройка канала → Ссылки), set 26.12.
+Handles: Yesterday's Oddities @YesterdaysOddities-g6i · Once Upon a Darker Time @OnceUponADarkerTime · Grandfather's Machines @GrandfathersMachines · Human vs Bugs @HumanvsBugs · If I Were Human @IfIWereHumanPodcast · Архивные досье @RassekrechenoeDelo · Pismo+ @PismoPlusDE · World of Lives @WorldOfLivesGame.
+Never use third-party "subscribe link generator" sites and never re-upload other channels' viral Shorts (reused content = no monetization / strikes).
+
 ## 3. Numbers — every Friday (task «YouTube: пятничный разбор»)
 Per channel, for videos 7+ days old and new ones at the same age:
 impressions → (Shorts) swiped-away % → retention curve drop point → shares and subs per 1 000 engaged views → cost (credits/tokens/minutes).
