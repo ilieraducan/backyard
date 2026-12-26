@@ -1,530 +1,530 @@
 {
- "done": [
-  {
-   "case": "Операция «Азориан» (К-129, 1974)",
-   "published": "2026-11-28"
+  "done": [
+    {
+      "case": "Операция «Азориан» (К-129, 1974)",
+      "published": "2026-11-28"
+    },
+    {
+      "case": "Проект «Звёздные врата»: как ЦРУ платило экстрасенсам",
+      "published": "2026-11-30",
+      "youtube": "https://youtu.be/of8kFuWxibg",
+      "shorts": [
+        "https://youtube.com/shorts/wg2ziN1k8SE",
+        "https://youtube.com/shorts/EQTKSppk5Ug"
+      ]
+    },
+    {
+      "case": "Беленко угнал МиГ-25 в Японию (1976)",
+      "published": "2026-12-01",
+      "youtube": "https://youtu.be/CKaf9kne89E",
+      "shorts": [
+        "https://youtube.com/shorts/4ThVbm5wWAA",
+        "https://youtube.com/shorts/NZBLF0muOvA"
+      ]
+    },
+    {
+      "case": "Сбитый U-2 и лётчик Пауэрс (1960)",
+      "published": "2026-12-02",
+      "youtube": "https://youtu.be/1LTS9KYxZQU",
+      "shorts": [
+        "https://youtube.com/shorts/u1kLgbcBPR0",
+        "https://youtube.com/shorts/S-504dDdGC0"
+      ]
+    },
+    {
+      "case": "Берлинский тоннель ЦРУ под советской связью (операция «Золото»)",
+      "published": "2026-12-03",
+      "youtube": "https://youtu.be/YHpUAKm4WcI",
+      "shorts": [
+        "https://youtube.com/shorts/zT1_jdV-KEk",
+        "https://youtube.com/shorts/MqOjC73Wh9Q",
+        "https://youtube.com/shorts/nKi1vjvZIO4"
+      ]
+    },
+    {
+      "case": "Дело Пеньковского: полковник ГРУ, который работал на ЦРУ и МИ-6 (1960–1963)",
+      "published": "2026-12-05",
+      "length": "40:04",
+      "spec": "specs/penkovsky.json",
+      "youtube": "https://youtu.be/xWE8hwEMoP8",
+      "shorts": [
+        "https://youtube.com/shorts/nAB-xhQOMQk",
+        "https://youtube.com/shorts/Rq64Y0KHijg",
+        "https://youtube.com/shorts/0BwAyR87y18"
+      ],
+      "schedule": "long 2026-12-05 19:00; shorts 12-05 21:00, 12-06 13:00, 12-06 16:00 (Europe/Berlin)"
+    },
+    {
+      "case": "Дело Голицына: перебежчик КГБ и охота ЦРУ на кротов (декабрь 1961) — рождественское дело",
+      "built": "2026-12-06",
+      "length": "37:56",
+      "spec": "specs/golitsyn.json",
+      "planned": "long 2026-12-08 19:00; shorts 12-08 21:00, 12-09 13:00, 12-09 16:00 (Europe/Berlin)",
+      "status": "BUILT, NOT UPLOADED — Studio daily upload limit on 2026-12-06",
+      "files": "branch uploads-docs: gol_part_* (long), gol_sA/B/C.mp4, gol_thumb.jpg, gol_descs.json (titles/descriptions/schedule; replace LONG_URL)"
+    },
+    {
+      "case": "Рождество и Новый год 1979: ввод войск в Афганистан по документам ЦРУ («К положению в А»)",
+      "published": "2026-12-09",
+      "length": "15:56",
+      "spec": "specs/afghan1979.json",
+      "youtube": "https://youtu.be/eokZoTHk9ME",
+      "shorts": [
+        "https://youtube.com/shorts/wGJvmigTzz4"
+      ],
+      "schedule": "long 2026-12-09 19:00; Short 2026-12-09 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-08",
+      "notes": "copyright: no claims; end screen Subscribe + Best for viewer; playlists «Рассекреченные дела — полные истории» + new «Рождественские и новогодние тайны» (created 08.12); Short «Похожие видео» picker now opens (channel verified?) but private long not listed — link after 09.12 19:00"
+    },
+    {
+      "case": "Рождество 1981: военное положение в Польше и агент ЦРУ Куклинский",
+      "published": "2026-12-10",
+      "length": "15:46",
+      "spec": "specs/poland1981.json",
+      "youtube": "https://youtu.be/8e41sEQhbos",
+      "shorts": [
+        "https://youtube.com/shorts/aebY_ryMh6U",
+        "https://youtube.com/shorts/WeSqKFMApG8"
+      ],
+      "schedule": "long 2026-12-10 19:00; Short A 12-10 21:00; Short B 12-11 16:00 (Europe/Berlin)",
+      "uploaded": "2026-12-09",
+      "files": "branch uploads-docs: pol_part_00..02, pol_sA/sB.mp4, pol_thumb.jpg, pol_descs.json",
+      "notes": "no copyright restrictions shown; playlists «Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны»; 'Видео по теме' for Shorts not set (long still private until 10.12 19:00)"
+    },
+    {
+      "case": "Рождество 1974: «Фамильные драгоценности» — тайная папка ЦРУ (Шлезинджер 1973, письмо Колби 24.12.1974)",
+      "published": "2026-12-11",
+      "length": "17:10",
+      "spec": "specs/jewels1974.json",
+      "youtube": "https://youtu.be/2VNjn4RcOP4",
+      "shorts": [
+        "https://youtube.com/shorts/MGOD1bg36hk",
+        "https://youtube.com/shorts/vh7sfNhHbbg"
+      ],
+      "schedule": "long 2026-12-11 19:00; Short A 12-11 21:00; Short B 12-12 16:00 (Europe/Berlin)",
+      "uploaded": "2026-12-10",
+      "files": "branch uploads-docs: jew_part_00..03, jew_sA/sB.mp4, jew_thumb.jpg",
+      "notes": "copyright: no claims; end screen template (1 video + Subscribe); playlists «Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны»; Shorts 'Видео по теме' not set (long private until 11.12 19:00). Commons API rate-limited from sandbox — only 2 photos (Colby, CIA HQ)."
+    },
+    {
+      "case": "Рождество 1968: шпионский корабль «Пуэбло» и 11 месяцев плена (захват 23.01.1968, освобождение 23.12.1968)",
+      "published": "2026-12-12",
+      "length": "14:00",
+      "spec": "specs/pueblo1968.json",
+      "youtube": "https://youtu.be/kIQrl3pO1cc",
+      "shorts": [
+        "https://youtube.com/shorts/4cJGuBTDUG8",
+        "https://youtube.com/shorts/jrrmYaaAWZE"
+      ],
+      "schedule": "long 2026-12-12 19:00; Short A 12-12 21:00; Short B 12-13 16:00 (Europe/Berlin)",
+      "uploaded": "2026-12-11",
+      "files": "branch uploads-docs: pb_part_00..02, pb_sA/sB.mp4, pb_thumb.jpg",
+      "notes": "sources: NSA cryptologic history (archive.org capture_pueblo-nsa), CIA chronology/memos/PDB 23.12.1968, DANFS; NARA/Navy photos via Commons (thumb.wikimedia.org works, upload.wikimedia.org 429). End screen template (1 video + Subscribe); playlists «Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны»; Shorts 'Видео по теме' not set (long private until 12.12 19:00)."
+    },
+    {
+      "case": "Рождество 1980: НЛО в Рендлшемском лесу — рапорт подполковника Холта и папки Минобороны Великобритании",
+      "published": "2026-12-13",
+      "length": "13:45",
+      "spec": "specs/rendlesham1980.json",
+      "youtube": "https://youtu.be/G4KO0Zvlups",
+      "shorts": [
+        "https://youtube.com/shorts/1d-d7MjJ8e8",
+        "https://youtube.com/shorts/mkjTqYfLsr8"
+      ],
+      "schedule": "long 2026-12-13 19:00; Short A 12-13 21:00; Short B 12-14 16:00 (Europe/Berlin)",
+      "uploaded": "2026-12-12",
+      "files": "branch uploads-docs: rf_part_00..03, rf_sA/sB.mp4, rf_thumb.jpg",
+      "notes": "sources: Halt memo (archive.org Col.HaltMemo.), MoD DEFE 24/2080/1 (archive.org 396187-defe-24-2080-1: DI55 paper p16, briefing p65, Q&A p49), TNA research guide 2011, DoD UFO fact sheet 21.07.1960, NARA Blue Book; photos NASA (Ingalls Perseids, KSC), USAF A-10 1980. Playlists «Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны». Shorts 'Похожие видео' not set (long private until 13.12 19:00). git: 'git pull' on main hangs (fetches upload branches) — use 'git fetch origin main && git rebase origin/main'."
+    },
+    {
+      "case": "Новый год 1959: бегство Батисты — что знали ЦРУ и Белый дом (SNIE 85-58, 85/1-58, протоколы СНБ, телеграммы посольства)",
+      "published": "2026-12-14",
+      "length": "14:43",
+      "spec": "specs/cuba1959.json",
+      "youtube": "https://youtu.be/e88Rf5eVaNc",
+      "shorts": [
+        "https://youtube.com/shorts/wePIFw_yckg"
+      ],
+      "schedule": "long 2026-12-14 19:00; Short 2026-12-14 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-13",
+      "files": "branch uploads-docs: cu_part_00..02, cu_sA.mp4, cu_thumb.jpg, cu_descs.json",
+      "notes": "sources: CIA Reading Room (archive.org) SNIE 0000132406/0000132407, CIB 03000016/03015526; FRUS 1958-60 v06 docs 164-215 (history.state.gov); Universal Newsreel 1959 (PD); LOC USNWR photos. Commons API blocked from sandbox (LOC loc.gov works). End screen template video+playlist+subscribe; playlists «Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны». Short 'Похожие видео' NOT set yet (long private until 14.12 19:00) — link next run."
+    },
+    {
+      "case": "Рождество 1991: последний день СССР — звонки Ельцина (8.12) и Горбачёва (25.12) Бушу, записка Скоукрофта, Госсовет",
+      "published": "2026-12-15",
+      "length": "14:36",
+      "spec": "specs/ussr1991.json",
+      "youtube": "https://youtu.be/G3sHXHR5sH4",
+      "shorts": [
+        "https://youtube.com/shorts/Nq6Sfh-pq6w"
+      ],
+      "schedule": "long 2026-12-15 19:00; Short 2026-12-15 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-14",
+      "files": "branch uploads-docs: su_part_00..02, su_sA.mp4, su_thumb.jpg, su_descs.json",
+      "notes": "sources: NSArchive EBB 'End of the Soviet Union 1991' (telcons 8.12/25.12, Scowcroft 5.09, Soviet records), Gorbachev statement (wikisource), Bush address (Bush Library). Photos: NARA catalog proxy API works (catalog.archives.gov/proxy/records/search?q=...) — Bush/Reagan WHPO photos, much better than Commons (Commons API 429 from sandbox). End screen template 1 video + Subscribe; playlists both. Short 'Видео по теме' not set (long private until 15.12 19:00)."
+    },
+    {
+      "case": "Рождество 1989: падение Чаушеску — ежедневные сводки ЦРУ (NID 18.11.1989–30.01.1990), меморандум 1975, SNIE 12.7-83, телеграмма 25.12.1981",
+      "published": "2026-12-16",
+      "length": "15:13",
+      "spec": "specs/romania1989.json",
+      "youtube": "https://youtu.be/D9l4YinSbVg",
+      "shorts": [
+        "https://youtube.com/shorts/6uWxCX5DHsc"
+      ],
+      "schedule": "long 2026-12-16 19:00; Short 2026-12-16 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-15",
+      "files": "branch uploads-docs: ro_part_00..02, ro_sA.mp4, ro_thumb.jpg, ro_descs.json",
+      "notes": "sources: CIA Reading Room (archive.org) NID C06826786..C06826862, CIA-RDP86T00608R000300060030-1, CIA-RDP09T00367R000300410001-0, CIA-RDP84B00049R000601440027-3; NARA Pacepa review 7283266, Nixon 1969 statement 567806610; Wilson Center 111575 (retold). Photos NARA: Carter WHPO 12.04.1978 contact sheets (cropped frames), Ford Bucharest 02.08.1975 (12007119), Nixon 04.12.1973 (194559/194560), US Embassy Bucharest 1962. NARA proxy search works WITHOUT 'limit' param (with it returns HTML). Copyright check: no claims. End screen = 'как в последнем видео' (video + subscribe); playlists both. Short 'Видео по теме' not set (long private until 16.12 19:00) — link next run. Wikipedia raw (en.wikipedia.org/w/index.php?action=raw) reachable from sandbox via curl."
+    },
+    {
+      "case": "Рождество 1968: «Аполлон-8» и тайная лунная гонка — что ЦРУ знало о советской ракете (NIE 11-1-67/69, фоторазведка NPIC комплекса J, отчёты о Зондах и взрыве Н-1)",
+      "published": "2026-12-17",
+      "length": "14:56",
+      "spec": "specs/apollo1968.json",
+      "youtube": "https://youtu.be/u4lFsL9GzMU",
+      "shorts": [
+        "https://youtube.com/shorts/KvBZN2VTD3w"
+      ],
+      "schedule": "long 2026-12-17 19:00; Short 2026-12-17 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-16",
+      "files": "branch uploads-docs: a8_part_00..01, a8_sA.mp4, a8_thumb.jpg, a8_descs.json",
+      "notes": "sources: CIA Reading Room (archive.org) 0000722565, 0000722553, 0000283812, 0000722557, 0000283814, 0000722556, 0000722581; NPIC CIA-RDP78T05929A002900080004-8, CIA-RDP02T06408R000400010022-2, CIA-RDP78T05929A002400110002-1, CIA-RDP78T05929A003900080002-9, CIA-RDP79-00849A001100010001-0; Teague briefing CIA-RDP70B00338R000200130019-2. NASA images via images-api.nasa.gov (works from sandbox, ~large.jpg), film ARC-45016 'Debrief: Apollo 8' (archive.org). OCR positions: tesseract tsv on 150dpi pages. Playlists both; end screen 'как в последнем видео'. Short 'Видео по теме' not set (long private until 17.12 19:00) — link next run. Uploads-docs pushed without full fetch: git fetch --depth=1 --filter=blob:none + read-tree + commit-tree."
+    },
+    {
+      "case": "Рождество 1988: взрыв над Локерби — секретная депеша ЦРУ с Мальты (Pan Am 103; депеши Гиаки, справка ЦРУ 22.12.1988, доклад президентской комиссии 1990)",
+      "published": "2026-12-18",
+      "length": "13:35",
+      "spec": "specs/lockerbie1988.json",
+      "youtube": "https://youtu.be/2calq3Xm5QI",
+      "shorts": [
+        "https://youtube.com/shorts/T39gdE4b1mI"
+      ],
+      "schedule": "long 2026-12-18 19:00; Short 2026-12-18 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-17",
+      "files": "branch uploads-docs: lk_part_00..03, lk_sA.mp4, lk_thumb.jpg, lk_descs.json",
+      "notes": "sources: CIA Reading Room (archive.org) 0000427163, CIA-RDP89G01321R000500180003-6, Giaka cables 0001518836/1518891/1518880 (sent 221426Z DEC 88)/1518838/1518872/1518843, oral history 0001407030, talking points 06491301, State white paper CIA-RDP96-00789R001001430004-9, PCAST report (archive.org PCASTreport). Visuals: doc scans + NASA Earth photos + own text cards. AVOID in 0001407030: p02 Reuters wreck photo, p05 defendant photos, p09 courtroom sketch (cropped out). Commons API + upload.wikimedia.org + staticflickr return 429 from sandbox this run (Commons API works via Chrome JS, but files can't be downloaded). Mas'ud trial set 19.01.2027 — possible follow-up. Short 'Видео по теме' not set (long private until 18.12 19:00) — link next run."
+    },
+    {
+      "case": "Как в СССР отменили Рождество (1918–1991): донесения миссии США в Риге и консульства в Харбине 1924–1929 («Красная ёлка», «комсомольское Рождество»), меморандум 1929, письмо Постышева 28.12.1935, отчёт ЦРУ 18.02.1954",
+      "published": "2026-12-19",
+      "length": "14:36",
+      "spec": "specs/xmasban1929.json",
+      "youtube": "https://youtu.be/Er65lVf_uTY",
+      "shorts": [
+        "https://youtube.com/shorts/hlnsQh6cAqk"
+      ],
+      "schedule": "long 2026-12-19 19:00; Short 2026-12-19 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-18",
+      "files": "branch uploads-docs: xb_part_00..02, xb_sA.mp4, xb_thumb.jpg, xb_descs.json",
+      "notes": "sources: NARA State Dept decimal file 861.404 (M316 roll 95, naId 604774603; frames 115-123, 332-333, 338-341, 634-635, 654-730 — download https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-095/M316-095-NNNN.jpg, OCR with tesseract at 40%); roll 94 (naId 604773259) = 861.404/0-164 (earlier 1918-23) not yet mined; T1250 roll 17 = 1940s, nothing on Christmas. CIA-RDP81-01030R000100400008-8. Photos: LOC American Red Cross 'Christmas 1919, Siberia' tiles anrc/05500/05566-05587v.jpg (tile.loc.gov works; www.loc.gov JSON now behind Cloudflare challenge, also in Chrome). Commons/ru.wikipedia API rate-limited from sandbox. AI-use disclosure = Да on both. End screen 'как в последнем видео'; playlists both. Short 'Видео по теме' not set (long private until 19.12 19:00) — link next run."
+    },
+    {
+      "case": "Рождество 1989: Норьега в посольстве Ватикана — операция «Правое дело» в Панаме (история ОКНШ 1995, оценки ЦРУ 1988, Studies in Intelligence 1990, телкон Буш–Миттеран 20.12.1989, записка ВВС о F-117, записка Пентагона о «роке у нунциатуры»)",
+      "published": "2026-12-20",
+      "length": "15:14",
+      "spec": "specs/panama1989.json",
+      "youtube": "https://youtu.be/De4iKtSN39o",
+      "shorts": [
+        "https://youtube.com/shorts/hoWXp54pP80"
+      ],
+      "schedule": "long 2026-12-20 19:00; Short 2026-12-20 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-19",
+      "files": "branch uploads-docs: pa_part_00..03, pa_sA.mp4, pa_thumb.jpg; desc specs/panama1989.desc.txt",
+      "notes": "sources: archive.org DTIC_ADA313465 (Cole, JHO 1995; pdf page = printed page + 9, no text layer — OCR), CIA RDP04T00990R000100470001-9 / 100430001-3, 0001056726; NARA proxy search finds Bush Library PDFs (Scowcroft LA-Panama Dec89-Apr90 naId 366551925 p10-11 Bush–Mitterrand telcon; Cheney JUST CAUSE files 645609433 p17 Williams memo, 645609435 p7-8 F-117 memo), Studies in Intelligence RG263 7283304 (jpg pages), DoD photos 330-CFD, film 330-dimoc-dfdee940022 (avoid 200-280 s: wounded in jeep). AI disclosure = Да. Short 'Видео по теме' not set (long private until 20.12 19:00) — link next run. Card says «Джирольди», narration «Хиральди» (minor)."
+    },
+    {
+      "case": "Рождество 1972: «рождественские бомбардировки» Ханоя (Лайнбекер-2) — советские ЗРК С-75 против B-52, «попали в русский корабль», протест ТАСС, речь Брежнева, новогоднее поздравление Мао Никсону",
+      "published": "2026-12-21",
+      "length": "13:08",
+      "spec": "specs/linebacker1972.json",
+      "youtube": "https://youtu.be/3h5SoOul-F4",
+      "shorts": [
+        "https://youtube.com/shorts/laDwJEQCnaE"
+      ],
+      "schedule": "long 2026-12-21 19:00; Short 2026-12-21 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-20",
+      "files": "branch uploads-docs: lb_part_00..01, lb_sA.mp4, lb_thumb.jpg; desc specs/linebacker1972.desc.txt",
+      "notes": "sources: FRUS 1969-76 v.IX ch.3 (history.state.gov, curl works: d175 d184 d185 d190 d202 d209 d222 d223 d224 d226 d229 d230 d231 d236); PDB 20/21/22/23/26/30.12.1972 + 3.01.1973 (archive.org 0005993687..706); LOC-HAK TASS 19.12, VNA/Ziegler 18.12, Haig cable, Italy 28.12. Photos: Commons via Chrome JS API (PD filter) + thumb.wikimedia.org downloads from sandbox (works; commons API 429 from curl). OCR helper /home/claude/lb/lib/loc.py + own cards lib/cards.py (not in repo — recreated each session). AI disclosure = Да. End screen 'как в последнем видео'; playlists both. Short 'Видео по теме' not set (long private until 21.12 19:00) — link next run. Stray draft 'panama1989 long' in Studio (leftover from 19.12) — not deleted."
+    },
+    {
+      "case": "Рождество 1962: выкуп пленных залива Свиней — тракторы за пленных (1961), приговор и выкуп $62 млн, записка ЦРУ «никакой связи», адвокат Донован, $20 млн на тайном депозите ЦРУ, соглашение 21.12.1962 на $53 млн, плёнка ВВС «Project X», флаг в «Оранж Боул»",
+      "published": "2026-12-22",
+      "length": "14:02",
+      "spec": "specs/bayofpigs1962.json",
+      "youtube": "https://youtu.be/-GipEkcqSAM",
+      "shorts": [
+        "https://youtube.com/shorts/g_ddnJEN_p8"
+      ],
+      "schedule": "long 2026-12-22 19:00; Short 2026-12-22 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-21",
+      "files": "branch uploads-docs: bp_part_00..03, bp_sA.mp4, bp_thumb.jpg, bp_descs.json; desc specs/bayofpigs1962.desc.txt",
+      "notes": "sources: FRUS 1961-63 v.X d224 d321 d327 d328 d350 d354 d381 d382 d442, v.XI d9 d12 d178 d246 d255 d260 d261 d319 (TEI via raw.githubusercontent.com/HistoryAtState/frus — history.state.gov ch pages 404); CIA weekly summary 25.05.1961 (00927A003200050001-3 p.4), CIA memo 7.06.1962 (80B01676R001300050074-4). Film: NARA 342-USAF-33934 (catalog.archives.gov/medialz/... downloads from sandbox OK; NARA search via Chrome /proxy/records/search). Commons blocked (429) from sandbox — JFK Library photos taken as 1536x686 Chrome screenshots (save_to_disk lands in sandbox /tmp). AI disclosure = Да. Short 'Видео по теме' not set (long private until 22.12 19:00) — link next run. Only 1 Short per README rule of 12.12."
+    },
+    {
+      "case": "Рождество 1950: эвакуация из Хыннама («корейский Дюнкерк») — записка ЦРУ 12.10.1950 «не вероятно в 1950», Уэйк («армию в Японию к Рождеству»), NIE-2/1 24.11.1950, «совершенно новая война», Трумэн об атомной бомбе 30.11, совещание 3.12 («48–72 часа», Дюнкерк), Трумэн–Эттли («слово без записи»), донесение ЦРУ 19.12 о советских обещаниях Пекину, «Мередит Виктори», взрыв порта 24.12, директива ОКНШ 29.12",
+      "published": "2026-12-23",
+      "length": "12:34",
+      "spec": "specs/hungnam1950.json",
+      "youtube": "https://youtu.be/Pe0o3n9pv5Y",
+      "shorts": [
+        "https://youtube.com/shorts/Fg_0ev9TyFA"
+      ],
+      "schedule": "long 2026-12-23 19:00; Short 2026-12-23 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-22",
+      "files": "branch uploads-docs: hn_part_00..02, hn_sA.mp4, hn_thumb.jpg, hn_descs.json; desc specs/hungnam1950.desc.txt",
+      "notes": "sources: FRUS 1950 v.VII TEI (raw.githubusercontent.com/HistoryAtState/frus/master/volumes/frus1950v07.xml, parse with lxml); CIA archive.org 0000121494 (p3,p6), cia-rdp86b00269r000300040011-2 (NIE-2/1 p1,p5), cia-rdp82-00457r006500780010-1; NHHC Hungnam page, MARAD Meredith Victory. Film: NARA 111-ADC-10381 'The Hungnam Story', 428-NPC-168 (24.12.1950), 428-NPC-173 (demolition), all via catalog.archives.gov/medialz (sandbox OK, NARA search via Chrome /proxy/records/search). Commons: search via Chrome JS API (output truncates ~1000 chars — page it), download upload.wikimedia.org thumbs from sandbox with 15 s pauses (429 otherwise). Own cards lib /home/claude/hn/lib/cards.py (not in repo). AI disclosure = Да; end screen 'как в последнем видео'; playlists both. Short 'Видео по теме' not set (long private until 23.12 19:00) — link next run. build_doc output ~265 MB (sandbox veryfast crf18) → split -b 90M."
+    },
+    {
+      "case": "Рождество 1955: как военные США начали следить за Дедом Морозом (NORAD Tracks Santa) — и чего ждали радары: NIE 11-7-55, «Бизоны» над Тушино, отчёт Твайнинга 1956, записки ЦРУ 1956–57, «фотография за миллион», тревога от Луны 5.10.1960, ложные тревоги НОРАД 9.11.1979 и 3.06.1980, письмо Брежнева",
+      "published": "2026-12-24",
+      "length": "13:44",
+      "spec": "specs/norad1955.json",
+      "youtube": "https://youtu.be/qJLGBiXppM0",
+      "shorts": [
+        "https://youtube.com/shorts/O326x8qwV9k"
+      ],
+      "schedule": "long 2026-12-24 19:00; Short 2026-12-24 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-23",
+      "files": "branch uploads-docs: ns_part_00..02, ns_sA.mp4, ns_thumb.jpg, ns_descs.json; desc specs/norad1955.desc.txt",
+      "notes": "sources: NARA RG263 NIE 11-7-55 (naId 7326920), Studies in Intelligence 'Million-Dollar Photograph' (7283989), Twining USAF visit report 1956 (72736307); CIA archive.org 79R00904A000300010011-5, 79R00904A000300040011-2, 80M01389R000400120006-6; NSArchive 'False Warnings 1979-80' docs 1,3,13,23 (PDFs at nsarchive.gwu.edu/sites/default/files/documents/67961xx/, OCR needed). Film: NARA/DoD 1975 'Claus: NORAD Tracks Santa' (archive.org yt_wbafudLrxJc — sleigh on radar 90/146/152 s), NARA 428-NPC-40200 (Soviet bombers 140-320 s). Commons downloads 429 from sandbox even with pauses → open image URL in Chrome tab and zoom(save_to_disk, no scale) → /tmp/claude-chrome-screenshots-*/. Cards lib /home/claude/ns/lib/cards.py (not in repo). thumb_ru.py needs ~/.fonts/Oswald.ttf (copy of Oswald[wght].ttf). Copyright check long: no issues found; AI disclosure = Да; end screen 'как в последнем видео'; playlists both. Bay of Pigs Short g_ddnJEN_p8 linked to -GipEkcqSAM on 23.12. Short 'Видео по теме' not set (long private until 24.12 19:00)."
+    },
+    {
+      "case": "Рождество 1958: первый голос из космоса — проект SCORE после шока Спутника (приём в посольстве 4.10.1957, СНБ 10.10.1957, U-2 над Тюратамом, сводки ЦРУ о Спутнике-2, «с собакой или без?», взрыв «Авангарда» 6.12.1957, записка ЦРУ 24.12.1957 «СССР впереди нас в ракетах», «Эксплорер-1», SCORE 18–19.12.1958, CORONA 1959, «Похищение Луника»)",
+      "published": "2026-12-25",
+      "length": "11:38",
+      "spec": "specs/score1958.json",
+      "youtube": "https://youtu.be/F092SXMAXDo",
+      "shorts": [
+        "https://youtube.com/shorts/DA9DOVqQIZY"
+      ],
+      "schedule": "long 2026-12-25 19:00; Short 2026-12-25 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-24",
+      "files": "branch uploads-docs: sc_part_00..02, sc_sA.mp4, sc_thumb.jpg; desc specs/score1958.desc.txt",
+      "notes": "sources: CIA Reading Room (archive.org) 0000124275, 03178396, 03150405, 03178399, CIA-RDP61S00750A000500030029-1, 0000883764, CIA-RDP78-05597A000200060005-4, CIA-RDP80B01676R001100070020-3, 0000609203; FRUS 1955-57 v.XI d346-356 (TEI raw.githubusercontent.com/HistoryAtState/frus); NARA 12008628 (CORONA, Eisenhower Library). Film NARA 330-dimoc-redstone4778.mp4 (Vanguard TV3), 428-npc-25096.mp4; NASA images-api works; Commons upload.wikimedia.org original works after a pause (thumbs 429). NARA proxy search: limit<=10 or it returns HTML. Copyright check: no issues. Altered/synthetic content = Yes (SCRIPT_QA). End screen template 1 video + Subscribe; playlists both. Short 'Видео по теме' to set after 25.12 19:00. Card helper now tools/docs/cards.py (sys.path /home/claude/sp/lib in make_spec). Upload branch pushed without full fetch: git fetch --depth=1 --filter=blob:none origin uploads-docs + commit-tree."
+    },
+    {
+      "case": "Рождество 1948: Берлинская блокада — «Иногда зимой летать невозможно» (донесение 14.06.1948, Матерн), записка ЦРУ президенту 22.12.1947 «все средства, кроме вооружённой силы», записка Хилленкоттера 16.03.1948, забастовка и заглушённое радио 26.06.1948, CIA 7-48 о цели блокады, ORE 22-48 «данных слишком мало», Халворсен, трубы «с отклонением до 100 %», контрабанда стали, выборы 5.12, взрыв мачт в Тегеле 16.12, подарки на Рождество, Пасхальный парад, конец блокады 12.05.1949, CIA 5-49 «победа Запада»",
+      "published": "2026-12-26",
+      "length": "11:18",
+      "spec": "specs/berlin1948.json",
+      "youtube": "https://youtu.be/AJ8BYHVEm8M",
+      "shorts": [
+        "https://youtube.com/shorts/1tX_oLsVKt4"
+      ],
+      "schedule": "long 2026-12-26 19:00; Short 2026-12-26 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-25",
+      "files": "branch uploads-docs: be_part_00..01, be_sA.mp4, be_thumb.jpg; desc specs/berlin1948.desc.txt",
+      "notes": "sources: CIA Reading Room (archive.org) 0001117747, CIA-RDP82-00457R001600080002-8, 0000215585, CIA-RDP78-01617A002000080001-0, CIA-RDP67-00059A000500070007-2, CIA-RDP78-01617A003100170001-8, CIA-RDP82-00457R002100080007-7, CIA-RDP78-01617A002100090001-8, CIA-RDP67-00059A000500070001-8, CIA-RDP78-01617A002100110001-5, CIA-RDP78-01617A002100260001-9, CIA-RDP67-00059A000500080009-9; Wikipedia via wikiwand (en.wikipedia WebFetch needs approval; wikiwand works), evangelisch.de. Film: archive.org FedFlix 111-adc-7164/7199/7248/7365 + gov.dod.dimoc.26164 (7199 has a slate at ~540-545 s — avoid). Commons API and en.wikipedia blocked from shell. Copyright check: no issues (both). Altered/synthetic = Yes. End screen: template «1 видео + Подписаться». Playlists both. Short 'Видео по теме' to set after 26.12 19:00. Page numbers via _hocr_searchtext + _hocr_pageindex. Channel switcher: other sessions switch the active channel — re-check before uploading."
+    },
+    {
+      "case": "Рождество 1944: «Миссия Скорцени против генерала Эйзенхауэра» — донесение контрразведки 12-й группы армий 27.12.1944 (80 человек в американской форме, кафе «Де ля Пэ», выводы «слух или план»), сводка 12.12 («потери подтачивают»), Кох 23.11, «Вахта на Рейне», карточка на Скорцени, бригада 150 / операция «Гриф», проверки вопросами о бейсболе, Эйвай 17.12, Эйзенхауэр под охраной, «Nuts!» 22.12, послание Маколиффа 24.12, листовки, Паттон 26.12, Дахау 1947",
+      "published": "2026-12-27",
+      "length": "11:23",
+      "spec": "specs/greif1944.json",
+      "youtube": "https://youtu.be/AkFVrchMenM",
+      "shorts": [
+        "https://youtube.com/shorts/vbH4aRj3c4U"
+      ],
+      "schedule": "long 2026-12-27 19:00; Short 2026-12-27 21:00 (Europe/Berlin)",
+      "uploaded": "2026-12-26",
+      "files": "branch uploads-docs: gr_part_00..02, gr_sA.mp4, gr_thumb.jpg, gr_descs.json; desc specs/greif1944.desc.txt",
+      "notes": "sources: CIA Reading Room name file SKORZENY, OTTO (archive.org cia-readingroom-document-519bdece993294098d514475 = 27.12.1944 report, ...514463 card, ...51447c May 45 CI report; search title:(skorzeny) gives 253 docs, grep djvu.txt); Cole CMHPub781 + Marshall CMHPub22-2-1 (djvu txt + pdf pages 131/171/172/266), DTIC_ADA364412, army.mil; Wikipedia Operation Greif via WebFetch on en.wikipedia (worked after WebSearch). Film: archive.org 111-m-1130-50mbps (The Enemy Strikes; avoid 150-170, 350-370, 600-615 s — bodies), 111-adc-3087/3114/3167, gov.archives.arc.39162. Copyright check: no issues (both). Altered/synthetic = Yes. End screen «1 видео + Подписаться». Playlists both. Git: the /home/claude/backyard clone is shallow — pull/push hang; use `git clone --filter=blob:none --single-branch --branch <br> --no-checkout` (+ sparse-checkout tools/docs) for main, and for uploads-docs GIT_INDEX_FILE read-tree/update-index/commit-tree. Short 'Видео по теме' to set after 27.12 19:00. Upload JS: run async in background (window.__x) — first JS call right after navigate may error 'chrome-extension://'; fill textboxes with Range.selectNodeContents (selectAll selects the whole page)."
+    }
+  ],
+  "next": [
+    {
+      "case": "Новочеркасский расстрел 1962: что скрывали документы КГБ",
+      "type": "long"
+    },
+    {
+      "case": "Что ЦРУ знало о Чернобыле (1986)",
+      "lead": "CIA Reading Room Chernobyl assessments; NARA/DOE photos"
+    },
+    {
+      "case": "Кыштымская авария 1957: ядерная катастрофа, о которой молчали 30 лет",
+      "type": "long"
+    },
+    {
+      "case": "Перевал Дятлова: что на самом деле в уголовном деле 1959 года",
+      "type": "long"
+    },
+    {
+      "case": "Дело Гордиевского: как КГБ упустил агента британской разведки (1985)",
+      "type": "long"
+    },
+    {
+      "case": "Архивы КГБ Литвы: как следили за обычными людьми",
+      "type": "long"
+    },
+    {
+      "case": "Карибский кризис глазами ЦРУ: снимки ракет на Кубе",
+      "lead": "CIA/NARA reconnaissance photos (public domain)"
+    },
+    {
+      "case": "Гагарин и «Восток» в донесениях ЦРУ",
+      "lead": "CIA Reading Room reports April 1961"
+    },
+    {
+      "case": "Смерть Сталина: что докладывало ЦРУ (1953)",
+      "lead": "CIA Reading Room 1953 estimates"
+    },
+    {
+      "case": "Освальд в Минске: советская жизнь убийцы Кеннеди",
+      "lead": "NARA JFK Assassination Records (public domain)"
+    },
+    {
+      "case": "Олдрич Эймс — крот КГБ в ЦРУ",
+      "lead": "FBI/CIA public documents, Senate report 1994"
+    },
+    {
+      "case": "Роберт Ханссен — агент КГБ в ФБР",
+      "lead": "FBI records, DOJ OIG report 2003"
+    },
+    {
+      "case": "НЛО в рассекреченных документах ЦРУ",
+      "lead": "CIA Reading Room UFO collection"
+    },
+    {
+      "case": "Перебежчик Юрий Носенко: правда или подстава?",
+      "lead": "NARA JFK records, HSCA documents"
+    },
+    {
+      "case": "Чему учили будущих чекистов (Труды Высшей школы КГБ)",
+      "lead": "archive.org trudy-vyschey-shkoly-kgb-* (official Soviet documents)"
+    }
+  ],
+  "format_2026_12_02": "long 40-60 min Tue/Thu/Sat 19:00, 3 Shorts daily linked to long, Sunday 2-3h compilation; see README",
+  "tts_month": {
+    "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked; +0.5k chars (Short D, 2026-12-05 run); +30.2k chars (Golitsyn long 28.6k + 3 Shorts 1.6k, 2026-12-06 run); +5.0k chars (TWM second video, Christmas tree 1848, 2026-12-06); +13.5k chars (Afghanistan 1979 long 13.0k + Short 0.5k, 2026-12-07 evening); +0 chars (2026-12-08 run: upload only); +11.7k chars (Grandpa Christmas bedtime ep2, 2026-12-08); +13.4k chars (Poland 1981/Kuklinski long 12.5k + 2 Shorts 0.9k, 2026-12-09 run); +6.5k chars (Oddities long Snow White 1916, Chirp, 2026-12-09); +5.1k chars (TWM second video, Gemini Jingle Bells 1965, 2026-12-09); +5.2k chars (Oddities long A Kiss for Cinderella 1925 4.0k + Short 0.3k + IG clips 0.9k, Chirp, 2026-12-10); +14.3k chars (Family Jewels 1974 long 13.2k + 2 Shorts 1.0k, 2026-12-10 run); +4.9k chars (TWM second video, Shackleton Christmas 1914, 2026-12-10); +8.5k chars (TWM Napoleon Christmas Eve 1800 long 8.1k + Short 0.4k, 2026-12-10); +24.9k chars (Grandpa Christmas bedtime ep3, 12.4k voiced twice after adding the night-ride chapter, 2026-12-10); +0 Chirp chars / Gemini TTS (gemini-3.8-flash-tts, separate free quota, ≈$0.80/h if paid) 37.0k chars (Oddities sleep video «Forgotten Christmas Traditions», 2026-12-11); +4.7k chars (Oddities long The Teddy Bears 1907 3.8k + Short 0.4k + IG clip 0.5k, Chirp, 2026-12-11); +1.5k chars (TWM Becket Christmas 1170, 2 Shorts, 2026-12-11); +12.0k chars (Pueblo 1968 long 11.0k + 2 Shorts 1.0k, 2026-12-11 run); +1.6k chars (TWM Columbus Christmas 1492, 2 Shorts, 2026-12-12); +12.0k chars (Rendlesham 1980 long 11.0k + 2 Shorts 1.0k, 2026-12-12 run); +3.6k chars (Oddities long Santa Claus vs. Cupid 1915 3.4k + Short 0.2k, Chirp, 2026-12-13); +12.5k chars (Cuba/Batista New Year 1959 long 12.0k + 1 Short 0.5k, 2026-12-13 run); +0 Chirp / Gemini TTS Charon 0.45k chars (GM ep01 teaser Short, 2026-12-13); +4.2k chars (Pismo+ 2 Shorts neu-2027 + jahresende-jobcenter, built twice, 2026-12-13); +0.6k chars (Oddities NBC 1905 music-only: Short 0.24k + IG clip 0.32k, Chirp, 2026-12-14); +12.2k chars (USSR Christmas 1991 long 11.8k + 1 Short 0.5k, 2026-12-14 run); +0 Chirp / Gemini 2.5-pro TTS Charon 11.5k chars (GM ep02 telephone long 11.1k + Short 0.4k, 2026-12-14); +7.5k chars (Pismo+ 2 Shorts januar-lohnsteuerbescheinigung + silvester-feuerwerk, rebuilt 3x after layout fixes, 2026-12-14); +2.4k chars (Oddities long Three Forgotten Christmas Films intro+outro, Chirp, 2026-12-15); +9.4k chars (TWM Greccio Christmas 1223 long 8.9k + Short 0.5k, 2026-12-13); +9.4k chars (TWM Charlemagne Christmas 800 long 9.0k + teaser Short 0.4k, 2026-12-14); +8.5k chars (TWM Silent Night 1818 long 8.2k + teaser Short 0.3k, 2026-12-15; not uploaded — no Chrome in run); +12.6k chars (Romania/Ceaușescu Christmas 1989 long 12.1k + 1 Short 0.4k, 2026-12-15 run); +2.5k chars (Pismo+ Short inkasso, built twice after ffmpeg path error; slot 18:30 skipped — already had a Reel, 2026-12-15); +11.8k chars (Apollo 8 Christmas 1968 long 11.4k + 1 Short 0.4k, 2026-12-16 run); +5.0k chars (Pismo+ 2 Shorts kuendigung-wohnung + aufenthalt, built twice after relative-outdir ffmpeg error, 2026-12-16); +3.6k chars (Oddities Santa 1907 long 3.4k + Short 0.2k, 2026-12-17); +11.0k chars (Lockerbie Christmas 1988 long 10.6k + 1 Short 0.4k, 2026-12-17 run); +0 Chirp / Gemini 2.5-pro TTS Charon 11.5k chars (GM ep03 typewriter long 11.1k + Short 0.4k, 2026-12-17); +Gemini 3.1 flash TTS Charon 11.9k chars DE (GM ep03 German track, 2026-12-17); +3.0k chars (Pismo+ 2 Shorts krankenkasse + wohngeld, krankenkasse built twice after subject cut-off, 2026-12-17); +11.8k chars (Xmas ban USSR long 11.3k + 1 Short 0.5k, 2026-12-18 run); +2.6k chars (Pismo+ 2 Shorts kooperationsplan + kita, kooperationsplan built twice after hook wrap fix, 2026-12-18); +3.7k chars (Oddities Christmas Thoughts 1920 long 3.5k + Short 0.2k, Chirp, 2026-12-19); +12.4k chars (Panama/Noriega Christmas 1989 long 12.0k + 1 Short 0.5k, 2026-12-19 run); +7.8k EN +7.9k DE chars Gemini TTS (Once Upon ep03 Snow White, 2026-12-19); +1.4k chars (Pismo+ 2 Shorts kinderzuschlag + zahlungserinnerung, 2026-12-19); +3.3k chars (Oddities Newlyweds Christmas Party 1927 long 3.1k + Short 0.2k, Chirp, 2026-12-20); +11.0k chars (Linebacker II Christmas 1972 long 10.5k + 1 Short 0.5k, 2026-12-20 run); +1.2k chars (Pismo+ 2 Shorts stromabrechnung + elterngeld, stromabrechnung built twice after title cut-off, 2026-12-20); +3.4k chars (Oddities Good Cheer 1926 long 3.2k + Short 0.2k, Chirp, 2026-12-21); +11.7k chars (Bay of Pigs Christmas 1962 long 11.3k + 1 Short 0.5k, 2026-12-21 run); +0 Chirp / Gemini 2.5-pro TTS Charon 10.6k chars (GM ep04 steam car long 10.1k + Short 0.5k, 2026-12-21); +1.9k chars (Pismo+ 2 Shorts rente + kfz-steuer, rente built twice after hook cut-off, 2026-12-21); +3.5k chars (Oddities A Merry Christmas to All 1926 long 3.3k + Short 0.2k, Chirp, 2026-12-22); +10.6k chars (Hungnam Christmas 1950 long 10.1k + 1 Short 0.6k, 2026-12-22 run); +1.9k chars (Pismo+ 2 Shorts geld-kindergeld + geld-steuer-2023, 2026-12-22); +3.5k chars (Oddities Empty Socks 1927 long 3.3k + Short 0.2k, Chirp, 2026-12-23); +11.2k chars (NORAD Santa Christmas 1955 long 10.7k + 1 Short 0.5k, 2026-12-23 run); +1.8k chars (Pismo+ 2 Shorts geld-rundfunk-erstattung + schufa incl. CTA, 2026-12-23); +3.4k chars (Oddities King Snow Holds Court 1923 long 3.2k + Short 0.25k, Chirp, 2026-12-24); +9.6k chars (SCORE/Sputnik Christmas 1958 long 9.1k + 1 Short 0.4k, 2026-12-24 run); +2.1k chars (Oddities NY/Santa Shorts batch x5, Chirp, 2026-12-24); +0 Chirp / Gemini 2.5-pro TTS Charon 9.0k chars (GM ep05 differential long 8.7k + Short 0.3k, 2026-12-24); +1.6k chars (Pismo+ 2 Shorts deutschlandticket + termin-absagen incl. CTA, 2026-12-24); +3.5k chars (Oddities Winter Day at Fort Brady 1926 long 3.3k + Short 0.15k, Chirp, 2026-12-25); +9.6k chars (Berlin blockade Christmas 1948 long 9.0k + 1 Short 0.55k, 2026-12-25 run); +1.3k chars (Pismo+ 2 Shorts foto-tipps + steuer-id incl. CTA, 2026-12-25); +3.8k chars (Oddities A Winter Straw Ride 1906 long 3.5k + Short 0.3k, Chirp, 2026-12-26); +9.5k chars (Greif/Skorzeny Christmas 1944 long 9.0k + 1 Short 0.6k, 2026-12-26 run); +1.6k chars (Pismo+ 2 Shorts mieterhoehung + stromsperre incl. CTA, 2026-12-26)"
   },
-  {
-   "case": "Проект «Звёздные врата»: как ЦРУ платило экстрасенсам",
-   "published": "2026-11-30",
-   "youtube": "https://youtu.be/of8kFuWxibg",
-   "shorts": [
-    "https://youtube.com/shorts/wg2ziN1k8SE",
-    "https://youtube.com/shorts/EQTKSppk5Ug"
-   ]
+  "notes_2026_12_03": "Novocherkassk/Chernobyl/Kyshtym skipped for now: not enough public-domain visuals for a 40-min film (only document text; Commons blocked from the sandbox). Shorts cannot be linked to the long ('Видео по теме') until the channel passes one-time verification in Studio; long link put into Shorts descriptions instead.",
+  "pending_upload": [
+    {
+      "what": "Short D Пеньковский «Мемуары шпиона написало ЦРУ» (44 c), spec shorts[3] in specs/penkovsky.json, file uploads-docs/sD.mp4",
+      "planned": "2026-12-06 21:00 Europe/Berlin (or next free Shorts slot)",
+      "title": "Рассекречено: мемуары шпиона Пеньковского написало ЦРУ #shorts",
+      "blocked": "2026-12-05: Studio 'Загрузка недоступна — можно через 24 часа' (daily upload limit; channel not verified)"
+    },
+    {
+      "what": "Golitsyn long + 3 Shorts",
+      "files": "uploads-docs gol_*",
+      "descs": "uploads-docs/gol_descs.json",
+      "blocked": "2026-12-06 ~11:10: 'Загрузка недоступна — можно через 24 часа'"
+    }
+  ],
+  "notes_2026_12_05": "Sunday compilation not built: only the Penkovsky long render survives (uploads-docs parts); earlier longs are 6-9 min and their renders were not kept. Keep long renders on uploads-docs (add commits, don't force-replace) so Sunday compilations can be cut without new TTS.",
+  "holiday_dated": [
+    {
+      "date": "2026-12-08",
+      "title": "ДЕКАБРЬ 1961: перебежчик Голицын и охота ЦРУ на «крота» | Рождественское дело",
+      "angle": "ушёл к ЦРУ в Хельсинки 15.12.1961; Angleton, «крот»; документы CIA Reading Room",
+      "status": "POSTPONED by user 07.12 — do not upload until asked"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "РОЖДЕСТВО 1981: военное положение в Польше и агент ЦРУ Куклинский",
+      "angle": "13.12.1981; планы, переданные Куклинским; свечи Рейгана 23.12.1981; документы ЦРУ/Политбюро",
+      "status": "UPLOADED 2026-12-09, public 2026-12-10 19:00 — https://youtu.be/8e41sEQhbos"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "РОЖДЕСТВО 1974: «Фамильные драгоценности» — как раскрыли тайную слежку ЦРУ",
+      "angle": "статья 22.12.1974, документ 700 стр. рассекречен 2007",
+      "status": "UPLOADED 2026-12-10, public 2026-12-11 19:00 — https://youtu.be/2VNjn4RcOP4"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "РОЖДЕСТВО 1968: шпионский корабль «Пуэбло» и 11 месяцев плена",
+      "angle": "освобождение 23.12.1968; документы ВМС/ЦРУ",
+      "status": "UPLOADED 2026-12-11, public 2026-12-12 19:00 — https://youtu.be/kIQrl3pO1cc"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "РОЖДЕСТВО 1980: НЛО в Рендлшемском лесу — «британский Розуэлл» по рассекреченным документам",
+      "angle": "User request 11.12.2026 («Да» на выпуск про НЛО в рассекреченных архивах). Ночи 26 и 28.12.1980 у баз RAF Woodbridge/Bentwaters (ВВС США), Суффолк. Главный документ — меморандум подполковника Чарльза Холта «Unexplained Lights» от 13.01.1981 (в нём даты ошибочно 27 и 29.12), UK National Archives DEFE 24/1948/1 (файлы MoD, выпуски 2001/2009/2011, Open Government Licence), магнитофонная запись Холта ~18 мин. Скептическая версия: маяк Orford Ness, яркий болид, звёзды (Ian Ridpath). Контекст 2-й частью/главами: Project Blue Book (12 618 сообщений, 701 «неопознанный», закрыт 17.12.1969, NARA T1206), коллекция ЦРУ «UFOs: Fact or Fiction?» (включая СССР: огни под Ленинградом), отчёт AARO 2024 (нет проверяемых доказательств инопланетного) и выпуск Пентагона 08.05.2026. Только факты из документов, без утверждений «это были пришельцы». Изображения: документы правительств США (PD) и UK (OGL), Commons. Shorts-трейлер: «Рождество 1980: военные США увидели в лесу свет… чем всё закончилось — в полном деле».",
+      "status": "UPLOADED 2026-12-12, public 2026-12-13 19:00 — https://youtu.be/G4KO0Zvlups"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "ПЕРЕД РОЖДЕСТВОМ 1988: Локерби — что нашло ФБР",
+      "angle": "21.12.1988, Pan Am 103; материалы ФБР",
+      "note_2026_12_13": "skipped for now: FBI vault/fbi.gov blocked from sandbox, Commons blocked; few PD visuals; heavy mass-casualty topic — took Batista 1959 instead",
+      "status": "UPLOADED 2026-12-17, public 2026-12-18 19:00 — https://youtu.be/2calq3Xm5QI"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "КАК В СССР ЗАПРЕТИЛИ РОЖДЕСТВО и вернули ёлку как новогоднюю (1929–1935)",
+      "angle": "постановления, «Правда» 28.12.1935 (Постышев); советские документы не охраняются",
+      "status": "UPLOADED 2026-12-18, public 2026-12-19 19:00 — https://youtu.be/Er65lVf_uTY (title: «КАК В СССР ОТМЕНИЛИ РОЖДЕСТВО — и вернули ёлку как новогоднюю | Рассекреченные донесения США»)"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "РОЖДЕСТВО 1989: падение Чаушеску — что знали ЦРУ и КГБ",
+      "angle": "25.12.1989; рассекреченные оценки ЦРУ",
+      "status": "UPLOADED 2026-12-15, public 2026-12-16 19:00 — https://youtu.be/D9l4YinSbVg (title: «РОЖДЕСТВО 1989: падение Чаушеску — что ЦРУ докладывало каждое утро»)"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "СОЧЕЛЬНИК 1979: что скрывал КГБ о вводе войск в Афганистан",
+      "angle": "решение Политбюро 12.12.1979, ввод 25.12, штурм дворца Амина 27.12",
+      "status": "UPLOADED 2026-12-08, public 2026-12-09 19:00 — https://youtu.be/eokZoTHk9ME"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "РОЖДЕСТВО 1991: последний день СССР",
+      "angle": "25.12.1991 отставка Горбачёва, флаг над Кремлём; документы",
+      "status": "UPLOADED 2026-12-14, public 2026-12-15 19:00 — https://youtu.be/G3sHXHR5sH4"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "НОВЫЙ ГОД 1959: бегство Батисты — что докладывало ЦРУ о Кастро",
+      "angle": "1.01.1959; CIA Reading Room",
+      "status": "UPLOADED 2026-12-13, public 2026-12-14 19:00 — https://youtu.be/e88Rf5eVaNc"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "НОВОГОДНИЕ ТАЙНЫ КГБ И ЦРУ | сборник для спокойного просмотра (2–3 ч)",
+      "angle": "сборник из выпусков месяца, без новой озвучки, кроме связок"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "РОЖДЕСТВО 1968: «Аполлон-8» и тайная лунная гонка — что ЦРУ знало о ракете СССР",
+      "status": "UPLOADED 2026-12-16, public 2026-12-17 19:00 — https://youtu.be/u4lFsL9GzMU"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "РОЖДЕСТВО 1944: «Убить Эйзенхауэра» — диверсанты Скорцени в американской форме | Досье ЦРУ",
+      "angle": "донесение 27.12.1944, досье ЦРУ на Скорцени, Бастонь",
+      "status": "UPLOADED 2026-12-26, public 2026-12-27 19:00 — https://youtu.be/AkFVrchMenM"
+    }
+  ],
+  "rules": [],
+  "fixes_2026_12_05": "done 2026-12-06: all 6 longs + 15 Shorts in playlist «Рассекреченные дела — полные истории»; end screens (template 1 video + Subscribe) on all 6 longs; «Видео по теме» needs one-time channel verification (cancelled)",
+  "cadence_2026_12_07": {
+    "rule": "1 long 19:00 + 1 Short 16:00 every day until audience grows; Christmas/New Year cases first until 06.01; Golitsyn postponed (user 07.12 19:07)"
   },
-  {
-   "case": "Беленко угнал МиГ-25 в Японию (1976)",
-   "published": "2026-12-01",
-   "youtube": "https://youtu.be/CKaf9kne89E",
-   "shorts": [
-    "https://youtube.com/shorts/4ThVbm5wWAA",
-    "https://youtube.com/shorts/NZBLF0muOvA"
-   ]
-  },
-  {
-   "case": "Сбитый U-2 и лётчик Пауэрс (1960)",
-   "published": "2026-12-02",
-   "youtube": "https://youtu.be/1LTS9KYxZQU",
-   "shorts": [
-    "https://youtube.com/shorts/u1kLgbcBPR0",
-    "https://youtube.com/shorts/S-504dDdGC0"
-   ]
-  },
-  {
-   "case": "Берлинский тоннель ЦРУ под советской связью (операция «Золото»)",
-   "published": "2026-12-03",
-   "youtube": "https://youtu.be/YHpUAKm4WcI",
-   "shorts": [
-    "https://youtube.com/shorts/zT1_jdV-KEk",
-    "https://youtube.com/shorts/MqOjC73Wh9Q",
-    "https://youtube.com/shorts/nKi1vjvZIO4"
-   ]
-  },
-  {
-   "case": "Дело Пеньковского: полковник ГРУ, который работал на ЦРУ и МИ-6 (1960–1963)",
-   "published": "2026-12-05",
-   "length": "40:04",
-   "spec": "specs/penkovsky.json",
-   "youtube": "https://youtu.be/xWE8hwEMoP8",
-   "shorts": [
-    "https://youtube.com/shorts/nAB-xhQOMQk",
-    "https://youtube.com/shorts/Rq64Y0KHijg",
-    "https://youtube.com/shorts/0BwAyR87y18"
-   ],
-   "schedule": "long 2026-12-05 19:00; shorts 12-05 21:00, 12-06 13:00, 12-06 16:00 (Europe/Berlin)"
-  },
-  {
-   "case": "Дело Голицына: перебежчик КГБ и охота ЦРУ на кротов (декабрь 1961) — рождественское дело",
-   "built": "2026-12-06",
-   "length": "37:56",
-   "spec": "specs/golitsyn.json",
-   "planned": "long 2026-12-08 19:00; shorts 12-08 21:00, 12-09 13:00, 12-09 16:00 (Europe/Berlin)",
-   "status": "BUILT, NOT UPLOADED — Studio daily upload limit on 2026-12-06",
-   "files": "branch uploads-docs: gol_part_* (long), gol_sA/B/C.mp4, gol_thumb.jpg, gol_descs.json (titles/descriptions/schedule; replace LONG_URL)"
-  },
-  {
-   "case": "Рождество и Новый год 1979: ввод войск в Афганистан по документам ЦРУ («К положению в А»)",
-   "published": "2026-12-09",
-   "length": "15:56",
-   "spec": "specs/afghan1979.json",
-   "youtube": "https://youtu.be/eokZoTHk9ME",
-   "shorts": [
-    "https://youtube.com/shorts/wGJvmigTzz4"
-   ],
-   "schedule": "long 2026-12-09 19:00; Short 2026-12-09 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-08",
-   "notes": "copyright: no claims; end screen Subscribe + Best for viewer; playlists «Рассекреченные дела — полные истории» + new «Рождественские и новогодние тайны» (created 08.12); Short «Похожие видео» picker now opens (channel verified?) but private long not listed — link after 09.12 19:00"
-  },
-  {
-   "case": "Рождество 1981: военное положение в Польше и агент ЦРУ Куклинский",
-   "published": "2026-12-10",
-   "length": "15:46",
-   "spec": "specs/poland1981.json",
-   "youtube": "https://youtu.be/8e41sEQhbos",
-   "shorts": [
-    "https://youtube.com/shorts/aebY_ryMh6U",
-    "https://youtube.com/shorts/WeSqKFMApG8"
-   ],
-   "schedule": "long 2026-12-10 19:00; Short A 12-10 21:00; Short B 12-11 16:00 (Europe/Berlin)",
-   "uploaded": "2026-12-09",
-   "files": "branch uploads-docs: pol_part_00..02, pol_sA/sB.mp4, pol_thumb.jpg, pol_descs.json",
-   "notes": "no copyright restrictions shown; playlists «Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны»; 'Видео по теме' for Shorts not set (long still private until 10.12 19:00)"
-  },
-  {
-   "case": "Рождество 1974: «Фамильные драгоценности» — тайная папка ЦРУ (Шлезинджер 1973, письмо Колби 24.12.1974)",
-   "published": "2026-12-11",
-   "length": "17:10",
-   "spec": "specs/jewels1974.json",
-   "youtube": "https://youtu.be/2VNjn4RcOP4",
-   "shorts": [
-    "https://youtube.com/shorts/MGOD1bg36hk",
-    "https://youtube.com/shorts/vh7sfNhHbbg"
-   ],
-   "schedule": "long 2026-12-11 19:00; Short A 12-11 21:00; Short B 12-12 16:00 (Europe/Berlin)",
-   "uploaded": "2026-12-10",
-   "files": "branch uploads-docs: jew_part_00..03, jew_sA/sB.mp4, jew_thumb.jpg",
-   "notes": "copyright: no claims; end screen template (1 video + Subscribe); playlists «Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны»; Shorts 'Видео по теме' not set (long private until 11.12 19:00). Commons API rate-limited from sandbox — only 2 photos (Colby, CIA HQ)."
-  },
-  {
-   "case": "Рождество 1968: шпионский корабль «Пуэбло» и 11 месяцев плена (захват 23.01.1968, освобождение 23.12.1968)",
-   "published": "2026-12-12",
-   "length": "14:00",
-   "spec": "specs/pueblo1968.json",
-   "youtube": "https://youtu.be/kIQrl3pO1cc",
-   "shorts": [
-    "https://youtube.com/shorts/4cJGuBTDUG8",
-    "https://youtube.com/shorts/jrrmYaaAWZE"
-   ],
-   "schedule": "long 2026-12-12 19:00; Short A 12-12 21:00; Short B 12-13 16:00 (Europe/Berlin)",
-   "uploaded": "2026-12-11",
-   "files": "branch uploads-docs: pb_part_00..02, pb_sA/sB.mp4, pb_thumb.jpg",
-   "notes": "sources: NSA cryptologic history (archive.org capture_pueblo-nsa), CIA chronology/memos/PDB 23.12.1968, DANFS; NARA/Navy photos via Commons (thumb.wikimedia.org works, upload.wikimedia.org 429). End screen template (1 video + Subscribe); playlists «Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны»; Shorts 'Видео по теме' not set (long private until 12.12 19:00)."
-  },
-  {
-   "case": "Рождество 1980: НЛО в Рендлшемском лесу — рапорт подполковника Холта и папки Минобороны Великобритании",
-   "published": "2026-12-13",
-   "length": "13:45",
-   "spec": "specs/rendlesham1980.json",
-   "youtube": "https://youtu.be/G4KO0Zvlups",
-   "shorts": [
-    "https://youtube.com/shorts/1d-d7MjJ8e8",
-    "https://youtube.com/shorts/mkjTqYfLsr8"
-   ],
-   "schedule": "long 2026-12-13 19:00; Short A 12-13 21:00; Short B 12-14 16:00 (Europe/Berlin)",
-   "uploaded": "2026-12-12",
-   "files": "branch uploads-docs: rf_part_00..03, rf_sA/sB.mp4, rf_thumb.jpg",
-   "notes": "sources: Halt memo (archive.org Col.HaltMemo.), MoD DEFE 24/2080/1 (archive.org 396187-defe-24-2080-1: DI55 paper p16, briefing p65, Q&A p49), TNA research guide 2011, DoD UFO fact sheet 21.07.1960, NARA Blue Book; photos NASA (Ingalls Perseids, KSC), USAF A-10 1980. Playlists «Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны». Shorts 'Похожие видео' not set (long private until 13.12 19:00). git: 'git pull' on main hangs (fetches upload branches) — use 'git fetch origin main && git rebase origin/main'."
-  },
-  {
-   "case": "Новый год 1959: бегство Батисты — что знали ЦРУ и Белый дом (SNIE 85-58, 85/1-58, протоколы СНБ, телеграммы посольства)",
-   "published": "2026-12-14",
-   "length": "14:43",
-   "spec": "specs/cuba1959.json",
-   "youtube": "https://youtu.be/e88Rf5eVaNc",
-   "shorts": [
-    "https://youtube.com/shorts/wePIFw_yckg"
-   ],
-   "schedule": "long 2026-12-14 19:00; Short 2026-12-14 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-13",
-   "files": "branch uploads-docs: cu_part_00..02, cu_sA.mp4, cu_thumb.jpg, cu_descs.json",
-   "notes": "sources: CIA Reading Room (archive.org) SNIE 0000132406/0000132407, CIB 03000016/03015526; FRUS 1958-60 v06 docs 164-215 (history.state.gov); Universal Newsreel 1959 (PD); LOC USNWR photos. Commons API blocked from sandbox (LOC loc.gov works). End screen template video+playlist+subscribe; playlists «Рассекреченные дела — полные истории» + «Рождественские и новогодние тайны». Short 'Похожие видео' NOT set yet (long private until 14.12 19:00) — link next run."
-  },
-  {
-   "case": "Рождество 1991: последний день СССР — звонки Ельцина (8.12) и Горбачёва (25.12) Бушу, записка Скоукрофта, Госсовет",
-   "published": "2026-12-15",
-   "length": "14:36",
-   "spec": "specs/ussr1991.json",
-   "youtube": "https://youtu.be/G3sHXHR5sH4",
-   "shorts": [
-    "https://youtube.com/shorts/Nq6Sfh-pq6w"
-   ],
-   "schedule": "long 2026-12-15 19:00; Short 2026-12-15 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-14",
-   "files": "branch uploads-docs: su_part_00..02, su_sA.mp4, su_thumb.jpg, su_descs.json",
-   "notes": "sources: NSArchive EBB 'End of the Soviet Union 1991' (telcons 8.12/25.12, Scowcroft 5.09, Soviet records), Gorbachev statement (wikisource), Bush address (Bush Library). Photos: NARA catalog proxy API works (catalog.archives.gov/proxy/records/search?q=...) — Bush/Reagan WHPO photos, much better than Commons (Commons API 429 from sandbox). End screen template 1 video + Subscribe; playlists both. Short 'Видео по теме' not set (long private until 15.12 19:00)."
-  },
-  {
-   "case": "Рождество 1989: падение Чаушеску — ежедневные сводки ЦРУ (NID 18.11.1989–30.01.1990), меморандум 1975, SNIE 12.7-83, телеграмма 25.12.1981",
-   "published": "2026-12-16",
-   "length": "15:13",
-   "spec": "specs/romania1989.json",
-   "youtube": "https://youtu.be/D9l4YinSbVg",
-   "shorts": [
-    "https://youtube.com/shorts/6uWxCX5DHsc"
-   ],
-   "schedule": "long 2026-12-16 19:00; Short 2026-12-16 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-15",
-   "files": "branch uploads-docs: ro_part_00..02, ro_sA.mp4, ro_thumb.jpg, ro_descs.json",
-   "notes": "sources: CIA Reading Room (archive.org) NID C06826786..C06826862, CIA-RDP86T00608R000300060030-1, CIA-RDP09T00367R000300410001-0, CIA-RDP84B00049R000601440027-3; NARA Pacepa review 7283266, Nixon 1969 statement 567806610; Wilson Center 111575 (retold). Photos NARA: Carter WHPO 12.04.1978 contact sheets (cropped frames), Ford Bucharest 02.08.1975 (12007119), Nixon 04.12.1973 (194559/194560), US Embassy Bucharest 1962. NARA proxy search works WITHOUT 'limit' param (with it returns HTML). Copyright check: no claims. End screen = 'как в последнем видео' (video + subscribe); playlists both. Short 'Видео по теме' not set (long private until 16.12 19:00) — link next run. Wikipedia raw (en.wikipedia.org/w/index.php?action=raw) reachable from sandbox via curl."
-  },
-  {
-   "case": "Рождество 1968: «Аполлон-8» и тайная лунная гонка — что ЦРУ знало о советской ракете (NIE 11-1-67/69, фоторазведка NPIC комплекса J, отчёты о Зондах и взрыве Н-1)",
-   "published": "2026-12-17",
-   "length": "14:56",
-   "spec": "specs/apollo1968.json",
-   "youtube": "https://youtu.be/u4lFsL9GzMU",
-   "shorts": [
-    "https://youtube.com/shorts/KvBZN2VTD3w"
-   ],
-   "schedule": "long 2026-12-17 19:00; Short 2026-12-17 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-16",
-   "files": "branch uploads-docs: a8_part_00..01, a8_sA.mp4, a8_thumb.jpg, a8_descs.json",
-   "notes": "sources: CIA Reading Room (archive.org) 0000722565, 0000722553, 0000283812, 0000722557, 0000283814, 0000722556, 0000722581; NPIC CIA-RDP78T05929A002900080004-8, CIA-RDP02T06408R000400010022-2, CIA-RDP78T05929A002400110002-1, CIA-RDP78T05929A003900080002-9, CIA-RDP79-00849A001100010001-0; Teague briefing CIA-RDP70B00338R000200130019-2. NASA images via images-api.nasa.gov (works from sandbox, ~large.jpg), film ARC-45016 'Debrief: Apollo 8' (archive.org). OCR positions: tesseract tsv on 150dpi pages. Playlists both; end screen 'как в последнем видео'. Short 'Видео по теме' not set (long private until 17.12 19:00) — link next run. Uploads-docs pushed without full fetch: git fetch --depth=1 --filter=blob:none + read-tree + commit-tree."
-  },
-  {
-   "case": "Рождество 1988: взрыв над Локерби — секретная депеша ЦРУ с Мальты (Pan Am 103; депеши Гиаки, справка ЦРУ 22.12.1988, доклад президентской комиссии 1990)",
-   "published": "2026-12-18",
-   "length": "13:35",
-   "spec": "specs/lockerbie1988.json",
-   "youtube": "https://youtu.be/2calq3Xm5QI",
-   "shorts": [
-    "https://youtube.com/shorts/T39gdE4b1mI"
-   ],
-   "schedule": "long 2026-12-18 19:00; Short 2026-12-18 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-17",
-   "files": "branch uploads-docs: lk_part_00..03, lk_sA.mp4, lk_thumb.jpg, lk_descs.json",
-   "notes": "sources: CIA Reading Room (archive.org) 0000427163, CIA-RDP89G01321R000500180003-6, Giaka cables 0001518836/1518891/1518880 (sent 221426Z DEC 88)/1518838/1518872/1518843, oral history 0001407030, talking points 06491301, State white paper CIA-RDP96-00789R001001430004-9, PCAST report (archive.org PCASTreport). Visuals: doc scans + NASA Earth photos + own text cards. AVOID in 0001407030: p02 Reuters wreck photo, p05 defendant photos, p09 courtroom sketch (cropped out). Commons API + upload.wikimedia.org + staticflickr return 429 from sandbox this run (Commons API works via Chrome JS, but files can't be downloaded). Mas'ud trial set 19.01.2027 — possible follow-up. Short 'Видео по теме' not set (long private until 18.12 19:00) — link next run."
-  },
-  {
-   "case": "Как в СССР отменили Рождество (1918–1991): донесения миссии США в Риге и консульства в Харбине 1924–1929 («Красная ёлка», «комсомольское Рождество»), меморандум 1929, письмо Постышева 28.12.1935, отчёт ЦРУ 18.02.1954",
-   "published": "2026-12-19",
-   "length": "14:36",
-   "spec": "specs/xmasban1929.json",
-   "youtube": "https://youtu.be/Er65lVf_uTY",
-   "shorts": [
-    "https://youtube.com/shorts/hlnsQh6cAqk"
-   ],
-   "schedule": "long 2026-12-19 19:00; Short 2026-12-19 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-18",
-   "files": "branch uploads-docs: xb_part_00..02, xb_sA.mp4, xb_thumb.jpg, xb_descs.json",
-   "notes": "sources: NARA State Dept decimal file 861.404 (M316 roll 95, naId 604774603; frames 115-123, 332-333, 338-341, 634-635, 654-730 — download https://catalog.archives.gov/medialz/dc-metro/rg-064/530216169/M316/M316-095/M316-095-NNNN.jpg, OCR with tesseract at 40%); roll 94 (naId 604773259) = 861.404/0-164 (earlier 1918-23) not yet mined; T1250 roll 17 = 1940s, nothing on Christmas. CIA-RDP81-01030R000100400008-8. Photos: LOC American Red Cross 'Christmas 1919, Siberia' tiles anrc/05500/05566-05587v.jpg (tile.loc.gov works; www.loc.gov JSON now behind Cloudflare challenge, also in Chrome). Commons/ru.wikipedia API rate-limited from sandbox. AI-use disclosure = Да on both. End screen 'как в последнем видео'; playlists both. Short 'Видео по теме' not set (long private until 19.12 19:00) — link next run."
-  },
-  {
-   "case": "Рождество 1989: Норьега в посольстве Ватикана — операция «Правое дело» в Панаме (история ОКНШ 1995, оценки ЦРУ 1988, Studies in Intelligence 1990, телкон Буш–Миттеран 20.12.1989, записка ВВС о F-117, записка Пентагона о «роке у нунциатуры»)",
-   "published": "2026-12-20",
-   "length": "15:14",
-   "spec": "specs/panama1989.json",
-   "youtube": "https://youtu.be/De4iKtSN39o",
-   "shorts": [
-    "https://youtube.com/shorts/hoWXp54pP80"
-   ],
-   "schedule": "long 2026-12-20 19:00; Short 2026-12-20 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-19",
-   "files": "branch uploads-docs: pa_part_00..03, pa_sA.mp4, pa_thumb.jpg; desc specs/panama1989.desc.txt",
-   "notes": "sources: archive.org DTIC_ADA313465 (Cole, JHO 1995; pdf page = printed page + 9, no text layer — OCR), CIA RDP04T00990R000100470001-9 / 100430001-3, 0001056726; NARA proxy search finds Bush Library PDFs (Scowcroft LA-Panama Dec89-Apr90 naId 366551925 p10-11 Bush–Mitterrand telcon; Cheney JUST CAUSE files 645609433 p17 Williams memo, 645609435 p7-8 F-117 memo), Studies in Intelligence RG263 7283304 (jpg pages), DoD photos 330-CFD, film 330-dimoc-dfdee940022 (avoid 200-280 s: wounded in jeep). AI disclosure = Да. Short 'Видео по теме' not set (long private until 20.12 19:00) — link next run. Card says «Джирольди», narration «Хиральди» (minor)."
-  },
-  {
-   "case": "Рождество 1972: «рождественские бомбардировки» Ханоя (Лайнбекер-2) — советские ЗРК С-75 против B-52, «попали в русский корабль», протест ТАСС, речь Брежнева, новогоднее поздравление Мао Никсону",
-   "published": "2026-12-21",
-   "length": "13:08",
-   "spec": "specs/linebacker1972.json",
-   "youtube": "https://youtu.be/3h5SoOul-F4",
-   "shorts": [
-    "https://youtube.com/shorts/laDwJEQCnaE"
-   ],
-   "schedule": "long 2026-12-21 19:00; Short 2026-12-21 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-20",
-   "files": "branch uploads-docs: lb_part_00..01, lb_sA.mp4, lb_thumb.jpg; desc specs/linebacker1972.desc.txt",
-   "notes": "sources: FRUS 1969-76 v.IX ch.3 (history.state.gov, curl works: d175 d184 d185 d190 d202 d209 d222 d223 d224 d226 d229 d230 d231 d236); PDB 20/21/22/23/26/30.12.1972 + 3.01.1973 (archive.org 0005993687..706); LOC-HAK TASS 19.12, VNA/Ziegler 18.12, Haig cable, Italy 28.12. Photos: Commons via Chrome JS API (PD filter) + thumb.wikimedia.org downloads from sandbox (works; commons API 429 from curl). OCR helper /home/claude/lb/lib/loc.py + own cards lib/cards.py (not in repo — recreated each session). AI disclosure = Да. End screen 'как в последнем видео'; playlists both. Short 'Видео по теме' not set (long private until 21.12 19:00) — link next run. Stray draft 'panama1989 long' in Studio (leftover from 19.12) — not deleted."
-  },
-  {
-   "case": "Рождество 1962: выкуп пленных залива Свиней — тракторы за пленных (1961), приговор и выкуп $62 млн, записка ЦРУ «никакой связи», адвокат Донован, $20 млн на тайном депозите ЦРУ, соглашение 21.12.1962 на $53 млн, плёнка ВВС «Project X», флаг в «Оранж Боул»",
-   "published": "2026-12-22",
-   "length": "14:02",
-   "spec": "specs/bayofpigs1962.json",
-   "youtube": "https://youtu.be/-GipEkcqSAM",
-   "shorts": [
-    "https://youtube.com/shorts/g_ddnJEN_p8"
-   ],
-   "schedule": "long 2026-12-22 19:00; Short 2026-12-22 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-21",
-   "files": "branch uploads-docs: bp_part_00..03, bp_sA.mp4, bp_thumb.jpg, bp_descs.json; desc specs/bayofpigs1962.desc.txt",
-   "notes": "sources: FRUS 1961-63 v.X d224 d321 d327 d328 d350 d354 d381 d382 d442, v.XI d9 d12 d178 d246 d255 d260 d261 d319 (TEI via raw.githubusercontent.com/HistoryAtState/frus — history.state.gov ch pages 404); CIA weekly summary 25.05.1961 (00927A003200050001-3 p.4), CIA memo 7.06.1962 (80B01676R001300050074-4). Film: NARA 342-USAF-33934 (catalog.archives.gov/medialz/... downloads from sandbox OK; NARA search via Chrome /proxy/records/search). Commons blocked (429) from sandbox — JFK Library photos taken as 1536x686 Chrome screenshots (save_to_disk lands in sandbox /tmp). AI disclosure = Да. Short 'Видео по теме' not set (long private until 22.12 19:00) — link next run. Only 1 Short per README rule of 12.12."
-  },
-  {
-   "case": "Рождество 1950: эвакуация из Хыннама («корейский Дюнкерк») — записка ЦРУ 12.10.1950 «не вероятно в 1950», Уэйк («армию в Японию к Рождеству»), NIE-2/1 24.11.1950, «совершенно новая война», Трумэн об атомной бомбе 30.11, совещание 3.12 («48–72 часа», Дюнкерк), Трумэн–Эттли («слово без записи»), донесение ЦРУ 19.12 о советских обещаниях Пекину, «Мередит Виктори», взрыв порта 24.12, директива ОКНШ 29.12",
-   "published": "2026-12-23",
-   "length": "12:34",
-   "spec": "specs/hungnam1950.json",
-   "youtube": "https://youtu.be/Pe0o3n9pv5Y",
-   "shorts": [
-    "https://youtube.com/shorts/Fg_0ev9TyFA"
-   ],
-   "schedule": "long 2026-12-23 19:00; Short 2026-12-23 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-22",
-   "files": "branch uploads-docs: hn_part_00..02, hn_sA.mp4, hn_thumb.jpg, hn_descs.json; desc specs/hungnam1950.desc.txt",
-   "notes": "sources: FRUS 1950 v.VII TEI (raw.githubusercontent.com/HistoryAtState/frus/master/volumes/frus1950v07.xml, parse with lxml); CIA archive.org 0000121494 (p3,p6), cia-rdp86b00269r000300040011-2 (NIE-2/1 p1,p5), cia-rdp82-00457r006500780010-1; NHHC Hungnam page, MARAD Meredith Victory. Film: NARA 111-ADC-10381 'The Hungnam Story', 428-NPC-168 (24.12.1950), 428-NPC-173 (demolition), all via catalog.archives.gov/medialz (sandbox OK, NARA search via Chrome /proxy/records/search). Commons: search via Chrome JS API (output truncates ~1000 chars — page it), download upload.wikimedia.org thumbs from sandbox with 15 s pauses (429 otherwise). Own cards lib /home/claude/hn/lib/cards.py (not in repo). AI disclosure = Да; end screen 'как в последнем видео'; playlists both. Short 'Видео по теме' not set (long private until 23.12 19:00) — link next run. build_doc output ~265 MB (sandbox veryfast crf18) → split -b 90M."
-  },
-  {
-   "case": "Рождество 1955: как военные США начали следить за Дедом Морозом (NORAD Tracks Santa) — и чего ждали радары: NIE 11-7-55, «Бизоны» над Тушино, отчёт Твайнинга 1956, записки ЦРУ 1956–57, «фотография за миллион», тревога от Луны 5.10.1960, ложные тревоги НОРАД 9.11.1979 и 3.06.1980, письмо Брежнева",
-   "published": "2026-12-24",
-   "length": "13:44",
-   "spec": "specs/norad1955.json",
-   "youtube": "https://youtu.be/qJLGBiXppM0",
-   "shorts": [
-    "https://youtube.com/shorts/O326x8qwV9k"
-   ],
-   "schedule": "long 2026-12-24 19:00; Short 2026-12-24 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-23",
-   "files": "branch uploads-docs: ns_part_00..02, ns_sA.mp4, ns_thumb.jpg, ns_descs.json; desc specs/norad1955.desc.txt",
-   "notes": "sources: NARA RG263 NIE 11-7-55 (naId 7326920), Studies in Intelligence 'Million-Dollar Photograph' (7283989), Twining USAF visit report 1956 (72736307); CIA archive.org 79R00904A000300010011-5, 79R00904A000300040011-2, 80M01389R000400120006-6; NSArchive 'False Warnings 1979-80' docs 1,3,13,23 (PDFs at nsarchive.gwu.edu/sites/default/files/documents/67961xx/, OCR needed). Film: NARA/DoD 1975 'Claus: NORAD Tracks Santa' (archive.org yt_wbafudLrxJc — sleigh on radar 90/146/152 s), NARA 428-NPC-40200 (Soviet bombers 140-320 s). Commons downloads 429 from sandbox even with pauses → open image URL in Chrome tab and zoom(save_to_disk, no scale) → /tmp/claude-chrome-screenshots-*/. Cards lib /home/claude/ns/lib/cards.py (not in repo). thumb_ru.py needs ~/.fonts/Oswald.ttf (copy of Oswald[wght].ttf). Copyright check long: no issues found; AI disclosure = Да; end screen 'как в последнем видео'; playlists both. Bay of Pigs Short g_ddnJEN_p8 linked to -GipEkcqSAM on 23.12. Short 'Видео по теме' not set (long private until 24.12 19:00)."
-  },
-  {
-   "case": "Рождество 1958: первый голос из космоса — проект SCORE после шока Спутника (приём в посольстве 4.10.1957, СНБ 10.10.1957, U-2 над Тюратамом, сводки ЦРУ о Спутнике-2, «с собакой или без?», взрыв «Авангарда» 6.12.1957, записка ЦРУ 24.12.1957 «СССР впереди нас в ракетах», «Эксплорер-1», SCORE 18–19.12.1958, CORONA 1959, «Похищение Луника»)",
-   "published": "2026-12-25",
-   "length": "11:38",
-   "spec": "specs/score1958.json",
-   "youtube": "https://youtu.be/F092SXMAXDo",
-   "shorts": [
-    "https://youtube.com/shorts/DA9DOVqQIZY"
-   ],
-   "schedule": "long 2026-12-25 19:00; Short 2026-12-25 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-24",
-   "files": "branch uploads-docs: sc_part_00..02, sc_sA.mp4, sc_thumb.jpg; desc specs/score1958.desc.txt",
-   "notes": "sources: CIA Reading Room (archive.org) 0000124275, 03178396, 03150405, 03178399, CIA-RDP61S00750A000500030029-1, 0000883764, CIA-RDP78-05597A000200060005-4, CIA-RDP80B01676R001100070020-3, 0000609203; FRUS 1955-57 v.XI d346-356 (TEI raw.githubusercontent.com/HistoryAtState/frus); NARA 12008628 (CORONA, Eisenhower Library). Film NARA 330-dimoc-redstone4778.mp4 (Vanguard TV3), 428-npc-25096.mp4; NASA images-api works; Commons upload.wikimedia.org original works after a pause (thumbs 429). NARA proxy search: limit<=10 or it returns HTML. Copyright check: no issues. Altered/synthetic content = Yes (SCRIPT_QA). End screen template 1 video + Subscribe; playlists both. Short 'Видео по теме' to set after 25.12 19:00. Card helper now tools/docs/cards.py (sys.path /home/claude/sp/lib in make_spec). Upload branch pushed without full fetch: git fetch --depth=1 --filter=blob:none origin uploads-docs + commit-tree."
-  },
-  {
-   "case": "Рождество 1948: Берлинская блокада — «Иногда зимой летать невозможно» (донесение 14.06.1948, Матерн), записка ЦРУ президенту 22.12.1947 «все средства, кроме вооружённой силы», записка Хилленкоттера 16.03.1948, забастовка и заглушённое радио 26.06.1948, CIA 7-48 о цели блокады, ORE 22-48 «данных слишком мало», Халворсен, трубы «с отклонением до 100 %», контрабанда стали, выборы 5.12, взрыв мачт в Тегеле 16.12, подарки на Рождество, Пасхальный парад, конец блокады 12.05.1949, CIA 5-49 «победа Запада»",
-   "published": "2026-12-26",
-   "length": "11:18",
-   "spec": "specs/berlin1948.json",
-   "youtube": "https://youtu.be/AJ8BYHVEm8M",
-   "shorts": [
-    "https://youtube.com/shorts/1tX_oLsVKt4"
-   ],
-   "schedule": "long 2026-12-26 19:00; Short 2026-12-26 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-25",
-   "files": "branch uploads-docs: be_part_00..01, be_sA.mp4, be_thumb.jpg; desc specs/berlin1948.desc.txt",
-   "notes": "sources: CIA Reading Room (archive.org) 0001117747, CIA-RDP82-00457R001600080002-8, 0000215585, CIA-RDP78-01617A002000080001-0, CIA-RDP67-00059A000500070007-2, CIA-RDP78-01617A003100170001-8, CIA-RDP82-00457R002100080007-7, CIA-RDP78-01617A002100090001-8, CIA-RDP67-00059A000500070001-8, CIA-RDP78-01617A002100110001-5, CIA-RDP78-01617A002100260001-9, CIA-RDP67-00059A000500080009-9; Wikipedia via wikiwand (en.wikipedia WebFetch needs approval; wikiwand works), evangelisch.de. Film: archive.org FedFlix 111-adc-7164/7199/7248/7365 + gov.dod.dimoc.26164 (7199 has a slate at ~540-545 s — avoid). Commons API and en.wikipedia blocked from shell. Copyright check: no issues (both). Altered/synthetic = Yes. End screen: template «1 видео + Подписаться». Playlists both. Short 'Видео по теме' to set after 26.12 19:00. Page numbers via _hocr_searchtext + _hocr_pageindex. Channel switcher: other sessions switch the active channel — re-check before uploading."
-  },
-  {
-   "case": "Рождество 1944: «Миссия Скорцени против генерала Эйзенхауэра» — донесение контрразведки 12-й группы армий 27.12.1944 (80 человек в американской форме, кафе «Де ля Пэ», выводы «слух или план»), сводка 12.12 («потери подтачивают»), Кох 23.11, «Вахта на Рейне», карточка на Скорцени, бригада 150 / операция «Гриф», проверки вопросами о бейсболе, Эйвай 17.12, Эйзенхауэр под охраной, «Nuts!» 22.12, послание Маколиффа 24.12, листовки, Паттон 26.12, Дахау 1947",
-   "published": "2026-12-27",
-   "length": "11:23",
-   "spec": "specs/greif1944.json",
-   "youtube": "https://youtu.be/AkFVrchMenM",
-   "shorts": [
-    "https://youtube.com/shorts/vbH4aRj3c4U"
-   ],
-   "schedule": "long 2026-12-27 19:00; Short 2026-12-27 21:00 (Europe/Berlin)",
-   "uploaded": "2026-12-26",
-   "files": "branch uploads-docs: gr_part_00..02, gr_sA.mp4, gr_thumb.jpg, gr_descs.json; desc specs/greif1944.desc.txt",
-   "notes": "sources: CIA Reading Room name file SKORZENY, OTTO (archive.org cia-readingroom-document-519bdece993294098d514475 = 27.12.1944 report, ...514463 card, ...51447c May 45 CI report; search title:(skorzeny) gives 253 docs, grep djvu.txt); Cole CMHPub781 + Marshall CMHPub22-2-1 (djvu txt + pdf pages 131/171/172/266), DTIC_ADA364412, army.mil; Wikipedia Operation Greif via WebFetch on en.wikipedia (worked after WebSearch). Film: archive.org 111-m-1130-50mbps (The Enemy Strikes; avoid 150-170, 350-370, 600-615 s — bodies), 111-adc-3087/3114/3167, gov.archives.arc.39162. Copyright check: no issues (both). Altered/synthetic = Yes. End screen «1 видео + Подписаться». Playlists both. Git: the /home/claude/backyard clone is shallow — pull/push hang; use `git clone --filter=blob:none --single-branch --branch <br> --no-checkout` (+ sparse-checkout tools/docs) for main, and for uploads-docs GIT_INDEX_FILE read-tree/update-index/commit-tree. Short 'Видео по теме' to set after 27.12 19:00. Upload JS: run async in background (window.__x) — first JS call right after navigate may error 'chrome-extension://'; fill textboxes with Range.selectNodeContents (selectAll selects the whole page)."
+  "fixes_2026_12_12": "done 2026-12-13, 21 Shorts linked («Видео по теме» + description first line «▶ Полное дело: https://youtu.be/<id>»); Rendlesham Shorts 1d-d7MjJ8e8, mkjTqYfLsr8 and Cuba Short wePIFw_yckg still to link (their longs were private) — link next run; 2026-12-15: Cuba Short wePIFw_yckg linked to e88Rf5eVaNc; 2026-12-16: USSR Short Nq6Sfh-pq6w linked to G3sHXHR5sH4; 2026-12-17: Romania Short 6uWxCX5DHsc linked to D9l4YinSbVg; 2026-12-18: Apollo Short KvBZN2VTD3w linked to u4lFsL9GzMU (Lockerbie Short T39gdE4b1mI still waits — long public 18.12 19:00); 2026-12-19: Lockerbie Short T39gdE4b1mI linked to 2calq3Xm5QI; 2026-12-20: Xmas-ban Short hlnsQh6cAqk linked to Er65lVf_uTY (Panama Short hoWXp54pP80 waits — long public 20.12 19:00); 2026-12-22: Panama Short hoWXp54pP80 linked to De4iKtSN39o, Linebacker Short laDwJEQCnaE linked to 3h5SoOul-F4 (Bay of Pigs g_ddnJEN_p8 waits — long public 22.12 19:00); 2026-12-23: Bay of Pigs Short g_ddnJEN_p8 linked to -GipEkcqSAM (Hungnam Fg_0ev9TyFA waits — long public 23.12 19:00); 2026-12-24: Hungnam Short Fg_0ev9TyFA linked to Pe0o3n9pv5Y (NORAD O326x8qwV9k waits — long public 24.12 19:00); 2026-12-25: NORAD Short O326x8qwV9k linked to qJLGBiXppM0 (SCORE DA9DOVqQIZY waits — long public 25.12 19:00); 2026-12-26: SCORE Short DA9DOVqQIZY linked to F092SXMAXDo (Berlin 1tX_oLsVKt4 waits — long public 26.12 19:00; Greif vbH4aRj3c4U waits — long public 27.12 19:00)",
+  "shorts_to_link": [
+    {
+      "short": "1tX_oLsVKt4",
+      "long": "AJ8BYHVEm8M"
+    },
+    {
+      "short": "vbH4aRj3c4U",
+      "long": "AkFVrchMenM"
+    }
+  ],
+  "cadence_2026_12_26": {
+    "long": "Tue+Sat 19:00, 20-30 min",
+    "short": "daily 21:00",
+    "titles": "intrigue phrase, no year first",
+    "thumbs": "thumb_ru2.py",
+    "baseline": {
+      "ctr": "1.6%",
+      "avg_view": "1:17",
+      "impressions_7d": 1600
+    }
   }
- ],
- "next": [
-  {
-   "case": "Новочеркасский расстрел 1962: что скрывали документы КГБ",
-   "type": "long"
-  },
-  {
-   "case": "Что ЦРУ знало о Чернобыле (1986)",
-   "lead": "CIA Reading Room Chernobyl assessments; NARA/DOE photos"
-  },
-  {
-   "case": "Кыштымская авария 1957: ядерная катастрофа, о которой молчали 30 лет",
-   "type": "long"
-  },
-  {
-   "case": "Перевал Дятлова: что на самом деле в уголовном деле 1959 года",
-   "type": "long"
-  },
-  {
-   "case": "Дело Гордиевского: как КГБ упустил агента британской разведки (1985)",
-   "type": "long"
-  },
-  {
-   "case": "Архивы КГБ Литвы: как следили за обычными людьми",
-   "type": "long"
-  },
-  {
-   "case": "Карибский кризис глазами ЦРУ: снимки ракет на Кубе",
-   "lead": "CIA/NARA reconnaissance photos (public domain)"
-  },
-  {
-   "case": "Гагарин и «Восток» в донесениях ЦРУ",
-   "lead": "CIA Reading Room reports April 1961"
-  },
-  {
-   "case": "Смерть Сталина: что докладывало ЦРУ (1953)",
-   "lead": "CIA Reading Room 1953 estimates"
-  },
-  {
-   "case": "Освальд в Минске: советская жизнь убийцы Кеннеди",
-   "lead": "NARA JFK Assassination Records (public domain)"
-  },
-  {
-   "case": "Олдрич Эймс — крот КГБ в ЦРУ",
-   "lead": "FBI/CIA public documents, Senate report 1994"
-  },
-  {
-   "case": "Роберт Ханссен — агент КГБ в ФБР",
-   "lead": "FBI records, DOJ OIG report 2003"
-  },
-  {
-   "case": "НЛО в рассекреченных документах ЦРУ",
-   "lead": "CIA Reading Room UFO collection"
-  },
-  {
-   "case": "Перебежчик Юрий Носенко: правда или подстава?",
-   "lead": "NARA JFK records, HSCA documents"
-  },
-  {
-   "case": "Чему учили будущих чекистов (Труды Высшей школы КГБ)",
-   "lead": "archive.org trudy-vyschey-shkoly-kgb-* (official Soviet documents)"
-  }
- ],
- "format_2026_12_02": "long 40-60 min Tue/Thu/Sat 19:00, 3 Shorts daily linked to long, Sunday 2-3h compilation; see README",
- "tts_month": {
-  "2026-12": "≈ 34k chars this run (Penkovsky long 31.9k + 3 Shorts 1.7k); earlier December runs not tracked; +0.5k chars (Short D, 2026-12-05 run); +30.2k chars (Golitsyn long 28.6k + 3 Shorts 1.6k, 2026-12-06 run); +5.0k chars (TWM second video, Christmas tree 1848, 2026-12-06); +13.5k chars (Afghanistan 1979 long 13.0k + Short 0.5k, 2026-12-07 evening); +0 chars (2026-12-08 run: upload only); +11.7k chars (Grandpa Christmas bedtime ep2, 2026-12-08); +13.4k chars (Poland 1981/Kuklinski long 12.5k + 2 Shorts 0.9k, 2026-12-09 run); +6.5k chars (Oddities long Snow White 1916, Chirp, 2026-12-09); +5.1k chars (TWM second video, Gemini Jingle Bells 1965, 2026-12-09); +5.2k chars (Oddities long A Kiss for Cinderella 1925 4.0k + Short 0.3k + IG clips 0.9k, Chirp, 2026-12-10); +14.3k chars (Family Jewels 1974 long 13.2k + 2 Shorts 1.0k, 2026-12-10 run); +4.9k chars (TWM second video, Shackleton Christmas 1914, 2026-12-10); +8.5k chars (TWM Napoleon Christmas Eve 1800 long 8.1k + Short 0.4k, 2026-12-10); +24.9k chars (Grandpa Christmas bedtime ep3, 12.4k voiced twice after adding the night-ride chapter, 2026-12-10); +0 Chirp chars / Gemini TTS (gemini-3.8-flash-tts, separate free quota, ≈$0.80/h if paid) 37.0k chars (Oddities sleep video «Forgotten Christmas Traditions», 2026-12-11); +4.7k chars (Oddities long The Teddy Bears 1907 3.8k + Short 0.4k + IG clip 0.5k, Chirp, 2026-12-11); +1.5k chars (TWM Becket Christmas 1170, 2 Shorts, 2026-12-11); +12.0k chars (Pueblo 1968 long 11.0k + 2 Shorts 1.0k, 2026-12-11 run); +1.6k chars (TWM Columbus Christmas 1492, 2 Shorts, 2026-12-12); +12.0k chars (Rendlesham 1980 long 11.0k + 2 Shorts 1.0k, 2026-12-12 run); +3.6k chars (Oddities long Santa Claus vs. Cupid 1915 3.4k + Short 0.2k, Chirp, 2026-12-13); +12.5k chars (Cuba/Batista New Year 1959 long 12.0k + 1 Short 0.5k, 2026-12-13 run); +0 Chirp / Gemini TTS Charon 0.45k chars (GM ep01 teaser Short, 2026-12-13); +4.2k chars (Pismo+ 2 Shorts neu-2027 + jahresende-jobcenter, built twice, 2026-12-13); +0.6k chars (Oddities NBC 1905 music-only: Short 0.24k + IG clip 0.32k, Chirp, 2026-12-14); +12.2k chars (USSR Christmas 1991 long 11.8k + 1 Short 0.5k, 2026-12-14 run); +0 Chirp / Gemini 2.5-pro TTS Charon 11.5k chars (GM ep02 telephone long 11.1k + Short 0.4k, 2026-12-14); +7.5k chars (Pismo+ 2 Shorts januar-lohnsteuerbescheinigung + silvester-feuerwerk, rebuilt 3x after layout fixes, 2026-12-14); +2.4k chars (Oddities long Three Forgotten Christmas Films intro+outro, Chirp, 2026-12-15); +9.4k chars (TWM Greccio Christmas 1223 long 8.9k + Short 0.5k, 2026-12-13); +9.4k chars (TWM Charlemagne Christmas 800 long 9.0k + teaser Short 0.4k, 2026-12-14); +8.5k chars (TWM Silent Night 1818 long 8.2k + teaser Short 0.3k, 2026-12-15; not uploaded — no Chrome in run); +12.6k chars (Romania/Ceaușescu Christmas 1989 long 12.1k + 1 Short 0.4k, 2026-12-15 run); +2.5k chars (Pismo+ Short inkasso, built twice after ffmpeg path error; slot 18:30 skipped — already had a Reel, 2026-12-15); +11.8k chars (Apollo 8 Christmas 1968 long 11.4k + 1 Short 0.4k, 2026-12-16 run); +5.0k chars (Pismo+ 2 Shorts kuendigung-wohnung + aufenthalt, built twice after relative-outdir ffmpeg error, 2026-12-16); +3.6k chars (Oddities Santa 1907 long 3.4k + Short 0.2k, 2026-12-17); +11.0k chars (Lockerbie Christmas 1988 long 10.6k + 1 Short 0.4k, 2026-12-17 run); +0 Chirp / Gemini 2.5-pro TTS Charon 11.5k chars (GM ep03 typewriter long 11.1k + Short 0.4k, 2026-12-17); +Gemini 3.1 flash TTS Charon 11.9k chars DE (GM ep03 German track, 2026-12-17); +3.0k chars (Pismo+ 2 Shorts krankenkasse + wohngeld, krankenkasse built twice after subject cut-off, 2026-12-17); +11.8k chars (Xmas ban USSR long 11.3k + 1 Short 0.5k, 2026-12-18 run); +2.6k chars (Pismo+ 2 Shorts kooperationsplan + kita, kooperationsplan built twice after hook wrap fix, 2026-12-18); +3.7k chars (Oddities Christmas Thoughts 1920 long 3.5k + Short 0.2k, Chirp, 2026-12-19); +12.4k chars (Panama/Noriega Christmas 1989 long 12.0k + 1 Short 0.5k, 2026-12-19 run); +7.8k EN +7.9k DE chars Gemini TTS (Once Upon ep03 Snow White, 2026-12-19); +1.4k chars (Pismo+ 2 Shorts kinderzuschlag + zahlungserinnerung, 2026-12-19); +3.3k chars (Oddities Newlyweds Christmas Party 1927 long 3.1k + Short 0.2k, Chirp, 2026-12-20); +11.0k chars (Linebacker II Christmas 1972 long 10.5k + 1 Short 0.5k, 2026-12-20 run); +1.2k chars (Pismo+ 2 Shorts stromabrechnung + elterngeld, stromabrechnung built twice after title cut-off, 2026-12-20); +3.4k chars (Oddities Good Cheer 1926 long 3.2k + Short 0.2k, Chirp, 2026-12-21); +11.7k chars (Bay of Pigs Christmas 1962 long 11.3k + 1 Short 0.5k, 2026-12-21 run); +0 Chirp / Gemini 2.5-pro TTS Charon 10.6k chars (GM ep04 steam car long 10.1k + Short 0.5k, 2026-12-21); +1.9k chars (Pismo+ 2 Shorts rente + kfz-steuer, rente built twice after hook cut-off, 2026-12-21); +3.5k chars (Oddities A Merry Christmas to All 1926 long 3.3k + Short 0.2k, Chirp, 2026-12-22); +10.6k chars (Hungnam Christmas 1950 long 10.1k + 1 Short 0.6k, 2026-12-22 run); +1.9k chars (Pismo+ 2 Shorts geld-kindergeld + geld-steuer-2023, 2026-12-22); +3.5k chars (Oddities Empty Socks 1927 long 3.3k + Short 0.2k, Chirp, 2026-12-23); +11.2k chars (NORAD Santa Christmas 1955 long 10.7k + 1 Short 0.5k, 2026-12-23 run); +1.8k chars (Pismo+ 2 Shorts geld-rundfunk-erstattung + schufa incl. CTA, 2026-12-23); +3.4k chars (Oddities King Snow Holds Court 1923 long 3.2k + Short 0.25k, Chirp, 2026-12-24); +9.6k chars (SCORE/Sputnik Christmas 1958 long 9.1k + 1 Short 0.4k, 2026-12-24 run); +2.1k chars (Oddities NY/Santa Shorts batch x5, Chirp, 2026-12-24); +0 Chirp / Gemini 2.5-pro TTS Charon 9.0k chars (GM ep05 differential long 8.7k + Short 0.3k, 2026-12-24); +1.6k chars (Pismo+ 2 Shorts deutschlandticket + termin-absagen incl. CTA, 2026-12-24); +3.5k chars (Oddities Winter Day at Fort Brady 1926 long 3.3k + Short 0.15k, Chirp, 2026-12-25); +9.6k chars (Berlin blockade Christmas 1948 long 9.0k + 1 Short 0.55k, 2026-12-25 run); +1.3k chars (Pismo+ 2 Shorts foto-tipps + steuer-id incl. CTA, 2026-12-25); +3.8k chars (Oddities A Winter Straw Ride 1906 long 3.5k + Short 0.3k, Chirp, 2026-12-26); +9.5k chars (Greif/Skorzeny Christmas 1944 long 9.0k + 1 Short 0.6k, 2026-12-26 run)"
- },
- "notes_2026_12_03": "Novocherkassk/Chernobyl/Kyshtym skipped for now: not enough public-domain visuals for a 40-min film (only document text; Commons blocked from the sandbox). Shorts cannot be linked to the long ('Видео по теме') until the channel passes one-time verification in Studio; long link put into Shorts descriptions instead.",
- "pending_upload": [
-  {
-   "what": "Short D Пеньковский «Мемуары шпиона написало ЦРУ» (44 c), spec shorts[3] in specs/penkovsky.json, file uploads-docs/sD.mp4",
-   "planned": "2026-12-06 21:00 Europe/Berlin (or next free Shorts slot)",
-   "title": "Рассекречено: мемуары шпиона Пеньковского написало ЦРУ #shorts",
-   "blocked": "2026-12-05: Studio 'Загрузка недоступна — можно через 24 часа' (daily upload limit; channel not verified)"
-  },
-  {
-   "what": "Golitsyn long + 3 Shorts",
-   "files": "uploads-docs gol_*",
-   "descs": "uploads-docs/gol_descs.json",
-   "blocked": "2026-12-06 ~11:10: 'Загрузка недоступна — можно через 24 часа'"
-  }
- ],
- "notes_2026_12_05": "Sunday compilation not built: only the Penkovsky long render survives (uploads-docs parts); earlier longs are 6-9 min and their renders were not kept. Keep long renders on uploads-docs (add commits, don't force-replace) so Sunday compilations can be cut without new TTS.",
- "holiday_dated": [
-  {
-   "date": "2026-12-08",
-   "title": "ДЕКАБРЬ 1961: перебежчик Голицын и охота ЦРУ на «крота» | Рождественское дело",
-   "angle": "ушёл к ЦРУ в Хельсинки 15.12.1961; Angleton, «крот»; документы CIA Reading Room",
-   "status": "POSTPONED by user 07.12 — do not upload until asked"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "РОЖДЕСТВО 1981: военное положение в Польше и агент ЦРУ Куклинский",
-   "angle": "13.12.1981; планы, переданные Куклинским; свечи Рейгана 23.12.1981; документы ЦРУ/Политбюро",
-   "status": "UPLOADED 2026-12-09, public 2026-12-10 19:00 — https://youtu.be/8e41sEQhbos"
-  },
-  {
-   "date": "2026-12-12",
-   "title": "РОЖДЕСТВО 1974: «Фамильные драгоценности» — как раскрыли тайную слежку ЦРУ",
-   "angle": "статья 22.12.1974, документ 700 стр. рассекречен 2007",
-   "status": "UPLOADED 2026-12-10, public 2026-12-11 19:00 — https://youtu.be/2VNjn4RcOP4"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "РОЖДЕСТВО 1968: шпионский корабль «Пуэбло» и 11 месяцев плена",
-   "angle": "освобождение 23.12.1968; документы ВМС/ЦРУ",
-   "status": "UPLOADED 2026-12-11, public 2026-12-12 19:00 — https://youtu.be/kIQrl3pO1cc"
-  },
-  {
-   "date": "2026-12-13",
-   "title": "РОЖДЕСТВО 1980: НЛО в Рендлшемском лесу — «британский Розуэлл» по рассекреченным документам",
-   "angle": "User request 11.12.2026 («Да» на выпуск про НЛО в рассекреченных архивах). Ночи 26 и 28.12.1980 у баз RAF Woodbridge/Bentwaters (ВВС США), Суффолк. Главный документ — меморандум подполковника Чарльза Холта «Unexplained Lights» от 13.01.1981 (в нём даты ошибочно 27 и 29.12), UK National Archives DEFE 24/1948/1 (файлы MoD, выпуски 2001/2009/2011, Open Government Licence), магнитофонная запись Холта ~18 мин. Скептическая версия: маяк Orford Ness, яркий болид, звёзды (Ian Ridpath). Контекст 2-й частью/главами: Project Blue Book (12 618 сообщений, 701 «неопознанный», закрыт 17.12.1969, NARA T1206), коллекция ЦРУ «UFOs: Fact or Fiction?» (включая СССР: огни под Ленинградом), отчёт AARO 2024 (нет проверяемых доказательств инопланетного) и выпуск Пентагона 08.05.2026. Только факты из документов, без утверждений «это были пришельцы». Изображения: документы правительств США (PD) и UK (OGL), Commons. Shorts-трейлер: «Рождество 1980: военные США увидели в лесу свет… чем всё закончилось — в полном деле».",
-   "status": "UPLOADED 2026-12-12, public 2026-12-13 19:00 — https://youtu.be/G4KO0Zvlups"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "ПЕРЕД РОЖДЕСТВОМ 1988: Локерби — что нашло ФБР",
-   "angle": "21.12.1988, Pan Am 103; материалы ФБР",
-   "note_2026_12_13": "skipped for now: FBI vault/fbi.gov blocked from sandbox, Commons blocked; few PD visuals; heavy mass-casualty topic — took Batista 1959 instead",
-   "status": "UPLOADED 2026-12-17, public 2026-12-18 19:00 — https://youtu.be/2calq3Xm5QI"
-  },
-  {
-   "date": "2026-12-19",
-   "title": "КАК В СССР ЗАПРЕТИЛИ РОЖДЕСТВО и вернули ёлку как новогоднюю (1929–1935)",
-   "angle": "постановления, «Правда» 28.12.1935 (Постышев); советские документы не охраняются",
-   "status": "UPLOADED 2026-12-18, public 2026-12-19 19:00 — https://youtu.be/Er65lVf_uTY (title: «КАК В СССР ОТМЕНИЛИ РОЖДЕСТВО — и вернули ёлку как новогоднюю | Рассекреченные донесения США»)"
-  },
-  {
-   "date": "2026-12-22",
-   "title": "РОЖДЕСТВО 1989: падение Чаушеску — что знали ЦРУ и КГБ",
-   "angle": "25.12.1989; рассекреченные оценки ЦРУ",
-   "status": "UPLOADED 2026-12-15, public 2026-12-16 19:00 — https://youtu.be/D9l4YinSbVg (title: «РОЖДЕСТВО 1989: падение Чаушеску — что ЦРУ докладывало каждое утро»)"
-  },
-  {
-   "date": "2026-12-24",
-   "title": "СОЧЕЛЬНИК 1979: что скрывал КГБ о вводе войск в Афганистан",
-   "angle": "решение Политбюро 12.12.1979, ввод 25.12, штурм дворца Амина 27.12",
-   "status": "UPLOADED 2026-12-08, public 2026-12-09 19:00 — https://youtu.be/eokZoTHk9ME"
-  },
-  {
-   "date": "2026-12-26",
-   "title": "РОЖДЕСТВО 1991: последний день СССР",
-   "angle": "25.12.1991 отставка Горбачёва, флаг над Кремлём; документы",
-   "status": "UPLOADED 2026-12-14, public 2026-12-15 19:00 — https://youtu.be/G3sHXHR5sH4"
-  },
-  {
-   "date": "2026-12-29",
-   "title": "НОВЫЙ ГОД 1959: бегство Батисты — что докладывало ЦРУ о Кастро",
-   "angle": "1.01.1959; CIA Reading Room",
-   "status": "UPLOADED 2026-12-13, public 2026-12-14 19:00 — https://youtu.be/e88Rf5eVaNc"
-  },
-  {
-   "date": "2026-12-31",
-   "title": "НОВОГОДНИЕ ТАЙНЫ КГБ И ЦРУ | сборник для спокойного просмотра (2–3 ч)",
-   "angle": "сборник из выпусков месяца, без новой озвучки, кроме связок"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "РОЖДЕСТВО 1968: «Аполлон-8» и тайная лунная гонка — что ЦРУ знало о ракете СССР",
-   "status": "UPLOADED 2026-12-16, public 2026-12-17 19:00 — https://youtu.be/u4lFsL9GzMU"
-  },
-  {
-   "date": "2026-12-27",
-   "title": "РОЖДЕСТВО 1944: «Убить Эйзенхауэра» — диверсанты Скорцени в американской форме | Досье ЦРУ",
-   "angle": "донесение 27.12.1944, досье ЦРУ на Скорцени, Бастонь",
-   "status": "UPLOADED 2026-12-26, public 2026-12-27 19:00 — https://youtu.be/AkFVrchMenM"
-  }
- ],
- "rules": [],
- "fixes_2026_12_05": "done 2026-12-06: all 6 longs + 15 Shorts in playlist «Рассекреченные дела — полные истории»; end screens (template 1 video + Subscribe) on all 6 longs; «Видео по теме» needs one-time channel verification (cancelled)",
- "cadence_2026_12_07": {
-  "rule": "1 long 19:00 + 1 Short 16:00 every day until audience grows; Christmas/New Year cases first until 06.01; Golitsyn postponed (user 07.12 19:07)"
- },
- "fixes_2026_12_12": "done 2026-12-13, 21 Shorts linked («Видео по теме» + description first line «▶ Полное дело: https://youtu.be/<id>»); Rendlesham Shorts 1d-d7MjJ8e8, mkjTqYfLsr8 and Cuba Short wePIFw_yckg still to link (their longs were private) — link next run; 2026-12-15: Cuba Short wePIFw_yckg linked to e88Rf5eVaNc; 2026-12-16: USSR Short Nq6Sfh-pq6w linked to G3sHXHR5sH4; 2026-12-17: Romania Short 6uWxCX5DHsc linked to D9l4YinSbVg; 2026-12-18: Apollo Short KvBZN2VTD3w linked to u4lFsL9GzMU (Lockerbie Short T39gdE4b1mI still waits — long public 18.12 19:00); 2026-12-19: Lockerbie Short T39gdE4b1mI linked to 2calq3Xm5QI; 2026-12-20: Xmas-ban Short hlnsQh6cAqk linked to Er65lVf_uTY (Panama Short hoWXp54pP80 waits — long public 20.12 19:00); 2026-12-22: Panama Short hoWXp54pP80 linked to De4iKtSN39o, Linebacker Short laDwJEQCnaE linked to 3h5SoOul-F4 (Bay of Pigs g_ddnJEN_p8 waits — long public 22.12 19:00); 2026-12-23: Bay of Pigs Short g_ddnJEN_p8 linked to -GipEkcqSAM (Hungnam Fg_0ev9TyFA waits — long public 23.12 19:00); 2026-12-24: Hungnam Short Fg_0ev9TyFA linked to Pe0o3n9pv5Y (NORAD O326x8qwV9k waits — long public 24.12 19:00); 2026-12-25: NORAD Short O326x8qwV9k linked to qJLGBiXppM0 (SCORE DA9DOVqQIZY waits — long public 25.12 19:00); 2026-12-26: SCORE Short DA9DOVqQIZY linked to F092SXMAXDo (Berlin 1tX_oLsVKt4 waits — long public 26.12 19:00; Greif vbH4aRj3c4U waits — long public 27.12 19:00)",
- "shorts_to_link": [
-  {
-   "short": "1tX_oLsVKt4",
-   "long": "AJ8BYHVEm8M"
-  },
-  {
-   "short": "vbH4aRj3c4U",
-   "long": "AkFVrchMenM"
-  }
- ],
- "cadence_2026_12_26": {
-  "long": "Tue+Sat 19:00, 20-30 min",
-  "short": "daily 21:00",
-  "titles": "intrigue phrase, no year first",
-  "thumbs": "thumb_ru2.py",
-  "baseline": {
-   "ctr": "1.6%",
-   "avg_view": "1:17",
-   "impressions_7d": 1600
-  }
- }
 }

@@ -203,6 +203,18 @@
    "date": "2026-12-26",
    "slot": "09:17",
    "metricool_id": 485715470
+  },
+  {
+   "id": "mieterhoehung",
+   "date": "2026-12-26",
+   "slot": "18:30",
+   "metricool_id": 486975508
+  },
+  {
+   "id": "stromsperre",
+   "date": "2026-12-27",
+   "slot": "09:17",
+   "metricool_id": 486975560
   }
  ]
 }
