@@ -1,0 +1,54 @@
+{
+ "src": "/home/claude/long/arctic1921/src.mp4",
+ "src_note": "archive.org/details/ATripToTheArctic (A Trip to the Arctic With Uncle Sam, 1921; National Archives Identifier 12687; Public Domain Mark; produced for the U.S. government — NOAA Ocean Exploration says for the Bureau of Indian Affairs; title cards: photographed by Lieut. R. T. McElligott aboard the U.S.S. Bear, titled and edited by Jane Stannard Johnson). 626x472 @60 fps (duplicated frames), silent, no modern music/logos. Whole film 0-719 s.",
+ "trim": [0.0, 719.0],
+ "speed": 1.0,
+ "out": "/home/claude/long/arctic1921/trip_to_the_arctic_1921.mp4",
+ "workdir": "/home/claude/long/arctic1921/work",
+ "title": "A TRIP TO THE ARCTIC WITH UNCLE SAM, 1921",
+ "subtitle": "FILMED ABOARD THE U.S. REVENUE CUTTER BEAR",
+ "intro_chapter": "Uncle Sam wanted you to eat reindeer",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories: the ship that drove reindeer to save 265 whalers",
+ "quiet_film": true,
+ "intro": {
+  "clips": [[520, 4], [548, 4], [60, 4], [76, 4], [90, 4], [250, 4], [256, 4], [330, 4], [372, 4], [408, 3], [444, 4], [478, 4], [490, 4], [604, 4], [612, 4], [660, 4], [680, 4], [700, 4], [96, 4], [240, 4], [260, 4], [384, 4], [492, 4], [640, 4], [670, 4], [705, 4], [80, 4], [100, 4]]
+  ,
+  "text": "In 1921, the United States government made a film to sell you a new kind of meat. Reindeer. 'Did you ever eat reindeer meat?' one of its title cards asks. 'No? You will, and soon.' The film was shot on board the Bear, an old wooden ship that patrolled the Arctic for the government. In May she sails from Seattle, pushes through the ice off the Aleutian Islands, and stops for a single day at Point Barrow, the northernmost point of American territory. Watch for a polar bear cub on a leash, houses framed with whale ribs and walled with sod, a cemetery fenced with whale bones, a herd of reindeer that fills the whole horizon, and visitors from Soviet Siberia climbing aboard. But the ship has a stranger story than the film tells. Twenty-four years earlier, three of her officers set out in the middle of winter and drove a herd of reindeer fifteen hundred miles across frozen Alaska, to reach two hundred and sixty-five whalers trapped in the ice. Why reindeer, and did they make it? You'll hear it at the end. No talking over the film, just music recorded more than a hundred years ago."
+ },
+ "cues": [
+  {"t": 1, "chapter": "A Trip to the Arctic With Uncle Sam"},
+  {"t": 34, "chapter": "The revenue cutter Bear"},
+  {"t": 52, "chapter": "From Seattle into the ice fields"},
+  {"t": 102, "chapter": "Point Barrow, land of the midnight sun"},
+  {"t": 124, "chapter": "Uncle Sam stays one day only"},
+  {"t": 146, "chapter": "Hunting for the winter supply"},
+  {"t": 166, "chapter": "The remotest government school"},
+  {"t": 212, "chapter": "A rich man's house"},
+  {"t": 234, "chapter": "A polar bear cub for a pet?"},
+  {"t": 266, "chapter": "The Canada-Alaska boundary monument"},
+  {"t": 298, "chapter": "Back to the ship among the icebergs"},
+  {"t": 358, "chapter": "Point Hope: houses of whale ribs and sod"},
+  {"t": 418, "chapter": "Meat racks, furs and a whale-rib cemetery"},
+  {"t": 464, "chapter": "Uncle Sam's new industry: reindeer"},
+  {"t": 512, "chapter": "Did you ever eat reindeer meat?"},
+  {"t": 564, "chapter": "Where two continents almost meet"},
+  {"t": 596, "chapter": "Visitors from Siberia come aboard"},
+  {"t": 626, "chapter": "The Soviet representative"},
+  {"t": 654, "chapter": "Dances and a wrestling match on deck"}
+ ],
+ "outro": {
+  "text": "The hidden stories. First, who made this film? The title cards name the cameraman, Lieutenant R. T. McElligott, who filmed on board the Bear, and the writer of the titles, Jane Stannard Johnson. The film was produced for the United States government, and you can hear it in every card: Uncle Sam is the hero, and reindeer are the product. Now, the ship. Why would the government send a wooden ship, not a modern steamer, into the ice? Because the Bear was built for it. She was built in Dundee, Scotland, and finished in 1874 as a sealer, a ship made for the ice fields. In 1884 the Navy bought her to search for a lost Arctic expedition, led by Adolphus Greely, and on the twenty-second of June the Bear's party sighted the last survivors. The next year she joined the government's cutter service and began a forty-one-year career on the Alaska patrol. For many villages and whaling camps she was the only law there was. Her deck served as a courtroom, and her surgeon treated whalers, miners, missionaries and Native families alike. So where did the reindeer come from? Not from Alaska. Her captain, known as Hell-Roaring Mike Healy, arranged to bring reindeer over from Siberia, starting in 1891, as a food source for Native hunters. And that is how the herds in this film began. Now the rescue. In 1897, eight whaling ships were caught in the ice near Point Barrow, with two hundred and sixty-five men at risk of starvation. On the sixteenth of December, three men of the Bear set out: Lieutenant David Jarvis, a second officer, and the ship's surgeon. They left from Cape Vancouver. Along the way they collected a herd of reindeer, with help from a missionary and from a Native herder, Charlie Antisarlook. They drove the animals some fifteen hundred miles across the frozen coast, and they reached the whalers on the twenty-ninth of March, 1898. The reindeer were walking food. President McKinley asked Congress to honour the three men, and in 1902 they received Congressional Gold Medals. Which brings us back to the meat. In 1914 two brothers, Carl and Alfred Lomen, bought twelve hundred reindeer from a Sámi herder and built a meat business. At Christmas 1926 they worked with Macy's on a campaign that showed Santa Claus in a sleigh pulled by real reindeer, in cities from Boston to Seattle. By 1929, Americans had bought nearly six and a half million pounds of reindeer products. Then the cattle lobby pushed back, the Depression hit, and in 1937 Congress passed the Reindeer Industry Act, which limited reindeer ownership in Alaska to Alaska Natives. A word about the title cards. They were written in 1921, and some of them talk down to the people on screen. We left them as they are, because they are part of the record, but the hunters, families and herders you saw are the real experts of this film. And the Bear? She was retired in 1929 and played a ship in the Hollywood film The Sea Wolf. Admiral Byrd bought her for one thousand and fifty dollars and took her to Antarctica in 1933. On the nineteenth of March, 1963, while under tow, her line snapped in a gale, and she sank. In June 2021, a NOAA team with Coast Guard historians found her wreck on the sea floor, ending a search of forty-two years. Watch next: King Snow Holds Court, our film of a dog-sled rescue and frozen Niagara. It's on the screen now. Subscribe for more lost films from a hundred years ago. And tell us: would you have tried reindeer steak in 1926?"
+ },
+ "outro_frame": 256,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-12424-peer-gynt-suite-no-1.mp3",
+  "/home/claude/long/music/loc-jukebox-135291-tales-of-hoffmann-barcarolle.mp3",
+  "/home/claude/long/music/loc-jukebox-762341-peer-gynt-suite-no-1.mp3",
+  "/home/claude/long/music/loc-jukebox-41296-song-of-the-volga-boatmen.mp3"
+ ],
+ "voice": {"engine": "chirp", "name": "en-US-Chirp3-HD-Charon", "rate": 0.95, "reuse": true},
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
