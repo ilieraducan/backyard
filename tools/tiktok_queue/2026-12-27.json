@@ -1,0 +1,35 @@
+[
+ {
+  "id": "c20261227-1",
+  "theme": "rust",
+  "product": "pressure canner (venting and cool-down: 10-minute vent, steady pressure, natural depressurizing, opening the lid)",
+  "link_section": "gear/#canning",
+  "hook": "Nobody tells you canners steam 10 minutes first",
+  "hook_sub": "And why you never rush the cool-down",
+  "slides": [
+   {
+    "h": "Vent it for 10 minutes",
+    "t": "Lid on, weight off, heat high. Let steam pour from the vent for a full 10 minutes to push the air out."
+   },
+   {
+    "h": "Why the air matters",
+    "t": "Air left inside makes the gauge read high while the jars stay cooler. The food can come out under-processed."
+   },
+   {
+    "h": "Hold the pressure steady",
+    "t": "If pressure drops below your setting, bring it back up and start the timer over from zero."
+   },
+   {
+    "h": "Let it cool on its own",
+    "t": "Turn off the heat and wait for the pressure to fall by itself. No cold water, no lifting the weight early."
+   },
+   {
+    "h": "Open it the safe way",
+    "t": "Once it reads zero, take the weight off and wait 10 minutes. Tilt the lid away from your face."
+   }
+  ],
+  "cta": "Pressure canners I'd look at",
+  "url": "ilieraducan.github.io/backyard/gear",
+  "caption": "A pressure canner needs 10 minutes of venting before you add the weight, and it has to cool down on its own when the time is up. My list of popular picks: ilieraducan.github.io/backyard/gear (affiliate links). Free: Silas's 10 Rules for a Long Life — on the same page (bottom). #pressurecanning #canning #homecanning #foodpreservation #homestead"
+ }
+]
