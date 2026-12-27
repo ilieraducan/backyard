@@ -1,220 +1,232 @@
 {
- "done": [
-  {
-   "id": "jobcenter-einladung",
-   "date": "2026-12-02"
-  },
-  {
-   "id": "nebenkosten",
-   "date": "2026-12-03",
-   "metricool_id": 452829286
-  },
-  {
-   "id": "steuer-einspruch",
-   "date": "2026-12-04",
-   "metricool_id": 454385794
-  },
-  {
-   "id": "bussgeld",
-   "date": "2026-12-05",
-   "metricool_id": 455553865
-  },
-  {
-   "id": "jahresende-verjaehrung",
-   "date": "2026-12-06",
-   "metricool_id": 456566881
-  },
-  {
-   "id": "jahresende-steuer-2022",
-   "date": "2026-12-07",
-   "metricool_id": 458031462
-  },
-  {
-   "id": "jahresende-nebenkosten",
-   "date": "2026-12-08",
-   "metricool_id": 459572265
-  },
-  {
-   "id": "jahresende-resturlaub",
-   "date": "2026-12-09",
-   "metricool_id": 461123672
-  },
-  {
-   "id": "jahresende-freistellungsauftrag",
-   "date": "2026-12-10",
-   "metricool_id": 462682443
-  },
-  {
-   "id": "jahresende-handwerker",
-   "date": "2026-12-11",
-   "metricool_id": 464170543
-  },
-  {
-   "id": "jahresende-krankenkasse",
-   "date": "2026-12-12",
-   "metricool_id": 465353789
-  },
-  {
-   "id": "neu-2027",
-   "date": "2026-12-13",
-   "slot": "18:30",
-   "metricool_id": 466418336
-  },
-  {
-   "id": "jahresende-jobcenter",
-   "date": "2026-12-14",
-   "slot": "09:17",
-   "metricool_id": 466418367
-  },
-  {
-   "id": "januar-lohnsteuerbescheinigung",
-   "date": "2026-12-14",
-   "slot": "18:30",
-   "metricool_id": 468023458
-  },
-  {
-   "id": "silvester-feuerwerk",
-   "date": "2026-12-15",
-   "slot": "09:17",
-   "metricool_id": 468023506
-  },
-  {
-   "id": "inkasso",
-   "date": "2026-12-16",
-   "slot": "09:17",
-   "metricool_id": 469755728
-  },
-  {
-   "id": "kuendigung-wohnung",
-   "date": "2026-12-16",
-   "slot": "18:30",
-   "metricool_id": 471448879
-  },
-  {
-   "id": "aufenthalt",
-   "date": "2026-12-17",
-   "slot": "09:17",
-   "metricool_id": 471448936
-  },
-  {
-   "id": "krankenkasse",
-   "date": "2026-12-17",
-   "slot": "18:30",
-   "metricool_id": 473132630
-  },
-  {
-   "id": "wohngeld",
-   "date": "2026-12-18",
-   "slot": "09:17",
-   "metricool_id": 473132675
-  },
-  {
-   "id": "kooperationsplan",
-   "date": "2026-12-18",
-   "slot": "18:30",
-   "metricool_id": 474751709
-  },
-  {
-   "id": "kita",
-   "date": "2026-12-19",
-   "slot": "09:17",
-   "metricool_id": 474751766
-  },
-  {
-   "id": "kinderzuschlag",
-   "date": "2026-12-19",
-   "slot": "18:30",
-   "metricool_id": 476048657
-  },
-  {
-   "id": "zahlungserinnerung",
-   "date": "2026-12-20",
-   "slot": "09:17",
-   "metricool_id": 476048697
-  },
-  {
-   "id": "stromabrechnung",
-   "date": "2026-12-20",
-   "slot": "18:30",
-   "metricool_id": 477193604
-  },
-  {
-   "id": "elterngeld",
-   "date": "2026-12-21",
-   "slot": "09:17",
-   "metricool_id": 477193636
-  },
-  {
-   "id": "rente",
-   "date": "2026-12-21",
-   "slot": "18:30",
-   "metricool_id": 478868523
-  },
-  {
-   "id": "kfz-steuer",
-   "date": "2026-12-22",
-   "slot": "09:17",
-   "metricool_id": 478868575
-  },
-  {
-   "id": "geld-kindergeld",
-   "date": "2026-12-22",
-   "slot": "18:30",
-   "metricool_id": 480805402
-  },
-  {
-   "id": "geld-steuer-2023",
-   "date": "2026-12-23",
-   "slot": "09:17",
-   "metricool_id": 480805460
-  },
-  {
-   "id": "geld-rundfunk-erstattung",
-   "date": "2026-12-23",
-   "slot": "18:30",
-   "metricool_id": 482717760
-  },
-  {
-   "id": "schufa",
-   "date": "2026-12-24",
-   "slot": "09:17",
-   "metricool_id": 482717834
-  },
-  {
-   "id": "deutschlandticket",
-   "date": "2026-12-24",
-   "slot": "18:30",
-   "metricool_id": 484460708
-  },
-  {
-   "id": "termin-absagen",
-   "date": "2026-12-25",
-   "slot": "09:17",
-   "metricool_id": 484460753
-  },
-  {
-   "id": "foto-tipps",
-   "date": "2026-12-25",
-   "slot": "18:30",
-   "metricool_id": 485715431
-  },
-  {
-   "id": "steuer-id",
-   "date": "2026-12-26",
-   "slot": "09:17",
-   "metricool_id": 485715470
-  },
-  {
-   "id": "mieterhoehung",
-   "date": "2026-12-26",
-   "slot": "18:30",
-   "metricool_id": 486975508
-  },
-  {
-   "id": "stromsperre",
-   "date": "2026-12-27",
-   "slot": "09:17",
-   "metricool_id": 486975560
-  }
- ]
+  "done": [
+    {
+      "id": "jobcenter-einladung",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "nebenkosten",
+      "date": "2026-12-03",
+      "metricool_id": 452829286
+    },
+    {
+      "id": "steuer-einspruch",
+      "date": "2026-12-04",
+      "metricool_id": 454385794
+    },
+    {
+      "id": "bussgeld",
+      "date": "2026-12-05",
+      "metricool_id": 455553865
+    },
+    {
+      "id": "jahresende-verjaehrung",
+      "date": "2026-12-06",
+      "metricool_id": 456566881
+    },
+    {
+      "id": "jahresende-steuer-2022",
+      "date": "2026-12-07",
+      "metricool_id": 458031462
+    },
+    {
+      "id": "jahresende-nebenkosten",
+      "date": "2026-12-08",
+      "metricool_id": 459572265
+    },
+    {
+      "id": "jahresende-resturlaub",
+      "date": "2026-12-09",
+      "metricool_id": 461123672
+    },
+    {
+      "id": "jahresende-freistellungsauftrag",
+      "date": "2026-12-10",
+      "metricool_id": 462682443
+    },
+    {
+      "id": "jahresende-handwerker",
+      "date": "2026-12-11",
+      "metricool_id": 464170543
+    },
+    {
+      "id": "jahresende-krankenkasse",
+      "date": "2026-12-12",
+      "metricool_id": 465353789
+    },
+    {
+      "id": "neu-2027",
+      "date": "2026-12-13",
+      "slot": "18:30",
+      "metricool_id": 466418336
+    },
+    {
+      "id": "jahresende-jobcenter",
+      "date": "2026-12-14",
+      "slot": "09:17",
+      "metricool_id": 466418367
+    },
+    {
+      "id": "januar-lohnsteuerbescheinigung",
+      "date": "2026-12-14",
+      "slot": "18:30",
+      "metricool_id": 468023458
+    },
+    {
+      "id": "silvester-feuerwerk",
+      "date": "2026-12-15",
+      "slot": "09:17",
+      "metricool_id": 468023506
+    },
+    {
+      "id": "inkasso",
+      "date": "2026-12-16",
+      "slot": "09:17",
+      "metricool_id": 469755728
+    },
+    {
+      "id": "kuendigung-wohnung",
+      "date": "2026-12-16",
+      "slot": "18:30",
+      "metricool_id": 471448879
+    },
+    {
+      "id": "aufenthalt",
+      "date": "2026-12-17",
+      "slot": "09:17",
+      "metricool_id": 471448936
+    },
+    {
+      "id": "krankenkasse",
+      "date": "2026-12-17",
+      "slot": "18:30",
+      "metricool_id": 473132630
+    },
+    {
+      "id": "wohngeld",
+      "date": "2026-12-18",
+      "slot": "09:17",
+      "metricool_id": 473132675
+    },
+    {
+      "id": "kooperationsplan",
+      "date": "2026-12-18",
+      "slot": "18:30",
+      "metricool_id": 474751709
+    },
+    {
+      "id": "kita",
+      "date": "2026-12-19",
+      "slot": "09:17",
+      "metricool_id": 474751766
+    },
+    {
+      "id": "kinderzuschlag",
+      "date": "2026-12-19",
+      "slot": "18:30",
+      "metricool_id": 476048657
+    },
+    {
+      "id": "zahlungserinnerung",
+      "date": "2026-12-20",
+      "slot": "09:17",
+      "metricool_id": 476048697
+    },
+    {
+      "id": "stromabrechnung",
+      "date": "2026-12-20",
+      "slot": "18:30",
+      "metricool_id": 477193604
+    },
+    {
+      "id": "elterngeld",
+      "date": "2026-12-21",
+      "slot": "09:17",
+      "metricool_id": 477193636
+    },
+    {
+      "id": "rente",
+      "date": "2026-12-21",
+      "slot": "18:30",
+      "metricool_id": 478868523
+    },
+    {
+      "id": "kfz-steuer",
+      "date": "2026-12-22",
+      "slot": "09:17",
+      "metricool_id": 478868575
+    },
+    {
+      "id": "geld-kindergeld",
+      "date": "2026-12-22",
+      "slot": "18:30",
+      "metricool_id": 480805402
+    },
+    {
+      "id": "geld-steuer-2023",
+      "date": "2026-12-23",
+      "slot": "09:17",
+      "metricool_id": 480805460
+    },
+    {
+      "id": "geld-rundfunk-erstattung",
+      "date": "2026-12-23",
+      "slot": "18:30",
+      "metricool_id": 482717760
+    },
+    {
+      "id": "schufa",
+      "date": "2026-12-24",
+      "slot": "09:17",
+      "metricool_id": 482717834
+    },
+    {
+      "id": "deutschlandticket",
+      "date": "2026-12-24",
+      "slot": "18:30",
+      "metricool_id": 484460708
+    },
+    {
+      "id": "termin-absagen",
+      "date": "2026-12-25",
+      "slot": "09:17",
+      "metricool_id": 484460753
+    },
+    {
+      "id": "foto-tipps",
+      "date": "2026-12-25",
+      "slot": "18:30",
+      "metricool_id": 485715431
+    },
+    {
+      "id": "steuer-id",
+      "date": "2026-12-26",
+      "slot": "09:17",
+      "metricool_id": 485715470
+    },
+    {
+      "id": "mieterhoehung",
+      "date": "2026-12-26",
+      "slot": "18:30",
+      "metricool_id": 486975508
+    },
+    {
+      "id": "stromsperre",
+      "date": "2026-12-27",
+      "slot": "09:17",
+      "metricool_id": 486975560
+    },
+    {
+      "id": "unterhaltsvorschuss",
+      "date": "2026-12-27",
+      "slot": "18:30",
+      "metricool_id": 488426501
+    },
+    {
+      "id": "einbuergerung",
+      "date": "2026-12-28",
+      "slot": "09:17",
+      "metricool_id": 488426528
+    }
+  ]
 }
