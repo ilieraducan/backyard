@@ -1,6 +1,6 @@
 {
  "next": [
-  "ep06 — pick next machine (Tue 29.12)"
+  "ep06 — pick next machine (Tue 29.12 slot MISSED: 28.12 Gemini API 402 prepayment credits depleted — TTS blocked; next slot Sat 02.01 19:00)"
  ],
  "done": [
   {
@@ -59,9 +59,10 @@
    "short": "imK3cklZ9mY",
    "short_title": "Why Your Car Wheels Turn at Different Speeds #shorts",
    "short_pub": "2026-12-26 20:00",
-   "related": null,
-   "todo": "set related video of imK3cklZ9mY to AHpguCQDjPU after 26.12 19:00",
-   "source": "Prelinger Aroundth1937 (Around the Corner, 1937)"
+   "related": "AHpguCQDjPU",
+   "todo": null,
+   "source": "Prelinger Aroundth1937 (Around the Corner, 1937)",
+   "related_set": "2026-12-28 imK3cklZ9mY -> AHpguCQDjPU"
   }
  ]
 }
