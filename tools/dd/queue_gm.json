@@ -1,6 +1,6 @@
 {
  "next": [
-  "ep06 — pick next machine (Tue 29.12 slot MISSED: 28.12 Gemini API 402 prepayment credits depleted — TTS blocked; next slot Sat 02.01 19:00)"
+  "ep06 — pick next machine; slot Sat 02.01 19:00. VOICE: Google Chirp 3 HD en-US-Chirp3-HD-Charon (free tier, user decision 28.12: «перейти на бесплатный Chirp»; Gemini API is out of prepaid credits). Synth via tools/gs/bedtime/synth.py, count chars into tools/docs/queue.json tts_month."
  ],
  "done": [
   {
@@ -64,5 +64,6 @@
    "source": "Prelinger Aroundth1937 (Around the Corner, 1937)",
    "related_set": "2026-12-28 imK3cklZ9mY -> AHpguCQDjPU"
   }
- ]
+ ],
+ "voice": "en-US-Chirp3-HD-Charon (Chirp 3 HD, from ep06); ep01–ep05 were Gemini TTS Charon"
 }
