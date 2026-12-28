@@ -227,6 +227,18 @@
       "date": "2026-12-28",
       "slot": "09:17",
       "metricool_id": 488426528
+    },
+    {
+      "id": "rundfunk-befreiung",
+      "date": "2026-12-28",
+      "slot": "18:30",
+      "metricool_id": 490335752
+    },
+    {
+      "id": "ummeldung",
+      "date": "2026-12-29",
+      "slot": "09:17",
+      "metricool_id": 490335814
     }
   ]
 }
