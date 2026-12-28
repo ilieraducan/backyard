@@ -1,5 +1,5 @@
 {
- "next": "house",
+ "next": "car",
  "boards": {
   "car": "624311635785038878",
   "pressure": "624311635785039768",
@@ -117,6 +117,13 @@
    "pin_id": "624311567147687931",
    "link": "https://sudsandsheets.gumroad.com/l/wdkka",
    "title": "How to Start a Dog Grooming Business: Free Client & Pet Intake Form"
+  },
+  {
+   "date": "2026-12-28",
+   "niche": "house",
+   "pin_id": "624311567147706114",
+   "link": "https://sudsandsheets.gumroad.com/l/macxy",
+   "title": "Starting a Cleaning Business? Free Client Intake Form for Every New Home"
   }
  ],
  "weekly": [
