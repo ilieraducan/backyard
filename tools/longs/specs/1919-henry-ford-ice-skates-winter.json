@@ -1,0 +1,184 @@
+{
+ "src": "/home/claude/long/ford-winter/src.mp4",
+ "src_note": "Ford Motor Company films, National Archives Ford Film Collection (RG 200 FC), via archive.org: fc-fc-2606 a (Henry Ford on Ice Skates, 1919; 7.0-74.5 s), fc-fc-40 d (School days, Ford Animated Weekly 1916; 138-263.5), fc-fc-40 b (ski jumping 1916; 93-118.5), fc-fc-40 f (ice boats + Lake George toboggans 1916; 397.5-489.5), fc-fc-33 b (Ice boating, Detroit 1917; 77-176), fc-fc-42 c (Snow storm, 1919; 351-461.5), fc-fc-53 f (Weber & Co. hockey, speed skating, pairs figure skating, barrel jumping, 1919; 280-538.5). 3.5 s text card before each. 720x480 -> 960x720, 24 fps, audio dropped.",
+ "trim": [
+  0.0,
+  803.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/ford-winter/henry_ford_ice_skates_1919.mp4",
+ "workdir": "/home/claude/long/ford-winter/work",
+ "title": "HENRY FORD ON ICE SKATES, 1919",
+ "subtitle": "FORD MOTOR COMPANY WINTER FILMS 1916-1919",
+ "intro_chapter": "Henry Ford on skates + the barrels nobody had a record for",
+ "film_chapter": "The films begin",
+ "outro_chapter": "Hidden stories: Ford's film studio, the 1919 takeover, the barrel record",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    25,
+    4
+   ],
+   [
+    52,
+    3
+   ],
+   [
+    98,
+    4
+   ],
+   [
+    118,
+    3
+   ],
+   [
+    140,
+    4
+   ],
+   [
+    208,
+    3
+   ],
+   [
+    236,
+    4
+   ],
+   [
+    296,
+    3
+   ],
+   [
+    345,
+    4
+   ],
+   [
+    470,
+    4
+   ],
+   [
+    520,
+    3
+   ],
+   [
+    560,
+    4
+   ],
+   [
+    690,
+    3
+   ],
+   [
+    714,
+    4
+   ],
+   [
+    784,
+    4
+   ],
+   [
+    795,
+    3
+   ],
+   [
+    30,
+    4
+   ],
+   [
+    600,
+    4
+   ]
+  ],
+  "text": "In 1919, the most famous businessman in America was filmed doing something you never see in history books. Henry Ford, alone on a frozen field, in a knitted cap, ice skating. The camera belonged to his own company. Ford ran a film studio, and his free newsreel was watched by millions of people every week. Tonight we pulled six of his winter films out of the National Archives. A country school on a snow day in 1916, where recess turns into a snowball war. Ski jumpers. Ice boats racing under full sail near Detroit. A toboggan run at Lake George. The streets after a big snow storm in 1919. And a skating carnival with hockey, figure skating, and one strange sport: jumping over barrels on skates. Watch that one closely. It was filmed years before anyone wrote down a record for it. No talking over the films, just music recorded more than a hundred years ago. The hidden stories come at the end."
+ },
+ "cues": [
+  {
+   "t": 0,
+   "chapter": "Henry Ford on ice skates, 1919"
+  },
+  {
+   "t": 75,
+   "chapter": "1916: the road to a country school"
+  },
+  {
+   "t": 86,
+   "chapter": "Inside the classroom"
+  },
+  {
+   "t": 96,
+   "chapter": "Recess: sleds and a snowball war"
+  },
+  {
+   "t": 116,
+   "chapter": "Boys dropping out of the trees"
+  },
+  {
+   "t": 127,
+   "chapter": "School's out: sleigh loads of children"
+  },
+  {
+   "t": 200,
+   "chapter": "Ski jumping, 1916"
+  },
+  {
+   "t": 229,
+   "chapter": "Ice boats under full sail"
+  },
+  {
+   "t": 293,
+   "chapter": "Down the toboggan at Lake George"
+  },
+  {
+   "t": 324.5,
+   "chapter": "The ice boat race, Detroit 1917"
+  },
+  {
+   "t": 427,
+   "chapter": "After the big snow storm, 1919"
+  },
+  {
+   "t": 470,
+   "chapter": "Walking into a blizzard"
+  },
+  {
+   "t": 519,
+   "chapter": "Digging out"
+  },
+  {
+   "t": 541,
+   "chapter": "The Weber Sports hockey team"
+  },
+  {
+   "t": 674,
+   "chapter": "Speed skating races and trophies"
+  },
+  {
+   "t": 712,
+   "chapter": "Pairs figure skating"
+  },
+  {
+   "t": 782,
+   "chapter": "Barrel jumping on skates"
+  }
+ ],
+ "outro": {
+  "text": "The hidden stories. First question: why does a car company have films like these at all? In the summer of 1913, Henry Ford watched a film crew at work in his Highland Park plant. A few months later he bought a movie camera of his own, and by the spring of 1914 he had a moving picture department. Its newsreel, the Ford Animated Weekly, was given to theaters for free. In 1916, Ford's own magazine claimed that about four million people in more than two thousand theaters watched it regularly. By the middle of 1918, according to the National Archives, Ford was the largest film distributor in the world. Remember the school film? One title card brags that a little car made in Detroit, with more than a million of its kind on duty, brought another load of children. That was true. Ford's one millionth car rolled off the line in December 1915, just before that winter. Second question: why is Henry Ford skating alone in 1919? The timing is strange. On December thirtieth, 1918, he suddenly resigned as president of his own company. His twenty-five-year-old son Edsel took over on New Year's Day. Then, in March, Henry announced he would start a rival company with a cheaper car. The other stockholders panicked and sold their shares. By July it came out that Ford's own agents had been buying them. The Ford family now owned every single share. So the calm man gliding across the ice that year was quietly taking total control of the Ford Motor Company. Now the barrels. A skater picks up speed and leaps over a row of barrels lying side by side. The first record anyone wrote down came in 1925, at Saranac Lake, New York: fourteen barrels, by an American speed skater named Edmund Lamy. Our film is from 1919, six years earlier. Today's world record is eighteen barrels, about twenty-nine feet, set by a Canadian skater in 1981. The sport was even pitched for the 1992 Winter Olympics. Officials worried about injuries, and the demonstration was cancelled. And the ice boats? Those sailboats on blades can travel faster than the wind that pushes them. In the winter of 1938, on a frozen lake in Wisconsin, an iceboat called Debutante was timed at one hundred and forty-three miles per hour, with a flagman at one end of a two mile course and a stopwatch at the other. Last question: how did these films survive? Ford's weekly reels ended in December 1921. In November 1962, the company gave the National Archives all rights to the film that survived: one and a half million feet. That gift is why these winters now belong to everyone. Watch next: A Winter Day at Fort Brady, the Army's snowball war from 1926. It's on our channel. Subscribe for more lost films from a hundred years ago. And tell us: would you rather jump fourteen barrels on skates, or ride a 1916 ice boat at full speed?"
+ },
+ "outro_frame": 25,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-719211-merry-sleigh-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-128290-skaters-waltz-los-patinadores-vals.mp3",
+  "/home/claude/long/music/loc-jukebox-422532-silver-sleigh-bells-march.mp3",
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-238724-circus-galop.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
