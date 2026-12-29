@@ -27,3 +27,19 @@ tools/estate/nachlass_seen.json — {id: {first_seen, title, ort, km}}. Ново
 ## Отчёт (по-русски)
 Только НОВЫЕ: км | город | что продают | цена | дата/время распродажи | ссылка. Лиды — первыми с пометкой 🔔.
 Если нового нет — одна строка «новых распродаж нет». Также в Drive: папка 190ckr7gAZvjXTnLaIk2nIeKcj9-3dM5m, «<YYYY-MM-DD HH:MM> Радар распродаж».
+
+## ♻️ Модуль «Цветмет / лом» (решение пользователя 29.12.2026 «да, добавь»)
+Цель: дешёвый или бесплатный цветной металл (медь/Kupfer, латунь/Messing, алюминий, кабель, бронза, цинк, свинец, электромоторы, радиаторы) — купить/забрать, рассортировать, почистить и сдать в приёмку. Только поиск и чтение: никому не писать, ничего не покупать и не ставить ставки.
+
+### Источники (каждый запуск)
+1. Kleinanzeigen (тем же способом, радиус r100 от Штаде l2827): запросы
+   kupfer-schrott, kupferkabel, kabelreste, kupferrohr, messing-schrott, messing-armaturen, alu-schrott, aluprofile, buntmetall, altmetall-abholung, schrott-zu-verschenken, elektromotor-schrott, heizkoerper-kupfer.
+   URL: /s-21682/<запрос>/k0l2827r100 (стр. 1). Оставлять: продают/отдают металл (лучше «zu verschenken», «Abholung», «Selbstabholer», большие количества кг/ведра/паллеты). Убирать: скупщики («kaufe», «Ankauf», «suche», «hole kostenlos ab» — это конкуренты), инструменты/сантехнику новую.
+2. VEBEG (vebeg.de, через WebFetch/WebSearch или Chrome): текущие тендеры в категориях «Schrott», «NE-Metalle», «Kabel», «Altmetall» по всей Германии; отмечать лоты в Нижней Саксонии/Гамбурге/Шлезвиг-Гольштейне/Бремене, вес, срок подачи (Gebotsfrist).
+3. Аукционы банкротств/распродаж цехов (WebSearch, раз в день достаточно): «Kupfer Schrott Auktion», «Kabel Restposten Auktion Insolvenz», «Buntmetall Auktion Niedersachsen», площадки netbid.com, surplex.com, industrie-auktionen.de, zoll-auktion.de (категория Metall/Schrott). Только лоты с реальным металлом, в пределах ~150 км от Штаде или с доставкой.
+
+### Оценка
+Для каждой находки: что за металл, примерный вес (если указан), цена/«даром», км, грубая выгода по текущим ценам приёмки (ориентир: meltvalue.com/de/schrottpreise — Kupfer Millberry, Messing gemischt, Alu Profil/gemischt; брать нижнюю границу, это не цена приёмки). Помечать ⚠️, если происхождение сомнительно (дёшево много кабеля/меди без объяснения — риск краденого, Hehlerei).
+
+### Учёт и отчёт
+Тот же nachlass_seen.json (id с префиксом «m:» для металла, «vebeg:» / «auk:» для аукционов). В отчёте радара отдельный блок «♻️ Цветмет» (только новое): км | город | металл | вес | цена | ссылка; аукционы — с датой окончания. Если нового нет — строка «цветмет: нового нет». Блок идёт в тот же пост в чате со ссылками.
