@@ -1,0 +1,1 @@
+Copied from github.com/blotato/contentskills (MIT, (c) 2026 Blotato) on 2026-12-29 for reference; adapted versions are Claude skills viral-hooks / post-grader / video-qc. Paid parts (Blotato API, Borumi, Epidemic Sound, hosted ContentSkills) not used.
