@@ -1,0 +1,195 @@
+{
+ "src": "/home/claude/long/jack-frost/src.mp4",
+ "src_note": "Ford Motor Company film, National Archives Ford Film Collection, via archive.org fc-fc-8 d (St. Paul, Minnesota / St. Paul Winter Carnival; catalog [1916], race finish = 3 Feb 1917; source 238-521 s, brightened) + bonus 'Jack Frost' (Hal Roach / Pathé, released 22 July 1923, dir. Charles Parrott; Snub Pollard, James Finlayson, Marie Mosquini, Noah Young) as Pathescope 9.5mm print 'Snub the Skating Ace', archive.org SNUBTHESKATINGACEASnubPollardHalRoachComedy (7.2-410 s, modern title card cut). 3.5 s text card before each. 960x720 24 fps, audio dropped.",
+ "trim": [
+  0.0,
+  690.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/jack-frost/st_paul_winter_carnival_1917.mp4",
+ "workdir": "/home/claude/long/jack-frost/work",
+ "title": "ST. PAUL WINTER CARNIVAL, 1917",
+ "subtitle": "+ BONUS: JACK FROST (1923) WITH SNUB POLLARD",
+ "intro_chapter": "The man who ran 500 miles behind his dogs",
+ "film_chapter": "The films begin",
+ "outro_chapter": "Hidden stories: the ice palace, the 1917 dog race, Snub Pollard",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    264,
+    4
+   ],
+   [
+    96,
+    4
+   ],
+   [
+    129,
+    3
+   ],
+   [
+    160,
+    4
+   ],
+   [
+    172,
+    3
+   ],
+   [
+    195,
+    4
+   ],
+   [
+    200,
+    3
+   ],
+   [
+    213,
+    3
+   ],
+   [
+    242,
+    4
+   ],
+   [
+    280,
+    3
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    82,
+    3
+   ],
+   [
+    132,
+    3
+   ],
+   [
+    431,
+    4
+   ],
+   [
+    481,
+    3
+   ],
+   [
+    553,
+    4
+   ],
+   [
+    603,
+    3
+   ],
+   [
+    100,
+    4
+   ]
+  ],
+  "text": "In February 1917, a man named Fred Hartman staggered across a finish line in St. Paul, Minnesota, and collapsed. He had come in last. Thousands of people cheered him anyway. He had just finished a dog-sled race of about five hundred miles, all the way from Winnipeg in Canada, and for much of it he ran on foot, ahead of his own dogs, because his lead dog was killed on the very first day. Seventy-seven years later, Disney turned his story into a movie called Iron Will. Tonight you'll see the real winter carnival that race was run for, filmed that winter by the Ford Motor Company's camera and kept today in the National Archives. A parade of thousands of marchers through the snow. A mayor in a striped carnival coat. A palace built from blocks of ice. Strange motor sleds racing across a frozen lake. And then a bonus: a forgotten winter comedy from 1923 with the Australian comic Snub Pollard, on a frozen pond where everything goes wrong. No talking over the films, just music recorded more than a hundred years ago. The hidden stories come at the end."
+ },
+ "cues": [
+  {
+   "t": 0,
+   "chapter": "St. Paul, Minnesota, in the snow"
+  },
+  {
+   "t": 15,
+   "chapter": "Downtown in a winter haze"
+  },
+  {
+   "t": 33,
+   "chapter": "The Minnesota State Capitol"
+  },
+  {
+   "t": 54,
+   "chapter": "The frozen Mississippi"
+  },
+  {
+   "t": 70,
+   "chapter": "Minnehaha Falls, a natural ice palace"
+  },
+  {
+   "t": 90,
+   "chapter": "The carnival parade: 30,000 marchers"
+  },
+  {
+   "t": 123,
+   "chapter": "The parade from above"
+  },
+  {
+   "t": 156,
+   "chapter": "The mayor in carnival dress"
+  },
+  {
+   "t": 171,
+   "chapter": "Furs, costumes and carnival queens"
+  },
+  {
+   "t": 189,
+   "chapter": "The ice palace in Rice Park"
+  },
+  {
+   "t": 204,
+   "chapter": "Bands and cowboys from Montana"
+  },
+  {
+   "t": 234,
+   "chapter": "Motor sleds racing at Como Park"
+  },
+  {
+   "t": 257,
+   "chapter": "The dog-sled finish at Como Park"
+  },
+  {
+   "t": 285,
+   "chapter": "Bonus: Jack Frost (1923) with Snub Pollard"
+  },
+  {
+   "t": 321,
+   "chapter": "His rival was feeling a frost"
+  },
+  {
+   "t": 431,
+   "chapter": "The skating show-off"
+  },
+  {
+   "t": 481,
+   "chapter": "That's nothing! Watch me!"
+  },
+  {
+   "t": 553,
+   "chapter": "Breaking the ice"
+  },
+  {
+   "t": 601,
+   "chapter": "A little bounce goes a long way"
+  },
+  {
+   "t": 657,
+   "chapter": "Thawing out"
+  }
+ ],
+ "outro": {
+  "text": "The hidden stories. First: why does St. Paul build palaces out of ice? In 1885, a New York reporter wrote that St. Paul was basically another Siberia, unfit for people to live in. The city answered with a party. The first St. Paul Winter Carnival opened in 1886, with curling, skating and ice polo, and with the first ice palace in the United States: about a hundred feet high, built from more than twenty thousand blocks of ice, and one of the first buildings in the city to have electric light. The carnival even has its own legend, with King Boreas, the Queen of the Snows, and the fiery Vulcans who storm the palace. People still act it out every winter. Second: the race. In 1917, the carnival's president, the railroad man Louis W. Hill, backed a dog-sled race from Winnipeg to St. Paul, about five hundred miles. Eleven teams started on January twenty-fourth. At Clear Lake the thermometer showed twenty-five below zero. Three of the leaders suspected that someone had poisoned their dogs. Nobody ever proved it, and none of the three finished. The winner was Albert Campbell, a twenty-two-year-old Métis trapper from The Pas, Canada. His father had died two weeks before the start, and Campbell said his father's last words were: win that race, my boy. He crossed the line at Como Park on February third, just before one in the afternoon, with an estimated fifteen thousand people watching. And Fred Hartman, the American favorite? On the first day his dogs fought, and his lead dog, Cub, was killed. So he ran ahead of his team, at times through waist-deep snow, with frostbite on his feet, his hands and his face. He arrived more than four hours after Campbell, and about five thousand people stayed in the cold at Como Park to cheer him in. Louis Hill had promised him a thousand dollars just for finishing. He is the man Disney's Iron Will is based on. The carnival didn't last long after that. Two months later, in April 1917, the United States entered the First World War. Third: the comedy. Snub Pollard was born in Australia in 1889. As a boy he toured with Pollard's Lilliputian Opera Company, and that's where his stage name comes from. His trademark was that drooping moustache, a Kaiser Wilhelm moustache turned upside down. The rival on the ice is James Finlayson, a Scot, who later spent years glaring at Laurel and Hardy. The film was called Jack Frost. It was made at the Hal Roach studio and directed by Charles Parrott, better known as the comedian Charley Chase. And here's the funny part: this winter comedy reached theaters on July twenty-second, 1923, in the middle of summer. What you just watched is a shortened home-movie version, sold on nine-and-a-half millimeter film so families could screen it in their living rooms, under the title Snub the Skating Ace. If you enjoyed this trip back to the winters of 1917 and 1923, subscribe for more lost films and the hidden stories behind them. And tell me in the comments: would you have run five hundred miles behind a dog sled for a thousand dollars? Happy New Year."
+ },
+ "outro_frame": 198,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-422532-silver-sleigh-bells-march.mp3",
+  "/home/claude/long/music/loc-jukebox-719211-merry-sleigh-bells.mp3",
+  "/home/claude/long/music/loc-jukebox-128290-skaters-waltz-los-patinadores-vals.mp3",
+  "/home/claude/long/music/loc-jukebox-238724-circus-galop.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
