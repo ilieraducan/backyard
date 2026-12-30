@@ -251,6 +251,18 @@
       "date": "2026-12-30",
       "slot": "09:17",
       "metricool_id": 492419572
+    },
+    {
+      "id": "schornsteinfeger",
+      "date": "2026-12-30",
+      "slot": "18:30",
+      "metricool_id": 494467054
+    },
+    {
+      "id": "bafoeg-rueckzahlung",
+      "date": "2026-12-31",
+      "slot": "09:17",
+      "metricool_id": 494467100
     }
   ]
 }
