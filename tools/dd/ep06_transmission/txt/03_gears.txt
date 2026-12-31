@@ -1,0 +1,5 @@
+Here is the step that makes a lever spin. Take a wheel and stick a few paddles on its rim. Each paddle is a short lever, pushing out from the center.
+
+Put two such wheels side by side, so the paddles of one push the paddles of the other. Add more paddles, and more, until they become teeth. Now you have gears, and every tooth is a little lever handing its push to the next one.
+
+The film shows a whole family of them. Spur gears with straight teeth. Bevel gears that turn the motion around a corner. A worm gear, a screw that drives a wheel very slowly and very strongly. Even lopsided gears that speed up and slow down as they turn.

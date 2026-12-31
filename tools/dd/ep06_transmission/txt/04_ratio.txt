@@ -1,0 +1,5 @@
+Now the lever rule, in gear form. When a small gear drives a big one, the small gear is like the long end of the lever. It turns many times, while the big gear turns only a few. But the big gear turns with much more force.
+
+The film builds a little machine on the bench to show it. A meter on the input shaft reads one hundred revolutions a minute. A meter on the output reads thirty. The output turns at less than a third of the speed. And in return, it pushes more than three times as hard.
+
+Turn it around, so the big gear drives the small one, and the trade goes the other way. More speed, less force. Same gears, same rule. Only the direction of the trade has changed.

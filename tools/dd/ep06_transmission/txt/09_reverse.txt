@@ -1,0 +1,5 @@
+That leaves the fourth position on the shifter: reverse. How do you make the same engine, spinning the same way, drive the car backward?
+
+With one extra little gear. When two gears mesh, they turn in opposite directions. Slip a third gear in between, an idler, and the last gear turns the same way as the first. One more gear in the chain flips the direction of the output shaft.
+
+So reverse is just another gear trade, low and strong like first gear, with a small extra wheel in the middle to turn the world around.

@@ -1,0 +1,7 @@
+Inside the box, power comes in from the engine on one shaft, and leaves toward the wheels on another, lined up with it. Underneath runs a third shaft, the countershaft, carrying a row of gears of different sizes. It is always turning whenever the engine is connected.
+
+For first gear, a small gear on the countershaft drives a large gear on the output shaft. Engine speed goes down a lot, and force goes up a lot. This is the gear for starting from a standstill.
+
+Second gear uses a pair that is closer in size. A middle trade, for picking up speed or climbing a hill.
+
+And third gear is the simplest of all. The input and output shafts are locked straight together. Engine and driveshaft turn at the same speed. No trade at all, and that is exactly what you want once the car is already rolling fast.

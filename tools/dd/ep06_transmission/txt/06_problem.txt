@@ -1,0 +1,5 @@
+So why does a car need this at all? Because a gasoline engine is fussy. It makes its power only when it spins fairly fast. At a crawl, it simply stalls.
+
+But a car at rest is heavy, and getting it rolling takes a lot of force at very low speed. Climbing a hill is the same story. Cruising down a flat highway is the opposite: little force, lots of speed.
+
+One fixed connection between engine and wheels could never satisfy all three. Gear it low, and the car pulls well but can barely go fast. Gear it high, and it cruises nicely but can't get away from a stop. The answer is to carry several gear trades in one box, and pick the right one for the moment.

@@ -1,6 +1,6 @@
 {
  "next": [
-  "ep06 — pick next machine; slot Sat 02.01 19:00. VOICE: Google Chirp 3 HD en-US-Chirp3-HD-Charon (free tier, user decision 28.12: «перейти на бесплатный Chirp»; Gemini API is out of prepaid credits). Synth via tools/gs/bedtime/synth.py, count chars into tools/docs/queue.json tts_month."
+  "ep07 — pick next machine from plan (tube radio / elevator / icebox / mechanical clock / traffic lights); slot Tue 05.01 19:00 + Short 20:00. VOICE: Chirp 3 HD en-US-Chirp3-HD-Charon 0.95 (synth_ch.py in ep06 folder). Pipeline scripts: tools/dd/ep06_transmission (anim6.py imports ep05 anim.py as base_anim.py; assemble6.py; short/build.sh). Needs: pip cairocffi opencv-python-headless; Cinzel font via npm @fontsource/cinzel → fonttools woff2→ttf into /root/.fonts/Cinzel.ttf."
  ],
  "done": [
   {
@@ -63,6 +63,20 @@
    "todo": null,
    "source": "Prelinger Aroundth1937 (Around the Corner, 1937)",
    "related_set": "2026-12-28 imK3cklZ9mY -> AHpguCQDjPU"
+  },
+  {
+   "ep": "ep06 manual transmission",
+   "long": "80v44NntIv8",
+   "long_title": "How a Manual Gearbox Works: One Engine, Three Speeds (1936 Film Explained)",
+   "long_pub": "2027-01-02 19:00",
+   "length": "8:50",
+   "short": "olk403XuKm4",
+   "short_title": "How Does a Car Go Backward With One Engine? #shorts",
+   "short_pub": "2027-01-02 20:00",
+   "related": null,
+   "todo": "set related video of olk403XuKm4 -> 80v44NntIv8 after 02.01 19:00; also check Short restrictions (copyright check was still running at scheduling)",
+   "source": "Spinning Levers (1936), archive.org/details/0762_Spinning_Levers_04_45_20_00 (Prelinger)",
+   "voice": "Chirp 3 HD en-US-Charon 0.95"
   }
  ],
  "voice": "en-US-Chirp3-HD-Charon (Chirp 3 HD, from ep06); ep01–ep05 were Gemini TTS Charon"

@@ -1,0 +1,5 @@
+Then the film goes to the workbench. A man sets a long metal bar on a small triangle, the fulcrum, the point the bar can rock on.
+
+He hangs ten pounds on one end, and five pounds on the other. The bar tips. Then he slides the fulcrum toward the heavy weight, and the bar balances. The light weight, sitting farther out, holds up the heavy one.
+
+That is the rule of every lever. Weight times distance on one side equals weight times distance on the other. Twice as far out means half the weight is enough. Keep that rule in mind, because a gearbox is nothing more than this bar, turned into a wheel.

@@ -1,0 +1,5 @@
+There is one catch. You can't slide gears in and out of mesh while the engine is pushing on them. Teeth would grind and chip.
+
+That's what the clutch pedal is for. Press it, and the engine is disconnected from the gearbox for a moment. The driver moves the lever, the new pair of gears slides into place, and the clutch is let back in, gently, so the engine picks up the load without a jerk.
+
+In the film, a gloved hand works the shift lever, and the gears inside slide from one pair to the next. Three speeds forward, one reverse, all chosen with one lever and one pedal.
