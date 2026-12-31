@@ -1,0 +1,207 @@
+{
+ "src": "/home/claude/long/crow/src.mp4",
+ "src_note": "archive.org/details/CrowReservation — 'Winter Farm Life On A Crow Reservation: French General Foch Becomes Honorary Crow' (U.S. Bureau of Indian Affairs, unedited film report; National Archives Identifier 12679; Public Domain Mark). Catalog says circa 1919, but Foch's only U.S. tour was Oct-Dec 1921 (Crow Agency visit late November 1921). 1280x720 upscale, silent, no modern music/logos. Whole film 0-365 s.",
+ "trim": [
+  0.0,
+  365.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/crow/foch_crow_chief_1921.mp4",
+ "workdir": "/home/claude/long/crow/work",
+ "title": "WINTER FARM LIFE ON A CROW RESERVATION",
+ "subtitle": "MARSHAL FOCH BECOMES AN HONORARY CROW CHIEF, 1921",
+ "intro_chapter": "The vision that came true",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories: Plenty Coups, the Unknown Soldier and the Marshal",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    95,
+    4
+   ],
+   [
+    258,
+    4
+   ],
+   [
+    47,
+    4
+   ],
+   [
+    125,
+    4
+   ],
+   [
+    130,
+    4
+   ],
+   [
+    140,
+    4
+   ],
+   [
+    285,
+    4
+   ],
+   [
+    300,
+    4
+   ],
+   [
+    165,
+    4
+   ],
+   [
+    170,
+    4
+   ],
+   [
+    25,
+    4
+   ],
+   [
+    30,
+    4
+   ],
+   [
+    248,
+    4
+   ],
+   [
+    255,
+    3
+   ],
+   [
+    262,
+    4
+   ],
+   [
+    345,
+    4
+   ],
+   [
+    5,
+    4
+   ],
+   [
+    120,
+    4
+   ],
+   [
+    60,
+    4
+   ],
+   [
+    230,
+    4
+   ],
+   [
+    357,
+    4
+   ],
+   [
+    100,
+    4
+   ],
+   [
+    210,
+    3
+   ],
+   [
+    290,
+    4
+   ],
+   [
+    343,
+    4
+   ]
+  ],
+  "text": "When he was a boy, a Crow warrior named Plenty Coups went into the mountains to fast and pray, and he saw a vision. The buffalo disappeared into the earth, and in their place came strange spotted animals, cattle, covering the plains. Look at this film. It was shot on the Crow Reservation in Montana in the winter of 1921, and here are his people, butchering cattle in the snow. The buffalo were gone, exactly as he had seen. And then a train pulls in. On board is Marshal Ferdinand Foch of France, the general who led all the Allied armies to victory in the First World War. He has come to the reservation to be made a Crow chief. The camera belonged to the United States government. This is an unedited film report from the Bureau of Indian Affairs, now in the National Archives: wagons and tepees in deep snow, a car on the agency road, a chief in a full eagle-feather headdress, and the gifts for the Marshal. A fair warning: there is a short scene of a cow being butchered. Why did the most famous soldier in the world go to Montana? And what had Plenty Coups done, just two weeks earlier, at Arlington, that made the whole country talk about him? You'll hear it at the end. No talking over the film, just music recorded more than a hundred years ago."
+ },
+ "cues": [
+  {
+   "t": 1,
+   "chapter": "French officers at the station"
+  },
+  {
+   "t": 25,
+   "chapter": "Hauling logs in the snow"
+  },
+  {
+   "t": 55,
+   "chapter": "A car on the agency road"
+  },
+  {
+   "t": 80,
+   "chapter": "Crow Agency, Montana"
+  },
+  {
+   "t": 95,
+   "chapter": "A Crow elder"
+  },
+  {
+   "t": 120,
+   "chapter": "A mother and her baby"
+  },
+  {
+   "t": 125,
+   "chapter": "Tepees in the snow"
+  },
+  {
+   "t": 165,
+   "chapter": "Wagons and horses"
+  },
+  {
+   "t": 175,
+   "chapter": "At the corral"
+  },
+  {
+   "t": 190,
+   "chapter": "Butchering beef in the snow"
+  },
+  {
+   "t": 230,
+   "chapter": "Clearing the road"
+  },
+  {
+   "t": 248,
+   "chapter": "The train comes in"
+  },
+  {
+   "t": 255,
+   "chapter": "A chief in full headdress"
+  },
+  {
+   "t": 285,
+   "chapter": "Cattle at the agency"
+  },
+  {
+   "t": 343,
+   "chapter": "The gifts for the Marshal"
+  },
+  {
+   "t": 355,
+   "chapter": "The railroad out"
+  }
+ ],
+ "outro": {
+  "text": "The hidden stories. First, the man who saw cattle in a dream. His Crow name meant Bull Who Goes Against the Wind, and he was born in 1848. In his vision in the Crazy Mountains he also saw a great storm that knocked down every tree in the forest except one, the tree where a little chickadee lived. He took it to mean that the Crow would survive only by listening and learning, and by working with the newcomers instead of fighting them. So the Crow sided with the United States in the wars on the Plains. They had already lost at least eight in ten of their people to smallpox, and the reservation itself shrank from thirty-eight million acres to less than two million. In 1884 Plenty Coups became one of the first Crow to farm. He took three hundred and twenty acres near Pryor, Montana, built a house and opened a general store. When a senator tried to open the reservation to white homesteaders, he fought the bill for years, with the young Crow leader Robert Yellowtail, and in 1917 it was stopped. Now, Arlington. On the eleventh of November 1921, America buried an Unknown Soldier from the First World War. The Army chose Plenty Coups, then seventy-three, to represent all American Indians, and he rode the train from Montana to Washington. At the tomb he laid down his war bonnet and his coup stick. Newspapers reported that he spoke; government records are less sure, and nobody knows exactly what he said. His war bonnet and coup stick are still there today, on display at Arlington. And here is the part this film shows. Marshal Foch was in America that autumn as the guest of the American Legion, on a tour of about six weeks, collecting more than thirty honorary degrees and awards. He was at Arlington on that same Armistice Day. Then he went west, saying he wanted to meet the tribes. At Bismarck, North Dakota, a chief named Red Tomahawk named him Charging Thunder. And in late November, at Crow Agency, Plenty Coups welcomed him, they smoked a ceremonial pipe, three puffs each, and the Crow made the Marshal a fellow chief, with a headdress and a shirt as gifts. That is the moment this camera came for. One more thing. The National Archives catalog dates this film to about 1919. But Foch came to America only once after the war, in 1921, so the snow you just watched must be the snow of November 1921. Between eight and fifteen thousand American Indians served in the First World War, and many of them were not even counted as American citizens until 1924. Plenty Coups lived to see that. In 1928 he gave his house and land to be a park, as a reminder to Indians and white people alike, in his words, that the two races should live and work together harmoniously. He died on the fourth of March 1932, aged eighty-four, and the Crow voted to honour him as their last traditional chief. His house near Pryor is now a state park and a National Historic Landmark. Subscribe for more lost films from a hundred years ago. And tell us: did you know about Plenty Coups and the Unknown Soldier before today?"
+ },
+ "outro_frame": 262,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-12424-peer-gynt-suite-no-1.mp3",
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-12444-humoresque.mp3",
+  "/home/claude/long/music/loc-jukebox-135291-tales-of-hoffmann-barcarolle.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}
