@@ -263,6 +263,18 @@
       "date": "2026-12-31",
       "slot": "09:17",
       "metricool_id": 494467100
+    },
+    {
+      "id": "schule-fehlzeiten",
+      "date": "2026-12-31",
+      "slot": "18:30",
+      "metricool_id": 496444572
+    },
+    {
+      "id": "zoll-paket",
+      "date": "2027-01-01",
+      "slot": "09:17",
+      "metricool_id": 496444616
     }
   ]
 }
