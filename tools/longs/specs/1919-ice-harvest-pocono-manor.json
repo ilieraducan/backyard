@@ -1,0 +1,223 @@
+{
+ "src": "/home/claude/long/ice/src.mp4",
+ "src_note": "Main film: [Amateur Film: Ice Harvest, Pocono Manor, 1919], Prelinger Archives via archive.org amateur_film_ice_harvest_pocono_manor_1919 (silent, B&W; Prelinger slates cut, 6.5-605.5 s). Bonus: Ford Motor Company films, National Archives Ford Film Collection via archive.org: fc-fc-12 a 'Harvesting Ice' [1916] (7-136 s), fc-fc-8 b 'Icebound Lake Vessels' [1916] (89-134.5 s, brightened), fc-fc-2134 b 'Skimobile' [1916] (262-366 s). 3.5 s text card before each. 960x720 24 fps, no audio.",
+ "trim": [
+  0.0,
+  891.5
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/ice/ice_harvest_1919.mp4",
+ "workdir": "/home/claude/long/ice/work",
+ "title": "ICE HARVEST AT POCONO MANOR, 1919",
+ "subtitle": "+ 3 FORD WINTER FILMS, 1916: HARVESTING ICE, ICEBOUND SHIPS, THE SKIMOBILE",
+ "intro_chapter": "The ship that carried ice to India",
+ "film_chapter": "The films begin",
+ "outro_chapter": "Hidden stories: the Ice King, Thoreau's pond, the end of the iceman",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    137,
+    4
+   ],
+   [
+    77,
+    4
+   ],
+   [
+    7,
+    4
+   ],
+   [
+    37,
+    3
+   ],
+   [
+    47,
+    4
+   ],
+   [
+    67,
+    4
+   ],
+   [
+    117,
+    4
+   ],
+   [
+    167,
+    4
+   ],
+   [
+    200,
+    4
+   ],
+   [
+    240,
+    4
+   ],
+   [
+    297,
+    4
+   ],
+   [
+    347,
+    4
+   ],
+   [
+    400,
+    4
+   ],
+   [
+    480,
+    4
+   ],
+   [
+    570,
+    4
+   ],
+   [
+    610,
+    4
+   ],
+   [
+    655,
+    4
+   ],
+   [
+    690,
+    4
+   ],
+   [
+    740,
+    4
+   ],
+   [
+    756,
+    4
+   ],
+   [
+    800,
+    4
+   ],
+   [
+    835,
+    4
+   ],
+   [
+    855,
+    3
+   ],
+   [
+    140,
+    4
+   ],
+   [
+    225,
+    4
+   ]
+  ],
+  "text": "In 1833, a ship left Boston for India with a cargo that many people thought was a joke: a hundred and eighty tons of ice, cut from frozen ponds. Four months later it reached Calcutta, in the tropical heat, and about a hundred tons of it was still frozen. Before refrigerators, this is where cold came from. Every winter, men and horses walked out onto frozen lakes and cut them into blocks. Tonight you'll see how it was done, in four forgotten films. First, an ice harvest at Pocono Manor, a mountain resort in Pennsylvania founded by Quakers, filmed in 1919: testing the ice, horses in spiked shoes, a whole pond sawn into squares, and wagons hauling the blocks through the snowy woods to the ice house. Then three winter films from the Ford Motor Company, now in the National Archives: a big ice harvest with a conveyor, steamers stuck in the ice, and a strange machine called the Skimobile, a sled pushed across a frozen lake by an airplane propeller. No talking over the films, just music recorded more than a hundred years ago. At the end: the Ice King who went to debtors' prison, and the famous writer who watched a hundred men cut up his pond."
+ },
+ "cues": [
+  {
+   "t": 0,
+   "chapter": "Ice Harvest at Pocono Manor (1919)"
+  },
+  {
+   "t": 7,
+   "chapter": "Testing how thick the ice is"
+  },
+  {
+   "t": 37,
+   "chapter": "Marking the pond into squares"
+  },
+  {
+   "t": 77,
+   "chapter": "Horses in spiked shoes"
+  },
+  {
+   "t": 97,
+   "chapter": "Sleds and wagons on the shore"
+  },
+  {
+   "t": 117,
+   "chapter": "Sawing a channel"
+  },
+  {
+   "t": 137,
+   "chapter": "Floating the blocks to shore"
+  },
+  {
+   "t": 167,
+   "chapter": "Lifting the ice out"
+  },
+  {
+   "t": 197,
+   "chapter": "Loading the wagons"
+  },
+  {
+   "t": 297,
+   "chapter": "The ice crew"
+  },
+  {
+   "t": 347,
+   "chapter": "Hauling ice through the woods"
+  },
+  {
+   "t": 397,
+   "chapter": "Arriving at the cottages"
+  },
+  {
+   "t": 477,
+   "chapter": "Filling the ice house"
+  },
+  {
+   "t": 567,
+   "chapter": "Inside the ice house"
+  },
+  {
+   "t": 603,
+   "chapter": "Harvesting Ice (Ford, 1916)"
+  },
+  {
+   "t": 683,
+   "chapter": "The floating conveyor"
+  },
+  {
+   "t": 719,
+   "chapter": "Stored away for the summer"
+  },
+  {
+   "t": 735,
+   "chapter": "Icebound Lake Vessels (Ford, 1916)"
+  },
+  {
+   "t": 784,
+   "chapter": "The Skimobile (Ford, 1916)"
+  },
+  {
+   "t": 851,
+   "chapter": "Skaters on the frozen lake"
+  }
+ ],
+ "outro": {
+  "text": "The hidden stories. First, the Ice King. Frederic Tudor came from a wealthy Boston family, and in 1806, at twenty-three, he bought a ship called the Favorite and sent a cargo of ice from his father's farm to the island of Martinique. A Boston newspaper wrote: No joke. A vessel has cleared at the Custom House for Martinique with a cargo of ice. We hope this will not prove a slippery speculation. It was. Much of the ice melted on the way, there was nowhere cold to keep the rest, and Tudor lost about four and a half thousand dollars. More bad years followed. He spent parts of 1812 and 1813 in debtors' prison, and when he sailed for Havana in 1815, one account says he was pursued by sheriffs to the very wharf. But he kept going. He built insulated ice houses in the tropics and packed his ice in sawdust, a waste product that lumber mills were happy to get rid of. Then, in 1825, one of his suppliers, Nathaniel Wyeth, hitched horses to a metal blade and made an ice plow. It cut a frozen pond into neat squares, exactly like the lines you just saw on the ice. Tudor more than tripled his production. And then came India. The Tuscany left Boston on May twelfth, 1833, with a hundred and eighty tons of ice, and reached Calcutta in September with about a hundred tons left. Over the next twenty years, Calcutta brought Tudor an estimated two hundred and twenty thousand dollars in profit. He died in Boston in 1864, a rich man. Second, the writer at the pond. In the winter of 1846, Henry David Thoreau was living in his small cabin at Walden Pond when, as he wrote, a hundred men came down onto the pond one morning with sleds, ploughs and saws. For sixteen days he watched them cut the ice. A gentleman farmer behind the scenes, Thoreau wrote, wanted to double his money, and took off the only coat, ay, the skin itself, of Walden Pond in the midst of a hard winter. Then he had a lovely thought. His pond would travel by ship to hot cities far away. The sweltering inhabitants of Charleston and New Orleans, of Madras and Bombay and Calcutta, drink at my well, he wrote. The pure Walden water is mingled with the sacred water of the Ganges. One strange footnote: a huge heap of that ice, about ten thousand tons, never got to market. It sat by the pond under hay and boards, and was not quite melted until September 1848. Third, how big it got. By the end of the 1800s, the American ice trade employed an estimated ninety thousand people and twenty-five thousand horses. Along the Hudson River stood about a hundred and thirty-five big ice houses, with twenty thousand workers. But it all depended on the weather. A warm winter meant thin ice or none at all, an ice famine. In 1890, the Hudson harvest failed completely. So what ended it? Machines. Factories learned to freeze water with coal-powered engines, and by 1914 the United States was making more ice in plants than it cut from lakes and rivers. People also worried about what was frozen inside the ice: in 1907, New York specialists claimed that Hudson River ice could carry typhoid germs. And by the 1930s, electric refrigerators were common in American homes. So when a camera filmed this harvest at Pocono Manor in 1919, it caught a way of life that was already fading away. If you enjoyed these films, subscribe for more lost films and the strange stories behind them. And tell me in the comments: did your grandparents ever talk about the iceman, or an old ice box in the kitchen?"
+ },
+ "outro_frame": 470,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-127703-winter-m-rchen.mp3",
+  "/home/claude/long/music/loc-jukebox-128290-skaters-waltz-los-patinadores-vals.mp3",
+  "/home/claude/long/music/loc-jukebox-129894-snow-flakes-waltz.mp3",
+  "/home/claude/long/music/loc-jukebox-422532-silver-sleigh-bells-march.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}

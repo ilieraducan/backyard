@@ -1,0 +1,10 @@
+{"workdir": "/home/claude/long/ice/short", "out": "/home/claude/long/ice/short/ice_india_short.mp4",
+ "items": [
+  {"video": "/home/claude/long/ice/src.mp4", "ss": 140, "t": 4}, {"video": "/home/claude/long/ice/src.mp4", "ss": 118, "t": 3}, {"video": "/home/claude/long/ice/src.mp4", "ss": 167, "t": 4},
+  {"video": "/home/claude/long/ice/src.mp4", "ss": 200, "t": 4}, {"video": "/home/claude/long/ice/src.mp4", "ss": 78, "t": 3}, {"video": "/home/claude/long/ice/src.mp4", "ss": 610, "t": 4},
+  {"video": "/home/claude/long/ice/src.mp4", "ss": 686, "t": 4}, {"video": "/home/claude/long/ice/src.mp4", "ss": 240, "t": 3}, {"video": "/home/claude/long/ice/src.mp4", "ss": 350, "t": 4},
+  {"video": "/home/claude/long/ice/src.mp4", "ss": 405, "t": 3}, {"video": "/home/claude/long/ice/src.mp4", "ss": 480, "t": 4}, {"video": "/home/claude/long/ice/src.mp4", "ss": 720, "t": 4}],
+ "hook": ["THEY SHIPPED ICE", "TO INDIA", "BY SAILING SHIP"], "hook_sizes": [120, 150, 100],
+ "sub": "Ice harvest, Pocono Manor, 1919", 
+ "narration": "In eighteen thirty-three, a sailing ship carried a hundred and eighty tons of pond ice from Boston to India. Four months at sea, through the tropics. About a hundred tons reached Calcutta still frozen. And this is how that kind of ice was cut: every winter, men and horses sawed frozen lakes into blocks.",
+ "music": "/home/claude/long/music/loc-jukebox-128290-skaters-waltz-los-patinadores-vals.mp3", "music_vol": 0.2}
