@@ -275,6 +275,18 @@
       "date": "2027-01-01",
       "slot": "09:17",
       "metricool_id": 496444616
+    },
+    {
+      "id": "jobcenter-rueckforderung",
+      "date": "2027-01-01",
+      "slot": "18:30",
+      "metricool_id": 497956290
+    },
+    {
+      "id": "kindergeld-antrag",
+      "date": "2027-01-02",
+      "slot": "09:17",
+      "metricool_id": 497956315
     }
   ]
 }
