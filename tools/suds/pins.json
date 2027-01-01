@@ -1,5 +1,5 @@
 {
- "next": "house",
+ "next": "car",
  "boards": {
   "car": "624311635785038878",
   "pressure": "624311635785039768",
@@ -145,6 +145,13 @@
    "pin_id": "624311567147764444",
    "link": "https://sudsandsheets.gumroad.com/l/wdkka",
    "title": "Dog Grooming Vaccine & Health Checklist: Free Client Intake Form"
+  },
+  {
+   "date": "2027-01-01",
+   "niche": "house",
+   "pin_id": "624311567147781886",
+   "link": "https://sudsandsheets.gumroad.com/l/macxy",
+   "title": "New House Cleaning Client? Free Intake Form with Rooms, Pets & Entry Notes"
   }
  ],
  "weekly": [
