@@ -287,6 +287,18 @@
       "date": "2027-01-02",
       "slot": "09:17",
       "metricool_id": 497956315
+    },
+    {
+      "date": "2027-01-02",
+      "id": "weiterbewilligungsantrag",
+      "metricool_id": 499745057,
+      "slot": "18:30"
+    },
+    {
+      "date": "2027-01-03",
+      "id": "mahnbescheid",
+      "metricool_id": 499745111,
+      "slot": "09:17"
     }
   ]
 }
