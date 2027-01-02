@@ -1,0 +1,35 @@
+[
+ {
+  "id": "c20270102-1",
+  "theme": "rust",
+  "product": "water bath canning starter kit with pot (altitude: boiling point, elevation, 1,000 ft line, recipe altitude chart, sterilizing jars up high)",
+  "link_section": "gear/#canning",
+  "hook": "Never use sea-level times above 1,000 feet",
+  "hook_sub": "Water bath canning up high",
+  "slides": [
+   {
+    "h": "Why altitude matters",
+    "t": "Up high, water boils below 212°F. Cooler boiling water needs more time to heat jars all the way through."
+   },
+   {
+    "h": "Know your elevation",
+    "t": "Look up your town's elevation before canning day. Your county extension office can tell you."
+   },
+   {
+    "h": "The 1,000 foot line",
+    "t": "Tested processing times are written for 0 to 1,000 feet. Above that, you add time."
+   },
+   {
+    "h": "Use the recipe's chart",
+    "t": "Each tested recipe has its own altitude chart. Many add 5 minutes at 1,001 to 3,000 feet and 10 at 3,001 to 6,000."
+   },
+   {
+    "h": "Sterilizing jars up high",
+    "t": "If the process time is under 10 minutes, boil empty jars 10 minutes, plus 1 more minute per 1,000 feet."
+   }
+  ],
+  "cta": "Popular canning kits",
+  "url": "ilieraducan.github.io/backyard/gear",
+  "caption": "Water bath times in tested recipes are for 0 to 1,000 feet. Live higher and you add time from the recipe's altitude chart. My list of popular picks: ilieraducan.github.io/backyard/gear (affiliate links). #canning #waterbathcanning #homecanning #highaltitude #canningforbeginners"
+ }
+]
