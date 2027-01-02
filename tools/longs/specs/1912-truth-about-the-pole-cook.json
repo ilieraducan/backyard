@@ -1,0 +1,219 @@
+{
+ "src": "/home/claude/long/pole/src.mp4",
+ "src_note": "The Truth About the Pole (c. 1912), starring Dr. Frederick A. Cook; Prelinger Archives via archive.org TruthAbo1912 (MPEG2 368x480, deinterlaced, scaled 960x720 24 fps, silent track removed; glitch frame cut 0.6 s). Last part = real 1909 footage of Cook's arrival in Copenhagen (Hans Egede).",
+ "trim": [
+  0.0,
+  992.0
+ ],
+ "speed": 1.0,
+ "out": "/home/claude/long/pole/truth_about_the_pole.mp4",
+ "workdir": "/home/claude/long/pole/work",
+ "title": "THE TRUTH ABOUT THE POLE, c. 1912",
+ "subtitle": "STARRING DR. FREDERICK A. COOK, WHO SAID HE REACHED THE NORTH POLE",
+ "intro_chapter": "The man the whole world cheered",
+ "film_chapter": "The film begins",
+ "outro_chapter": "Hidden stories: 100 nights in a den, Fake Peak, prison",
+ "quiet_film": true,
+ "intro": {
+  "clips": [
+   [
+    850,
+    4
+   ],
+   [
+    772,
+    4
+   ],
+   [
+    910,
+    4
+   ],
+   [
+    920,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    30,
+    4
+   ],
+   [
+    60,
+    4
+   ],
+   [
+    105,
+    4
+   ],
+   [
+    215,
+    4
+   ],
+   [
+    240,
+    4
+   ],
+   [
+    275,
+    4
+   ],
+   [
+    340,
+    4
+   ],
+   [
+    356,
+    4
+   ],
+   [
+    372,
+    4
+   ],
+   [
+    390,
+    4
+   ],
+   [
+    410,
+    4
+   ],
+   [
+    470,
+    4
+   ],
+   [
+    520,
+    4
+   ],
+   [
+    600,
+    4
+   ],
+   [
+    660,
+    4
+   ],
+   [
+    705,
+    4
+   ],
+   [
+    732,
+    4
+   ],
+   [
+    790,
+    4
+   ],
+   [
+    860,
+    4
+   ],
+   [
+    935,
+    4
+   ],
+   [
+    960,
+    4
+   ],
+   [
+    395,
+    4
+   ]
+  ],
+  "text": "In September 1909, this man was one of the most famous people in the world. Dr. Frederick Cook stepped off a ship in Copenhagen, and crowds filled the streets to cheer the first man to reach the North Pole. Two days later, a telegram arrived from another American explorer, Robert Peary, the man Cook had once served as expedition doctor. Peary said he had reached the Pole himself, and that Cook had simply handed the public a gold brick. By Christmas, Cook's claim was in ruins. So Cook made a movie, and cast himself in the leading role. This is The Truth About the Pole, made around 1912. It is Cook's side of the story: a villainous Arctic Trust, a stolen camp, a bribed witness, a flag planted on a painted sea of ice... and at the end, real film of his arrival in Copenhagen in 1909. Whether you believe him is up to you. No talking over the film, just music recorded more than a hundred years ago. After the film: how Cook survived a hundred nights in an underground den, the mountain photo that gave him away, and where he ended up: in prison, with a famous visitor."
+ },
+ "cues": [
+  {
+   "t": 0,
+   "chapter": "Title: Dr. Frederick A. Cook in the leading role"
+  },
+  {
+   "t": 8,
+   "chapter": "Cook's letter: 'Has Dr. Cook had fair play?'"
+  },
+  {
+   "t": 16,
+   "chapter": "The 'Arctic Trust' learns Cook has started for the Pole"
+  },
+  {
+   "t": 80,
+   "chapter": "Cook's dash for the Pole, Franke left in charge"
+  },
+  {
+   "t": 144,
+   "chapter": "The warning reaches the Arctic Trust's ship"
+  },
+  {
+   "t": 184,
+   "chapter": "Ill and desperate, Franke leaves the box house"
+  },
+  {
+   "t": 208,
+   "chapter": "'Make over this property to me'"
+  },
+  {
+   "t": 280,
+   "chapter": "The Commander seizes Cook's property"
+  },
+  {
+   "t": 336,
+   "chapter": "At the Pole: igloo, dogs and the flag"
+  },
+  {
+   "t": 448,
+   "chapter": "Back at the box house: Harry Whitney"
+  },
+  {
+   "t": 552,
+   "chapter": "Whitney forced to put Cook's instruments ashore"
+  },
+  {
+   "t": 624,
+   "chapter": "'Find Barrill... bribe him'"
+  },
+  {
+   "t": 704,
+   "chapter": "Barrill bribed"
+  },
+  {
+   "t": 730,
+   "chapter": "The newspapers turn on Cook"
+  },
+  {
+   "t": 768,
+   "chapter": "Real footage: Cook arrives in Copenhagen, 1909"
+  },
+  {
+   "t": 848,
+   "chapter": "Cook on deck of the Hans Egede"
+  },
+  {
+   "t": 950,
+   "chapter": "Crowds in the streets of Copenhagen"
+  }
+ ],
+ "outro": {
+  "text": "The hidden stories. First, what the film leaves out. Cook left Annoatok, in northwest Greenland, in February 1908, with two young Inuit men, Ahwelah and Etukishook. He said they reached the Pole on April twenty-first, 1908. The hard part was coming home. By the time they reached land again, far from where they had planned, they had only a few cartridges and four cans of pemmican left. In his book, Cook describes catching gulls with looped lines, hunting with slingshots, and making bows and arrows, lances and harpoons. On Devon Island, in the Canadian Arctic, they dug out the ruins of an old underground house, and spent what Cook called a hundred nights in an underground den. In the spring of 1909 they crossed back to Annoatok, fourteen months after they had left. There Cook met a young American sportsman, Harry Whitney, and learned that Peary had left a boatswain in charge of Cook's box house and supplies, the scene you saw in the film. Cook left his instruments and part of his records with Whitney. Those boxes were left behind in Greenland, and they have never been found. Second, the mountain. In 1906, Cook had claimed the first climb of Mount McKinley, now called Denali, with one companion, a horse packer named Ed Barrill. In 1909, Barrill signed an affidavit saying they never reached the top. Historians later found that Barrill had been paid by Peary's supporters, so that part of the film is not pure fantasy. But Cook's summit photo was taken on a small rock outcrop about nineteen miles from the summit. Today it is called Fake Peak. Third, the verdict. On December twenty-first, 1909, a commission of the University of Copenhagen, in the same city that had cheered him, ruled that Cook's records did not contain proof that he had reached the Pole. Peary's claim has doubters too: missing navigation records, and speeds across the ice that seem too fast. Congress thanked Peary in 1911. Today many historians doubt both men, and the first undisputed trip over the ice to the North Pole came only in 1968, on snowmobiles. And Cook? He went to Texas and promoted oil companies. In 1923 a jury convicted him of fraud, and the judge gave him fourteen years and nine months, the longest sentence of the group. In Leavenworth prison, he worked in the prison hospital and edited the prison newspaper. And one famous visitor came to see him there: Roald Amundsen, the man who led the first expedition to the South Pole. Years earlier they had been trapped together in the Antarctic ice on the ship Belgica, and Amundsen credited Cook, the ship's doctor, with his survival. Cook was released in 1930. In 1940, President Franklin Roosevelt pardoned him, and a few months later he died. To the end, he insisted that he had reached the Pole. If you enjoyed this lost film, subscribe for more forgotten silent movies and the stories behind them. And tell me in the comments: do you think Frederick Cook reached the North Pole?"
+ },
+ "outro_frame": 850,
+ "music": [
+  "/home/claude/long/music/loc-jukebox-12424-peer-gynt-suite-no-1.mp3",
+  "/home/claude/long/music/loc-jukebox-134348-danse-macabre.mp3",
+  "/home/claude/long/music/loc-jukebox-762366-william-tell-overture.mp3",
+  "/home/claude/long/music/loc-jukebox-245966-call-of-the-wild-march.mp3"
+ ],
+ "voice": {
+  "engine": "chirp",
+  "name": "en-US-Chirp3-HD-Charon",
+  "rate": 0.95,
+  "reuse": true
+ },
+ "final_preset": "veryfast",
+ "final_bitrate": "1800k",
+ "reuse_film": true
+}

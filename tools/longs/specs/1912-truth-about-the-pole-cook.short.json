@@ -1,0 +1,11 @@
+{"workdir": "/home/claude/long/pole/short", "out": "/home/claude/long/pole/short/pole_short.mp4",
+ "items": [
+  {"video": "/home/claude/long/pole/src.mp4", "ss": 388, "t": 4}, {"video": "/home/claude/long/pole/src.mp4", "ss": 850, "t": 4}, {"video": "/home/claude/long/pole/src.mp4", "ss": 955, "t": 3},
+  {"video": "/home/claude/long/pole/src.mp4", "ss": 772, "t": 3}, {"video": "/home/claude/long/pole/src.mp4", "ss": 1, "t": 4}, {"video": "/home/claude/long/pole/src.mp4", "ss": 36, "t": 3},
+  {"video": "/home/claude/long/pole/src.mp4", "ss": 240, "t": 3}, {"video": "/home/claude/long/pole/src.mp4", "ss": 338, "t": 4}, {"video": "/home/claude/long/pole/src.mp4", "ss": 360, "t": 4},
+  {"video": "/home/claude/long/pole/src.mp4", "ss": 624, "t": 4}, {"video": "/home/claude/long/pole/src.mp4", "ss": 704, "t": 3}, {"video": "/home/claude/long/pole/src.mp4", "ss": 730, "t": 3},
+  {"video": "/home/claude/long/pole/src.mp4", "ss": 920, "t": 4}],
+ "hook": ["HE SAID HE REACHED", "THE NORTH POLE", "THEN MADE A MOVIE TO PROVE IT"], "hook_sizes": [110, 150, 80],
+ "sub": "The Truth About the Pole (c. 1912)",
+ "narration": "In nineteen oh-nine, crowds cheered Dr. Frederick Cook as the first man to reach the North Pole. By Christmas, experts said his records held no proof. So Cook made a movie, starring himself, with a villainous Arctic Trust, a bribed witness, and a flag on a painted sea of ice. It ends with real film of the day the world cheered him.",
+ "music": "/home/claude/long/music/loc-jukebox-762366-william-tell-overture.mp3", "music_vol": 0.2}
